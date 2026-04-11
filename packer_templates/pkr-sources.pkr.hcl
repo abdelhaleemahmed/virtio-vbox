@@ -489,7 +489,6 @@ source "virtualbox-iso" "vm" {
   guest_additions_mode      = local.vbox_guest_additions_mode
   guest_additions_interface = var.vbox_guest_additions_interface
   guest_os_type             = var.vbox_guest_os_type
-  disk_format               = var.vbox_disk_format
   hard_drive_interface      = local.vbox_hard_drive_interface
   iso_interface             = local.vbox_iso_interface
   nested_virt               = var.vbox_nested_virt

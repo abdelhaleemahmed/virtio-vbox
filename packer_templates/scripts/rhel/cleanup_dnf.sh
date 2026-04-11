@@ -1,11 +1,14 @@
 #!/bin/sh -eux
 
+echo "Enable fstrim for automatic TRIM/discard support on SSD/VDI"
+systemctl enable fstrim.timer
+
 echo "reduce the grub menu time to 1 second"
 sed -i -e 's/^GRUB_TIMEOUT=[0-9]\+$/GRUB_TIMEOUT=1/' /etc/default/grub
 grub2-mkconfig -o /boot/grub2/grub.cfg
 
-echo "Remove development and kernel source packages"
-dnf -y remove gcc cpp gc kernel-devel kernel-headers glibc-devel elfutils-libelf-devel glibc-headers kernel-devel kernel-headers
+echo "Remove development packages (keeping kernel-devel and kernel-headers for Guest Additions)"
+dnf -y remove gcc cpp gc glibc-devel elfutils-libelf-devel glibc-headers
 
 echo "remove orphaned packages"
 dnf -y autoremove

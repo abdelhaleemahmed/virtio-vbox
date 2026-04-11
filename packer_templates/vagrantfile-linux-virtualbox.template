@@ -1,0 +1,82 @@
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+Vagrant.configure(2) do |config|
+  # Disable default synced folder to avoid shared folder mount errors
+  config.vm.synced_folder ".", "/vagrant", disabled: true
+
+  # Disable vagrant-vbguest auto-update (GA are already installed in the box)
+  if Vagrant.has_plugin?("vagrant-vbguest")
+    config.vbguest.auto_update = false
+  end
+
+  # Auto-convert VMDK to VDI after first boot, then enable discard + nonrotational.
+  # On subsequent boots, skip conversion if VDI already exists.
+  config.trigger.after :up, :reload do |trigger|
+    trigger.name = "Convert VMDK to VDI and enable discard"
+    trigger.on_error = :continue
+    trigger.ruby do |env, machine|
+      vm_id = machine.id
+      next if vm_id.nil?
+
+      # Get VM info to find disk path and controller
+      info = `VBoxManage showvminfo "#{vm_id}" --machinereadable 2>&1`
+
+      # Find the disk path
+      disk_line = info.lines.find { |l| l =~ /-(0-0)"=.*\.(vmdk|vdi)/i }
+      next if disk_line.nil?
+
+      disk_path = disk_line.split("=", 2).last.strip.gsub('"', '')
+      controller = disk_line.split("-").first.gsub('"', '')
+
+      # If already VDI, just ensure discard is on
+      if disk_path.end_with?(".vdi")
+        system("VBoxManage", "storageattach", vm_id,
+          "--storagectl", controller, "--port", "0", "--device", "0",
+          "--discard", "on", "--nonrotational", "on")
+        next
+      end
+
+      # Convert VMDK to VDI
+      vdi_path = disk_path.sub(/\.vmdk$/i, ".vdi")
+      puts "Converting VMDK to VDI: #{File.basename(disk_path)} -> #{File.basename(vdi_path)}"
+
+      # Graceful shutdown — flush disk cache before cloning
+      system("VBoxManage", "controlvm", vm_id, "acpipowerbutton")
+      30.times do
+        sleep(2)
+        state = `VBoxManage showvminfo "#{vm_id}" --machinereadable 2>&1`
+        break if state.include?('VMState="poweroff"')
+      end
+
+      # Clone VMDK to VDI
+      unless system("VBoxManage", "clonemedium", "disk", disk_path, vdi_path, "--format", "VDI")
+        puts "ERROR: clonemedium failed"
+        next
+      end
+
+      # Detach old VMDK
+      system("VBoxManage", "storageattach", vm_id,
+        "--storagectl", controller, "--port", "0", "--device", "0",
+        "--medium", "none")
+
+      # Close the VMDK medium from VirtualBox registry
+      system("VBoxManage", "closemedium", "disk", disk_path)
+
+      # Attach new VDI with discard enabled
+      system("VBoxManage", "storageattach", vm_id,
+        "--storagectl", controller, "--port", "0", "--device", "0",
+        "--type", "hdd", "--medium", vdi_path,
+        "--discard", "on", "--nonrotational", "on")
+
+      # Delete old VMDK
+      File.delete(disk_path) if File.exist?(disk_path)
+
+      puts "Conversion complete. Starting VM with VDI disk..."
+      system("VBoxManage", "startvm", vm_id, "--type", "headless")
+
+      # Wait for SSH to come back
+      sleep(10)
+    end
+  end
+end

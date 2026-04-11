@@ -51,6 +51,7 @@ locals {
                 "${path.root}/scripts/${var.os_name}/sudoers_${var.os_name}.sh",
                 "${path.root}/scripts/${var.os_name}/systemd_${var.os_name}.sh",
                 "${path.root}/scripts/${var.os_name}/hyperv_${var.os_name}.sh",
+                "${path.root}/scripts/${var.os_name}/shell_environment.sh",
                 "${path.root}/scripts/${var.os_name}/cleanup_${var.os_name}.sh",
                 "${path.root}/scripts/_common/parallels_post_cleanup_debian_ubuntu.sh"
                 ] : (
@@ -60,6 +61,7 @@ locals {
                   "${path.root}/scripts/fedora/real-tmp_fedora.sh",
                   "${path.root}/scripts/fedora/cleanup_dnf.sh",
                   ] : [
+                  "${path.root}/scripts/rhel/shell_environment.sh",
                   "${path.root}/scripts/rhel/cleanup_dnf.sh"
                 ]
               )
@@ -110,8 +112,9 @@ build {
     inline = [
       "echo 'Waiting after reboot'"
     ]
-    pause_after = "10s"
-    except      = var.is_windows ? local.source_names : null
+    expect_disconnect = true
+    pause_after       = "10s"
+    except            = var.is_windows ? local.source_names : null
   }
   # Install build tools and reboot
   provisioner "shell" {
@@ -126,8 +129,9 @@ build {
     inline = [
       "echo 'Waiting after reboot'"
     ]
-    pause_after = "10s"
-    except      = var.is_windows ? local.source_names : null
+    expect_disconnect = true
+    pause_after       = "10s"
+    except            = var.is_windows ? local.source_names : null
   }
   # Run common scripts and guest tools installation
   provisioner "shell" {
@@ -142,8 +146,9 @@ build {
     inline = [
       "echo 'Waiting after reboot'"
     ]
-    pause_after = "10s"
-    except      = var.is_windows ? local.source_names : null
+    expect_disconnect = true
+    pause_after       = "10s"
+    except            = var.is_windows ? local.source_names : null
   }
   # Run OS specific scripts
   provisioner "shell" {
@@ -217,26 +222,15 @@ build {
     except = var.is_windows ? null : local.source_names
   }
 
-  # Convert machines to vagrant boxes.
-  # For VirtualBox: chain vagrant → shell-local to repackage the box with VDI
-  # (VBoxManage export always emits VMDK for OVF compliance; the shell-local
-  #  step converts VMDK → VDI so the box supports VBoxManage modifyhd --compact).
+  # Package machines into Vagrant boxes.
   post-processors {
     post-processor "vagrant" {
       compression_level = 9
       output            = "${path.root}/../builds/build_complete/${var.os_name}-${var.os_version}-${var.os_arch}.{{ .Provider }}.box"
       vagrantfile_template = var.is_windows ? "${path.root}/vagrantfile-windows.template" : (
-        var.os_name == "freebsd" ? "${path.root}/vagrantfile-freebsd.template" : null
+        var.os_name == "freebsd" ? "${path.root}/vagrantfile-freebsd.template" : "${path.root}/vagrantfile-linux-virtualbox.template"
       )
       except = ["utm-iso.vm"]
-    }
-    post-processor "shell-local" {
-      only = ["virtualbox-iso.vm"]
-      environment_vars = [
-        "BOX_PATH=${path.root}/../builds/build_complete/${var.os_name}-${var.os_version}-${var.os_arch}.virtualbox.box",
-        "DISK_FORMAT=${var.vbox_disk_format}",
-      ]
-      script = "${path.root}/scripts/virtualbox/convert_box_to_vdi.sh"
     }
   }
   post-processor "utm-vagrant" {
