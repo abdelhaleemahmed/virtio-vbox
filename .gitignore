@@ -22,3 +22,13 @@ Berksfile.lock
 kitchen.yml
 *.metadata.json
 bento-*.gem
+
+# virtio-vbox: local working files that are not part of the project
+/plans/
+/PROJECT_GUIDE.md
+/HashiCorp CLA.pdf
+/translation-comparison*
+/.claude/
+docs/build/
+/translation-dashboard.html
+/packer_templates/scripts/virtualbox/package_box.sh

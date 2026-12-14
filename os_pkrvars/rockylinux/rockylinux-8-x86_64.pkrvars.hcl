@@ -7,4 +7,8 @@ parallels_guest_os_type = "rhel"
 vbox_guest_os_type      = "Oracle_64"
 vmware_guest_os_type    = "centos-64"
 utm_vm_icon             = "linux"
-boot_command            = ["<wait><up><wait>e<wait><down><down><end><wait> inst.ks=http://{{ .HTTPIP }}:{{ .HTTPPort }}/rhel/8ks.cfg inst.repo=https://download.rockylinux.org/pub/rocky/8/BaseOS/x86_64/os/ <wait><leftCtrlOn><wait>x<wait><leftCtrlOff>"]
+# inst.repo uses the Fastly CDN mirror (dl.rockylinux.org) rather than the
+# load-balanced download.rockylinux.org, which on this host resolved to a slow
+# mirror (~30 min for the ISO). A faster repo shortens the install and reduces
+# exposure to this host's intermittent VirtualBox VM-termination during long runs.
+boot_command            = ["<wait><up><wait>e<wait><down><down><end><wait> inst.ks=http://{{ .HTTPIP }}:{{ .HTTPPort }}/rhel/8ks.cfg inst.repo=https://dl.rockylinux.org/pub/rocky/8/BaseOS/x86_64/os/ <wait><leftCtrlOn><wait>x<wait><leftCtrlOff>"]

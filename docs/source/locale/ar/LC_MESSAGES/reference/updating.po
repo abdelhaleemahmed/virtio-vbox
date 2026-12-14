@@ -1,0 +1,447 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 22:19+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/reference/updating.rst:2 9a8a26d5856e4944af41204fe986ad62
+msgid "Updating Boxes"
+msgstr "تحديث الصناديق"
+
+#: ../../source/reference/updating.rst:4 6b725ea47f3b4020879eab69f4192a17
+msgid ""
+"How to check for updates, download new box versions, and rebuild VMs "
+"without losing your work. This guide covers the full update lifecycle for "
+"our custom Bento boxes."
+msgstr ""
+"كيفية التحقق من التحديثات، وتنزيل إصدارات الصناديق الجديدة، وإعادة بناء "
+"الأجهزة الافتراضية دون فقدان عملك. يغطي هذا الدليل دورة التحديث الكاملة "
+"لصناديق Bento المخصصة لدينا."
+
+#: ../../source/reference/updating.rst:10 0a64e09a548d4f2285793c97f54461cf
+msgid "On this page"
+msgstr "على هذه الصفحة"
+
+#: ../../source/reference/updating.rst:13 27b41b810602416a96520cdf87f2f0ee
+msgid "Checking for Updates"
+msgstr "التحقق من التحديثات"
+
+#: ../../source/reference/updating.rst:15 06e831dd35594fe4aef50ef4fdbbd5d6
+msgid "Check whether a newer version of your box is available."
+msgstr "تحقق مما إذا كان هناك إصدار أحدث من جهازك متاحًا."
+
+#: ../../source/reference/updating.rst:18 2646b2cbf28e4a95806ee78bade1ecce
+msgid "Per-project check"
+msgstr "التحقق لكل مشروع"
+
+#: ../../source/reference/updating.rst:20 040e189c57b04f0fb50ec79ce291895e
+msgid "From a directory containing a Vagrantfile:"
+msgstr "من دليل يحتوي على ملف Vagrantfile:"
+
+#: ../../source/reference/updating.rst:26 355eb32dff8d40a5a06a0258921becf5
+msgid "Output when an update is available::"
+msgstr "نتيجة عند توفر تحديث:"
+
+#: ../../source/reference/updating.rst:31 2b4c6a3859fa4515a2d49b5906ed92b7
+msgid "Output when already current::"
+msgstr "النتيجة عند وجودها بالفعل::"
+
+#: ../../source/reference/updating.rst:37 dc587a07ded441c3b2356ee6bb9eaa0c
+msgid "Global check"
+msgstr "فحص شامل"
+
+#: ../../source/reference/updating.rst:39 fcf32cd1fabd4ae285215d8ec8139865
+msgid "Check all boxes at once with:"
+msgstr "تحقق جميع الخانات في آن واحد باستخدام:"
+
+#: ../../source/reference/updating.rst:47 7f23d2caecf84e589d3d0449797b783f
+msgid "Listing Installed Boxes"
+msgstr "سرد الصناديق المثبَّتة"
+
+#: ../../source/reference/updating.rst:49 efb917880bc042d492235b9cbd82e238
+msgid "View all box versions currently stored on your machine:"
+msgstr "عرض جميع إصدارات الصندوق المخزنة حاليًا على جهازك:"
+
+#: ../../source/reference/updating.rst:55 1012e4e7adea46258f841246f47137fd
+msgid "Example output::"
+msgstr "مثال الناتج"
+
+#: ../../source/reference/updating.rst:61 807272cd7e014891ab6cb77503ddc923
+msgid ""
+"Multiple versions of the same box can coexist. Existing VMs continue to "
+"use the box version they were created with."
+msgstr ""
+"يمكن أن تتواجد نسخ متعددة من نفس الصندوق معًا. تستمر الأجهزة الافتراضية "
+"الحالية في استخدام إصدار الصندوق الذي تم إنشاؤها به."
+
+#: ../../source/reference/updating.rst:66 40d4616884974f0e860d712a8194c650
+msgid "Downloading a New Box Version"
+msgstr "تحميل نسخة جديدة من الصندوق"
+
+#: ../../source/reference/updating.rst:68 50bb231136dc49068106573c37e49ad8
+msgid "Download the latest version without affecting running VMs:"
+msgstr "تحميل أحدث إصدار دون التأثير على الأجهزة الافتراضية الجارية:"
+
+#: ../../source/reference/updating.rst:74 967efe708c9a4597a8e76a6f83a044aa
+msgid ""
+"This downloads the new ``.box`` file and registers it with Vagrant. You "
+"can also target a specific box:"
+msgstr ""
+"هذا يقوم بتحميل ملف جديد باسم \".box\" ويسجله مع Vagrant. يمكنك أيضًا "
+"استهداف صندوق محدد:"
+
+#: ../../source/reference/updating.rst:83 2fdde14017b24561ad7178d7e07f80d7
+msgid ""
+"``vagrant box update`` only downloads the new box image. It does **not** "
+"modify or rebuild any existing VMs. Your running and stopped VMs remain on"
+" the old version."
+msgstr ""
+"يقتصر ``vagrant box update`` على تنزيل صورة الصندوق الجديدة. وهو **لا** "
+"يعدّل أي أجهزة افتراضية موجودة ولا يعيد بناءها. وتبقى أجهزتك الافتراضية "
+"العاملة والمتوقفة على الإصدار القديم."
+
+#: ../../source/reference/updating.rst:88 bf53cf300e6842e083564ac7666cb414
+msgid "What Happens to Existing VMs"
+msgstr "ماذا يحدث للآلات الافتراضية الحالية"
+
+#: ../../source/reference/updating.rst:90 efb4ad38d92c4aa9b497ecf128e78f4c
+msgid ""
+"Updating a box has **no effect** on existing VMs. Here is what each "
+"Vagrant command does after a box update:"
+msgstr ""
+"تحديث الصندوق لا يؤثر على الأجهزة الافتراضية الحالية. فيما يلي ما يفعله كل"
+" أمر في Vagrant بعد تحديث الصندوق:"
+
+#: ../../source/reference/updating.rst:97 972fcfe305a94609b9cf63b7eb06e4c3
+msgid "Command"
+msgstr "الأمر"
+
+#: ../../source/reference/updating.rst:98 9d7d648a18874e94be2e2a1612c62809
+msgid "Effect"
+msgstr "التأثير"
+
+#: ../../source/reference/updating.rst:99 5422d13f691d4a9b85e06b1fb0cdc961
+msgid "``vagrant box update``"
+msgstr "vagrant box update"
+
+#: ../../source/reference/updating.rst:100 d23432e32f82416582276c31dbbfc5c0
+msgid "Downloads new box version. Existing VMs unchanged."
+msgstr "تحميل إصدار جديد من الصندوق. الآلات الافتراضية الحالية دون تغيير."
+
+#: ../../source/reference/updating.rst:101 e5a40caa09654ee095e7f9d88c5d1780
+msgid "``vagrant up`` (existing VM)"
+msgstr "vagrant up (الآلة الافتراضية الحالية)"
+
+#: ../../source/reference/updating.rst:102 04e77673a55b4030b5993845406b9349
+msgid "Boots the existing VM. Still uses the old box version."
+msgstr "يشغل الجهاز الافتراضي الحالي. لا يزال يستخدم إصدار الصندوق القديم."
+
+#: ../../source/reference/updating.rst:103 050d81502c40498f8ecf4057ed3b87b0
+msgid "``vagrant halt``"
+msgstr "``vagrant halt``"
+
+#: ../../source/reference/updating.rst:104 4d2e1844e1e9419989a343b5937017d4
+msgid "Shuts down the VM. No box change."
+msgstr "يغلق الجهاز الافتراضي. لا تغيير في الصندوق."
+
+#: ../../source/reference/updating.rst:105 d2b0d78fd4dc4b7f95e41ba4643026e3
+msgid "``vagrant reload``"
+msgstr "vagrant reload"
+
+#: ../../source/reference/updating.rst:106 e9ef154e458d4b188d2ac5ea7ed0680c
+msgid "Reboots the VM. Still uses the old box version."
+msgstr "إعادة تشغيل الجهاز الافتراضي. لا يزال يستخدم إصدار الصندوق القديم."
+
+#: ../../source/reference/updating.rst:107 5fedab56a2504926901d19c122f55c1c
+msgid "``vagrant provision``"
+msgstr "vagrant provision"
+
+#: ../../source/reference/updating.rst:108 bcfe0c082af44d97982809300ff09d18
+msgid "Re-runs provisioners on the existing VM. No box change."
+msgstr ""
+"إعادة تشغيل مقدمي الخدمة على الجهاز الآلي الحالي. لا تغيير في الصندوق."
+
+#: ../../source/reference/updating.rst:109 c5e83d51229c41aabf48c4e1e9fa6c8d
+msgid "``vagrant destroy && vagrant up``"
+msgstr "``vagrant destroy && vagrant up``"
+
+#: ../../source/reference/updating.rst:110 52988e96ebb64cde8d381b1d40981678
+msgid ""
+"Destroys the VM and creates a new one from the **latest** box version."
+msgstr "يدمر الجهاز الافتراضي ويخلق واحدًا جديدًا من أحدث نسخة للصندوق."
+
+#: ../../source/reference/updating.rst:112 cce1aff7ae7e440d9947d621a20d912e
+msgid ""
+"The only way to use a new box version is to destroy the VM and recreate "
+"it."
+msgstr ""
+"الطريقة الوحيدة لاستخدام نسخة جديدة من الصندوق هي تدمير الجهاز الافتراضي "
+"وإعادة إنشائه."
+
+#: ../../source/reference/updating.rst:116 0d120d1b236a4cd1aefa6419c17f92e9
+msgid "Rebuilding a VM with the New Box"
+msgstr "إعادة بناء جهاز افتراضي باستخدام الصندوق الجديد"
+
+#: ../../source/reference/updating.rst:118 c2aa2e91096e404ab42d04e24e4e122b
+msgid "To rebuild a VM using the latest box version:"
+msgstr "لإعادة بناء جهاز افتراضي باستخدام أحدث إصدار من الصندوق:"
+
+#: ../../source/reference/updating.rst:128 a071fca1dbf04c05a454fbb4f6dad8f7
+msgid ""
+"The first ``vagrant up`` after a box update triggers the VMDK-to-VDI "
+"conversion again. This is automatic and adds approximately 60 seconds to "
+"the first boot."
+msgstr ""
+"يؤدي أول ``vagrant up`` بعد تحديث الصندوق إلى إطلاق التحويل من VMDK إلى "
+"VDI مرة أخرى. ويتم هذا تلقائيًا ويضيف نحو 60 ثانية إلى الإقلاع الأول."
+
+#: ../../source/reference/updating.rst:131 1eef3044bc964b93bf1ef636966badb0
+msgid "For multi-VM Vagrantfiles, you can rebuild a specific VM:"
+msgstr ""
+"لإعادة بناء جهاز آلي افتراضي معين لملفات Vagrant متعددة الأجهزة "
+"الافتراضية، يمكنك ذلك."
+
+#: ../../source/reference/updating.rst:140 1fa6f6ecb2e04a9590064b57d202b8ad
+msgid "VDI Conversion After Update"
+msgstr "تحويل VDI بعد التحديث"
+
+#: ../../source/reference/updating.rst:142 0def88d866a149afa0152745332df70a
+msgid ""
+"The VDI conversion trigger runs automatically on every first boot of a new"
+" VM. When you destroy and recreate a VM after a box update:"
+msgstr ""
+"يعمل مُحفِّز التحويل إلى VDI تلقائيًا عند أول إقلاع لكل جهاز افتراضي جديد."
+" وعندما تحذف جهازًا افتراضيًا وتعيد إنشاءه بعد تحديث الصندوق:"
+
+#: ../../source/reference/updating.rst:145 33dc5b3573ce40e2942493384cc8d12a
+msgid "Vagrant imports the new ``.box`` file (which contains a VMDK disk)."
+msgstr "يستورد Vagrant ملف \"disc\" الجديد (الذي يحتوي على قرص VMDK)."
+
+#: ../../source/reference/updating.rst:146 d9e2187be89e4019b81d0b93e3771bb0
+msgid ""
+"On the first ``vagrant up``, the Vagrant trigger converts VMDK to VDI."
+msgstr ""
+"عند تشغيل الأمر الأول \"vagrant up\"، يقوم محفز Vagrant بتحويل VMDK إلى "
+"VDI."
+
+#: ../../source/reference/updating.rst:147 3f36311e77e74298898d6aae671b628a
+msgid "Subsequent boots skip the conversion (VDI is already in place)."
+msgstr "تخطى الإقلاع اللاحق عملية التحويل (الـ VDI موجود بالفعل)."
+
+#: ../../source/reference/updating.rst:149 e64d2876eb634468b9d52d25086467ba
+msgid "No manual intervention is required. The conversion is transparent."
+msgstr "لا يتطلب الأمر أي تدخل يدوي. التحويل شفاف."
+
+#: ../../source/reference/updating.rst:153 3eff60e1cf3847c8937283ca35ae53a8
+msgid "Keeping Data When Updating"
+msgstr "الاحتفاظ بالبيانات عند التحديث"
+
+#: ../../source/reference/updating.rst:155 401b19e3b38a4cf19cb00e65818b73e2
+msgid ""
+"Since ``vagrant destroy`` deletes everything inside the VM, plan your data"
+" persistence strategy before rebuilding."
+msgstr ""
+"بما أن أمر \"vagrant destroy\" يحذف كل شيء داخل الجهاز الافتراضي، خطط "
+"لاستراتيجية استمرارية البيانات قبل إعادة البناء."
+
+#: ../../source/reference/updating.rst:159 6bf9832e280d4fdc81f9eef9e66bb038
+msgid "Strategy 1: Provisioner Scripts"
+msgstr "الاستراتيجية 1: سكربتات التهيئة"
+
+#: ../../source/reference/updating.rst:161 e3c0d94a61f148b2a3461dd137f2fa9e
+msgid ""
+"Store all configuration in provisioner scripts (shell, Ansible, etc.) that"
+" run on ``vagrant up``. This is the recommended approach."
+msgstr ""
+"احفظ جميع الإعدادات في سكربتات التزويد (الشل، Ansible، إلخ) التي تعمل على "
+"\"vagrant up\". هذا هو النهج الموصى به."
+
+#: ../../source/reference/updating.rst:172 b6984652b635417a98a70e0a45305803
+msgid "Strategy 2: Synced Folders"
+msgstr "الاستراتيجية 2: المجلدات المتزامنة"
+
+#: ../../source/reference/updating.rst:174 59ec684f417c4eaf89efaa856c581c0b
+msgid ""
+"Keep important files on the host using rsync synced folders. Files on the "
+"host survive ``vagrant destroy``."
+msgstr ""
+"احتفظ بالملفات المهمة على المضيف باستخدام مجلدات متزامنة من نوع rsync. "
+"الملفات على المضيف تبقى سليمة بعد أمر \"vagrant destroy\"."
+
+#: ../../source/reference/updating.rst:183 eab4113af5c24e9fbc31180b152ac657
+msgid "Strategy 3: Database Dumps"
+msgstr "الاستراتيجية 3: تفريغات قاعدة البيانات"
+
+#: ../../source/reference/updating.rst:185 e4d1374aa13442d7bab9314d1c57091d
+msgid "Before destroying, dump any databases to the host:"
+msgstr "قبل التدمير، اسحب أي قواعد بيانات إلى المضيف:"
+
+#: ../../source/reference/updating.rst:202 1845af0584004ffdb69888af67674edd
+msgid "Strategy 4: Vagrant Snapshots"
+msgstr "الاستراتيجية 4: لقطات Vagrant"
+
+#: ../../source/reference/updating.rst:204 f52a23bf4b0e400e8cfe34fe5eeedf10
+msgid "Take a snapshot before the update cycle for a quick rollback option:"
+msgstr "التقط صورة قبل دورة التحديث لخيار التراجع السريع:"
+
+#: ../../source/reference/updating.rst:216 2b74c7a2c0984127b32a4bc847569f3a
+msgid ""
+"Snapshots are tied to the VM, not the box. If you ``vagrant destroy``, "
+"snapshots are lost. Snapshots are best for short-term rollback, not long-"
+"term backup."
+msgstr ""
+"اللقطات مرتبطة بالجهاز الافتراضي وليس بالصندوق. إذا قمت بـ \"vagrant "
+"destroy\"، ستفقد اللقطات. اللقطات هي الأفضل للعودة السريعة، وليست للنسخ "
+"الاحتياطي طويل الأمد."
+
+#: ../../source/reference/updating.rst:221 79a6410a41254a1bbe3a6f3033e2be9d
+msgid "Versioning Scheme"
+msgstr "مخطط الإصدار"
+
+#: ../../source/reference/updating.rst:223 b2067face755473398a64f78e924791a
+msgid "Our boxes follow `Semantic Versioning <https://semver.org/>`_:"
+msgstr ""
+"صناديقنا تتبع `النسخة الدلالية (Semantic Versioning) "
+"<https://semver.org/>`_:"
+
+#: ../../source/reference/updating.rst:225 9d2f76a242d84fd49d8380ab7610d028
+msgid "**MAJOR.MINOR.PATCH**"
+msgstr "MAJOR.MINOR.PATCH"
+
+#: ../../source/reference/updating.rst:231 02ee38834dad4041bed1ffada57e82e8
+msgid "Component"
+msgstr "المكون"
+
+#: ../../source/reference/updating.rst:232 920182644e22417cabba22a6d4649a37
+msgid "When Incremented"
+msgstr "عند الزيادة"
+
+#: ../../source/reference/updating.rst:233 69de8f440cf7412fb1d6488f1a20e4ff
+msgid "Example"
+msgstr "مثال"
+
+#: ../../source/reference/updating.rst:234 0bddd35858a844deb16e603437080032
+msgid "**MAJOR**"
+msgstr "**أهمية قصوى**"
+
+#: ../../source/reference/updating.rst:235 ee043a8e06694bfc8e24420b69fd1487
+msgid ""
+"Breaking changes (new OS major version, partition layout change, firmware "
+"change)"
+msgstr ""
+"التغييرات الكاسرة (إصدار رئيسي جديد لنظام التشغيل، تغيير تخطيط القسم، "
+"تغيير البرنامج الثابت)"
+
+#: ../../source/reference/updating.rst:236 aa4d0f360f194e88bff097021e8181b6
+msgid "1.0.0 to 2.0.0"
+msgstr "1.0.0 إلى 2.0.0"
+
+#: ../../source/reference/updating.rst:237 6bb87fe3ec374854ad7c24750f1f66b4
+msgid "**MINOR**"
+msgstr "**ثانوي (MINOR)**"
+
+#: ../../source/reference/updating.rst:238 933b274ac8144e37a4241dbcd68295b0
+msgid ""
+"New features or significant updates (new CLI tools, Guest Additions "
+"update, kernel update)"
+msgstr ""
+"ميزات جديدة أو تحديثات هامة (أدوات CLI جديدة، تحديث إضافات الضيوف، تحديث "
+"النواة)"
+
+#: ../../source/reference/updating.rst:239 bf5a605db0c7454791263505ed049083
+msgid "1.0.0 to 1.1.0"
+msgstr "1.0.0 إلى 1.1.0"
+
+#: ../../source/reference/updating.rst:240 dba24e8c9fe34d4890ab9e755eba3089
+msgid "**PATCH**"
+msgstr "**رقعة**"
+
+#: ../../source/reference/updating.rst:241 663e39cf9e574910ac0c37699351b5e1
+msgid "Bug fixes, security patches, minor package updates"
+msgstr "إصلاحات الأخطاء، ترقيعات الأمان، تحديثات حزم طفيفة"
+
+#: ../../source/reference/updating.rst:242 16b60693fa174df1a2fdb8e802b7391b
+msgid "1.0.0 to 1.0.1"
+msgstr "1.0.0 إلى 1.0.1"
+
+#: ../../source/reference/updating.rst:244 27aae0b3a43b4491824061902d5444e4
+msgid "Examples:"
+msgstr "أمثلة:"
+
+#: ../../source/reference/updating.rst:246 18742c56d88b4f46ab090adcf72fd180
+msgid "``1.0.0`` -- Initial release of Rocky 9 box"
+msgstr "1.0.0 -- الإصدار الأولي لصندوق Rocky 9"
+
+#: ../../source/reference/updating.rst:247 6979b8982dde47ddb5bd56daca8c9108
+msgid "``1.1.0`` -- Added new CLI tools, updated Guest Additions"
+msgstr "1.1.0 -- تمت إضافة أدوات جديدة للواجهة النصية، وتحديث إضافات الضيف"
+
+#: ../../source/reference/updating.rst:248 d87e5a5549cf49bbbc57d6acfe2cd0c8
+msgid "``1.0.1`` -- Fixed shell alias issue, updated packages"
+msgstr "1.0.1 -- تم إصلاح مشكلة الاختصار في الطرفية، تحديث الحزم"
+
+#: ../../source/reference/updating.rst:249 ea19ede3874342f79ac4fdb450cae595
+msgid "``2.0.0`` -- Changed from BIOS to EFI firmware (breaking change)"
+msgstr "2.0.0 -- تغيير من برنامج BIOS إلى برنامج EFI (تغيير كاسر)"
+
+#: ../../source/reference/updating.rst:253 14c5c10b5fca427ea1b9fa53951298e5
+msgid "Removing Old Box Versions"
+msgstr "إزالة إصدارات الصندوق القديمة"
+
+#: ../../source/reference/updating.rst:255 eaf2957ef55647ff886797fe946711e1
+msgid ""
+"Old box versions consume disk space. Each box version is several hundred "
+"MB (Linux) to several GB (Windows)."
+msgstr ""
+"إصدارات الصندوق القديمة تستهلك مساحة القرص. كل إصدار من الصندوق يشغل عدة "
+"مئات من الميجابايت (لينكس) إلى عدة جيجابايت (Windows)."
+
+#: ../../source/reference/updating.rst:258 ee8937c5a3954e56b8362383bd6c9e01
+msgid "Remove all outdated versions (keeps the latest version of each box):"
+msgstr "إزالة جميع الإصدارات القديمة (يحافظ على أحدث إصدار من كل صندوق):"
+
+#: ../../source/reference/updating.rst:264 5bea17eb54ec486ab89a34d0162718e3
+msgid "Preview what would be removed without actually deleting:"
+msgstr "معاينة ما سيتم إزالته دون حذف فعليًا:"
+
+#: ../../source/reference/updating.rst:270 994cb48c2e6f47ceb5679e672cb999e0
+msgid "Remove a specific version:"
+msgstr "إزالة إصدار محدد:"
+
+#: ../../source/reference/updating.rst:276 66b9bee112454c0f827b7366463d1b87
+msgid "Force removal even if a VM is using that version:"
+msgstr "إزالة بالقوة حتى لو كانت الآلة الافتراضية تستخدم تلك النسخة:"
+
+#: ../../source/reference/updating.rst:284 21baa6cb79bf4f429b091292350d0114
+msgid ""
+"Force-removing a box version that a VM depends on will leave that VM in an"
+" inconsistent state. It will still run, but ``vagrant up`` from scratch "
+"will fail because the base box is gone."
+msgstr ""
+"إزالة نسخة الصندوق بالقوة التي يعتمد عليها الجهاز الافتراضي ستترك هذا "
+"الجهاز في حالة غير متسقة. سيظل يعمل، لكن الأمر \"vagrant up\" من البداية "
+"سيفشل لأن الصندوق الأساسي مفقود."
+
+#: ../../source/reference/updating.rst:290 71399bea19eb451fb654328c04b9dcc9
+msgid "Complete Update Workflow"
+msgstr "سير العمل الكامل للتحديث"
+
+#: ../../source/reference/updating.rst:292 6d6755a290cb4135bdc27940ea96b732
+msgid "A typical end-to-end update process:"
+msgstr "عملية تحديث نموذجية من البداية إلى النهاية:"

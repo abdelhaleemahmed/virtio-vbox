@@ -1,0 +1,180 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 1d1633ed9a794078b1d1ecfea04561ad and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:2
+#: images vdi virtualbox
+msgid "Ubuntu 26.04 LTS"
+msgstr "Ubuntu 26.04 LTS"
+
+#: 001cf05458fc47e0978f23a972169c21 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0) -- "
+"``ubuntu-26.04-x86_64.virtualbox.box`` (846 MB) via the native "
+"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/ubuntu-26.04``."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0) -- "
+"``ubuntu-26.04-x86_64.virtualbox.box`` (846 MB) عبر مسار ``virtualbox-"
+"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/ubuntu-26.04``."
+
+#: aa7afcc3ea6e4081b174db90a89a90d4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:9
+#: images vdi virtualbox
+msgid "Use the published box"
+msgstr "استخدام الصندوق المنشور"
+
+#: 6a9d5ee895a1455990d52c1ccc6763cf and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:11
+#: images vdi virtualbox
+msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
+msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على HCP Vagrant Registry:"
+
+#: and e33cfc0ff04d4cd4a1327510827ae0e1
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:18
+#: images vdi virtualbox
+msgid "See :doc:`/getting-started/using-published-boxes`."
+msgstr "راجع :doc:`/getting-started/using-published-boxes`."
+
+#: 782de747ff05447bba1e194a5a84df39 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:22
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: and dc9d73cf19fb4c89a6c6a033bbdebb39
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:24
+#: images vdi virtualbox
+msgid ""
+"Ubuntu 26.04 LTS (Resolute Raccoon) is the latest long-term support "
+"release. It uses the same Subiquity (cloud-init autoinstall) installer as "
+"24.04/25.x, so it shares this repo's ``packer_templates/http/ubuntu/user-"
+"data`` autoinstall and the same GRUB ``e``-edit boot command -- no "
+"version-specific handling is needed (unlike 20.04/focal, which required "
+"its own focal-compatible autoinstall)."
+msgstr ""
+"Ubuntu 26.04 LTS (Resolute Raccoon) هو أحدث إصدار طويل الدعم. ويستخدم "
+"مثبِّت Subiquity (cloud-init autoinstall) نفسه المستخدم في 24.04/25.x، لذا"
+" يتشارك ملف autoinstall ``packer_templates/http/ubuntu/user-data`` في هذا "
+"المستودع وأمر الإقلاع نفسه القائم على التعديل ``e`` في GRUB -- ولا حاجة "
+"إلى أي معالجة خاصة بالإصدار (على خلاف 20.04/focal، الذي تطلّب ملف "
+"autoinstall خاصًا به متوافقًا مع focal)."
+
+#: and d5b5f32bb3d7405eb7bf31ea3c54b9cf
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:32
+#: images vdi virtualbox
+msgid "Configuration"
+msgstr "الإعداد"
+
+#: 8df5e0ece4504889b9e2b758dd755739 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:34
+#: images vdi virtualbox
+msgid "Identical to the other modern Ubuntu boxes:"
+msgstr "مطابق لصناديق Ubuntu الحديثة الأخرى:"
+
+#: 61a1689eaf964cd99d805b6c980a6ad2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:36
+#: images vdi virtualbox
+msgid ""
+"``os_pkrvars/ubuntu/ubuntu-26.04-x86_64.pkrvars.hcl`` -- ISO (resolute), "
+"checksum, guest OS types, and the shared ``e``-edit boot command pointing "
+"at ``/ubuntu/``"
+msgstr ""
+"``os_pkrvars/ubuntu/ubuntu-26.04-x86_64.pkrvars.hcl`` -- صورة ISO "
+"(resolute)، والمجموع الاختباري، وأنواع نظام تشغيل الضيف، وأمر الإقلاع "
+"المشترك القائم على التعديل ``e`` والموجّه إلى ``/ubuntu/``"
+
+#: and c8f25c8d01844aa6bd952f9ef6a511ab
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:39
+#: images vdi virtualbox
+msgid ""
+"``packer_templates/http/ubuntu/user-data`` -- the shared autoinstall (same"
+" as 22.04/24.04/25.x): single ext4 root, the ``vagrant`` user, the "
+"standard package list, security updates, and the netplan ``dhcp-"
+"identifier`` fix"
+msgstr ""
+"``packer_templates/http/ubuntu/user-data`` -- ملف autoinstall المشترك "
+"(نفسه في 22.04/24.04/25.x): جذر ext4 واحد، والمستخدم ``vagrant`` ، وقائمة "
+"الحزم القياسية، والتحديثات الأمنية، وإصلاح ``dhcp-identifier`` في netplan"
+
+#: 31f1e24b77ec4200bdc45d0585e6d07e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:42
+#: images vdi virtualbox
+msgid ""
+"Shared provisioning scripts (build tools, Guest Additions, shell "
+"environment, cleanup, minimize) and the ``virtio`` disk interface -- the "
+"same TRIM/zeroing treatment as the other Ubuntu boxes"
+msgstr ""
+"سكربتات التهيئة المشتركة (أدوات البناء، وGuest Additions، وبيئة الصدفة، "
+"والتنظيف، والتصغير) وواجهة القرص ``virtio`` -- مع معالجة TRIM/التصفير "
+"نفسها المطبقة على صناديق Ubuntu الأخرى"
+
+#: 067269076b1e47669aa1d6307d4c2324 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:45
+#: images vdi virtualbox
+msgid "EFI firmware and 3 GB RAM (template defaults)"
+msgstr "برنامج ثابت EFI و3 GB من RAM (القيم الافتراضية في القالب)"
+
+#: 07b4c4063a69435a9ea7ed5a2becef48 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:49
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: 1a4217c79f4d49f492b8a45d98f9cb7c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:51
+#: images vdi virtualbox
+msgid ""
+"The build VDI is placed on a drive with space via ``output_directory``; "
+"the final box still lands in ``builds/build_complete``:"
+msgstr ""
+"يوضع ملف VDI الخاص بالبناء على محرك أقراص فيه مساحة كافية عبر "
+"``output_directory`` ؛ ويبقى الصندوق النهائي في ``builds/build_complete``:"
+
+#: 2f8f3513354e4d8a9f29046c82bc5266 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:64
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 1c266148c4174ec7a2f8cb2f3940a6d7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:66
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2404` -- Ubuntu 24.04 box (same build approach)"
+msgstr ":doc:`ubuntu-2404` -- صندوق Ubuntu 24.04 (نهج البناء نفسه)"
+
+#: 4a36cabcefd343e7a9f800ab8b8b6da8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:67
+#: images vdi virtualbox
+msgid ""
+":doc:`ubuntu-2004` -- Ubuntu 20.04 box (focal-specific autoinstall, by "
+"contrast)"
+msgstr ""
+":doc:`ubuntu-2004` -- صندوق Ubuntu 20.04 (ملف autoinstall خاص بـ focal، "
+"على سبيل المقارنة)"
+
+#: 35fc4c8d42fe47d59bf8ef4abf06e498 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:68
+#: images vdi virtualbox
+msgid ":doc:`/templates/cloud-init` -- Ubuntu autoinstall configuration"
+msgstr ":doc:`/templates/cloud-init` -- إعداد autoinstall في Ubuntu"

@@ -1,0 +1,531 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and ce3ca662a6d84d58afc7897349b8aebe
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:2
+#: images vdi virtualbox
+msgid "Quickstart"
+msgstr "البدء السريع"
+
+#: and f2b43dbfab8c452f85d65646a78da561
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:4
+#: images vdi virtualbox
+msgid ""
+"This guide walks you through building a Rocky Linux 9 Vagrant box from "
+"start to finish in under 30 minutes (depending on your internet speed and "
+"hardware)."
+msgstr ""
+"هذا الدليل يأخذك خلال عملية بناء صندوق Vagrant لنظام Rocky Linux 9 من "
+"البداية إلى النهاية في أقل من 30 دقيقة (اعتمادًا على سرعة الإنترنت لديك "
+"والمكونات المادية)."
+
+#: 3fb79f8ac8eb4dfdab47d7b23c891798 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:9
+#: images vdi virtualbox
+msgid ""
+"If you only want to *use* a Linux box, you do not need to build anything: "
+"five Linux boxes are published on the HCP Vagrant Registry. Run ``vagrant "
+"init abdelhaleemahmed/rockylinux-9 && vagrant up`` and see :doc:`using-"
+"published-boxes`."
+msgstr ""
+"إذا كنت تريد *استخدام* صندوق Linux فقط، فلا تحتاج إلى بناء أي شيء: خمسة "
+"صناديق Linux منشورة على HCP Vagrant Registry. شغِّل ``vagrant init "
+"abdelhaleemahmed/rockylinux-9 && vagrant up`` وراجع :doc:`using-published-"
+"boxes`."
+
+#: and d26503c4589a44d0b52e52d5dff10dfb
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:16
+#: images vdi virtualbox
+msgid "Step 1: Clone the repository"
+msgstr "الخطوة الأولى: استنساخ المستودع"
+
+#: 9bd7084616594885a05cbc488d3db6e6 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:25
+#: images vdi virtualbox
+msgid "Step 2: Initialize Packer plugins"
+msgstr "الخطوة الثانية: تهيئة إضافات المشغل"
+
+#: 48bf25b2166f48b38b6bf05b2a623e68 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:34
+#: images vdi virtualbox
+msgid "Step 3: Run the build"
+msgstr "الخطوة 3: تشغيل عملية البناء"
+
+#: 9a85edf31d084999b4b0c91d1f8e67a5 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:44
+#: images vdi virtualbox
+msgid ""
+"The Rocky Linux 9.8 kernel needs VirtualBox Guest Additions 7.2.9 or "
+"newer. If your VirtualBox is older, add ``-var "
+"\"vbox_guest_additions_url=...\"`` pointing at a 7.2.9+ Guest Additions "
+"ISO, as described in :doc:`/boxes/rocky-linux-9`."
+msgstr ""
+"تحتاج نواة Rocky Linux 9.8 إلى VirtualBox Guest Additions 7.2.9 أو أحدث. "
+"إذا كان إصدار VirtualBox لديك أقدم، فأضف ``-var "
+"\"vbox_guest_additions_url=...\"`` مشيرًا إلى ملف ISO لـ Guest Additions "
+"بالإصدار 7.2.9 أو أحدث، كما هو موضّح في :doc:`/boxes/rocky-linux-9`."
+
+#: 70d99e306d0a45a7b15b1cffd478ab87 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:48
+#: images vdi virtualbox
+msgid "What happens during the build:"
+msgstr "ماذا يحدث أثناء البناء:"
+
+#: 4267408439cf4ba6bcb60a16a888ac8d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:50
+#: images vdi virtualbox
+msgid ""
+"Packer downloads the Rocky Linux 9.8 boot ISO (or uses the cached copy)."
+msgstr ""
+"يُنزِّل Packer ملف ISO الإقلاع الخاص بـ Rocky Linux 9.8 (أو يستخدم النسخة "
+"المخزَّنة مؤقتًا)."
+
+#: and eaf0de75c6ec4040a3e9874b5a1be526
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:51
+#: images vdi virtualbox
+msgid ""
+"VirtualBox creates a VM with EFI firmware, a 64 GB disk on a VirtIO "
+"controller, 3 GB RAM and 2 vCPUs."
+msgstr ""
+"يُنشئ VirtualBox جهازًا افتراضيًا ببرنامج ثابت EFI، وقرص بسعة 64 GB على "
+"وحدة تحكم VirtIO، وذاكرة RAM بسعة 3 GB، ووحدتي vCPU."
+
+#: 617ab27863844015b4202a6cbc731a13 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:53
+#: images vdi virtualbox
+msgid ""
+"Packer types the boot command to point the installer at the kickstart "
+"file."
+msgstr ""
+"أنواع الأوامر الخاصة بتهيئة النظام (Packer) لكتابة الأمر الخاص بتشغيل "
+"البرنامج النصي لتثبيت النظام باستخدام ملف (kickstart)."
+
+#: 8252f68cef0944169465b81af0aa7cac and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:54
+#: images vdi virtualbox
+msgid ""
+"The kickstart file (``http/rhel/ks.cfg``) installs Rocky with a single "
+"ext4 root partition (plus the EFI System Partition added by ``reqpart``), "
+"no swap, SELinux permissive, firewall disabled."
+msgstr ""
+"يُثبِّت ملف kickstart (``http/rhel/ks.cfg``) نظام Rocky بقسم جذري واحد "
+"بنظام ext4 (بالإضافة إلى قسم نظام EFI الذي يضيفه ``reqpart``)، بلا ذاكرة "
+"تبديل (swap)، مع SELinux في الوضع المتساهل (permissive)، والجدار الناري "
+"معطَّل."
+
+#: 2ff1e54867724c59b4d1a68e5e7e1cd3 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:57
+#: images vdi virtualbox
+msgid "Provisioning scripts run in order:"
+msgstr "تعمل سكربتات التهيئة بالترتيب:"
+
+#: 1ffedcc0bdfb4af2973d299ff85d324b and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:59
+#: images vdi virtualbox
+msgid "``update_packages.sh`` -- full system update, reboot"
+msgstr "``update_packages.sh`` -- تحديث كامل للنظام، ثم إعادة تشغيل"
+
+#: add55e179a63462a83a3c0d888df8d82 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:60
+#: images vdi virtualbox
+msgid ""
+"``build_tools.sh`` -- install kernel-devel, kernel-headers, gcc, make"
+msgstr "``build_tools.sh`` -- تثبيت kernel-devel وkernel-headers وgcc وmake"
+
+#: afee05c3c67649a2a5b61db0973bbc43 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:61
+#: images vdi virtualbox
+msgid "``motd.sh`` -- write the Bento MOTD"
+msgstr "``motd.sh`` -- كتابة رسالة MOTD الخاصة بـ Bento"
+
+#: and b577a4e7a1194aa99a94278dded7aee6
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:62
+#: images vdi virtualbox
+msgid "``vagrant.sh`` -- install the Vagrant insecure public key"
+msgstr "``vagrant.sh`` -- تثبيت المفتاح العام غير الآمن الخاص بـ Vagrant"
+
+#: a2346c76f23b4e5e892f82d36a3af0bb and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:63
+#: images vdi virtualbox
+msgid "``sshd.sh`` -- harden SSH (disable DNS, disable GSSAPI)"
+msgstr "``sshd.sh`` -- تقوية SSH (تعطيل DNS، تعطيل GSSAPI)"
+
+#: 80f960d2d69b47be9473c9172b589a30 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:64
+#: images vdi virtualbox
+msgid ""
+"``guest_tools_virtualbox.sh`` -- install Guest Additions, remove compilers"
+" (keep kernel-devel and kernel-headers)"
+msgstr ""
+"``guest_tools_virtualbox.sh`` -- تثبيت Guest Additions، وإزالة المترجمات "
+"(مع الإبقاء على kernel-devel وkernel-headers)"
+
+#: 97c3ddd2b74e483b9f0395811768a70e and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:66
+#: images vdi virtualbox
+msgid ""
+"``shell_environment.sh`` -- install CLI tools, set up "
+"prompt/aliases/history/MOTD"
+msgstr ""
+"``shell_environment.sh`` -- تثبيت أدوات سطر الأوامر، وإعداد المحث والأسماء"
+" المستعارة والسجل وMOTD"
+
+#: 2aa33a595e574d95b1475aa20e76e02e and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:67
+#: images vdi virtualbox
+msgid ""
+"``cleanup_dnf.sh`` -- remove old kernels, clean caches, enable "
+"fstrim.timer"
+msgstr ""
+"``cleanup_dnf.sh`` -- إزالة النوى القديمة، وتنظيف ذاكرات التخزين المؤقت، "
+"وتفعيل fstrim.timer"
+
+#: 1085f852cc744314a6b384dfff87a217 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:68
+#: images vdi virtualbox
+msgid "``minimize.sh`` -- zero free space for better compression"
+msgstr "``minimize.sh`` -- تصفير المساحة الحرة لتحسين الضغط"
+
+#: 5c97a829d6b4446bb3765e223b1f7106 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:69
+#: images vdi virtualbox
+msgid ""
+"Packer packages the VM into a ``.box`` file with maximum compression "
+"(level 9)."
+msgstr ""
+"يستخدم الـ Packer لتعبئة الجهاز الافتراضي في ملف \"package\" مع أقصى ضغط "
+"(المستوى 9)."
+
+#: and b29a21dd2e004b0683fd9d8a549d1390
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:73
+#: images vdi virtualbox
+msgid ""
+"The build runs headless by default (``headless = true``). To watch the "
+"installation in the VirtualBox GUI, pass ``-var 'headless=false'``."
+msgstr ""
+"تعمل عملية البناء افتراضيًا بدون واجهة رسومية (``headless = true``). "
+"ولمشاهدة التثبيت في واجهة VirtualBox الرسومية، مرّر ``-var "
+"'headless=false'``."
+
+#: 5a82a00dcc4f4c1c8bf3d2a010f9deb2 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:78
+#: images vdi virtualbox
+msgid "Step 4: Add the box to Vagrant"
+msgstr "الخطوة الرابعة: إضافة الصندوق إلى Vagrant"
+
+#: a60a743a528746eabacb366906129921 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:85
+#: images vdi virtualbox
+msgid "Verify it was added:"
+msgstr "تحقق من إضافته:"
+
+#: 4697cf0d24664b9f8d8671fcbfd645a1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:93
+#: images vdi virtualbox
+msgid "Step 5: Create a VM"
+msgstr "الخطوة الخامسة: إنشاء جهاز افتراضي"
+
+#: and d4d860a0d6c94d69a913d919441ba323
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:101
+#: images vdi virtualbox
+msgid "On the first ``vagrant up``, the Vagrantfile trigger:"
+msgstr "في أول أمر \"vagrant up\"، يقوم المُحفِّز Vagrantfile بتنشيط العملية."
+
+#: and f0594fcfb3504db299653c4a0a245c5d
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:103
+#: images vdi virtualbox
+msgid "Boots the VM from the VMDK inside the box."
+msgstr "يشغل الجهاز الافتراضي من ملف VMDK داخل الصندوق."
+
+#: and bc23a1cca2da4a068ba45fa56f68a976
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:104
+#: images vdi virtualbox
+msgid "Detects the VMDK disk."
+msgstr "يكتشف القرص VMDK."
+
+#: 9026cad1a9e24d029655039efe95559c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:105
+#: images vdi virtualbox
+msgid "Converts it to VDI format using ``VBoxManage clonemedium``."
+msgstr "يحول إلى تنسيق VDI باستخدام ``VBoxManage clonemedium``."
+
+#: and edf407167372465f9d6d5311b9561b54
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:106
+#: images vdi virtualbox
+msgid "Attaches the VDI with ``--discard on --nonrotational on``."
+msgstr "يرفق الـ VDI بـ \"--تجاهل الكتل على --غير دوراني على\"."
+
+#: and c00d8474c5344f34870b779cb3d4d15a
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:107
+#: images vdi virtualbox
+msgid "Deletes the original VMDK."
+msgstr "يحذف القرص الافتراضي الأصلي VMDK."
+
+#: 0b207a5702594cf9be6a18521df9bd49 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:108
+#: images vdi virtualbox
+msgid "Restarts the VM."
+msgstr "يعيد تشغيل الجهاز الافتراضي."
+
+#: 5f6f3a8c802e4747aa141dc73661f8fc and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:110
+#: images vdi virtualbox
+msgid ""
+"On subsequent ``vagrant up`` calls, the trigger detects the VDI is already"
+" in place and simply ensures the discard/nonrotational flags are set."
+msgstr ""
+"عند استدعاءات لاحقة لـ \"vagrant up\"، يكتشف المُحفِّز أن الـ VDI موجود "
+"بالفعل ويضمن ببساطة ضبط علامات تجاهل الكتل/غير الدورانية."
+
+#: and e736d70641d04d49933509c9eaab9afb
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:113
+#: images vdi virtualbox
+msgid ""
+"See :doc:`/features/vdi-conversion` for the full technical explanation."
+msgstr ""
+"انظر :doc:`/features/vdi-conversion` للحصول على التفسير الفني الكامل."
+
+#: and bf6ab186827e40aeae0adb8150a4cb81
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:117
+#: images vdi virtualbox
+msgid "Step 6: Connect and verify"
+msgstr "الخطوة 6: الاتصال والتحقق"
+
+#: af04d88305b2490ebe3466fccd9c21c0 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:123
+#: images vdi virtualbox
+msgid "Inside the VM, run the verification checks:"
+msgstr "داخل الجهاز الافتراضي، قم بتشغيل فحوصات التحقق:"
+
+#: 8a6607899f8b450e9b566c42800eef9f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:158
+#: images vdi virtualbox
+msgid ""
+"See :doc:`/reference/verification-checklist` for the complete list of 23 "
+"checks."
+msgstr ""
+"انظر :doc:`/reference/verification-checklist` للحصول على القائمة الكاملة "
+"لـ 23 فحصًا."
+
+#: 3fba539120c643efa2b6dc7873ae6d31 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:162
+#: images vdi virtualbox
+msgid "Step 7: Clean up"
+msgstr "الخطوة السابعة: تنظيف"
+
+#: 068a5d09be0c4202b99d26609d11b9f1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:172
+#: images vdi virtualbox
+msgid "Build times"
+msgstr "أوقات البناء"
+
+#: 35f541a32ba04ab398aaf7181013d8b6 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:174
+#: images vdi virtualbox
+msgid "Typical build times on a modern workstation:"
+msgstr "أوقات البناء النموذجية على محطة عمل حديثة:"
+
+#: and b7472af694f74bf79cab4c46c1d11679
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:180
+#: images vdi virtualbox
+msgid "Phase"
+msgstr "المرحلة"
+
+#: 04a9e0602e844bba8ca0c194763a83e1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:181
+#: images vdi virtualbox
+msgid "Duration"
+msgstr "المدة"
+
+#: 78c1033140c84731b8ec108cf1d52e2c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:182
+#: images vdi virtualbox
+msgid "Notes"
+msgstr "ملاحظات"
+
+#: 5cb3c5f024c44a9daf73aad93b4ca158 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:183
+#: images vdi virtualbox
+msgid "ISO download"
+msgstr "تنزيل ISO"
+
+#: 382dc0b60d0b4e44815b09d573278119 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:184
+#: images vdi virtualbox
+msgid "2-10 min"
+msgstr "2-10 دقائق"
+
+#: and c0c74bc5d2ac403e87efda05c3dfabe7
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:185
+#: images vdi virtualbox
+msgid "Cached after first build"
+msgstr "مخزنة بعد البناء الأول"
+
+#: 043d0e41b7494d5b9af39668f20f8a42 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:186
+#: images vdi virtualbox
+msgid "OS installation (kickstart)"
+msgstr "تثبيت نظام التشغيل (kickstart)"
+
+#: a3b1b7dcad8e41769e85a4ef1ccfdbb5 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:187
+#: images vdi virtualbox
+msgid "3-5 min"
+msgstr "3-5 دقائق"
+
+#: 1fbcad68a8e2405690a79f0a12608dd6 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:188
+#: images vdi virtualbox
+msgid "Automated, no user input"
+msgstr "تلقائي، بدون إدخال المستخدم"
+
+#: 78dbc0a09b7a4da6a6bc2f983e811211 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:189
+#: images vdi virtualbox
+msgid "Package updates"
+msgstr "تحديثات الحزمة"
+
+#: and c2847d0c6da740e8a9c9925c10f929a4
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:190
+#: images vdi virtualbox
+msgid "3-8 min"
+msgstr "3-8 دقائق"
+
+#: 0075e0f87f0f4c89a3e96887050d999d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:191
+#: images vdi virtualbox
+msgid "Depends on update count"
+msgstr "يعتمد على عدد التحديثات"
+
+#: and face55f9c96040d6b536b2cc7ddf9c5b
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:192
+#: images vdi virtualbox
+msgid "Guest Additions compile"
+msgstr "إضافات الضيف يتم تجميعها"
+
+#: and e8353035481c4ffc97a67d8047b4cf9e
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:193
+#: images vdi virtualbox
+msgid "2-3 min"
+msgstr "2-3 دقائق"
+
+#: 463c127938b9483da4e6819ca6a8826c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:194
+#: images vdi virtualbox
+msgid "Requires kernel-devel"
+msgstr "يتطلب تطوير النواة"
+
+#: and c454d9ec561c4be2bc89cab62e3746c9
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:195
+#: images vdi virtualbox
+msgid "CLI tools install"
+msgstr "أدوات CLI للتثبيت"
+
+#: 0a389e3e63664804a6a5bc202c7af0a2 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:196
+#: images vdi virtualbox
+msgid "2-4 min"
+msgstr "2-4 دقائق"
+
+#: 2f59b46c155349bb8cd0b25c8b22bb36 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:197
+#: images vdi virtualbox
+msgid "EPEL + GitHub downloads"
+msgstr "EPEL + تنزيلات من GitHub"
+
+#: and fbb8537eb99f4225866f932087146c09
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:198
+#: images vdi virtualbox
+msgid "Disk zeroing (minimize)"
+msgstr "تقليص القرص (الحد الأدنى)"
+
+#: 6057f6d8abb1439fb64ea2b75f19077f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:199
+#: images vdi virtualbox
+msgid "2-5 min"
+msgstr "2-5 دقائق"
+
+#: 341e69eeaad5433da352a389f39ebac2 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:200
+#: images vdi virtualbox
+msgid "Fills disk with zeros"
+msgstr "يملأ القرص بالأصفار"
+
+#: 35478d20e4d24c9aafcab5231203884d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:201
+#: images vdi virtualbox
+msgid "Box packaging"
+msgstr "تغليف العلبة"
+
+#: and f0cc560efaf445efb32484886db94675
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:202
+#: images vdi virtualbox
+msgid "1-3 min"
+msgstr "1-3 دقائق"
+
+#: 5322f7a88fc44742b3d5b791cb3b244b and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:203
+#: images vdi virtualbox
+msgid "Compression level 9"
+msgstr "مستوى الضغط 9"
+
+#: 6902f8f1f9c74a57bc9b62b47cab0135 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:204
+#: images vdi virtualbox
+msgid "**Total**"
+msgstr "**الإجمالي**"
+
+#: 89bd4657586e4527bf1e141b36c9aead and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:205
+#: images vdi virtualbox
+msgid "**15-38 min**"
+msgstr "15-38 دقيقة"
+
+#: and e9ce71039a284e3ab2a7168745bfb3d5
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:210
+#: images vdi virtualbox
+msgid "Next steps"
+msgstr "الخطوات التالية"
+
+#: 1b31ae9a1b3441cf82709181b5ee5d27 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:212
+#: images vdi virtualbox
+msgid ""
+":doc:`/architecture/how-it-works` -- understand the build pipeline in "
+"depth"
+msgstr ":doc:`/architecture/how-it-works` -- افهم خط البناء بعمق"
+
+#: and b1abbece6ad84157b31fb5ca35e6736a
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:213
+#: images vdi virtualbox
+msgid ""
+":doc:`/features/modern-cli-tools` -- explore what tools are pre-installed"
+msgstr ":doc:`/features/modern-cli-tools` -- استكشاف الأدوات المثبتة مسبقاً"
+
+#: 5fde3f5104ef4f46bb7f536030b0f249 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:214
+#: images vdi virtualbox
+msgid ""
+":doc:`/reference/build-commands` -- all available build commands and "
+"options"
+msgstr ""
+":doc:`/reference/build-commands` -- جميع أوامر البناء المتاحة والخيارات"

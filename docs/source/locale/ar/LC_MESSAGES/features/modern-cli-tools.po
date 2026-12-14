@@ -1,0 +1,345 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/features/modern-cli-tools.rst:2
+msgid "Modern CLI Tools"
+msgstr "أدوات واجهة سطر الأوامر الحديثة"
+
+#: ../../source/features/modern-cli-tools.rst:4
+msgid ""
+"Every box ships with a curated set of modern CLI tools that make the "
+"terminal experience pleasant and productive. These are installed by "
+"``scripts/rhel/shell_environment.sh``."
+msgstr ""
+"كل صندوق يتم شحنه مع مجموعة مختارة من أدوات سطر الأوامر الحديثة التي تجعل "
+"تجربة الطرفية ممتعة ومنتجة. يتم تثبيت هذه الأدوات بواسطة "
+"`scripts/rhel/shell_environment.sh`."
+
+#: ../../source/features/modern-cli-tools.rst:9
+msgid "Tool inventory"
+msgstr "قائمة الأدوات"
+
+#: ../../source/features/modern-cli-tools.rst:15
+msgid "Tool"
+msgstr "أداة"
+
+#: ../../source/features/modern-cli-tools.rst:16
+msgid "Source"
+msgstr "المصدر"
+
+#: ../../source/features/modern-cli-tools.rst:17
+msgid "Size"
+msgstr "الحجم"
+
+#: ../../source/features/modern-cli-tools.rst:18
+msgid "Description"
+msgstr "الوصف"
+
+#: ../../source/features/modern-cli-tools.rst:19
+msgid "**bat**"
+msgstr "bat"
+
+#: ../../source/features/modern-cli-tools.rst:20
+#: ../../source/features/modern-cli-tools.rst:31
+#: ../../source/features/modern-cli-tools.rst:36
+#: ../../source/features/modern-cli-tools.rst:41
+#: ../../source/features/modern-cli-tools.rst:51
+msgid "EPEL"
+msgstr "EPEL"
+
+#: ../../source/features/modern-cli-tools.rst:21
+msgid "~5 MB"
+msgstr "~5 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:22
+msgid ""
+"A ``cat`` clone with syntax highlighting, line numbers, and Git "
+"integration. Aliased as ``cat`` with ``--paging=never --style=plain`` for "
+"seamless replacement."
+msgstr ""
+"نسخة من الأمر \"cat\" مع تمييز بناء الجملة، ترقيم الأسطر، وتكامل Git. "
+"معرفة باسم مستعار \"cat\" مع \"--paging=never --style=plain\" للاستبدال "
+"السلس."
+
+#: ../../source/features/modern-cli-tools.rst:24
+msgid "**eza**"
+msgstr "**eza**"
+
+#: ../../source/features/modern-cli-tools.rst:25
+#: ../../source/features/modern-cli-tools.rst:46
+msgid "GitHub"
+msgstr "GitHub"
+
+#: ../../source/features/modern-cli-tools.rst:26
+#: ../../source/features/modern-cli-tools.rst:32
+msgid "~2 MB"
+msgstr "~2 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:27
+msgid ""
+"Modern replacement for ``ls`` with colors, Git awareness, and tree view. "
+"Aliased as ``ls``, ``ll`` (``eza -la``), ``la`` (``eza -a``), and ``tree``"
+" (``eza --tree``)."
+msgstr ""
+"بديل حديث لـ ``ls`` مع الألوان ووعي Git وعرض الtree. معرف كـ ``ls`` ، "
+"``ll`` (``eza -la``)، ``la`` (``eza -a``)، و ``tree`` (``eza --tree``)."
+
+#: ../../source/features/modern-cli-tools.rst:30
+msgid "**btop**"
+msgstr ""
+"في النص المقدم، هناك تعليمات محددة يجب اتباعها عند ترجمة الوثائق التقنية "
+"من الإنجليزية إلى العربية. بناءً على التعليمات المقدمة، سأ"
+
+#: ../../source/features/modern-cli-tools.rst:33
+msgid ""
+"Resource monitor with CPU, memory, disk, and network graphs. A modern "
+"alternative to ``top`` and ``htop`` with mouse support and themes."
+msgstr ""
+"مراقب الموارد مع رسوم بيانية لوحدة المعالجة المركزية والذاكرة والقرص "
+"والشبكة. بديل حديث لـ \"top\" و \"htop\" بدعم من الفأرة والثيمات."
+
+#: ../../source/features/modern-cli-tools.rst:35
+msgid "**ncdu**"
+msgstr "**ncdu**"
+
+#: ../../source/features/modern-cli-tools.rst:37
+#: ../../source/features/modern-cli-tools.rst:62
+msgid "~200 KB"
+msgstr "~200 KB"
+
+#: ../../source/features/modern-cli-tools.rst:38
+msgid ""
+"NCurses Disk Usage analyzer. Interactive ``du`` replacement that lets you "
+"browse directories by size and delete files."
+msgstr ""
+"محلل استخدام القرص NCurses. بديل تفاعلي لـ 'du' يتيح لك استعراض المجلدات "
+"حسب الحجم وحذف الملفات."
+
+#: ../../source/features/modern-cli-tools.rst:40
+msgid "**fzf**"
+msgstr "fzf"
+
+#: ../../source/features/modern-cli-tools.rst:42
+msgid "~3 MB"
+msgstr "3 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:43
+msgid ""
+"Fuzzy finder for the command line. Use it to search command history "
+"(Ctrl+R), find files, filter output, and more."
+msgstr ""
+"مترجم زاحف للخط الأوامر. استخدمه للبحث في تاريخ الأوامر (Ctrl+R)، والعثور "
+"على الملفات، وتصفية المخرجات والمزيد."
+
+#: ../../source/features/modern-cli-tools.rst:45
+msgid "**termshark**"
+msgstr "**termshark**"
+
+#: ../../source/features/modern-cli-tools.rst:47
+msgid "~30 MB"
+msgstr "30 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:48
+msgid ""
+"Terminal-based Wireshark. Captures and analyzes network packets in the "
+"terminal using a familiar Wireshark-like interface."
+msgstr ""
+"Wireshark في الطرفية. يلتقط حزم الشبكة ويحلّلها في الطرفية باستخدام واجهة "
+"مألوفة شبيهة بـ Wireshark."
+
+#: ../../source/features/modern-cli-tools.rst:50
+msgid "**htop**"
+msgstr "**htop**"
+
+#: ../../source/features/modern-cli-tools.rst:52
+msgid "~300 KB"
+msgstr "~300 كيلوبايت"
+
+#: ../../source/features/modern-cli-tools.rst:53
+msgid ""
+"Interactive process viewer. Improvement over ``top`` with color output, "
+"mouse support, and easier process management."
+msgstr ""
+"مترجم:\n"
+"مشاهد العمليات التفاعلية. تحسين على \"top\" مع إخراج ملون، دعم الفأرة، وإدارة عمليات أسهل."
+
+#: ../../source/features/modern-cli-tools.rst:55
+msgid "**tmux**"
+msgstr "**tmux**"
+
+#: ../../source/features/modern-cli-tools.rst:56
+#: ../../source/features/modern-cli-tools.rst:61
+#: ../../source/features/modern-cli-tools.rst:66
+#: ../../source/features/modern-cli-tools.rst:71
+msgid "Base repo"
+msgstr "المستودع الأساسي"
+
+#: ../../source/features/modern-cli-tools.rst:57
+msgid "~1 MB"
+msgstr "~1 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:58
+msgid ""
+"Terminal multiplexer. Run multiple terminal sessions inside one window, "
+"detach and reattach sessions. Installed via kickstart."
+msgstr ""
+"موزع المحطة الطرفية. تشغيل جلسات محطة متعددة داخل نافذة واحدة، فصل وإعادة "
+"إرفاق الجلسات. يتم تثبيته عبر Kickstart."
+
+#: ../../source/features/modern-cli-tools.rst:60
+msgid "**jq**"
+msgstr "**جك**"
+
+#: ../../source/features/modern-cli-tools.rst:63
+msgid ""
+"Command-line JSON processor. Parse, filter, and transform JSON data. "
+"Installed via kickstart."
+msgstr ""
+"معالج JSON قائم على سطر الأوامر. يقوم بتحليل وتصفية وتحويل بيانات JSON. "
+"يتم تثبيته عبر بدء التشغيل."
+
+#: ../../source/features/modern-cli-tools.rst:65
+msgid "**tree**"
+msgstr "tree"
+
+#: ../../source/features/modern-cli-tools.rst:67
+msgid "~100 KB"
+msgstr "~100 كيلوبايت"
+
+#: ../../source/features/modern-cli-tools.rst:68
+msgid ""
+"Display directory structures as a tree. Installed via kickstart, aliased "
+"to ``eza --tree`` for colored output."
+msgstr ""
+"عرض هياكل الدليل كtree. تم تثبيته عبر kickstart، وتم تعريفه كـ \"eza "
+"--tree\" للخروج الملون."
+
+#: ../../source/features/modern-cli-tools.rst:70
+msgid "**vim-enhanced**"
+msgstr "فيام محسن"
+
+#: ../../source/features/modern-cli-tools.rst:72
+msgid "~1.5 MB"
+msgstr "1.5 ميجابايت"
+
+#: ../../source/features/modern-cli-tools.rst:73
+msgid ""
+"Full-featured Vim editor with syntax highlighting, plugins support, and "
+"the complete feature set. Installed via kickstart."
+msgstr ""
+"محرر في إم كامل الميزات مع تمييز بناء الجملة، ودعم الإضافات، ومجموعة "
+"الميزات الكاملة. يتم تثبيته عبر Kickstart."
+
+#: ../../source/features/modern-cli-tools.rst:78
+msgid "Installation methods"
+msgstr "طرق التثبيت"
+
+#: ../../source/features/modern-cli-tools.rst:80
+msgid "**EPEL packages** (bat, btop, ncdu, fzf, htop):"
+msgstr "حزم EPEL (bat، btop، ncdu، fzf، htop)"
+
+#: ../../source/features/modern-cli-tools.rst:87
+msgid ""
+"These come from the Extra Packages for Enterprise Linux repository, which "
+"is the standard source for community packages on RHEL-family "
+"distributions."
+msgstr ""
+"هذه تأتي من مستودع الحزم الإضافية لنظام لينكس المؤسسي، وهو المصدر القياسي "
+"للحزم المجتمعية على توزيعات عائلة RHEL."
+
+#: ../../source/features/modern-cli-tools.rst:90
+msgid "**GitHub binary releases** (eza, termshark):"
+msgstr "**إصدارات ثنائية GitHub** (eza، termshark):"
+
+#: ../../source/features/modern-cli-tools.rst:92
+msgid ""
+"These tools are not available in EPEL for RHEL 9, so they are downloaded "
+"directly from GitHub releases:"
+msgstr ""
+"هذه الأدوات غير متوفرة في EPEL لـ RHEL 9، لذا يتم تنزيلها مباشرة من "
+"إصدارات GitHub:"
+
+#: ../../source/features/modern-cli-tools.rst:114
+msgid "**Kickstart packages** (tmux, jq, tree, vim-enhanced):"
+msgstr "حزم Kickstart (tmux، jq، tree، vim-enhanced):"
+
+#: ../../source/features/modern-cli-tools.rst:116
+msgid ""
+"These are installed during the OS installation via the kickstart "
+"``%packages`` section:"
+msgstr ""
+"هذه يتم تثبيتها أثناء تثبيت نظام التشغيل عبر قسم \"kickstart\" في ملف "
+"الحزمة."
+
+#: ../../source/features/modern-cli-tools.rst:127
+msgid "Aliases"
+msgstr "أسماء مستعارة"
+
+#: ../../source/features/modern-cli-tools.rst:129
+msgid ""
+"The following aliases are configured in ``/etc/profile.d/vagrant-"
+"aliases.sh``:"
+msgstr ""
+"يتم تكوين الأسماء المستعارة التالية في ``/etc/profile.d/vagrant-"
+"aliases.sh``:"
+
+#: ../../source/features/modern-cli-tools.rst:145
+msgid ""
+"These aliases are system-wide (in ``/etc/profile.d/``) so they apply to "
+"all users, including the ``vagrant`` user and ``root``."
+msgstr ""
+"هذه الأسماء المستعارة على مستوى النظام (في \"/etc/profile.d/\") لذا تنطبق "
+"على جميع المستخدمين، بما في ذلك مستخدم \"vagrant\" و\"root\"."
+
+#: ../../source/features/modern-cli-tools.rst:150
+msgid ""
+"The ``cat`` alias uses ``bat --paging=never --style=plain`` so it behaves "
+"like a drop-in replacement for ``cat``. To use bat with full features "
+"(syntax highlighting, line numbers, paging), call ``bat`` directly instead"
+" of ``cat``."
+msgstr ""
+"يستخدم الاسم المستعار ``cat`` الأمر ``bat --paging=never --style=plain`` "
+"بحيث يتصرف كبديل مباشر لـ ``cat``. لاستخدام bat بجميع الميزات (التسطير، "
+"ترقيم الأسطر، عدم التصفح) بدلاً من استخدام cat، قم باستدعاء bat مباشرةً."
+
+#: ../../source/features/modern-cli-tools.rst:156
+msgid "Verification"
+msgstr "التحقق"
+
+#: ../../source/features/modern-cli-tools.rst:158
+msgid "After building, verify all tools are installed:"
+msgstr "بعد البناء، تحقق من تثبيت جميع الأدوات:"
+
+#: ../../source/features/modern-cli-tools.rst:176
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/features/modern-cli-tools.rst:178
+msgid ""
+":doc:`shell-environment` -- prompt, aliases, history, MOTD configuration"
+msgstr ""
+":doc:`shell-environment` -- مطالبة، أسماء مستعارة، تاريخ، تكوين رسالة "
+"اليوم"
+
+#: ../../source/features/modern-cli-tools.rst:179
+msgid ":doc:`/scripts/shell-environment` -- full script walkthrough"
+msgstr ":doc:`/scripts/shell-environment` -- شرح كامل للسكريبت"

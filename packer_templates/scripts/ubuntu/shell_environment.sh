@@ -1,10 +1,27 @@
 #!/bin/sh -eux
 
+# Run apt fully non-interactively. Without this, tshark/wireshark-common's
+# debconf prompt ("should non-superusers capture packets?") blocks the build
+# waiting for input that never comes over Packer's non-interactive SSH.
+export DEBIAN_FRONTEND=noninteractive
+
 # ============================================================
 # Modern CLI tools — bat, btop, ncdu, fzf, htop (from apt)
 # ============================================================
 apt-get update
-apt-get install -y bat btop ncdu fzf htop tshark
+
+# Preseed wireshark-common so its setuid question does not prompt.
+echo "wireshark-common wireshark-common/install-setuid boolean false" | debconf-set-selections
+
+# Core CLI tools available across all supported Ubuntu releases
+apt-get install -y bat ncdu fzf htop tshark
+
+# btop is packaged in apt on 22.04+, but not on 20.04 (focal). Fall back to the
+# snap there so the box still gets btop. (set -e: the failed apt-get is the
+# condition of the if, so it does not abort the script.)
+if ! apt-get install -y btop; then
+  snap install btop || true
+fi
 
 # bat is installed as 'batcat' on Ubuntu — create symlink
 ln -sf /usr/bin/batcat /usr/local/bin/bat

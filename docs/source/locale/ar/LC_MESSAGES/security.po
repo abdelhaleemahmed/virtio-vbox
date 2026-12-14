@@ -1,0 +1,355 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 22:19+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/security.rst:2 46ae4a12d35a4c67839bcbffbc3cfa83
+msgid "Security Considerations"
+msgstr "اعتبارات الأمان"
+
+#: ../../source/security.rst:6 31d8437455514d18826a9ef3e08bd969
+msgid ""
+"These boxes are designed for **local development and lab use only**. They "
+"are intentionally configured with relaxed security defaults to minimize "
+"friction during experimentation. **Do not use these boxes in production or"
+" expose them to untrusted networks without hardening.**"
+msgstr ""
+"هذه الصناديق مصممة فقط لـ **التطوير المحلي واستخدام المختبر**. تم تكوينها "
+"عمدًا بإعدادات أمان مخففة لتقليل الاحتكاك أثناء التجارب. **لا تستخدم هذه "
+"الصناديق في الإنتاج أو تعرضها لشبكات غير موثوقة دون تعزيز الأمان.**"
+
+#: ../../source/security.rst:12 d42cfa4d60454fc4902630746fbdf47e
+msgid "What We Disabled and Why"
+msgstr "ما الذي عطلناه ولماذا"
+
+#: ../../source/security.rst:15 3ed7175966f044809485d3e139764c9d
+msgid "SELinux (Set to Permissive)"
+msgstr "SELinux (ضبط على السماح)"
+
+#: ../../source/security.rst:17 1531e99e255a4b4ca482b7ee2478ce66
+msgid ""
+"SELinux is set to permissive mode rather than enforcing. In permissive "
+"mode, SELinux logs policy violations but does not block them. This allows "
+"you to experiment freely with services, configurations, and custom "
+"applications without hitting unexpected ``avc: denied`` errors."
+msgstr ""
+"يُضبط SELinux على الوضع المتساهل (permissive) بدلًا من الوضع الإلزامي "
+"(enforcing). في الوضع المتساهل، يسجّل SELinux مخالفات السياسة لكنه لا "
+"يمنعها. ويتيح لك ذلك التجربة بحرية مع الخدمات والإعدادات والتطبيقات "
+"المخصصة دون مواجهة أخطاء ``avc: denied`` غير متوقعة."
+
+#: ../../source/security.rst:22 47b3344388c54028ade3bdbc60863c09
+msgid ""
+"SELinux is **not disabled** -- it continues to log violations, which means"
+" you can review ``/var/log/audit/audit.log`` to understand what policies "
+"would be needed if you switch to enforcing mode."
+msgstr ""
+"SELinux غير معطل - لا يزال يسجل الانتهاكات، مما يعني أنه يمكنك مراجعة "
+"`/var/log/audit/audit.log` لفهم السياسات المطلوبة إذا قمت بالتبديل إلى وضع"
+" التنفيذ."
+
+#: ../../source/security.rst:27 0ba88d9d26054a74a57babc25e769da6
+msgid "Firewall (Disabled)"
+msgstr "جدار الحماية (معطل)"
+
+#: ../../source/security.rst:29 76712474de30445db8fb23c431f4057e
+msgid ""
+"``firewalld`` is stopped and disabled. VirtualBox's NAT networking already"
+" isolates the VM from the external network, and the host-only or bridged "
+"networks used in lab environments are typically trusted. Disabling the "
+"firewall simplifies testing of networked services without needing to "
+"manage firewall rules for each port."
+msgstr ""
+"\"firewalld\" متوقف ومعطل. شبكة NAT الخاصة بـ VirtualBox تعزل الجهاز "
+"الافتراضي بالفعل عن الشبكة الخارجية، والشبكات المضيفة فقط أو المرتبطة التي"
+" تُستخدم في بيئات المختبر عادةً ما تكون موثوقة. تعطيل جدار الحماية يبسط "
+"اختبار الخدمات الشبكية دون الحاجة إلى إدارة قواعد الجدار الناري لكل منفذ."
+
+#: ../../source/security.rst:36 c1303482a67b4ebe9375ad15bc94fe52
+msgid "Default Credentials"
+msgstr "بيانات الاعتماد الافتراضية"
+
+#: ../../source/security.rst:38 79ba7c15b1b34cb8a2c3ec471b8a16de
+msgid ""
+"These boxes ship with well-known default credentials, standard for Vagrant"
+" boxes:"
+msgstr ""
+"هذه الصناديق تُشحن مع بيانات اعتماد افتراضية معروفة جيدًا، وهي معيارية "
+"لصناديق Vagrant:"
+
+#: ../../source/security.rst:45 66931fba32964b91afd7fd5b2a30691b
+msgid "User"
+msgstr "المستخدم"
+
+#: ../../source/security.rst:46 1578e2d19d3b4cfaa5100b0085ffc85d
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: ../../source/security.rst:47 e3088e685df7447bb97c34917c4e6db9
+msgid "Notes"
+msgstr "ملاحظات"
+
+#: ../../source/security.rst:48 ../../source/security.rst:49
+#: ../../source/security.rst:52 21f993772f1a4e78b97ad17ea2893fe4
+#: 3375d7e66073497aa691e53424f4c07a aacc43db44f248b6a1a9342da855461a
+msgid "``vagrant``"
+msgstr "``vagrant``"
+
+#: ../../source/security.rst:50 610c596f857b421391ce816bdd20fecb
+msgid "Primary user with full ``sudo`` (passwordless)"
+msgstr "المستخدم الرئيسي مع كامل صلاحيات sudo (بدون كلمة مرور)"
+
+#: ../../source/security.rst:51 ce2e7a4519a84d658ed03a87d5bcf1c8
+msgid "``root``"
+msgstr "الجذر"
+
+#: ../../source/security.rst:53 253b65cc801c4dbb98ea98ae2ebdfa55
+msgid "Root account, direct login enabled"
+msgstr "حساب root، مع تفعيل تسجيل الدخول المباشر"
+
+#: ../../source/security.rst:55 7e2d161dc92f4fe68c34721c1db2ba08
+msgid ""
+"These credentials are publicly documented in the Vagrant and Bento "
+"communities. **Anyone who knows you are running a Vagrant box can attempt "
+"to log in with these credentials.**"
+msgstr ""
+"هذه البيانات الاعتمادية موثقة علنًا في مجتمعات Vagrant وBento. **أي شخص "
+"يعرف أنك تشغل صندوق Vagrant يمكنه محاولة تسجيل الدخول بهذه البيانات "
+"الاعتمادية.**"
+
+#: ../../source/security.rst:60 4065f0399e3a412abfd11fda3dc70ea8
+msgid "Vagrant Insecure SSH Key"
+msgstr "مفتاح SSH غير الآمن لـ Vagrant"
+
+#: ../../source/security.rst:62 dbd0c5253aa84ac9bed5f75781e9af6c
+msgid ""
+"Vagrant ships with a well-known \"insecure\" SSH keypair that is embedded "
+"in all base boxes. This key allows ``vagrant ssh`` to work immediately "
+"after ``vagrant up``."
+msgstr ""
+"Vagrant يأتي مع زوج مفاتيح \"غير آمن\" معروف مسبقًا مضمن في جميع الصناديق "
+"الأساسية. يسمح هذا المفتاح لـ ``vagrant ssh`` بالعمل فورًا بعد ``vagrant "
+"up``."
+
+#: ../../source/security.rst:66 4cec230e81894639bdc110ce5edbe300
+msgid "On the **first** ``vagrant up``, Vagrant automatically:"
+msgstr "على الـ **أول** `vagrant up`، يقوم Vagrant تلقائيًا بـ:"
+
+#: ../../source/security.rst:68 e58db45bfedc41d59e4e2d7adaff434e
+msgid "Detects the insecure key."
+msgstr "يكتشف المفتاح غير الآمن."
+
+#: ../../source/security.rst:69 883b4cb01773420d8e65dd6a14323016
+msgid "Generates a new, unique keypair."
+msgstr "يولد زوج مفتاح جديد وفريد."
+
+#: ../../source/security.rst:70 8bf5eba4c6f44790808f80b1252a3f1c
+msgid "Replaces the insecure public key in the VM with the new one."
+msgstr "يستبدل المفتاح العام غير الآمن في الجهاز الافتراضي بالمفتاح الجديد."
+
+#: ../../source/security.rst:71 f239b9c282f940009d6a1a064abf28da
+msgid ""
+"Stores the new private key in "
+"``.vagrant/machines/<name>/virtualbox/private_key``."
+msgstr ""
+"يخزن المفتاح الخاص الجديد في "
+"``.vagrant/machines/<name>/virtualbox/private_key``."
+
+#: ../../source/security.rst:73 c2b197bab40f475cbc64a5d4d8add8de
+msgid ""
+"This means the insecure key is only valid for the brief period during the "
+"first boot. After replacement, only the locally-generated key can access "
+"the VM via SSH."
+msgstr ""
+"هذا يعني أن المفتاح غير الآمن صالح فقط لفترة قصيرة خلال أول تشغيل. بعد "
+"الاستبدال، يمكن للمفتاح الذي تم إنشاؤه محليًا فقط الوصول إلى الجهاز "
+"الافتراضي عبر SSH."
+
+#: ../../source/security.rst:79 d41a0bff26a74615a4fbedeb5fa80d94
+msgid ""
+"If you set ``config.ssh.insert_key = false`` in your Vagrantfile, Vagrant "
+"will **not** replace the insecure key. Avoid this setting unless you have "
+"a specific reason and understand the implications."
+msgstr ""
+"إذا قمت بتعيين ``config.ssh.insert_key = false`` في ملف Vagrant الخاص بك، "
+"فلن يقوم Vagrant باستبدال المفتاح غير الآمن. تجنب هذا الإعداد ما لم يكن "
+"لديك سبب محدد وتفهم التداعيات."
+
+#: ../../source/security.rst:84 a453ff0109a24561b7bbe6c65d0529c8
+msgid "Hardening Guide"
+msgstr "دليل التصلب"
+
+#: ../../source/security.rst:86 4bff0a6cea1e46fd8a90521680006c46
+msgid ""
+"If you need to tighten security (e.g., for a shared lab environment or a "
+"VM exposed on a bridged network), follow these steps."
+msgstr ""
+"إذا كنت بحاجة إلى تشديد الأمان (على سبيل المثال، لبيئة مختبرية مشتركة أو "
+"جهاز آلي معرض على شبكة متصلة)، اتبع هذه الخطوات."
+
+#: ../../source/security.rst:90 44e71a572b8e4769bd0f35de7c043f31
+msgid "Re-enable SELinux Enforcing"
+msgstr "إعادة تمكين فرض SELinux"
+
+#: ../../source/security.rst:106 21af3dce3ad34300a4414883cbb0c355
+msgid ""
+"After re-enabling enforcing mode, some services may fail if they have been"
+" running with contexts that SELinux would normally deny. Check the audit "
+"log for denials:"
+msgstr ""
+"بعد إعادة تمكين وضع التنفيذ، قد تفشل بعض الخدمات إذا كانت تعمل بالسياقات "
+"التي عادة ما يرفضها SELinux. تحقق من سجل التدقيق للرفضات:"
+
+#: ../../source/security.rst:115 f16d218c83d44d6c9c594223cd4833b5
+msgid "Re-enable the Firewall"
+msgstr "إعادة تمكين الجدار الناري"
+
+#: ../../source/security.rst:137 c6cb545491b8419e9b173bb365ecc345
+msgid "Change Default Passwords"
+msgstr "تغيير كلمات المرور الافتراضية"
+
+#: ../../source/security.rst:151 4c9813300bac4a7fb325371e88e7d7f8
+msgid "Disable Root SSH Login"
+msgstr "تعطيل تسجيل الدخول عبر SSH بصلاحيات الجذر"
+
+#: ../../source/security.rst:165 24f21439cf1a4e4aa6ec2375331aa86d
+msgid "Remove Passwordless Sudo"
+msgstr "إزالة صلاحيات سودو بدون كلمة مرور"
+
+#: ../../source/security.rst:167 e60e816b40da4f9dbdfb34ef34aabf10
+msgid ""
+"The vagrant user has passwordless sudo configured via "
+"``/etc/sudoers.d/vagrant``. To require a password:"
+msgstr ""
+"المستخدم المتشرد لديه تكوين sudo بدون كلمة مرور عبر "
+"``/etc/sudoers.d/vagrant``. لطلب كلمة المرور:"
+
+#: ../../source/security.rst:182 9f19b96ba2d44bb898f8cf13fe83d5b6
+msgid ""
+"Removing passwordless sudo will break ``vagrant provision``, ``vagrant "
+"halt``, and other Vagrant commands that execute commands inside the VM via"
+" sudo. Only do this if you are managing the VM manually."
+msgstr ""
+"إزالة كلمة المرور من سودو ستؤدي إلى كسر \"vagrant provision\" و \"vagrant "
+"halt\" وغيرها من أوامر Vagrant التي تنفذ الأوامر داخل الجهاز الافتراضي عبر"
+" سودو. لا تفعل ذلك إلا إذا كنت تدير الجهاز الافتراضي يدويًا."
+
+#: ../../source/security.rst:187 4679c8485a2e4d9da21b3656b574eac6
+msgid "Network Exposure Considerations"
+msgstr "اعتبارات التعرض للشبكة"
+
+#: ../../source/security.rst:190 44b6286a0a614978b4ef547011397cdc
+msgid "NAT Mode (Default)"
+msgstr "وضع NAT (الافتراضي)"
+
+#: ../../source/security.rst:192 96eb9c736794404f897f7ef91abdd1e4
+msgid ""
+"In NAT mode, the VM is isolated behind VirtualBox's NAT engine. The VM can"
+" reach the internet, but nothing on the local network can reach the VM "
+"unless you explicitly configure port forwarding. This is the safest "
+"default."
+msgstr ""
+"في وضع NAT، يتم عزل الجهاز الافتراضي خلف محرك NAT الخاص بـ VirtualBox. "
+"يمكن للجهاز الافتراضي الوصول إلى الإنترنت، ولكن لا يمكن لأي شيء على الشبكة"
+" المحلية الوصول إلى الجهاز الافتراضي ما لم تقم بتكوين إعادة توجيه المنفذ "
+"بشكل صريح. هذا هو الوضع الأكثر أمانًا افتراضيًا."
+
+#: ../../source/security.rst:197 d479fa33ba8d4eea9f18a96db80f44d6
+msgid "Host-Only Mode"
+msgstr "وضع التشغيل الخاص بالمضيف فقط"
+
+#: ../../source/security.rst:199 cc1b9d2c86024cccaacf9a11d498b233
+msgid ""
+"Host-only networks create a private network between the host and VMs. "
+"Other machines on your physical network cannot reach the VM. This is safe "
+"for most lab scenarios but be aware that all VMs on the same host-only "
+"network can communicate with each other."
+msgstr ""
+"الشبكات الخاصة بالمضيف فقط تنشئ شبكة خاصة بين المضيف والآلات الافتراضية "
+"(VM). لا يمكن للآلات الأخرى في شبكتك الفعلية الوصول إلى الآلة الافتراضية. "
+"هذا آمن لمعظم سيناريوهات المختبر، ولكن يجب أن تكون على علم بأن جميع الآلات"
+" الافتراضية في نفس الشبكة الخاصة بالمضيف فقط يمكنها التواصل مع بعضها "
+"البعض."
+
+#: ../../source/security.rst:205 0219628abc434ad69a2cf54ef7dff7f1
+msgid "Bridged Mode"
+msgstr "الوضع الممدود"
+
+#: ../../source/security.rst:207 8a5e133aab014844ab7a2dd169f4323c
+msgid ""
+"In bridged mode, the VM appears as a separate machine on your physical "
+"network. This means:"
+msgstr ""
+"في الوضع المرتبط، تظهر الآلة الافتراضية كآلة منفصلة على شبكتك الفعلية. "
+"وهذا يعني:"
+
+#: ../../source/security.rst:210 27ded8e8185f40d9844f1aed8d0be218
+msgid "Other machines on the network can reach the VM."
+msgstr "الآلات الأخرى على الشبكة يمكنها الوصول إلى الجهاز الافتراضي."
+
+#: ../../source/security.rst:211 228aa04b06ac4ec5ad79ae4ddbc70477
+msgid ""
+"The VM is exposed to the same threats as any other machine on that "
+"network."
+msgstr ""
+"الآلة الافتراضية معرضة لنفس التهديدات التي تتعرض لها أي آلة أخرى في تلك "
+"الشبكة."
+
+#: ../../source/security.rst:212 b9e79ad135364e5fb254e9d4b9603c01
+msgid ""
+"Default credentials and disabled firewalls become a real security risk."
+msgstr ""
+"البيانات الافتراضية والمنافذ النارية المعطلة تشكل خطرًا أمنيًا حقيقيًا."
+
+#: ../../source/security.rst:214 7871c80d9aec465383ab7b090dcdf170
+msgid ""
+"**If using bridged mode**, apply the hardening steps above before "
+"connecting the VM to the network."
+msgstr ""
+"إذا كنت تستخدم وضع الجسر، قم بتطبيق خطوات التصلب المذكورة أعلاه قبل توصيل "
+"الجهاز الافتراضي بالشبكة."
+
+#: ../../source/security.rst:218 e617754bf1c34667b9a6390ae4065cb0
+msgid "Port Forwarding"
+msgstr "إعادة توجيه المنافذ"
+
+#: ../../source/security.rst:220 d0c61717ccbc4eb08a3bc162be513439
+msgid ""
+"When using NAT with port forwarding (e.g., forwarding host port 8080 to "
+"guest port 80), only the forwarded ports are accessible. However, anyone "
+"who can reach your host machine on the forwarded port can reach the VM "
+"service. Be mindful of what services you expose."
+msgstr ""
+"عند استخدام NAT مع إعادة توجيه المنافذ (على سبيل المثال، إعادة توجيه منفذ "
+"المضيف 8080 إلى منفذ الضيف 80)، يمكن الوصول فقط للمنافذ المعاد توجيهها. "
+"ومع ذلك، أي شخص يمكنه الوصول إلى جهاز المضيف على المنفذ المعاد توجيهه "
+"يمكنه الوصول إلى خدمة الجهاز الافتراضي. كن حذرًا بشأن الخدمات التي تعرضها."
+
+#: ../../source/security.rst:226 a7a3c73a40a349f19fdbb7d0bfc22c16
+msgid "Summary Checklist"
+msgstr "قائمة المراجعة الموجزة"
+
+#: ../../source/security.rst:228 f9326d28fe974ada9a012ac41ecd5931
+msgid ""
+"For lab environments on a trusted network, the defaults are fine. For "
+"anything else, consider:"
+msgstr ""
+"بالنسبة لبيئات المختبر على شبكة موثوقة، فإن القيم الافتراضية جيدة. لأي شيء"
+" آخر، فكر في:"

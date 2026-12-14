@@ -1,0 +1,268 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 4881924be4974341985df4567495e2e2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:2 images
+#: vdi virtualbox
+msgid "Windows 11"
+msgstr "Windows 11"
+
+#: acc7f0ebe86246a886ebc384cabb5acf and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:4 images
+#: vdi virtualbox
+msgid "**Status**: Planned."
+msgstr "**الحالة**: مجدولة."
+
+#: and f5e0c45aa8ce400b9f59b468786ec81a
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:8 images
+#: vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: and e36aa7423af843dc84975c9e2171a33f
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:10
+#: images vdi virtualbox
+msgid ""
+"Windows 11 support will extend the project to Microsoft's latest desktop "
+"OS. Windows 11 has stricter hardware requirements (TPM 2.0, Secure Boot) "
+"that need special handling in VirtualBox."
+msgstr ""
+"سيتم تمديد دعم Windows 11 للمشروع إلى أحدث نظام تشغيل سطح المكتب من "
+"مايكروسوفت. يتطلب Windows 11 متطلبات أجهزة أكثر صرامة (TPM 2.0، الإقلاع "
+"الآمن) التي تحتاج إلى معالجة خاصة في VirtualBox."
+
+#: 69d4a1eb4d064f0585894877f4d3da96 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:16
+#: images vdi virtualbox
+msgid "VirtualBox considerations"
+msgstr "اعتبارات VirtualBox"
+
+#: 66cc2f1a2aec4645bef9daab04a9d50a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:18
+#: images vdi virtualbox
+msgid "Windows 11 requires:"
+msgstr "يتطلب Windows 11:"
+
+#: and cdff580d852f45b48cb147c898a9523c
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:20
+#: images vdi virtualbox
+msgid "**TPM 2.0**: VirtualBox 7.0+ can emulate a TPM"
+msgstr "**TPM 2.0**: يمكن لـ VirtualBox 7.0+ تقليد جهاز TPM"
+
+#: and fd010993cc144245b80739202edcb880
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:21
+#: images vdi virtualbox
+msgid "**Secure Boot**: may need to be configured in VirtualBox settings"
+msgstr "**البوت الآمن**: قد يحتاج إلى تكوين في إعدادات VirtualBox"
+
+#: a2caa1e5b74144008d5dcbd3b1139912 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:22
+#: images vdi virtualbox
+msgid "**EFI**: required (BIOS boot is not supported)"
+msgstr "**EFI**: مطلوب (تثبيت البيوس غير مدعوم)"
+
+#: and e99ed8ecc0404a44aa8111e23b0edc4d
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:23
+#: images vdi virtualbox
+msgid "**4 GB RAM minimum**: ``memory = 4096`` in pkrvars"
+msgstr ""
+"الحد الأدنى للذاكرة العشوائية (RAM) هو 4 جيجابايت: ``الذاكرة = 4096`` في "
+"pkrvars"
+
+#: and c5fab8f6efc24609ac41b702fc108e3f
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:25
+#: images vdi virtualbox
+msgid ""
+"The Autounattend.xml may need to bypass hardware checks for VirtualBox, as"
+" the virtual hardware may not fully satisfy all Windows 11 requirements."
+msgstr ""
+"قد يحتاج ملف Autounattend.xml إلى تجاوز فحوصات العتاد لـ VirtualBox، حيث "
+"أن العتاد الافتراضي قد لا يلبي جميع متطلبات نظام التشغيل Windows 11 بشكل "
+"كامل."
+
+#: and c3d67429307741e69c3b273533ec01e9
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:30
+#: images vdi virtualbox
+msgid "Planned specifications"
+msgstr "المواصفات المخططة"
+
+#: 9f0b8565432d465d986e7d734a0c0a84 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:36
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: 77fa309f10ca459980278534a5f4ab33 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:37
+#: images vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: 4e047ffb97a7448082bae3f8e3808360 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:38
+#: images vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: 393d4583c8d04ea3a404aa09eb2d2b63 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:39
+#: images vdi virtualbox
+msgid "Windows 11 Enterprise (latest)"
+msgstr "Windows 11 Enterprise (أحدث)"
+
+#: 5ef346fa35264dac867a54487528206c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:40
+#: images vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: and fcf4df82bcd84f9d8d63fd9f4351fe71
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:41
+#: images vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: 807017d979c14699a1d14a63df9ec1d3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:42
+#: images vdi virtualbox
+msgid "Boot mode"
+msgstr "الوضع الإقلاعي"
+
+#: 9a72e67bbd05427e85548b040fa5c358 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:43
+#: images vdi virtualbox
+msgid "EFI with Secure Boot"
+msgstr "EFI مع الإقلاع الآمن"
+
+#: a6f8e09fc2234722b934eb0ea4d4c4d8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:44
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 693c47b73f1a4842bdf5f571444d9531 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:45
+#: images vdi virtualbox
+msgid "NTFS"
+msgstr "NTFS"
+
+#: and eba1200ac9444d0aa3f073a57698df57
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:46
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: 3bc6e485f3eb45089aa57efd0f57e0cf and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:47
+#: images vdi virtualbox
+msgid "128 GB (131072 MB)"
+msgstr "128 جيجابايت (131072 ميجابايت)"
+
+#: and b5dada067b3f4a9aa4a57062394854c8
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:48
+#: images vdi virtualbox
+msgid "RAM"
+msgstr "ذاكرة الوصول العشوائي"
+
+#: and eb83848f5196477ba94c65baa7ec94e9
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:49
+#: images vdi virtualbox
+msgid "4096 MB (4 GB)"
+msgstr "4096 ميجابايت (4 جيجابايت)"
+
+#: 7b3ec99652a34a2cbd56c2adfb789b66 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:50
+#: images vdi virtualbox
+msgid "CPUs"
+msgstr "المعالجات"
+
+#: 4b4fa81ea1e64376bff83bb8bc15484e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:51
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and c0eb94eacfca4fa8b17bb14bb5583aa3
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:52
+#: images vdi virtualbox
+msgid "TPM"
+msgstr "TPM"
+
+#: and dd57c3dcd0db41f58965a5b37e60c4bb
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:53
+#: images vdi virtualbox
+msgid "Emulated (VirtualBox 7.0+)"
+msgstr "محاكاة (VirtualBox 7.0+)"
+
+#: and e086d69b1b7848e5aee1433fb307d6d3
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:57
+#: images vdi virtualbox
+msgid "Differences from Windows 10"
+msgstr "الاختلافات من Windows 10"
+
+#: 677c7e54ac2d41eb9f5c8a88ac215324 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:59
+#: images vdi virtualbox
+msgid "Stricter hardware requirements (TPM, Secure Boot)"
+msgstr "متطلبات أجهزة أكثر صرامة (TPM، إقلاع آمن)"
+
+#: 30a44257afde488d9cdefeab5727f7a3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:60
+#: images vdi virtualbox
+msgid "Different Autounattend.xml (Windows 11 specific sections)"
+msgstr "نصوص مختلفة لـ Autounattend.xml (أقسام خاصة بـ Windows 11)"
+
+#: 488d5177bc9e4939a169e2a8f3c6cb05 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:61
+#: images vdi virtualbox
+msgid "Larger base installation size"
+msgstr "حجم التثبيت الأساسي الأكبر"
+
+#: and cc899bb84cde4f84abdf0f2f6cee025c
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:62
+#: images vdi virtualbox
+msgid "Additional bloatware to remove (Copilot, Widgets, etc.)"
+msgstr "برامج غير مرغوب فيها إضافية لإزالتها (Copilot، الأدوات، إلخ)"
+
+#: 00afaad3379f4be2a403693b0d5c6e24 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:66
+#: images vdi virtualbox
+msgid "Build command (planned)"
+msgstr "أمر البناء (مخطط له)"
+
+#: 79ccfe070f4b4206aa65d946c730b8f6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:76
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 034f9308e1964c4281bec54699a9e306 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:78
+#: images vdi virtualbox
+msgid ":doc:`windows-10` -- Windows 10 Enterprise LTSC 2021 box (built)"
+msgstr ":doc:`windows-10` -- صندوق Windows 10 Enterprise LTSC 2021 (مبني)"
+
+#: a706144a6baf4154a9ebefd064b4d574 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-11.rst:79
+#: images vdi virtualbox
+msgid ":doc:`/templates/packer-builder` -- Windows provisioner chain"
+msgstr ":doc:`/templates/packer-builder` -- سلسلة موفر Windows"

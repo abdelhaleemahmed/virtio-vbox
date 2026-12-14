@@ -13,8 +13,8 @@ sidebar_position: 1
 ## Clone the repo
 
 ```bash
-git clone https://github.com/chef/bento.git
-cd bento
+git clone --branch main https://github.com/abdelhaleemahmed/virtio-vbox.git
+cd virtio-vbox
 ```
 
 ## Build a single box

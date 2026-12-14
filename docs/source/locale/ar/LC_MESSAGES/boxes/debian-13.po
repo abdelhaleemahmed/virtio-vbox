@@ -1,0 +1,665 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 3014baf6fb904ec080e430e9e9a5275e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:2 images
+#: vdi virtualbox
+msgid "Debian 13"
+msgstr "Debian 13"
+
+#: 8e681169075f4466aadd1c8395145734 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:4 images
+#: vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0) -- "
+"``debian-13.5-x86_64.virtualbox.box`` (1.25 GB) via the native "
+"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/debian-13``."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0) -- "
+"``debian-13.5-x86_64.virtualbox.box`` (1.25 GB) عبر مسار ``virtualbox-"
+"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/debian-13``."
+
+#: 18f3a08389624145a5f071fc979412e9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:9 images
+#: vdi virtualbox
+msgid "Use the published box"
+msgstr "استخدام الصندوق المنشور"
+
+#: 51d5d3b22234484189113c29e448f8f1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:11 images
+#: vdi virtualbox
+msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
+msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على HCP Vagrant Registry:"
+
+#: 128c102d5bec42a5950327a0a6a02400 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:18 images
+#: vdi virtualbox
+msgid "See :doc:`/getting-started/using-published-boxes`."
+msgstr "راجع :doc:`/getting-started/using-published-boxes`."
+
+#: 77daa32884e049edb0c53a82251f5df4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:22 images
+#: vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 23dc7755db7145e3863b94e88f5614b1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:24 images
+#: vdi virtualbox
+msgid ""
+"Debian 13 (trixie) is installed from the official netinst ISO with the "
+"Debian Installer (d-i), driven by a preseed file. It shares the "
+"Ubuntu/Debian provisioning chain in ``pkr-builder.pkr.hcl`` and gets the "
+"same shell environment as the other Linux boxes."
+msgstr ""
+"يُثبَّت Debian 13 (trixie) من صورة netinst ISO الرسمية باستخدام مثبِّت "
+"Debian (d-i)، ويُوجَّه بملف preseed. ويتشارك سلسلة التهيئة الخاصة بـ "
+"Ubuntu/Debian في ``pkr-builder.pkr.hcl`` ، ويحصل على بيئة الصدفة نفسها "
+"التي تحصل عليها صناديق Linux الأخرى."
+
+#: 5506ecb99ff445ccb084161c85894fc1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:30 images
+#: vdi virtualbox
+msgid "Specifications"
+msgstr "المواصفات"
+
+#: 4ad1d7b7538942f986944b54a3825505 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:36 images
+#: vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: 086098a35a7d4f029bd169742fd4d53f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:37 images
+#: vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: and d0d9410450174823b24dae8b33feb3e5
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:38 images
+#: vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: af38fc759bdc4747bb898b4f24553cf3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:39 images
+#: vdi virtualbox
+msgid "Debian 13.5 (``debian-13.5.0-amd64-netinst.iso``)"
+msgstr "Debian 13.5 (``debian-13.5.0-amd64-netinst.iso``)"
+
+#: and e78f3cc63dd349ec94caa8e634d6be57
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:40 images
+#: vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: and b5d657dac3c548f2b0836bb42a7b8699
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:41 images
+#: vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: and f66fbc043f68471d9daa0dc9a0bf5f3b
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:42 images
+#: vdi virtualbox
+msgid "VirtualBox guest OS type"
+msgstr "نوع نظام تشغيل الضيف في VirtualBox"
+
+#: and df5daa90f18d4ffe8ee77df15e1f5d80
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:43 images
+#: vdi virtualbox
+msgid "``Debian12_64``"
+msgstr "``Debian12_64``"
+
+#: 3fe939b4897348ce8fde7035133d6458 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:44 images
+#: vdi virtualbox
+msgid "Boot mode"
+msgstr "وضع الإقلاع"
+
+#: 405a53fde4c34824bae9d170650fc6ff and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:45 images
+#: vdi virtualbox
+msgid "EFI (template default)"
+msgstr "EFI (الافتراضي في القالب)"
+
+#: 7c37a6dc805a4edcaf3411e3696b396a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:46 images
+#: vdi virtualbox
+msgid "Partitioning"
+msgstr "التقسيم"
+
+#: 425c6b5389fb41769281974e60817dfb and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:47 images
+#: vdi virtualbox
+msgid ""
+"LVM, d-i ``atomic`` recipe (all files in one ext4 root logical volume, "
+"plus a swap logical volume)"
+msgstr ""
+"LVM، وصفة d-i ``atomic`` (كل الملفات في وحدة تخزين منطقية جذر واحدة بنظام "
+"ext4، إضافة إلى وحدة تخزين منطقية لذاكرة التبديل swap)"
+
+#: ad2e163c01de4ba1b90cbf8d9393bca8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:49 images
+#: vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: 6996de0f1e6a449abfff38009d6d7111 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:50 images
+#: vdi virtualbox
+msgid "64 GB (thin-provisioned)"
+msgstr "64 GB (مُخصَّص ديناميكيًا)"
+
+#: and c7516e0defd746b0ad7877d7f2da266e
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:51 images
+#: vdi virtualbox
+msgid "RAM"
+msgstr "RAM"
+
+#: a619ae0958f24c24a1f306b9e7ba1f2a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:52 images
+#: vdi virtualbox
+msgid "3072 MB (3 GB)"
+msgstr "3072 MB (3 GB)"
+
+#: 26c4777a065046138cd209e5f8c3f1ad and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:53 images
+#: vdi virtualbox
+msgid "CPUs"
+msgstr "وحدات CPU"
+
+#: 73ecbfdd6b254f8f9f41b8af074b890b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:54 images
+#: vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and bf8ecd1c537044539a1720d457b2167a
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:55 images
+#: vdi virtualbox
+msgid "Disk controller"
+msgstr "وحدة تحكم القرص"
+
+#: 4d8f370d5bfa4721bc9588dab794053b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:56 images
+#: vdi virtualbox
+msgid "VirtIO"
+msgstr "VirtIO"
+
+#: 46fcf45c3563414280aeb0ae19d32476 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:57 images
+#: vdi virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: 7fa411250fe64f90a38ff5e816776183 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:58 images
+#: vdi virtualbox
+msgid "1.25 GB"
+msgstr "1.25 GB"
+
+#: 4f2b56e5de88452bbe93c535aad9d76b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:59 images
+#: vdi virtualbox
+msgid "Published as"
+msgstr "منشور باسم"
+
+#: 346820538c424542992127643ba53b2e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:60 images
+#: vdi virtualbox
+msgid "``abdelhaleemahmed/debian-13`` (version 1.0.0)"
+msgstr "``abdelhaleemahmed/debian-13`` (الإصدار 1.0.0)"
+
+#: 470d475ab7ae48ce815458010549c208 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:64 images
+#: vdi virtualbox
+msgid "Configuration files"
+msgstr "ملفات الإعداد"
+
+#: 9f6c463d9d5842c5a8dcff9d66521ac5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:66 images
+#: vdi virtualbox
+msgid ""
+"``os_pkrvars/debian/debian-13-x86_64.pkrvars.hcl`` -- ISO URL "
+"(``cdimage.debian.org`` ``current`` netinst), checksum from "
+"``SHA256SUMS``, guest OS types, and the boot command"
+msgstr ""
+"``os_pkrvars/debian/debian-13-x86_64.pkrvars.hcl`` -- رابط ISO (صورة "
+"netinst من ``cdimage.debian.org`` ``current``)، والمجموع الاختباري من "
+"``SHA256SUMS`` ، وأنواع نظام تشغيل الضيف، وأمر الإقلاع"
+
+#: and c789bc0f0fb74839a9f7341369de0274
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:68 images
+#: vdi virtualbox
+msgid ""
+"``packer_templates/http/debian/preseed.cfg`` -- the preseed answers for "
+"d-i"
+msgstr ""
+"``packer_templates/http/debian/preseed.cfg`` -- إجابات preseed الخاصة بـ "
+"d-i"
+
+#: 6c022143ec0c4a18be44d84dabbc4558 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:69 images
+#: vdi virtualbox
+msgid ""
+"``packer_templates/scripts/debian/`` -- networking, sudoers, systemd, "
+"Hyper-V (skipped on VirtualBox), shell environment and cleanup scripts"
+msgstr ""
+"``packer_templates/scripts/debian/`` -- سكربتات الشبكة وsudoers وsystemd "
+"وHyper-V (تُتخطّى على VirtualBox) وبيئة الصدفة والتنظيف"
+
+#: 174b7285132441af8d4e6450ea7f8934 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:74 images
+#: vdi virtualbox
+msgid "Boot command"
+msgstr "أمر الإقلاع"
+
+#: a362d9af1aed4e9ea330842cb27625ea and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:76 images
+#: vdi virtualbox
+msgid ""
+"The VM boots with EFI firmware, so the netinst ISO shows a GRUB menu. "
+"Instead of editing a menu entry, the boot command opens the GRUB console "
+"(``c``) and loads the installer kernel and initrd directly:"
+msgstr ""
+"يُقلع الجهاز الافتراضي ببرنامج ثابت EFI، لذا تعرض صورة netinst ISO قائمة "
+"GRUB. وبدلًا من تعديل أحد مدخلات القائمة، يفتح أمر الإقلاع وحدة تحكم GRUB "
+"(``c``) ويحمّل نواة المثبِّت وملف initrd مباشرةً:"
+
+#: and b43afeb0316a4f259a245cad1dd586d2
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:88 images
+#: vdi virtualbox
+msgid ""
+"``auto=true priority=critical`` makes d-i ask no questions and fetch the "
+"preseed file over HTTP from Packer's built-in server."
+msgstr ""
+"يجعل ``auto=true priority=critical`` مثبِّت d-i لا يطرح أي أسئلة، ويجلب "
+"ملف preseed عبر HTTP من الخادم المدمج في Packer."
+
+#: and f24ed11bbc5b4aa1bc4b7c0aaa6c5b58
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:90 images
+#: vdi virtualbox
+msgid ""
+"``locale`` and ``keymap`` are on the kernel command line because d-i asks "
+"for them before the preseed file is downloaded."
+msgstr ""
+"يوضع ``locale`` و ``keymap`` في سطر أوامر النواة لأن d-i يطلبهما قبل تنزيل"
+" ملف preseed."
+
+#: 7e7233d189bb401c970375c55ad2f527 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:92 images
+#: vdi virtualbox
+msgid ""
+"``boot_keygroup_interval = \"250ms\"`` slows down the typing of the long "
+"boot command. On the build host VirtualBox occasionally dropped scancodes,"
+" which truncated the command and left d-i waiting at \"Select a "
+"language\"."
+msgstr ""
+"يُبطئ ``boot_keygroup_interval = \"250ms\"`` كتابة أمر الإقلاع الطويل. "
+"فعلى جهاز البناء كان VirtualBox يُسقط أحيانًا رموز المسح (scancodes)، مما "
+"كان يقطع الأمر ويترك d-i منتظرًا عند شاشة \"Select a language\"."
+
+#: 6a8ed066da1c400286ee9b02c7d47446 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:95 images
+#: vdi virtualbox
+msgid ""
+"``vbox_boot_wait = \"8s\"`` gives the GRUB menu time to appear before "
+"typing starts."
+msgstr ""
+"يمنح ``vbox_boot_wait = \"8s\"`` قائمة GRUB وقتًا للظهور قبل بدء الكتابة."
+
+#: 6c047887c0ad490ba9dca72e9c24b4ce and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:99 images
+#: vdi virtualbox
+msgid "Preseed highlights"
+msgstr "أبرز إعدادات preseed"
+
+#: 89a0597da1a5465ab853f33108acf341 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:101
+#: images vdi virtualbox
+msgid "``packer_templates/http/debian/preseed.cfg`` sets:"
+msgstr "يضبط ``packer_templates/http/debian/preseed.cfg`` ما يلي:"
+
+#: and ca644a16ef0a4c41bfdada21e694615c
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:103
+#: images vdi virtualbox
+msgid ""
+"**Locale and keyboard**: ``en_US.UTF-8``, US keyboard, time zone UTC, "
+"hardware clock in UTC"
+msgstr ""
+"**اللغة ولوحة المفاتيح**: ``en_US.UTF-8`` ، ولوحة مفاتيح أمريكية، والمنطقة"
+" الزمنية UTC، وساعة العتاد بتوقيت UTC"
+
+#: 6616c7e0209c4145b687ed6e503d7d88 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:104
+#: images vdi virtualbox
+msgid "**Mirror**: ``httpredir.debian.org`` (``/debian/``), no proxy"
+msgstr ""
+"**المرآة**: ``httpredir.debian.org`` (``/debian/``)، دون وكيل (proxy)"
+
+#: and c28ccff9cd0c42f388b820065488f3fc
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:105
+#: images vdi virtualbox
+msgid ""
+"**Partitioning**: ``partman-auto/method lvm`` with the ``atomic`` recipe, "
+"using the whole disk without confirmation"
+msgstr ""
+"**التقسيم**: ``partman-auto/method lvm`` مع وصفة ``atomic`` ، باستخدام "
+"القرص كاملًا دون طلب تأكيد"
+
+#: and ec61913b15244eadb80305e649ef80f1
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:107
+#: images vdi virtualbox
+msgid ""
+"**Accounts**: root login disabled; user ``vagrant`` (UID 1000) with "
+"password ``vagrant``"
+msgstr ""
+"**الحسابات**: تسجيل دخول root معطّل؛ المستخدم ``vagrant`` (UID 1000) بكلمة"
+" المرور ``vagrant``"
+
+#: 86c65186326f43e1ac088a1aa27316bf and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:108
+#: images vdi virtualbox
+msgid ""
+"**Packages**: tasks ``standard`` and ``ssh-server``, plus ``openssh-server"
+" sudo bzip2 acpid cryptsetup zlib1g-dev wget curl dkms fuse make nfs-"
+"common net-tools cifs-utils rsync``; a full upgrade during installation; "
+"popularity-contest disabled"
+msgstr ""
+"**الحزم**: المهمتان ``standard`` و ``ssh-server`` ، إضافة إلى ``openssh-"
+"server sudo bzip2 acpid cryptsetup zlib1g-dev wget curl dkms fuse make "
+"nfs-common net-tools cifs-utils rsync`` ؛ وترقية كاملة أثناء التثبيت؛ "
+"وتعطيل popularity-contest"
+
+#: 0414519acff740f8a9ae825e8e518176 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:111
+#: images vdi virtualbox
+msgid "**Bootloader**: GRUB installed automatically"
+msgstr "**محمّل الإقلاع**: يُثبَّت GRUB تلقائيًا"
+
+#: 78f9fad71de24efdb60fecc1aa83c5f9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:112
+#: images vdi virtualbox
+msgid ""
+"**late_command**: password-less sudo for ``vagrant`` in "
+"``/etc/sudoers.d/vagrant`` and the ``cdrom`` entry commented out in "
+"``/etc/apt/sources.list``"
+msgstr ""
+"**late_command**: صلاحية sudo دون كلمة مرور للمستخدم ``vagrant`` في "
+"``/etc/sudoers.d/vagrant`` ، وتعليق مدخل ``cdrom`` في "
+"``/etc/apt/sources.list``"
+
+#: and c51db8928ec044009529f83f26e4231c
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:117
+#: images vdi virtualbox
+msgid "Provisioning"
+msgstr "التهيئة"
+
+#: and b754125585f1484c9b7d8af8f725a3da
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:119
+#: images vdi virtualbox
+msgid ""
+"After the shared scripts (package update, build tools, MOTD, Vagrant key, "
+"SSH settings, VirtualBox Guest Additions), the Debian-specific scripts "
+"run:"
+msgstr ""
+"بعد السكربتات المشتركة (تحديث الحزم، وأدوات البناء، وMOTD، ومفتاح Vagrant،"
+" وإعدادات SSH، وVirtualBox Guest Additions)، تُشغَّل السكربتات الخاصة بـ "
+"Debian:"
+
+#: and c489166c1568487b9ad840ad0e413640
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:122
+#: images vdi virtualbox
+msgid ""
+"``networking_debian.sh`` -- disables predictable interface names "
+"(``net.ifnames=0 biosdevname=0``), so the NIC is ``eth0``"
+msgstr ""
+"``networking_debian.sh`` -- يعطّل أسماء الواجهات المتوقَّعة "
+"(``net.ifnames=0 biosdevname=0``)، فتصبح بطاقة الشبكة ``eth0``"
+
+#: 2861ec49bb0745f3be9b4c6831f82c12 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:124
+#: images vdi virtualbox
+msgid ""
+"``sudoers_debian.sh`` -- ``secure_path`` and ``/etc/sudoers.d/99_vagrant``"
+msgstr ""
+"``sudoers_debian.sh`` -- ``secure_path`` و ``/etc/sudoers.d/99_vagrant``"
+
+#: and fa53194efb7448ddab1c30e0770951bd
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:125
+#: images vdi virtualbox
+msgid "``systemd_debian.sh`` -- installs ``libpam-systemd``"
+msgstr "``systemd_debian.sh`` -- يثبّت ``libpam-systemd``"
+
+#: a3d0c2a1abea433da1358afe3cb6c804 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:126
+#: images vdi virtualbox
+msgid "``hyperv_debian.sh`` -- only acts on Hyper-V builds"
+msgstr "``hyperv_debian.sh`` -- لا يعمل إلا في عمليات البناء لـ Hyper-V"
+
+#: a78d843aa58a4ba18eaba5958847157e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:127
+#: images vdi virtualbox
+msgid "``shell_environment.sh`` -- the shell environment (below)"
+msgstr "``shell_environment.sh`` -- بيئة الصدفة (أدناه)"
+
+#: and f9afea050fb64521aac11c0a1a9c68ca
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:128
+#: images vdi virtualbox
+msgid "``cleanup_debian.sh`` -- cleanup (below)"
+msgstr "``cleanup_debian.sh`` -- التنظيف (أدناه)"
+
+#: 3ecd3eb6a5084ee9bf4f579f3da814ad and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:130
+#: images vdi virtualbox
+msgid "Shell environment (``scripts/debian/shell_environment.sh``):"
+msgstr "بيئة الصدفة (``scripts/debian/shell_environment.sh``):"
+
+#: 4dba745ce483463eb2d0ebb0c11c9bde and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:132
+#: images vdi virtualbox
+msgid ""
+"``bat`` (as ``batcat``, symlinked to ``bat``), ``btop``, ``ncdu``, "
+"``fzf``, ``htop`` and ``tshark`` from apt. Debian 13 packages ``btop`` and"
+" has no snap, so no fallback is needed."
+msgstr ""
+"``bat`` (باسم ``batcat`` ، مع رابط رمزي إلى ``bat``)، و ``btop`` ، و "
+"``ncdu`` ، و ``fzf`` ، و ``htop`` ، و ``tshark`` من apt. يوفّر Debian 13 "
+"حزمة ``btop`` ولا يحتوي على snap، لذا لا حاجة إلى بديل احتياطي."
+
+#: 842920ea63494028aa3e72968059eaf4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:134
+#: images vdi virtualbox
+msgid "``eza`` and ``termshark`` from their latest GitHub releases."
+msgstr "``eza`` و ``termshark`` من أحدث إصداراتهما على GitHub."
+
+#: 23364970dd8743ac9be3ee46f6466856 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:135
+#: images vdi virtualbox
+msgid ""
+"``DEBIAN_FRONTEND=noninteractive`` and a preseeded ``wireshark-common`` "
+"answer, so the ``tshark`` install does not stop at a debconf prompt."
+msgstr ""
+"``DEBIAN_FRONTEND=noninteractive`` وإجابة مُعدّة مسبقًا لـ ``wireshark-"
+"common`` ، حتى لا يتوقف تثبيت ``tshark`` عند مطالبة debconf."
+
+#: 42666e6340d14f779abbd661d9554e5c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:137
+#: images vdi virtualbox
+msgid ""
+"Debian's color prompt enabled for ``vagrant``, the same aliases (``cat`` "
+"-> bat, ``ls`` -> eza), history timestamps and login MOTD as the other "
+"boxes."
+msgstr ""
+"تفعيل الموجّه الملوّن الخاص بـ Debian للمستخدم ``vagrant`` ، والأسماء "
+"المستعارة نفسها (``cat`` -> bat، و ``ls`` -> eza)، وطوابع وقت السجل، "
+"ورسالة MOTD عند تسجيل الدخول كما في الصناديق الأخرى."
+
+#: 7edaac23a332457797d33d629e9ac74a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:139
+#: images vdi virtualbox
+msgid ""
+"Journal capped at 50 MB; ``vm.swappiness=0`` and IPv6 disabled via sysctl."
+msgstr ""
+"تحديد حجم السجل (journal) بـ 50 MB؛ وضبط ``vm.swappiness=0`` وتعطيل IPv6 "
+"عبر sysctl."
+
+#: 7f93f37fa4c5472680b6da243c47a6af and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:140
+#: images vdi virtualbox
+msgid ""
+"``unattended-upgrades`` and the apt-daily timers disabled; ``cachefilesd``"
+" enabled."
+msgstr ""
+"تعطيل ``unattended-upgrades`` ومؤقتات apt-daily؛ وتفعيل ``cachefilesd``."
+
+#: and e74916cd3f6a4e4190eb6414abe59d3d
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:142
+#: images vdi virtualbox
+msgid "Cleanup (``scripts/debian/cleanup_debian.sh``):"
+msgstr "التنظيف (``scripts/debian/cleanup_debian.sh``):"
+
+#: and cd96ff2124bb49068024edb5dbdd6c46
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:144
+#: images vdi virtualbox
+msgid ""
+"On EFI, installs GRUB to the removable-media fallback path "
+"(``--removable``), so the VM still boots after export when the EFI boot "
+"entries in NVRAM are not preserved."
+msgstr ""
+"في وضع EFI، يثبّت GRUB في مسار الوسائط القابلة للإزالة الاحتياطي "
+"(``--removable``)، حتى يظل الجهاز الافتراضي قادرًا على الإقلاع بعد التصدير"
+" عندما لا تُحفَظ مدخلات إقلاع EFI في NVRAM."
+
+#: 20eb59fb98ce481d98c81ea5c198c287 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:146
+#: images vdi virtualbox
+msgid ""
+"Purges ``linux-headers``, old kernels, ``linux-source``, ``-dev`` "
+"packages, X11 libraries, ``popularity-contest`` and ``installation-"
+"report``; cleans apt caches, logs, ``/tmp`` and the machine ID."
+msgstr ""
+"يزيل ``linux-headers`` والأنوية القديمة و ``linux-source`` وحزم ``-dev`` "
+"ومكتبات X11 و ``popularity-contest`` و ``installation-report`` ؛ وينظّف "
+"ذاكرات apt المؤقتة والسجلات و ``/tmp`` ومعرّف الجهاز."
+
+#: 74e46a660ba34f398f5fa7cc18c5fbc7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:152
+#: images vdi virtualbox
+msgid "Differences from the other Linux boxes"
+msgstr "الاختلافات عن صناديق Linux الأخرى"
+
+#: 3b17698d8bfb4b21b8784294799e0b62 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:154
+#: images vdi virtualbox
+msgid ""
+"**LVM and swap**: the ``atomic`` recipe creates an LVM layout with a swap "
+"logical volume, unlike the single-partition, swap-less Rocky Linux and "
+"Ubuntu boxes. ``vm.swappiness=0`` still applies. This layout, together "
+"with the full upgrade during installation, also explains part of the "
+"larger box size."
+msgstr ""
+"**LVM وذاكرة التبديل**: تُنشئ وصفة ``atomic`` تخطيط LVM يتضمن وحدة تخزين "
+"منطقية لذاكرة التبديل، على خلاف صناديق Rocky Linux وUbuntu ذات القسم "
+"الواحد ودون ذاكرة تبديل. ولا يزال ``vm.swappiness=0`` مطبَّقًا. ويفسّر هذا"
+" التخطيط، مع الترقية الكاملة أثناء التثبيت، جزءًا من الحجم الأكبر للصندوق."
+
+#: and fb89aa4611ef4c5f9cc5fd2de5dd8e12
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:158
+#: images vdi virtualbox
+msgid ""
+"**Fewer extra packages**: the preseed does not install ``tmux``, ``jq``, "
+"``tree``, ``git`` or ``vim``; install them with ``apt-get`` if you need "
+"them."
+msgstr ""
+"**حزم إضافية أقل**: لا يثبّت ملف preseed الحزم ``tmux`` و ``jq`` و "
+"``tree`` و ``git`` و ``vim`` ؛ ثبّتها باستخدام ``apt-get`` إن احتجت إليها."
+
+#: and cbe4cec8d5fd46e9afcf243fc79b1793
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:160
+#: images vdi virtualbox
+msgid ""
+"**Kernel headers removed**: as on Ubuntu, the cleanup purges ``linux-"
+"headers``. Install ``linux-headers-$(uname -r)`` again before rebuilding "
+"Guest Additions."
+msgstr ""
+"**إزالة ترويسات النواة**: كما في Ubuntu، يزيل التنظيف ``linux-headers``. "
+"ثبّت ``linux-headers-$(uname -r)`` مجددًا قبل إعادة بناء Guest Additions."
+
+#: 88fadfcbade24ca9835bed1ee4cc2d07 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:162
+#: images vdi virtualbox
+msgid ""
+"**fstrim.timer**: the Debian scripts do not enable it explicitly. Check "
+"with ``systemctl is-enabled fstrim.timer`` and enable it if needed."
+msgstr ""
+"**fstrim.timer**: لا تفعّله سكربتات Debian صراحةً. تحقّق بالأمر "
+"``systemctl is-enabled fstrim.timer`` وفعّله عند الحاجة."
+
+#: and bc70bdc2c87d4f45a15a853c9d3131ef
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:167
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: a274f808d0514fd5a063ac53b4177f4e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:177
+#: images vdi virtualbox
+msgid ""
+"The wrapper ``build-scripts/debian-13-x86_64-virtualbox-build.sh`` records"
+" the exact build used for the published box (a local netinst ISO and a "
+"separate output folder); edit its paths before running it."
+msgstr ""
+"يسجّل السكربت المغلِّف ``build-scripts/debian-13-x86_64-virtualbox-"
+"build.sh`` أمر البناء الدقيق المستخدم للصندوق المنشور (صورة netinst ISO "
+"محلية ومجلد إخراج منفصل)؛ عدّل مساراته قبل تشغيله."
+
+#: and b8df15c9f60249d9a7ef884b2428b703
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:183
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 44fa6f0b7faa4c61a58c4be6c0b1a191 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:185
+#: images vdi virtualbox
+msgid ""
+":doc:`ubuntu-2404` -- Ubuntu 24.04 box (shares the apt-based provisioning "
+"chain)"
+msgstr ""
+":doc:`ubuntu-2404` -- صندوق Ubuntu 24.04 (يتشارك سلسلة التهيئة المعتمدة "
+"على apt)"
+
+#: 23f3bf33efde4953ac259fd65587174f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:186
+#: images vdi virtualbox
+msgid ":doc:`/scripts/overview` -- provisioning script order"
+msgstr ":doc:`/scripts/overview` -- ترتيب سكربتات التهيئة"
+
+#: 9693566089e24698823eda3395fb0bb6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:187
+#: images vdi virtualbox
+msgid ""
+":doc:`/getting-started/using-published-boxes` -- using the published boxes"
+msgstr ""
+":doc:`/getting-started/using-published-boxes` -- استخدام الصناديق المنشورة"

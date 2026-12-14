@@ -381,6 +381,14 @@ variable "vbox_guest_additions_path" {
   type    = string
   default = "VBoxGuestAdditions_{{ .Version }}.iso"
 }
+variable "vbox_guest_additions_url" {
+  type    = string
+  default = null
+}
+variable "vbox_guest_additions_sha256" {
+  type    = string
+  default = null
+}
 variable "vbox_guest_os_type" {
   type        = string
   default     = null
@@ -527,6 +535,10 @@ variable "cd_content" {
 }
 variable "cd_files" {
   type    = list(string)
+  default = null
+}
+variable "boot_keygroup_interval" {
+  type    = string
   default = null
 }
 variable "cd_label" {

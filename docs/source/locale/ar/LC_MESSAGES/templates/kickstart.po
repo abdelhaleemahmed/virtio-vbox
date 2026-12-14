@@ -1,0 +1,1086 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and fa97ae96d8d1486f924d8b86d5fdf210
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:2
+#: images vdi virtualbox
+msgid "Kickstart Configuration (ks.cfg)"
+msgstr "تكوين Kickstart (ks.cfg)"
+
+#: 6a41e76724d44f95862207270f48ffbd and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:4
+#: images vdi virtualbox
+msgid ""
+"The kickstart file automates the Rocky Linux installation. Every directive"
+" is explained below."
+msgstr "يؤتمت ملف kickstart تثبيت Rocky Linux. وفيما يلي شرح لكل توجيه فيه."
+
+#: 777c1a689cde472a80d6a98577988cc3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:8
+#: images vdi virtualbox
+msgid "Full kickstart file"
+msgstr "ملف kickstart الكامل"
+
+#: 1ca2b9cc70b2422f903074e47aaf02ac and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:10
+#: images vdi virtualbox
+msgid "http/rhel/ks.cfg -- Rocky Linux 9 kickstart"
+msgstr "http/rhel/ks.cfg -- نظام التشغيل Rocky Linux 9 إقلاع آلي"
+
+#: and ff43fcc9bb6a430d89e9827b1b6018e5
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:17
+#: images vdi virtualbox
+msgid "Line-by-line explanation"
+msgstr "تفسير سطر بسطر"
+
+#: 7d73b0314ce8422db401068d25b23bd7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:20
+#: images vdi virtualbox
+msgid "System configuration"
+msgstr "تهيئة النظام"
+
+#: 23152a6fd73b451e8aa4a6bb47f5b41e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:22
+#: images vdi virtualbox
+msgid "``lang en_US.UTF-8``"
+msgstr "``lang en_US.UTF-8``"
+
+#: 912e831999ff40598db9dba869506052 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:23
+#: images vdi virtualbox
+msgid "Sets the system language to US English with UTF-8 encoding."
+msgstr "يحدد لغة النظام إلى الإنجليزية الأمريكية مع ترميز UTF-8."
+
+#: 8e9a9760c6244fd4b9c2ca889d0f5bb4 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:25
+#: images vdi virtualbox
+msgid "``keyboard us``"
+msgstr "لوحة المفاتيح الولايات المتحدة"
+
+#: and d7d65621a2a4408d961582e9060d8171
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:26
+#: images vdi virtualbox
+msgid "Sets the keyboard layout to US English."
+msgstr "يحدد تخطيط لوحة المفاتيح إلى اللغة الإنجليزية الأمريكية"
+
+#: 72b1471dd6594626a6bc6e3bfd3499d5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:28
+#: images vdi virtualbox
+msgid "``network --bootproto=dhcp --noipv6 --onboot=on --activate``"
+msgstr "``network --bootproto=dhcp --noipv6 --onboot=on --activate``"
+
+#: 2bde41d07b7b4d78aa6bc8b170943770 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:29
+#: images vdi virtualbox
+msgid "Configures networking:"
+msgstr "تكوين الشبكات:"
+
+#: 1a8296ec329c41cbbb04ebaabca5cdf5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:31
+#: images vdi virtualbox
+msgid "``--bootproto=dhcp``: use DHCP for IP address assignment"
+msgstr "--bootproto=dhcp: استخدام DHCP لتعيين عنوان IP"
+
+#: 16cc29f43e754ddcacd66b57b9660a04 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:32
+#: images vdi virtualbox
+msgid "``--noipv6``: disable IPv6 (reduces complexity in lab environments)"
+msgstr "--noipv6: تعطيل IPv6 (يقلل التعقيد في بيئات المختبر)"
+
+#: 07c52325799b4f42bf75bdd2a16463e3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:33
+#: images vdi virtualbox
+msgid "``--onboot=on``: activate the interface at boot"
+msgstr "--onboot=on: تفعيل الواجهة عند الإقلاع"
+
+#: and badbbd31b40243e29d013611fc55a7c6
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:34
+#: images vdi virtualbox
+msgid ""
+"``--activate``: activate during installation (needed for package "
+"downloads)"
+msgstr "--activate: تفعيل أثناء التثبيت (مطلوب لتنزيلات الحزمة)"
+
+#: a33f3147408549a8a5e173d4b2de325e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:36
+#: images vdi virtualbox
+msgid "``rootpw --plaintext vagrant``"
+msgstr "``rootpw --plaintext vagrant``"
+
+#: and b3363734547b487a8783b156d043bcd3
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:37
+#: images vdi virtualbox
+msgid ""
+"Sets the root password to ``vagrant`` in plaintext. This is standard for "
+"Vagrant boxes and is not a security concern because the box is for local "
+"lab use only."
+msgstr ""
+"يحدد كلمة مرور الجذر إلى \"vagrant\" بنص عادي. هذا هو المعيار لصناديق "
+"Vagrant ولا يمثل مشكلة أمنية لأن الصندوق مخصص للاستخدام المحلي فقط."
+
+#: and f7044bede50143d38a352affd15922bf
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:40
+#: images vdi virtualbox
+msgid "``firewall --disabled``"
+msgstr "``firewall --disabled``"
+
+#: 82102c5a60a649d3a18c5bebfea7e7dd and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:41
+#: images vdi virtualbox
+msgid ""
+"Disables the firewall entirely. See :doc:`/features/system-configuration` "
+"for rationale."
+msgstr ""
+"يعطل جدار الحماية بالكامل. انظر :doc:`/features/system-configuration` "
+"للحصول على المنطق."
+
+#: and dbf289a5435449d3b1738b2fa00bdf84
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:43
+#: images vdi virtualbox
+msgid "``selinux --permissive``"
+msgstr "``selinux --permissive``"
+
+#: and cec5f4a769c640768b69945fff1a9027
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:44
+#: images vdi virtualbox
+msgid ""
+"Sets SELinux to permissive mode (logs violations but does not enforce). "
+"See :doc:`/features/system-configuration` for rationale."
+msgstr ""
+"يحدد وضع SELinux إلى الوضع التفويضي (يسجل الانتهاكات ولكنه لا يفرضها). "
+"انظر :doc:`/features/system-configuration` للمنطق."
+
+#: 76ecc1ab52044d80a3e3f3fb1fe519df and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:47
+#: images vdi virtualbox
+msgid "``timezone UTC``"
+msgstr "المنطقة الزمنية UTC"
+
+#: 6f06cbcf2aa3409ea09443cfbe1aa638 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:48
+#: images vdi virtualbox
+msgid ""
+"Sets the timezone to UTC. Lab VMs should use UTC to avoid timezone "
+"confusion when correlating logs across machines."
+msgstr ""
+"يحدد المنطقة الزمنية إلى التوقيت العالمي المنسق (UTC). يجب أن تستخدم أجهزة"
+" الكمبيوتر الافتراضية المعملية (Lab VMs) التوقيت العالمي المنسق (UTC) "
+"لتجنب الالتباس في المناطق الزمنية عند ربط السجلات عبر الآلات."
+
+#: and b7265129060e43a0819f903c2fccb2b6
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:51
+#: images vdi virtualbox
+msgid ""
+"``bootloader --timeout=0 --location=mbr --append=\"console=tty0 "
+"console=ttyS0,115200n8 no_timer_check\"``"
+msgstr ""
+"``bootloader --timeout=0 --location=mbr --append=\"console=tty0 "
+"console=ttyS0,115200n8 no_timer_check\"``"
+
+#: 8a00077e8b9b40549b6d80c5ad26d2d4 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:52
+#: images vdi virtualbox
+msgid "Configures the GRUB bootloader:"
+msgstr "يقوم بتكوين محمل الإقلاع GRUB:"
+
+#: 2d515fad2d0f4ae9be1da54d7fde779f and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:54
+#: images vdi virtualbox
+msgid ""
+"``--timeout=0``: no GRUB menu delay (overridden to 1 second by "
+"``cleanup_dnf.sh``)"
+msgstr ""
+"``--timeout=0``: بلا تأخير لقائمة GRUB (يُعدَّل إلى ثانية واحدة بواسطة "
+"``cleanup_dnf.sh``)"
+
+#: and ea8af9de714e4fa998084f965b84a6c8
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:55
+#: images vdi virtualbox
+msgid ""
+"``--location=mbr``: install GRUB in the Master Boot Record on BIOS "
+"firmware; under EFI (the template default) Anaconda installs GRUB to the "
+"EFI System Partition"
+msgstr ""
+"``--location=mbr``: تثبيت GRUB في سجل الإقلاع الرئيسي (MBR) على البرنامج "
+"الثابت BIOS؛ أما في وضع EFI (الافتراضي في القالب) فيثبّت Anaconda محمّل "
+"GRUB في قسم نظام EFI"
+
+#: 3ea5e592221e43d4809d8abace29b55e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:57
+#: images vdi virtualbox
+msgid ""
+"``--append``: kernel command line arguments: - ``console=tty0``: primary "
+"console on virtual terminal - ``console=ttyS0,115200n8``: serial console "
+"for Packer to see boot messages - ``no_timer_check``: skip timer "
+"calibration (faster boot in VMs)"
+msgstr ""
+"``--append``: وسائط سطر أوامر النواة: - ``console=tty0``: وحدة التحكم "
+"الأساسية على الطرفية الافتراضية - ``console=ttyS0,115200n8``: وحدة تحكم "
+"تسلسلية ليتمكن Packer من رؤية رسائل الإقلاع - ``no_timer_check``: تخطي "
+"معايرة المؤقِّت (إقلاع أسرع في الأجهزة الافتراضية)"
+
+#: 9be6c64404a94a84b93b2fb555f888c6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:62
+#: images vdi virtualbox
+msgid "``skipx``"
+msgstr "تخطيكس"
+
+#: 256af7c314894a819c99d3013b2740e5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:63
+#: images vdi virtualbox
+msgid ""
+"Do not install or configure the X Window System (graphical desktop). This "
+"is a server/CLI box."
+msgstr ""
+"لا تقم بتثبيت أو تكوين نظام نافذة إكس (سطح المكتب الرسومي). هذه هي صندوق "
+"خادم/واجهة سطر الأوامر."
+
+#: 3a9868d0720f4c788884f99c37b6e861 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:66
+#: images vdi virtualbox
+msgid "``zerombr``"
+msgstr "زيرومبر"
+
+#: 4983d5594dc24ac581ea369aae0fb7f6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:67
+#: images vdi virtualbox
+msgid "Clear any existing MBR data. Required for clean partition creation."
+msgstr "أزل أي بيانات موجودة في MBR. مطلوبة لإنشاء قسم نظيف."
+
+#: and e57c7d21472f49c094983e1a62138b2a
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:69
+#: images vdi virtualbox
+msgid "``clearpart --all --initlabel``"
+msgstr "``clearpart --all --initlabel``"
+
+#: and ec47adf3cf954877b3ec198c59065cf9
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:70
+#: images vdi virtualbox
+msgid ""
+"Remove all existing partitions and create a new disk label. "
+"``--initlabel`` creates the default label for the platform (GPT on EFI)."
+msgstr ""
+"إزالة جميع الأقسام الموجودة وإنشاء جدول تسميات جديد للقرص. ينشئ "
+"``--initlabel`` التسمية الافتراضية للمنصة (GPT في EFI)."
+
+#: and b66a75f9e002406dbbbeff7e876a423b
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:73
+#: images vdi virtualbox
+msgid "``reqpart``"
+msgstr "``reqpart``"
+
+#: ae5e61210c96443db6b38f0cc8c265b0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:74
+#: images vdi virtualbox
+msgid ""
+"Add the partition the platform requires to boot -- the EFI System "
+"Partition on EFI firmware, or a ``biosboot`` partition on BIOS with GPT. "
+"Without it, current Anaconda reports \"Kickstart insufficient\" for a lone"
+" root partition."
+msgstr ""
+"إضافة القسم الذي تتطلبه المنصة للإقلاع -- قسم نظام EFI على البرنامج الثابت"
+" EFI، أو قسم ``biosboot`` على BIOS مع GPT. وبدونه، يُبلغ Anaconda الحالي "
+"عن \"Kickstart insufficient\" عند وجود قسم جذر منفرد."
+
+#: and bffb4c07e7a540d9a45061fa5c3228cc fe35a214e8aa49c793926959ccdcccdc
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:78
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:282
+#: images vdi virtualbox
+msgid "``part / --fstype=ext4 --grow --size=1``"
+msgstr "``part / --fstype=ext4 --grow --size=1``"
+
+#: and ff82bc5bf414494fb4abb8a78ac5c9cf
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:79
+#: images vdi virtualbox
+msgid "Create a single root partition:"
+msgstr "إنشاء قسم جذري واحد:"
+
+#: 03787f06629b4e26848e483d4d2b0d60 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:81
+#: images vdi virtualbox
+msgid "``--fstype=ext4``: use ext4 filesystem (overriding RHEL default XFS)"
+msgstr ""
+"``--fstype=ext4``: استخدام نظام الملفات ext4 (بدلًا من XFS الافتراضي في "
+"RHEL)"
+
+#: 136c16f063f6416fb64a5d6a70877dd8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:82
+#: images vdi virtualbox
+msgid "``--grow``: expand to fill all available disk space"
+msgstr "``--grow``: التوسع لملء كامل مساحة القرص المتاحة"
+
+#: and d0e8c67d45c94039b96e3ff9abcae3e1
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:83
+#: images vdi virtualbox
+msgid "``--size=1``: minimum size 1 MB (``--grow`` takes it to maximum)"
+msgstr "--حجم=1: الحجم الأدنى 1 ميجابايت (يتخذه ``--نمو`` إلى الحد الأقصى)"
+
+#: a486e84f9ee7438bb170674d17787659 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:85
+#: images vdi virtualbox
+msgid ""
+"This creates a single partition with no separate ``/boot``, no swap, and "
+"no LVM. See :doc:`/features/ext4-filesystem` for rationale."
+msgstr ""
+"هذا ينشئ قسمًا واحدًا بدون قسم منفصل \"/boot\" وبدون تبديل وبدون LVM. انظر"
+" :doc:`/features/ext4-filesystem` للحصول على المنطق."
+
+#: 4a6081eff7234eba96ae050ae5227b1f and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:88
+#: images vdi virtualbox
+msgid "``firstboot --disabled``"
+msgstr "``firstboot --disabled``"
+
+#: 18486e0394ee404a99833317a12d9ff8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:89
+#: images vdi virtualbox
+msgid "Disable the firstboot setup wizard."
+msgstr "تعطيل معالج إعداد firstboot."
+
+#: 17208b77b1d749dcaac8b05e5e17d58a and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:91
+#: images vdi virtualbox
+msgid "``reboot --eject``"
+msgstr "إعادة تشغيل -- إخراج"
+
+#: 5fb68e0442164ef8af5ddb3d03479765 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:92
+#: images vdi virtualbox
+msgid "Reboot after installation and eject the install media."
+msgstr "أعد تشغيل النظام بعد التثبيت واخرج وسائط التثبيت."
+
+#: and f34954c9ce1c42aa8fc77ca45abf5c4a
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:94
+#: images vdi virtualbox
+msgid "``user --name=vagrant --plaintext --password vagrant``"
+msgstr "``user --name=vagrant --plaintext --password vagrant``"
+
+#: 46d9819daed14ef9baa3b8546ff3bfa1 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:95
+#: images vdi virtualbox
+msgid "Create the ``vagrant`` user with password ``vagrant``."
+msgstr "إنشاء مستخدم ``vagrant`` بكلمة مرور ``vagrant``."
+
+#: 41f19facd88549939d6af5066ae80422 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:97
+#: images vdi virtualbox
+msgid "``services --enabled=sshd``"
+msgstr "``services --enabled=sshd``"
+
+#: 412d518a9d4a406bbebce01bbd965e8b and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:98
+#: images vdi virtualbox
+msgid "Enable the SSH daemon at boot."
+msgstr "تمكين ديمون SSH عند الإقلاع."
+
+#: 9a8d8de6bfea455c99b856231ea86d79 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:102
+#: images vdi virtualbox
+msgid "Addon section"
+msgstr "قسم الإضافة"
+
+#: 129ebb8eb59a467ca8366ea2f0e26b02 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:109
+#: images vdi virtualbox
+msgid ""
+"Disables the kernel crash dump service (kdump). Lab VMs do not need crash "
+"dumps, and kdump reserves memory that would otherwise be available to the "
+"VM."
+msgstr ""
+"تعطيل خدمة تفريغ تعطل النواة (kdump). لا تحتاج أجهزة المختبر الافتراضية "
+"إلى تفريغ الأعطال، ويقوم kdump بحجز الذاكرة التي ستكون متاحة للجهاز "
+"الافتراضي لولا ذلك."
+
+#: and f49a61c02d3c4d03baae7ef72a896621
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:114
+#: images vdi virtualbox
+msgid "Packages section"
+msgstr "قسم الحزم"
+
+#: and b1803851d65d4968b17fdaeb5d9493de
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:126
+#: images vdi virtualbox
+msgid "``--ignoremissing``"
+msgstr "--تجاهل المفقودين"
+
+#: and cd113a8417dd42839ab5b691527f6889
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:127
+#: images vdi virtualbox
+msgid "Continue if a package is not found in any repository."
+msgstr "استمر إذا لم يتم العثور على الحزمة في أي مستودع."
+
+#: 4bde76fa2bfb4ef6930d45d9a98322f4 a94339e5dc5140b9a624c2fa4b9a75ca and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:129
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:285
+#: images vdi virtualbox
+msgid "``@^minimal-environment``"
+msgstr "\"@^minimal-environment\""
+
+#: 624e3a20673b4a4889ea61680ea0e053 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:130
+#: images vdi virtualbox
+msgid ""
+"Install the minimal server environment group (smallest RHEL install)."
+msgstr "تثبيت مجموعة بيئة الخادم الأدنى (أصغر تثبيت لـRHEL)."
+
+#: 8fc93db4a78e4a2fac898dfa3c7f6ccc and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:132
+#: images vdi virtualbox
+msgid "``@core``"
+msgstr "``@core``"
+
+#: a73e5b212d59430bb68773bbf7424168 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:133
+#: images vdi virtualbox
+msgid "Include the core package group."
+msgstr "ضمن مجموعة حزم النواة."
+
+#: 362cf32d0f784dddad909ce0714f1da2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:135
+#: images vdi virtualbox
+msgid "Individual packages:"
+msgstr "الحزم الفردية:"
+
+#: 6f2f981960b04515974eb82ace93ca0c 85ca3f5c64dd473fa4118171347ae830 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:141
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:202
+#: images vdi virtualbox
+msgid "Package"
+msgstr "Package"
+
+#: 61001a4bb6f34c08b26b94161fc98917 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:142
+#: images vdi virtualbox
+msgid "Purpose"
+msgstr "الغرض"
+
+#: and ff8cf6e021df492f8e5968e9a2c4caca
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:143
+#: images vdi virtualbox
+msgid "``openssh-clients``"
+msgstr "openssh-clients"
+
+#: 8ec547f5ca6b4c54a2a50279c7078604 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:144
+#: images vdi virtualbox
+msgid "SSH client tools (scp, sftp) for file transfers"
+msgstr "أدوات عميل SSH (scp، sftp) لنقل الملفات"
+
+#: and f78cb3ea9f054fb7b7f490b2ded3c7d1
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:145
+#: images vdi virtualbox
+msgid "``sudo``"
+msgstr "sudo"
+
+#: 494c4355aed54c2b9adefa8297b94a79 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:146
+#: images vdi virtualbox
+msgid "Privilege escalation for the vagrant user"
+msgstr "تصعيد الامتياز لمستخدم المتشرد"
+
+#: 790a976fa41b417797b9df1a4125aff0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:147
+#: images vdi virtualbox
+msgid "``wget``, ``curl``"
+msgstr "``wget`` و ``curl``"
+
+#: 6a84f48facb74645963ad25ebd2af276 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:148
+#: images vdi virtualbox
+msgid "HTTP download tools"
+msgstr "أدوات تحميل HTTP"
+
+#: 8560b33ea298462998c1c02f05350e2b and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:149
+#: images vdi virtualbox
+msgid "``tar``, ``bzip2``"
+msgstr "``tar``, ``bzip2``"
+
+#: 30a036a3e519492080b12a53b2c5a5e8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:150
+#: images vdi virtualbox
+msgid "Archive utilities (needed for Guest Additions install)"
+msgstr "أدوات الأرشيف (مطلوبة لتثبيت إضافات الضيف)"
+
+#: 5cf7a2e0507a4afc8d51a940b2bcf1df and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:151
+#: images vdi virtualbox
+msgid "``rsync``"
+msgstr "``rsync``"
+
+#: a8a0c64c97b74c849de75a6b5a1855b3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:152
+#: images vdi virtualbox
+msgid "Efficient file synchronization"
+msgstr "مزامنة الملفات بكفاءة"
+
+#: 78b9178ab0b84f03ae1632a8011dd971 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:153
+#: images vdi virtualbox
+msgid "``nfs-utils``"
+msgstr "``nfs-utils``"
+
+#: 17c60fe49d3c41cbbe67846209fb90ee and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:154
+#: images vdi virtualbox
+msgid "NFS client for Vagrant synced folders"
+msgstr "عميل NFS لمجلدات Vagrant المتزامنة"
+
+#: 956d6f1a23d849bd994d34b1f3daa594 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:155
+#: images vdi virtualbox
+msgid "``net-tools``"
+msgstr "أدوات الشبكة"
+
+#: 2afcd9d96aa2405d875892c5ef4e92ec and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:156
+#: images vdi virtualbox
+msgid "Legacy networking tools (ifconfig, netstat)"
+msgstr "أدوات الشبكات القديمة (ifconfig، netstat)"
+
+#: and cdc3ffe302e0449fbbc64bfb18483908
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:157
+#: images vdi virtualbox
+msgid "``bind-utils``"
+msgstr "``bind-utils``"
+
+#: and f593cf62aef146538c7550dcddd49da3
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:158
+#: images vdi virtualbox
+msgid "DNS utilities (dig, nslookup, host)"
+msgstr "أدوات DNS (dig، nslookup، host)"
+
+#: and baf32a941a6f4d13b655178371bd00d4
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:159
+#: images vdi virtualbox
+msgid "``vim-enhanced``"
+msgstr "vim-enhanced"
+
+#: 1411d784ef0341a6a02eb45b3e5808e9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:160
+#: images vdi virtualbox
+msgid "Full Vim editor with syntax highlighting"
+msgstr "محرر Vim الكامل مع تمييز بناء الجملة"
+
+#: 20d3423746aa41ccb6ddd4e231f82d14 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:161
+#: images vdi virtualbox
+msgid "``bash-completion``"
+msgstr "bash-completion"
+
+#: 7765226428604dafbb0d32c5a46f1fc0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:162
+#: images vdi virtualbox
+msgid "Tab completion for bash commands"
+msgstr "إكمال التبويب لأوامر الشل"
+
+#: 8b5bb5cbf4774189a9f5716bcab59958 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:163
+#: images vdi virtualbox
+msgid "``tmux``"
+msgstr "``tmux``"
+
+#: 5e76f31505024bb09feb6bdcb0d0be25 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:164
+#: images vdi virtualbox
+msgid "Terminal multiplexer"
+msgstr "موزع المحطة الطرفية"
+
+#: 9fc86f477d7040048d84f5aed9c8337c and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:165
+#: images vdi virtualbox
+msgid "``tcpdump``"
+msgstr "tcpdump"
+
+#: a1ec9d89fdaa4677a26072aeab242fe1 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:166
+#: images vdi virtualbox
+msgid "Network packet capture"
+msgstr "التقاط حزم الشبكة"
+
+#: a53cd1d6dbaf43728cd34c9079b37f7c and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:167
+#: images vdi virtualbox
+msgid "``traceroute``"
+msgstr "traceroute"
+
+#: 91d03468e4604f4aa7e8745eb1e4079a and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:168
+#: images vdi virtualbox
+msgid "Network path tracing"
+msgstr "تتبع مسار الشبكة"
+
+#: and f3505d64c89e42c284c3bd86ea4a36b2
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:169
+#: images vdi virtualbox
+msgid "``telnet``"
+msgstr "``telnet``"
+
+#: 2de91602881f43bebbbd9813564ed8d1 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:170
+#: images vdi virtualbox
+msgid "TCP connection testing"
+msgstr "اختبار اتصال TCP"
+
+#: 91664ed9d9db44ab90f79804f2ebbdcb and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:171
+#: images vdi virtualbox
+msgid "``mtr``"
+msgstr "متر"
+
+#: 2289ea8ec7b34f24b995e4afddeefd29 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:172
+#: images vdi virtualbox
+msgid "Combined ping and traceroute"
+msgstr "أداة تجمع بين ping وtraceroute"
+
+#: 02acc88d00f24f40a8e49744eac07407 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:173
+#: images vdi virtualbox
+msgid "``lsof``"
+msgstr "lsof"
+
+#: 13c1c72a60c2434285b7949bb60b57ff and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:174
+#: images vdi virtualbox
+msgid "List open files"
+msgstr "قائمة الملفات المفتوحة"
+
+#: 32cdfa11710349a081363fe132574dc6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:175
+#: images vdi virtualbox
+msgid "``strace``"
+msgstr "``strace``"
+
+#: 31a28b53e48e4981b3117f38a069ae77 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:176
+#: images vdi virtualbox
+msgid "System call tracer"
+msgstr "متتبع نداء النظام"
+
+#: and f6b8333962124c36aa6c9eeebcc009b7
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:177
+#: images vdi virtualbox
+msgid "``sysstat``"
+msgstr "sysstat"
+
+#: 68e85a8b94de40cb9d7fa374450ef258 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:178
+#: images vdi virtualbox
+msgid "System performance tools (sar, iostat, mpstat)"
+msgstr "أدوات قياس أداء النظام (sar، iostat، mpstat)"
+
+#: and b1de52ca7ff042328af236d68cfc3987
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:179
+#: images vdi virtualbox
+msgid "``tree``"
+msgstr "tree"
+
+#: and d76e24dd91df45278bdb708f8193cb5c
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:180
+#: images vdi virtualbox
+msgid "Directory tree display"
+msgstr "عرض هيكل الدليل"
+
+#: a1b4c7f7d289404abb463624007b6ace and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:181
+#: images vdi virtualbox
+msgid "``jq``"
+msgstr "jq"
+
+#: 3264b5b1753c4f30bf5c9d67a7b7f13b and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:182
+#: images vdi virtualbox
+msgid "JSON processor"
+msgstr "معالج JSON"
+
+#: 25af11a7ecd54786ae7bf302e4778d2f and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:183
+#: images vdi virtualbox
+msgid "``deltarpm``"
+msgstr "deltarpm"
+
+#: 3cafacf44c6e4ffdb9a8d351a10edf00 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:184
+#: images vdi virtualbox
+msgid "Delta RPM support for faster updates"
+msgstr "دعم دلتا RPM لتحديثات أسرع"
+
+#: 243b055f2da240558cb57226e6a8c76a and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:185
+#: images vdi virtualbox
+msgid "``dnf-utils``"
+msgstr "``dnf-utils``"
+
+#: 170f941465e642efb031b7b21bc3cec7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:186
+#: images vdi virtualbox
+msgid "DNF plugin utilities"
+msgstr "أدوات إضافية لبرنامج DNF"
+
+#: 161c44741c264897b4e2e2e1c46ad5cf and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:187
+#: images vdi virtualbox
+msgid "``git``"
+msgstr "git"
+
+#: and fe05068ffc7847d09ca20c55f19233bc
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:188
+#: images vdi virtualbox
+msgid "Version control"
+msgstr "التحكم بالإصدارات"
+
+#: 3cdd6230d7cc4760b127c39c2335cc27 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:189
+#: images vdi virtualbox
+msgid "``python3-pip``"
+msgstr "``python3-pip``"
+
+#: and bd3b65fd89c1471fa3312c354e9d9ccc
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:190
+#: images vdi virtualbox
+msgid "Python package manager (for Ansible, etc.)"
+msgstr "مدير حزم python3 (لـ Ansible، إلخ)"
+
+#: 648c933d6b8c4741b9db257fa1870e1a and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:191
+#: images vdi virtualbox
+msgid "``glibc-langpack-en``"
+msgstr "``glibc-langpack-en``"
+
+#: 5f3147f9e3374c75b9cc0dc00781ce8e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:192
+#: images vdi virtualbox
+msgid "English locale data"
+msgstr "بيانات محلية باللغة الإنجليزية"
+
+#: 5b63aeda0c4444c98908b9e9e320f195 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:193
+#: images vdi virtualbox
+msgid "``cachefilesd``"
+msgstr "``cachefilesd``"
+
+#: 203a09f73c4d41438c043c6e860bb831 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:194
+#: images vdi virtualbox
+msgid "NFS local caching daemon"
+msgstr "ديمون التخزين المؤقت المحلي لـ NFS"
+
+#: ac081a15457748698895633c2770c102 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:196
+#: images vdi virtualbox
+msgid "Excluded packages (with ``-`` prefix):"
+msgstr "الحزم المستبعدة (التي تسبقها \"-\"):"
+
+#: and c8bf7ec6adf64d50a0ca30580d0d13c8
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:203
+#: images vdi virtualbox
+msgid "Reason for exclusion"
+msgstr "عذر الاستبعاد"
+
+#: and debda6ac71a547e1b1d0d29943f3c7ab
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:204
+#: images vdi virtualbox
+msgid "``dracut-config-rescue``"
+msgstr "``dracut-config-rescue``"
+
+#: 5c469c6451bf47e9a1d55fed85e9e1aa and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:205
+#: images vdi virtualbox
+msgid "Rescue mode not needed in disposable VMs"
+msgstr "الوضع الإنقاذ غير مطلوب في الأجهزة الافتراضية القابلة للتصرف"
+
+#: 85b6199544f948b88554b5f620e7e7ba and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:206
+#: images vdi virtualbox
+msgid "``fprintd-pam``"
+msgstr "fprintd-pam"
+
+#: and d23e3f0e4d1b43e392268ee6e41ab8bc
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:207
+#: images vdi virtualbox
+msgid "Fingerprint authentication not applicable"
+msgstr "التحقق من البصمة غير قابل للتطبيق"
+
+#: and b8f16e967adc4c6483dc0117115d4668
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:208
+#: images vdi virtualbox
+msgid "``intltool``"
+msgstr "``intltool``"
+
+#: 5a2843fb8e5441f3ac847e15159f4b88 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:209
+#: images vdi virtualbox
+msgid "Internationalization tools not needed"
+msgstr "أدوات التوطين غير مطلوبة"
+
+#: 30fa9d7f68124fa0a0384e53301dc6a7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:210
+#: images vdi virtualbox
+msgid "``*firmware``"
+msgstr "البرنامج الثابت"
+
+#: and e2a348c0be9f44ef98a4d62be26a67a6
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:211
+#: images vdi virtualbox
+msgid "Hardware firmware blobs not needed in VMs (~200 MB saved)"
+msgstr ""
+"قطع البرامج الثابتة للأجهزة غير مطلوبة في الآلات الافتراضية (يتم توفير "
+"حوالي 200 ميجابايت)"
+
+#: 77b54716d2f448fda3f9a8ad4a3167ee and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:212
+#: images vdi virtualbox
+msgid "``microcode_ctl``"
+msgstr "``microcode_ctl``"
+
+#: 08229cb463f64e3fa798202e62f13a21 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:213
+#: images vdi virtualbox
+msgid "CPU microcode not applicable in VMs"
+msgstr ""
+"لا ينطبق الميكروكود الخاص بوحدة المعالجة المركزية في الآلات الافتراضية"
+
+#: 71fbe37071604de79f648afd65fce68d and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:214
+#: images vdi virtualbox
+msgid "``plymouth*``"
+msgstr "``plymouth*``"
+
+#: 1cd3aae1959f463e955d63e0374eb0f7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:215
+#: images vdi virtualbox
+msgid "Graphical boot splash not needed (serial console)"
+msgstr "لا يلزم شاشة الإقلاع الرسومية (واجهة console التسلسلية)"
+
+#: and d04dba6e167c4f3e9c03d67c1a5b4ae4
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:216
+#: images vdi virtualbox
+msgid "``fedora-release-notes``"
+msgstr "``fedora-release-notes``"
+
+#: and feca77ab84fa4f62ab2fcf375feee5f7
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:217
+#: images vdi virtualbox
+msgid "Release notes not needed"
+msgstr "ملاحظات الإصدار غير مطلوبة"
+
+#: and d059dfef7d0b4f639496ab4378e69773
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:218
+#: images vdi virtualbox
+msgid "``mcelog``"
+msgstr "\"مكيلوج\""
+
+#: 5e71cef8af99421d8f342f86c79979da and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:219
+#: images vdi virtualbox
+msgid "Machine check exceptions not applicable in VMs"
+msgstr "استثناءات التحقق من الجهاز غير قابلة للتطبيق في الآلات الافتراضية"
+
+#: and c6848cfc3cdb4656aada630121a2ae88
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:220
+#: images vdi virtualbox
+msgid "``smartmontools``"
+msgstr "أدوات \"smartmontools\""
+
+#: and f74e5489b3394856adc8bc958f2cb1ac
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:221
+#: images vdi virtualbox
+msgid "SMART monitoring not applicable for virtual disks"
+msgstr "مراقبة SMART غير قابلة للتطبيق على الأقراص الافتراضية"
+
+#: 6c8a87ed9fe043e79bc032a249f9f06f and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:222
+#: images vdi virtualbox
+msgid "``usbutils``"
+msgstr "usbutils"
+
+#: ad7903f4537f4137bd24ca8243254546 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:223
+#: images vdi virtualbox
+msgid "USB tools not needed for headless VMs"
+msgstr "الأدوات USB غير مطلوبة للـVM بلا رأس"
+
+#: 5c620483b2d14df4abd01c36c032999c and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:227
+#: images vdi virtualbox
+msgid "Post-install section"
+msgstr "قسم التثبيت اللاحق"
+
+#: 95b1bdc97b2646599a00763a93a8a56a and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:236
+#: images vdi virtualbox
+msgid ""
+"Configures passwordless sudo for the vagrant user, which is required by "
+"Vagrant for provisioning."
+msgstr ""
+"يقوم بتكوين sudo بدون كلمة مرور للمستخدم vagrant، والذي يتطلبه Vagrant "
+"للتزويد."
+
+#: and ddd84aec8de940039f85e7098fa75e51
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:250
+#: images vdi virtualbox
+msgid ""
+"Configures systemd-networkd as a fallback for DHCP on all interfaces. "
+"LLMNR is disabled to reduce network traffic."
+msgstr ""
+"يقوم بتكوين systemd-networkd كخيار احتياطي لـ DHCP على جميع الواجهات. يتم "
+"تعطيل LLMNR لتقليل حركة مرور الشبكة."
+
+#: 76458051c1fa411c96b7023f9f624051 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:260
+#: images vdi virtualbox
+msgid ""
+"Conditionally installs Hyper-V daemons if running on Hyper-V (not "
+"applicable for VirtualBox builds)."
+msgstr ""
+"يقوم بتثبيت الديمونات الخاصة بـ Hyper-V بشكل مشروط إذا كان يعمل على "
+"Hyper-V (غير قابل للتطبيق على إصدارات VirtualBox)."
+
+#: and bfbe6828e98b4d9eabc6482eb322191f
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:265
+#: images vdi virtualbox
+msgid "Comparison with upstream Rocky 8 kickstart"
+msgstr "مقارنة مع ملف kickstart الأصلي لـ Rocky 8"
+
+#: a4552d4176c04228abd85dbf9e18d706 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:271
+#: images vdi virtualbox
+msgid "Directive"
+msgstr "التوجيه"
+
+#: and e8c729eb8369435fb517c717b722b4b0
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:272
+#: images vdi virtualbox
+msgid "Rocky 8 (8ks.cfg)"
+msgstr "Rocky 8 (8k.cfg)"
+
+#: 10d78c1208bf453b8f9f2f7ac7a4adcc and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:273
+#: images vdi virtualbox
+msgid "Rocky 9 (ks.cfg, customized)"
+msgstr "Rocky 9 (ks.cfg، مخصص)"
+
+#: 78dd8d911703435383a92e3e01323dfe and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:274
+#: images vdi virtualbox
+msgid "SELinux"
+msgstr "SELinux"
+
+#: and c837aed460cc4b3f8b8882ef38349123
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:275
+#: images vdi virtualbox
+msgid "``--enforcing``"
+msgstr "--enforcing"
+
+#: 9f4c108555d547c18f437db006dab679 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:276
+#: images vdi virtualbox
+msgid "``--permissive``"
+msgstr ""
+"--permissive\n"
+"\n"
+
+#: 11e6b12af85040ba8dc024bea092cb72 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:277
+#: images vdi virtualbox
+msgid "Firewall"
+msgstr "جدار الحماية"
+
+#: 469e97debbd04b21bf21b8379769918e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:278
+#: images vdi virtualbox
+msgid "``--enabled --ssh``"
+msgstr "``--enabled --ssh``"
+
+#: 127afd7f3e6f43af8be0ae6b53f46631 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:279
+#: images vdi virtualbox
+msgid "``--disabled``"
+msgstr "--disabled"
+
+#: and b01744e8a3a14c4fb70729c8d6ebaf9c
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:280
+#: images vdi virtualbox
+msgid "Partitioning"
+msgstr "تقسيم"
+
+#: 8cd157337ba443e18e977bfd6095b7f1 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:281
+#: images vdi virtualbox
+msgid "``autopart --nohome --nolvm --noboot``"
+msgstr "``autopart --nohome --nolvm --noboot``"
+
+#: and c347e98b24bb4586acd97d52e2541f72
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:283
+#: images vdi virtualbox
+msgid "Packages"
+msgstr "الحزم"
+
+#: 941f3aadb3624ad285b33205da14b94e and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:284
+#: images vdi virtualbox
+msgid "``@^server-product-environment``"
+msgstr "``@^server-product-environment``"
+
+#: 48a0d18ad7744f34bc3fb05834dfc754 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:286
+#: images vdi virtualbox
+msgid "Package list"
+msgstr "قائمة الحزم"
+
+#: and e4cf05c0a31841d5891602fb753e6a90
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:287
+#: images vdi virtualbox
+msgid "Basic (no CLI tools)"
+msgstr "أساسي (دون أدوات سطر أوامر)"
+
+#: 3f5e679ca97b4e699a2f07980a7dc6b5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:288
+#: images vdi virtualbox
+msgid "Extended (vim, tmux, jq, tree, git, etc.)"
+msgstr "ممتدة (vim، tmux، jq، tree، git، إلخ)"
+
+#: 66dcc72a99f54243b36744c0fd551701 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:292
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and bc62a19a37484a699e25b4eeecc23fbc
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:294
+#: images vdi virtualbox
+msgid ":doc:`/features/ext4-filesystem` -- why ext4 and single partition"
+msgstr ":doc:`/features/ext4-filesystem` -- لماذا ext4 و قسم واحد"
+
+#: 5a50257ba3de4128b6748cf5d55a2c9c and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:295
+#: images vdi virtualbox
+msgid ":doc:`/features/system-configuration` -- SELinux, firewall choices"
+msgstr ""
+":doc:`/features/system-configuration` -- اختيارات SELinux وجدار الحماية"
+
+#: a3e55a10fcba4761b7da8e2bdc453af8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/kickstart.rst:296
+#: images vdi virtualbox
+msgid ":doc:`cloud-init` -- Ubuntu equivalent"
+msgstr ":doc:`cloud-init` -- مكافئ Ubuntu"

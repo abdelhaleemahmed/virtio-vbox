@@ -1,0 +1,227 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/update-packages.rst:2
+msgid "update_packages.sh"
+msgstr "تحديث الحزم.ش"
+
+#: ../../source/scripts/update-packages.rst:4
+msgid ""
+"This script runs a full system update and reboots if the kernel was "
+"updated."
+msgstr "هذا النص يقوم بتحديث نظام كامل ويعيد التشغيل إذا تم تحديث النواة."
+
+#: ../../source/scripts/update-packages.rst:6
+msgid "**Path**: ``scripts/_common/update_packages.sh``"
+msgstr "**المسار**: ``scripts/_common/update_packages.sh``"
+
+#: ../../source/scripts/update-packages.rst:8
+msgid "**Customized**: No (upstream Bento)"
+msgstr "**مخصص**: لا (Bento المصب)"
+
+#: ../../source/scripts/update-packages.rst:12
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/update-packages.rst:14
+msgid "scripts/_common/update_packages.sh"
+msgstr "scripts/_common/تحديث_الحزم.ش"
+
+#: ../../source/scripts/update-packages.rst:21
+msgid "What it does"
+msgstr "ما يفعله"
+
+#: ../../source/scripts/update-packages.rst:23
+msgid "**Detects the OS** using ``uname`` and ``/etc/os-release``."
+msgstr "يكتشف النظام باستخدام ``uname`` و ``/etc/os-release``."
+
+#: ../../source/scripts/update-packages.rst:24
+msgid ""
+"**Adds packer env_keep** to sudoers (preserves ``PACKER_*`` variables "
+"through sudo)."
+msgstr ""
+"يضيف بيئة env_keep إلى sudoers (يحافظ على متغيرات PACKER_* من خلال sudo)."
+
+#: ../../source/scripts/update-packages.rst:25
+msgid "**Runs the appropriate update command**:"
+msgstr "تشغيل الأمر المناسب للتحديث"
+
+#: ../../source/scripts/update-packages.rst:27
+msgid "RHEL/Rocky: ``dnf -y upgrade``"
+msgstr "RHEL/Rocky: ``dnf -y upgrade``"
+
+#: ../../source/scripts/update-packages.rst:28
+msgid ""
+"Ubuntu/Debian: disables apt timers, then runs ``apt-get -y dist-upgrade``"
+msgstr ""
+"Ubuntu/Debian: يعطّل مؤقتات apt، ثم يشغّل ``apt-get -y dist-upgrade``"
+
+#: ../../source/scripts/update-packages.rst:29
+msgid "openSUSE/SLES: ``zypper update -y``"
+msgstr "openSUSE/SLES: ``zypper update -y``"
+
+#: ../../source/scripts/update-packages.rst:30
+msgid "FreeBSD: ``freebsd-update fetch install`` and ``pkg upgrade``"
+msgstr "FreeBSD: ``freebsd-update fetch install`` و ``pkg upgrade``"
+
+#: ../../source/scripts/update-packages.rst:31
+msgid "macOS: ``softwareupdate -i -r``"
+msgstr "macOS: ``softwareupdate -i -r``"
+
+#: ../../source/scripts/update-packages.rst:33
+msgid "**Checks if reboot is needed**:"
+msgstr "التحقق مما إذا كان إعادة التشغيل مطلوبة"
+
+#: ../../source/scripts/update-packages.rst:35
+msgid "Debian/Ubuntu: checks ``/var/run/reboot-required``"
+msgstr "ديبيان/Ubuntu: التحقق من \"/var/run/reboot-required\""
+
+#: ../../source/scripts/update-packages.rst:36
+msgid "RHEL: uses ``needs-restarting -r`` and ``needs-restarting -s``"
+msgstr "RHEL: يستخدم ``needs-restarting -r`` و ``needs-restarting -s``"
+
+#: ../../source/scripts/update-packages.rst:37
+msgid "Default: reboots anyway if detection is not available"
+msgstr "الافتراضي: يعيد التشغيل على أي حال إذا لم يكن الكشف متاحًا"
+
+#: ../../source/scripts/update-packages.rst:39
+msgid "**Reboots** if needed (``shutdown -r now``)."
+msgstr "يعيد التشغيل إذا لزم الأمر (``shutdown -r الآن``)."
+
+#: ../../source/scripts/update-packages.rst:43
+msgid "RHEL-specific behavior"
+msgstr "سلوك خاص بـ RHEL"
+
+#: ../../source/scripts/update-packages.rst:45
+msgid "For Rocky Linux 9 (RHEL family), the script runs:"
+msgstr "لـ Rocky Linux 9 (عائلة RHEL)، يتم تشغيل السكريبت كالتالي:"
+
+#: ../../source/scripts/update-packages.rst:51
+msgid ""
+"This updates all installed packages to their latest versions, including:"
+msgstr "هذه التحديثات لجميع الحزم المثبتة إلى أحدث إصداراتها، بما في ذلك:"
+
+#: ../../source/scripts/update-packages.rst:53
+msgid "Kernel updates (triggers reboot)"
+msgstr "تحديثات النواة (تسبب إعادة التشغيل)"
+
+#: ../../source/scripts/update-packages.rst:54
+msgid "Security patches"
+msgstr "الرقع الأمنية"
+
+#: ../../source/scripts/update-packages.rst:55
+msgid "Bug fixes"
+msgstr "إصلاحات الأخطاء"
+
+#: ../../source/scripts/update-packages.rst:57
+msgid ""
+"The ``needs-restarting`` utility (from ``dnf-utils``) determines if a "
+"reboot is required by checking if running processes use deleted libraries "
+"or if the kernel was updated."
+msgstr ""
+"أداة \"needs-restarting\" (من حزمة \"dnf-utils\") تحدد ما إذا كان إعادة "
+"التشغيل مطلوبة عن طريق التحقق مما إذا كانت العمليات الجارية تستخدم مكتبات "
+"محذوفة أو إذا تم تحديث النواة."
+
+#: ../../source/scripts/update-packages.rst:62
+msgid "Why update first?"
+msgstr "لماذا تحدث أولاً؟"
+
+#: ../../source/scripts/update-packages.rst:64
+msgid "Updates run before Guest Additions installation because:"
+msgstr "التحديثات تتم قبل تثبيت إضافات الضيف لأن:"
+
+#: ../../source/scripts/update-packages.rst:66
+msgid ""
+"If the kernel is updated, Guest Additions must be compiled against the "
+"**new** kernel."
+msgstr ""
+"إذا تم تحديث النواة، يجب إعادة تجميع إضافات الضيف ضد **النواة الجديدة**."
+
+#: ../../source/scripts/update-packages.rst:67
+msgid "Running updates after GA installation would require recompiling GA."
+msgstr ""
+"تشغيل التحديثات بعد تثبيت النسخة العامة سيتطلب إعادة تجميع النسخة العامة."
+
+#: ../../source/scripts/update-packages.rst:68
+msgid ""
+"The build_tools script (next in the pipeline) installs kernel-devel "
+"matching the **updated** kernel."
+msgstr ""
+"يثبّت سكربت build_tools (التالي في المسار) الحزمة kernel-devel المطابقة "
+"للنواة **المحدَّثة**."
+
+#: ../../source/scripts/update-packages.rst:73
+msgid "Ubuntu-specific behavior"
+msgstr "سلوك خاص بUbuntu"
+
+#: ../../source/scripts/update-packages.rst:75
+msgid "For Ubuntu, the script takes extra steps:"
+msgstr "لفورد، يتخذ السكريبت خطوات إضافية:"
+
+#: ../../source/scripts/update-packages.rst:77
+msgid ""
+"Stops and disables apt timers (``apt-daily.timer``, ``apt-daily-"
+"upgrade.timer``)"
+msgstr ""
+"يقف ويعطل مؤقتات apt (``apt-daily.timer`` ، ``apt-daily-upgrade.timer``)"
+
+#: ../../source/scripts/update-packages.rst:78
+msgid ""
+"Disables periodic apt activities via ``/etc/apt/apt.conf.d/10periodic``"
+msgstr "تعطيل الأنشطة الدورية لـ apt عبر ``/etc/apt/apt.conf.d/10periodic``"
+
+#: ../../source/scripts/update-packages.rst:79
+msgid "Disables release upgrades (``Prompt=never``)"
+msgstr "تعطيل ترقيات الإصدار (``Prompt=never``)"
+
+#: ../../source/scripts/update-packages.rst:80
+msgid "Purges ``unattended-upgrades`` and ``ubuntu-release-upgrader-core``"
+msgstr "يحذف \"unattended-upgrades\" و \"ubuntu-release-upgrader-core\""
+
+#: ../../source/scripts/update-packages.rst:81
+msgid "Runs ``apt-get -y dist-upgrade``"
+msgstr "يشغّل ``apt-get -y dist-upgrade``"
+
+#: ../../source/scripts/update-packages.rst:83
+msgid ""
+"This thorough approach prevents apt lock conflicts during the build and "
+"ensures no automatic updates interfere with subsequent provisioning steps."
+msgstr ""
+"هذا النهج الشامل يمنع تعارضات قفل apt أثناء البناء ويضمن عدم تدخل "
+"التحديثات التلقائية مع خطوات التهيئة اللاحقة."
+
+#: ../../source/scripts/update-packages.rst:88
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/update-packages.rst:90
+msgid ":doc:`build-tools` -- installs kernel-devel after update"
+msgstr ":doc:`build-tools` -- تثبيت أدوات البناء بعد التحديث"
+
+#: ../../source/scripts/update-packages.rst:91
+msgid ":doc:`guest-additions` -- compiles GA against updated kernel"
+msgstr ":doc:`guest-additions` -- تجميع GA ضد النواة المحدثة"
+
+#: ../../source/scripts/update-packages.rst:92
+msgid ":doc:`/architecture/build-pipeline` -- execution order"
+msgstr ":doc:`/architecture/build-pipeline` -- ترتيب التنفيذ"

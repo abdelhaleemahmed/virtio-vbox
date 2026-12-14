@@ -1,0 +1,610 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and cf7b20448fb8443ea893bd418365b64f
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:2 images vdi
+#: virtualbox
+msgid "Known Issues and Limitations"
+msgstr "مشكلات وحدود معروفة"
+
+#: 99c421c27d2a48b0a24379d9925e4c70 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:4 images vdi
+#: virtualbox
+msgid ""
+"This page documents known behavior, limitations, and edge cases in our "
+"custom Bento boxes. These are not bugs -- they are expected behavior that "
+"users should be aware of."
+msgstr ""
+"هذه الصفحة توثق السلوك المعروف، القيود والحالات الحافية في صناديق Bento "
+"المخصصة لدينا. هذه ليست أخطاء - إنها سلوك متوقع يجب أن يكون المستخدمون على"
+" علم به."
+
+#: 10eeba105e7448a6bbeec60d63422d59 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:10 images
+#: vdi virtualbox
+msgid "On this page"
+msgstr "على هذه الصفحة"
+
+#: 0664df617d544ed785160ff7e29af0cf and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:13 images
+#: vdi virtualbox
+msgid "VDI Conversion on First Boot"
+msgstr "تحويل VDI عند الإقلاع الأول"
+
+#: ac1cbb2031a945e4b9bff845e10f42f1 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:15 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** The first ``vagrant up`` after importing a box takes "
+"approximately 60 seconds longer than expected before the VM becomes "
+"accessible."
+msgstr ""
+"**المشكلة:** يستغرق الأمر حوالي 60 ثانية أطول من المتوقع قبل أن تصبح الآلة"
+" الافتراضية متاحة عند تشغيل الأمر الأول \"vagrant up\" بعد استيراد "
+"الصندوق."
+
+#: a982ae93d09f4de08b24fa7e0e8a17e1 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:18 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** VirtualBox OVF format only supports VMDK disk images. Our "
+"``.box`` files contain a VMDK, and a Vagrant trigger automatically "
+"converts it to VDI format on first boot using ``VBoxManage clonemedium``."
+msgstr ""
+"**السبب:** يدعم تنسيق OVF الخاص بـ VirtualBox فقط صور الأقراص بتنسيق VMDK."
+" تحتوي ملفاتنا بصيغة .box على صورة قرص VMDK، ويقوم محفز Vagrant تلقائيًا "
+"بتحويلها إلى تنسيق VDI عند التشغيل الأول باستخدام الأمر ``VBoxManage "
+"clonemedium``."
+
+#: and bf0d8afe450d4601b296ea6c6e680de5
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:22 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** One-time delay of ~60 seconds on the very first ``vagrant "
+"up``. All subsequent boots (``vagrant halt`` then ``vagrant up``, or "
+"``vagrant reload``) are normal speed because the VDI is already in place."
+msgstr ""
+"**الأثر:** تأخير مؤقت لمدة حوالي 60 ثانية في أول مرة يتم فيها تشغيل الأمر "
+"\"vagrant up\". جميع عمليات التشغيل اللاحقة (مثل إيقاف وتشغيل \"vagrant "
+"halt\" ثم إعادة تشغيل \"vagrant up\"، أو إعادة تحميل \"vagrant reload\") "
+"تتم بسرعة طبيعية لأن الـ VDI موجود بالفعل."
+
+#: and f01f6a5bb4514ab0a11ccfd7c34f8fa1
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:26 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** None needed. This is by design. The conversion is fully "
+"automatic and only runs once per VM instance."
+msgstr ""
+"**الحل البديل:** لا يلزم. هذا مصمم بهذه الطريقة. التحويل تلقائي بالكامل "
+"ويجري مرة واحدة فقط لكل مثيل من الآلة الافتراضية."
+
+#: 9c77acd5a172468c99078d2f65877738 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:31 images
+#: vdi virtualbox
+msgid "Guest Additions Kernel Rebuild"
+msgstr "إعادة بناء نواة إضافات الضيف"
+
+#: 506927f6acc04d07af76f96f6225cb21 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:33 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** If the ``vagrant-vbguest`` plugin is installed and the host "
+"VirtualBox version is updated, the plugin may attempt to recompile Guest "
+"Additions inside the VM during ``vagrant up``."
+msgstr ""
+"**المشكلة**: إذا تم تثبيت مكون إضافي \"vagrant-vbguest\" وتم تحديث إصدار "
+"VirtualBox على المضيف، فقد يحاول المكون الإضافي إعادة تجميع إضافات الضيف "
+"داخل الجهاز الافتراضي أثناء تشغيل الأمر \"vagrant up\"."
+
+#: 97060698e8ed4f3db504e29a7b81a317 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:37 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** The ``vagrant-vbguest`` plugin detects a version mismatch "
+"between the host VirtualBox and the Guest Additions installed in the box. "
+"It then tries to compile new Guest Additions from source, which requires "
+"kernel headers."
+msgstr ""
+"**السبب:** يكتشف المكون الإضافي \"vagrant-vbguest\" عدم تطابق بين إصدار "
+"VirtualBox المضيف وإضافات الضيف المثبتة في الصندوق. ثم يحاول تجميع إضافات "
+"ضيف جديدة من المصدر، والتي تتطلب رؤوس النواة."
+
+#: 5622e049e20f450ea25ddb810341e7bc and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:41 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** Provisioning takes several extra minutes while Guest Additions"
+" are recompiled. In rare cases, the compilation may fail if kernel headers"
+" are incompatible."
+msgstr ""
+"**الأثر:** يستغرق التزويد عدة دقائق إضافية بينما يتم إعادة تجميع إضافات "
+"الضيف. في حالات نادرة، قد يفشل التجميع إذا كانت رؤوس النواة غير متوافقة."
+
+#: aaa651f4f44843a5bdeae4aff25aff69 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:45 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** Our recommended Vagrantfile template disables auto-update:"
+msgstr ""
+"**الحل المؤقت:** نموذج ملف Vagrantfile الموصى به لدينا يعطل التحديث "
+"التلقائي:"
+
+#: and ea9368a8426c4a02a0bdf2e0af1d724b
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:53 images
+#: vdi virtualbox
+msgid ""
+"If you remove this block or override it, the ``kernel-devel`` and "
+"``kernel-headers`` packages are present in the box to support "
+"recompilation."
+msgstr ""
+"إذا قمت بإزالة هذا المقطع أو تجاوزه، فإن حزمتي \"kernel-devel\" و "
+"\"kernel-headers\" موجودتان في الصندوق لدعم إعادة التجميع."
+
+#: and b35b002d9b344f11a367fdad8483044b
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:58 images
+#: vdi virtualbox
+msgid "Shared Folders Disabled by Default"
+msgstr "المجلدات المشتركة معطلة افتراضيًا"
+
+#: 22b76576f7f54cb5b73e3a50c5a839a6 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:60 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** The ``/vagrant`` directory inside the VM is empty or does not"
+" exist. Files from the host project directory are not visible inside the "
+"VM."
+msgstr ""
+"**المشكلة:** الدليل ``/vagrant`` داخل الجهاز الافتراضي فارغ أو غير موجود. "
+"الملفات من دليل مشروع المضيف غير مرئية داخل الجهاز الافتراضي."
+
+#: and dfbbad06658e48dc8c08525df2738a96
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:63 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** The default VirtualBox shared folder sync mechanism "
+"(``vboxsf``) is disabled in our Vagrantfile template to prevent mount "
+"errors that can occur when Guest Additions versions do not match "
+"perfectly."
+msgstr ""
+"**السبب**: يتم تعطيل آلية مزامنة المجلدات المشتركة الافتراضية (``vboxsf``)"
+" في قالب ملف Vagrant الخاص بنا لمنع أخطاء التثبيت التي قد تحدث عندما لا "
+"تتطابق إصدارات إضافات الضيف تمامًا."
+
+#: 531ba352b4a047fa89930817e730442d and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:67 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** No automatic file sharing between host and guest out of the "
+"box."
+msgstr "التأثير: لا يوجد مشاركة ملفات تلقائية بين المضيف والضيف من الصندوق."
+
+#: 90580fecd4734257ba7155ac863e3e46 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:69 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** Explicitly configure synced folders using ``rsync`` or "
+"``NFS`` type:"
+msgstr ""
+"**الحل البديل:** قم بتكوين المجلدات المتزامنة بشكل صريح باستخدام نوع "
+"\"rsync\" أو \"NFS\"."
+
+#: 329aeffb3ca14e7da4ce57bf6fe41c80 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:79 images
+#: vdi virtualbox
+msgid "See :doc:`reference/examples` for complete synced folder examples."
+msgstr ""
+"انظر :doc:`reference/examples` للحصول على أمثلة كاملة للمجلدات المتزامنة."
+
+#: and da5c702a009449abb4b17d682a9bccfe
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:83 images
+#: vdi virtualbox
+msgid "HCL Syntax Highlighting in Documentation"
+msgstr "تمييز صياغة HCL في التوثيق"
+
+#: 0999bde26dcb4d3e885bbd6381f72c35 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:85 images
+#: vdi virtualbox
+msgid "**Symptom:** Sphinx build output shows warnings like::"
+msgstr "**الأعراض:** يظهر ناتج بناء Sphinx تحذيرات مثل::"
+
+#: and d4e0f77967a44feba3e362e2535ba8c1
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:89 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** Pygments (the syntax highlighter used by Sphinx) does not fully"
+" support HashiCorp Configuration Language (HCL) syntax. Packer template "
+"code blocks using ``.. code-block:: hcl`` trigger this warning."
+msgstr ""
+"**محفز:** Pygments (المفسر النحوي المستخدم بواسطة Sphinx) لا يدعم بشكل "
+"كامل بناء جملة لغة تكوين HashiCorp (HCL). كتل كود قالب Packer باستخدام "
+"``.. code-block:: hcl`` تثير هذا التحذير."
+
+#: and c6d448bd30464473b3c710952723cd08
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:93 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** Cosmetic only. The code blocks render correctly but without "
+"syntax highlighting. The documentation builds successfully."
+msgstr ""
+"**الأثر**: جمالي فقط. الكتل البرمجية تعرض بشكل صحيح ولكن بدون تمييز نحوي. "
+"الوثائق تُبنى بنجاح."
+
+#: and fdc71222099f4806bd9ef7409bec89e7
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:96 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** This is a known Pygments limitation. The warnings can be "
+"suppressed in ``conf.py`` if desired, but the documentation content is "
+"unaffected."
+msgstr ""
+"**الحل البديل:** هذه هي قيد معروف في Pygments. يمكن قمع التحذيرات في "
+"\"conf.py\" إذا رغبت، لكن محتوى التوثيق لا يتأثر."
+
+#: a2c4eee4ea454ae08b6e50abe0debc79 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:101 images
+#: vdi virtualbox
+msgid "OVF Format Limitation"
+msgstr "تحديدات صيغة OVF"
+
+#: and d8b2295ab70040e8b1e0e2f620dc31f2
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:103 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** The ``.box`` file contains a VMDK disk even though VDI is the"
+" desired runtime format."
+msgstr ""
+"**المشكلة:** يحتوي ملف \".box\" على قرص VMDK بالرغم من أن صيغة التشغيل "
+"المطلوبة هي VDI."
+
+#: 830dd779c98d438a8952985a6d1872d0 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:106 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** The Open Virtualization Format (OVF) specification only "
+"supports VMDK disk images for VirtualBox. Packer's VirtualBox builder "
+"outputs OVF, and Vagrant packages the OVF into a ``.box`` file. There is "
+"no way to include a VDI disk directly in the ``.box`` file."
+msgstr ""
+"**السبب:** لا يدعم تنسيق الافتراض المفتوح (OVF) صور الأقراص من نوع VMDK "
+"إلا لـ VirtualBox. يقوم بناء Packer الخاص بـ VirtualBox بإخراج OVF، ويقوم "
+"Vagrant بتعبئة OVF في ملف .box. ليس هناك طريقة لتضمين صورة قرص VDI مباشرة "
+"في ملف .box."
+
+#: 8ef9c84e1eb54a5f87a3c4d84e1cd381 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:111 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** The box file is slightly larger than it would be with a VDI, "
+"and the first boot requires the VMDK-to-VDI conversion step."
+msgstr ""
+"**الأثر:** يكون حجم ملف الصندوق أكبر قليلاً مما سيكون عليه باستخدام VDI، "
+"ويتطلب أول تشغيل خطوة تحويل VMDK إلى VDI."
+
+#: and b97002a1c31145b3aa04fbe759244042
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:114 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** The automatic VDI conversion trigger handles this "
+"transparently. An earlier approach used bash post-processor scripts to "
+"convert before packaging, but that had portability issues on Windows "
+"hosts. The Vagrant trigger approach is more reliable across all host "
+"operating systems."
+msgstr ""
+"**التفاف:** يقوم مشغل التحويل التلقائي لـ VDI بمعالجة هذا بشكل شفاف. في "
+"السابق، كان يتم استخدام سكربتات المعالج اللاحقة لـ bash لتحويلها قبل "
+"التعبئة، لكن ذلك واجه مشاكل في قابلية النقل على مضيفات Windows. يعتبر نهج "
+"مشغل Vagrant أكثر موثوقية عبر جميع أنظمة التشغيل المضيفة."
+
+#: and b8d8563336874895b1e804c05ac8d87e
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:121 images
+#: vdi virtualbox
+msgid "Windows Path Issues with Post-Processors"
+msgstr "مشكلات مسارات Windows مع المعالجات اللاحقة"
+
+#: 928a82a01f5d459eae6c7ba0d0d57c58 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:123 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** Packer builds using ``shell-local`` post-processors to run "
+"bash scripts may fail on Windows hosts with path-related errors."
+msgstr ""
+"**المشكلة:** قد تفشل عمليات البناء باستخدام معالجات ما بعد \"shell-local\""
+" لتشغيل سكربتات باش في الإنشاءات التي تستخدم على مضيفات Windows مع أخطاء "
+"متعلقة بالمسار."
+
+#: 47596678ff714ecaa11cf79b15fe89f2 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:126 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** Windows uses backslash (``\\``) path separators while bash "
+"expects forward slashes (``/``). Scripts that manipulate file paths may "
+"break when run in a Windows shell environment, even with Git Bash or WSL."
+msgstr ""
+"**السبب:** يستخدم Windows الشرطة المائلة العكسية (``\\``) فاصلًا للمسارات،"
+" بينما يتوقع bash الشرطة المائلة الأمامية (``/``). وقد تتعطل السكربتات "
+"التي تعالج مسارات الملفات عند تشغيلها في بيئة صدفة Windows، حتى مع Git "
+"Bash أو WSL."
+
+#: 36f60cc2b9414f6b89cf04e501f2d715 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:130 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** Affects an earlier build approach that used post-processor "
+"scripts for VDI conversion. Does not affect the current Vagrant trigger "
+"approach."
+msgstr ""
+"**المؤثر:** يؤثر على نهج البناء السابق الذي استخدم نصوص معالجة ما بعد "
+"التحويل لتحويل VDI. لا يؤثر على نهج تشغيل Vagrant الحالي."
+
+#: 92783568a49d44f38a6760c99cf1c4c2 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:133 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** The current architecture avoids this entirely by using "
+"Vagrant triggers instead of Packer post-processor scripts. The VDI "
+"conversion happens at ``vagrant up`` time using ``VBoxManage``, which "
+"handles paths correctly on all platforms."
+msgstr ""
+"**الحل البديل:** يتجنب الهيكل الحالي هذا الأمر بالكامل باستخدام محفزات "
+"Vagrant بدلاً من نصوص Packer لمعالجة ما بعد البناء. يحدث تحويل VDI في وقت "
+"تشغيل \"vagrant up\" باستخدام \"VBoxManage\"، والذي يتعامل مع المسارات "
+"بشكل صحيح على جميع المنصات."
+
+#: 99deb73b39c949189fe39bca900e25ca and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:139 images
+#: vdi virtualbox
+msgid "Rocky ISO Mirror Speed"
+msgstr "سرعة مرآة إيزو Rocky"
+
+#: 6ce8066bdabb4880bfabf85545285bd1 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:141 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** The Packer build appears to hang during the early stages, "
+"showing slow download progress or no progress at all."
+msgstr ""
+"**المشكلة:** يبدو أن عملية بناء Packer عالقة خلال المراحل المبكرة، وتظهر "
+"تقدم بطيء في التنزيل أو عدم وجود أي تقدم على الإطلاق."
+
+#: and eb90910b3cbc40c5b496c8e0e4c94c8c
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:144 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** Packer downloads the Rocky Linux ISO from official mirrors. "
+"Mirror speed varies by geographic location, time of day, and server load."
+msgstr ""
+"**السبب:** يقوم Packer بتنزيل صورة قرص Rocky Linux من المرايا الرسمية. "
+"تختلف سرعة المرآة بناءً على الموقع الجغرافي ووقت اليوم وحمولة الخادم."
+
+#: and c3c6b37b33fd4361b06d6a08b7abfd8e
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:147 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** First build may take significantly longer than estimated if "
+"the mirror is slow. The ISO is approximately 1.8 GB for Rocky 9 minimal."
+msgstr ""
+"التأثير: قد يستغرق البناء الأول وقتًا أطول بكثير من المقدر إذا كان المرآة "
+"بطيئة. حجم الصورة المصغرة لنظام Rocky 9 حوالي 1.8 جيجابايت."
+
+#: 10c359498e5f4a778d3e13a7253fcf4f and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:150 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** The ISO is cached locally after the first download. "
+"Subsequent builds use the cached copy. If a specific mirror is "
+"consistently slow, you can override the ``iso_url`` variable in the Packer"
+" template to point to a faster mirror or a local copy:"
+msgstr ""
+"**التفاف:** يتم تخزين ISO محليًا بعد التنزيل الأول. تستخدم عمليات البناء "
+"التالية النسخة المخزنة مؤقتًا. إذا كان المرآة المحددة بطيئة باستمرار، "
+"يمكنك تجاوز متغير ``iso_url`` في قالب Packer للإشارة إلى مرآة أسرع أو نسخة"
+" محلية:"
+
+#: and c0434007d1e646bda678768c4181edc0
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:161 images
+#: vdi virtualbox
+msgid "No Swap and vm.swappiness=0"
+msgstr "لا تبادل و vm.swappiness=0"
+
+#: 4487be40e7164f6c91303e4b747b4fce and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:163 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** Applications that require more memory than the configured RAM"
+" may be killed by the OOM (Out of Memory) killer without warning."
+msgstr ""
+"**الأعراض**: قد يتم قتل التطبيقات التي تتطلب ذاكرة أكثر من الذاكرة "
+"العشوائية المحددة بواسطة قاتل OOM (خارج الذاكرة) دون تحذير."
+
+#: and b8cad1ad0b294a1080f9b65560858618
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:166 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** Our boxes are configured with no swap partition and "
+"``vm.swappiness=0`` via sysctl. This is intentional for DevOps lab "
+"environments where predictable performance is preferred over graceful "
+"degradation."
+msgstr ""
+"**السبب:** صناديقنا مُعدّة بدون قسم ذاكرة تبديل (swap) ومع "
+"``vm.swappiness=0`` عبر sysctl. وهذا مقصود لبيئات مختبرات DevOps التي "
+"يُفضَّل فيها الأداء المتوقَّع على التدهور التدريجي."
+
+#: 4ffefc00c03345d597761f2f5cb0e228 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:170 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** VMs must have sufficient RAM for their workload. The default 3"
+" GB is adequate for most CLI tools and lightweight services. Memory-"
+"intensive workloads (databases, Java applications, Kubernetes) should "
+"increase the VM memory allocation."
+msgstr ""
+"**التأثير:** يجب أن تمتلك الأجهزة الافتراضية ذاكرة RAM كافية لأحمال عملها."
+" القيمة الافتراضية البالغة 3 GB كافية لمعظم أدوات سطر الأوامر والخدمات "
+"الخفيفة. أما أحمال العمل كثيفة الاستخدام للذاكرة (قواعد البيانات، وتطبيقات"
+" Java، وKubernetes) فينبغي أن تزيد الذاكرة المخصصة للجهاز الافتراضي."
+
+#: 5ef971302447451db179c112fe2c977a and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:174 images
+#: vdi virtualbox
+msgid "**Workaround:** Increase VM memory in the Vagrantfile:"
+msgstr "**الحل البديل:** زيادة ذاكرة الجهاز الافتراضي في ملف Vagrantfile"
+
+#: a78ec436677d4cfa8e2ef005a701742b and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:182 images
+#: vdi virtualbox
+msgid "Alternatively, add a swap file inside the VM if needed:"
+msgstr "بدلاً من ذلك، أضف ملف تبادل داخل الجهاز الظاهري إذا لزم الأمر:"
+
+#: and bf731846ed3b4dca887f7d0b489e4227
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:194 images
+#: vdi virtualbox
+msgid "IPv6 Disabled"
+msgstr "تعطيل بروتوكول الإنترنت الإصدار 6"
+
+#: and f95d531b5ccb4c6da4cea6d73c514ee3
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:196 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** IPv6 connectivity does not work inside the VM. Commands like "
+"``ping6`` or services binding to IPv6 addresses fail."
+msgstr ""
+"**أعراض:** لا تعمل اتصال IPv6 داخل الجهاز الافتراضي. تفشل الأوامر مثل "
+"``ping6`` أو الخدمات التي ترتبط بعناوين IPv6."
+
+#: 79b77be85550490b867affc60d2df6f2 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:199 images
+#: vdi virtualbox
+msgid "**Cause:** IPv6 is disabled via sysctl settings in our boxes:"
+msgstr "**السبب:** يتم تعطيل IPv6 عبر إعدادات sysctl في أجهزتنا:"
+
+#: and de138fa0e4aa45fb9bda8a4c95955094
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:206 images
+#: vdi virtualbox
+msgid ""
+"This is intentional for lab environments that do not require IPv6 and "
+"avoids potential network configuration complexity."
+msgstr ""
+"هذا متعمد في بيئات المختبر التي لا تتطلب IPv6 ويتجنب تعقيد تكوين الشبكة "
+"المحتمل."
+
+#: 822495f28a0e42a0b170b71ee4929566 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:209 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** Any application or service that requires IPv6 will not "
+"function. DNS resolution falls back to IPv4 (A records) automatically."
+msgstr ""
+"**الأثر:** أي تطبيق أو خدمة تتطلب IPv6 لن تعمل. سيتم تحويل حل DNS تلقائيًا"
+" إلى IPv4 (سجلات A)."
+
+#: 9d4484d1a01f4dcdadb74166c5cc186e and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:212 images
+#: vdi virtualbox
+msgid ""
+"**Workaround:** Re-enable IPv6 by modifying the sysctl settings inside the"
+" VM:"
+msgstr ""
+"**الحل البديل:** إعادة تمكين IPv6 عن طريق تعديل إعدادات sysctl داخل الجهاز"
+" الافتراضي:"
+
+#: and c9af48d3f3fa493caf919429c8036f3a
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:219 images
+#: vdi virtualbox
+msgid ""
+"To make the change persistent, edit ``/etc/sysctl.d/99-custom.conf`` (or "
+"the relevant sysctl drop-in file) and change the values to ``0``, then "
+"reboot."
+msgstr ""
+"لجعل التغيير دائمًا، قم بتعديل ملف ``/etc/sysctl.d/99-custom.conf`` (أو "
+"الملف ذي الصلة الذي يحتوي على إدخال sysctl) وتغيير القيم إلى 0، ثم أعد "
+"التشغيل."
+
+#: 4f0305137dbb42358ed97d108742a90c and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:222 images
+#: vdi virtualbox
+msgid "Alternatively, add this to your Vagrantfile provisioner:"
+msgstr "بدلاً من ذلك، أضف هذا إلى ملف Vagrant الخاص بك:"
+
+#: 68b814e0f6c04c75a4ff6cf8d2b5860e and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:233 images
+#: vdi virtualbox
+msgid "SELinux in Permissive Mode"
+msgstr "SELinux في الوضع السماحي"
+
+#: 4dbc178b14e14444b1710b403ba8d045 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:235 images
+#: vdi virtualbox
+msgid ""
+"**Symptom:** SELinux is running but not enforcing policies. Security-"
+"sensitive workloads may behave differently than on a production system "
+"with SELinux enforcing."
+msgstr ""
+"**المشكلة:** يعمل SELinux ولكن لا يفرض السياسات. قد تتصرف الأحمال الحساسة "
+"للأمان بشكل مختلف عن النظام الإنتاجي الذي يفرض SELinux."
+
+#: 5cdd3cd5abe94ee7a9db2921559c8f35 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:238 images
+#: vdi virtualbox
+msgid ""
+"**Cause:** Our Rocky Linux boxes set SELinux to permissive mode to reduce "
+"friction in lab environments. Permissive mode logs policy violations but "
+"does not block them."
+msgstr ""
+"**السبب**: نقوم بضبط صناديق Rockyي لينكس الخاصة بنا على وضع السماح لـ "
+"SELinux لتقليل الاحتكاك في بيئات المختبر. يسجل الوضع المسموح به انتهاكات "
+"السياسات ولكنه لا يمنعها."
+
+#: and b61770918d5d454e857f423215e18bc9
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:241 images
+#: vdi virtualbox
+msgid ""
+"**Impact:** Applications that depend on SELinux enforcing mode for "
+"security boundaries will not have those boundaries active. AVC denial "
+"messages still appear in ``/var/log/audit/audit.log``."
+msgstr ""
+"**الأثر**: التطبيقات التي تعتمد على وضع فرض SELinux للحدود الأمنية لن تكون"
+" لها تلك الحدود نشطة. لا تزال رسائل رفض AVC تظهر في "
+"``/var/log/audit/audit.log``."
+
+#: and e10675aa4e804bb3a8cf575e24fc6bb3
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:245 images
+#: vdi virtualbox
+msgid "**Workaround:** Switch to enforcing mode:"
+msgstr "**التفاف:** التبديل إلى وضع التنفيذ:"
+
+#: and db459a7d391540c5b5886296f7e7c113
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:251 images
+#: vdi virtualbox
+msgid "To make it persistent across reboots, edit ``/etc/selinux/config``:"
+msgstr "لجعلها مستمرة عبر إعادة التشغيل، قم بتحرير ملف \"/etc/selinux/config\":"
+
+#: 88302ba8b7c547218eaa763b7ce7f0d5 and
+#: guides/Packer_folder/bento-main/docs/source/known-issues.rst:259 images
+#: vdi virtualbox
+msgid ""
+"Switching to enforcing mode may break services that were configured "
+"without proper SELinux contexts. Test carefully after enabling "
+"enforcement."
+msgstr ""
+"تغيير الوضع إلى وضع التنفيذ قد يتسبب في تعطل الخدمات التي تم تكوينها بدون "
+"سياقات SELinux المناسبة. اختبر بعناية بعد تمكين التنفيذ."

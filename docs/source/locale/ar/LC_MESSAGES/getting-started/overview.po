@@ -1,0 +1,677 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 6a9e6b146b9d4340a794cb6c1a45dcc3 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:2
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 2ca97c3cbde549069e810b04c44eabd5 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:5
+#: images vdi virtualbox
+msgid "What is virtio-vbox?"
+msgstr "ما هو virtio-vbox؟"
+
+#: 052c676dfdb54be6bb72d22a0f5511cb and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:7
+#: images vdi virtualbox
+msgid ""
+"virtio-vbox customizes the `Chef Bento <https://github.com/chef/bento>`_ "
+"Packer templates (Apache 2.0) to build Vagrant boxes optimized for "
+"VirtualBox lab environments. The upstream Bento project provides minimal, "
+"well-tested base boxes for multiple hypervisors. This project narrows the "
+"focus to **VirtualBox only** and adds a set of opinionated defaults that "
+"make the boxes immediately useful for DevOps learning and experimentation."
+msgstr ""
+"يُخصِّص virtio-vbox قوالب Packer الخاصة بـ `Chef Bento "
+"<https://github.com/chef/bento>`_ (Apache 2.0) لبناء صناديق Vagrant "
+"مُحسَّنة لبيئات المختبرات على VirtualBox. يوفّر مشروع Bento الأصلي صناديق "
+"أساسية بسيطة ومختبرة جيدًا لعدة برامج مراقبة أجهزة افتراضية (hypervisors)."
+" ويُضيِّق هذا المشروع التركيز على **VirtualBox فقط** ويضيف مجموعة من "
+"الإعدادات الافتراضية المدروسة التي تجعل الصناديق مفيدة فورًا لتعلّم DevOps"
+" والتجريب."
+
+#: 8d889fbb58014baebf31a0999a9e1506 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:13
+#: images vdi virtualbox
+msgid ""
+"The project is maintained by Ahmed Abdelhaleem. Source code: "
+"https://github.com/abdelhaleemahmed/virtio-vbox"
+msgstr ""
+"يتولى صيانة المشروع Ahmed Abdelhaleem. الشيفرة المصدرية: "
+"https://github.com/abdelhaleemahmed/virtio-vbox"
+
+#: 285b98cea5fa4143907ede37e43d0777 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:16
+#: images vdi virtualbox
+msgid "Every Linux box ships with:"
+msgstr "يأتي كل صندوق Linux مع:"
+
+#: 7c12b1f97f0a4e07a5839aa9820f40e9 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:18
+#: images vdi virtualbox
+msgid ""
+"**VMDK disk inside the box, converted to VDI** by the embedded Vagrantfile"
+" trigger on the first ``vagrant up`` (VirtualBox's OVF importer accepts "
+"only VMDK and RAW disks, so the box itself cannot carry a VDI -- see "
+":doc:`/features/vdi-conversion`)"
+msgstr ""
+"**قرص VMDK داخل الصندوق، يُحوَّل إلى VDI** بواسطة مُحفِّز Vagrantfile "
+"المضمَّن عند أول ``vagrant up`` (لا يقبل مستورد OVF في VirtualBox إلا "
+"أقراص VMDK وRAW، لذا لا يمكن للصندوق نفسه أن يحمل VDI -- راجع "
+":doc:`/features/vdi-conversion`)"
+
+#: and ed0772ba8df0436fb9d067a73a1f2ba6
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:21
+#: images vdi virtualbox
+msgid ""
+"**ext4 root filesystem** -- no LVM and no swap on the Rocky Linux boxes "
+"(Debian uses the installer's LVM layout, see :doc:`/boxes/debian-13`)"
+msgstr ""
+"**نظام ملفات جذري ext4** -- بلا LVM وبلا ذاكرة تبديل (swap) في صناديق "
+"Rocky Linux (يستخدم Debian تخطيط LVM الخاص بالمثبِّت، راجع "
+":doc:`/boxes/debian-13`)"
+
+#: 034eda0af7ac4e0181b38311477905af and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:23
+#: images vdi virtualbox
+msgid ""
+"**EFI firmware** by default (the Bento template default); the Ubuntu 20.04"
+" and 24.04 boxes were built with BIOS firmware"
+msgstr ""
+"**برنامج ثابت EFI** افتراضيًا (الافتراضي في قالب Bento)؛ وقد بُني صندوقا "
+"Ubuntu 20.04 و24.04 ببرنامج ثابت BIOS"
+
+#: 298dbfd10c15415d80ffd84cc5123af8 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:25
+#: images vdi virtualbox
+msgid ""
+"**64 GB thin-provisioned disk**, 3 GB RAM (2 GB on the Ubuntu 20.04 and "
+"24.04 boxes), 2 vCPUs"
+msgstr ""
+"**قرص مُخصَّص ديناميكيًا بسعة 64 GB**، وذاكرة RAM بسعة 3 GB (2 GB في "
+"صندوقي Ubuntu 20.04 و24.04)، ووحدتا vCPU"
+
+#: 4d1d3796c83145f2a9fa0c26c294da33 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:27
+#: images vdi virtualbox
+msgid ""
+"**VirtIO storage controller** (the Ubuntu 20.04 and 24.04 boxes use SATA),"
+" VBoxSVGA graphics adapter, ICH9 chipset"
+msgstr ""
+"**وحدة تحكم تخزين VirtIO** (يستخدم صندوقا Ubuntu 20.04 و24.04 وحدة SATA)، "
+"ومحوّل رسوميات VBoxSVGA، وشرائح ICH9"
+
+#: and b42c7edd61b14a5ab2ad7aa2c7563c74
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:29
+#: images vdi virtualbox
+msgid ""
+"**Modern CLI tools**: bat, eza, btop, ncdu, fzf, termshark, htop, plus "
+"tmux, jq, tree and vim on Rocky and Ubuntu"
+msgstr ""
+"**أدوات حديثة لسطر الأوامر**: bat وeza وbtop وncdu وfzf وtermshark وhtop، "
+"بالإضافة إلى tmux وjq وtree وvim على Rocky وUbuntu"
+
+#: 12bc2614f89d4ce7932c1a35ff9ea266 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:31
+#: images vdi virtualbox
+msgid ""
+"**Colored prompt**, smart aliases (``cat`` -> bat, ``ls`` -> eza), history"
+" timestamps, MOTD"
+msgstr ""
+"**مؤشر ملون**، أسماء مستعارة ذكية (``cat`` -> bat، ``ls`` -> eza)، طوابع "
+"زمنية للتاريخ، رسالة اليوم"
+
+#: and d0b510c64fcb451cabcd2a4a8475a453
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:32
+#: images vdi virtualbox
+msgid ""
+"**Journal capped at 50 MB**, automatic updates disabled; on Rocky Linux "
+"also SELinux permissive, firewall disabled and ``fstrim.timer`` enabled"
+msgstr ""
+"**سجل اليوميات (Journal) محدود بـ 50 MB**، والتحديثات التلقائية معطَّلة؛ "
+"وعلى Rocky Linux أيضًا SELinux في الوضع المتساهل (permissive)، والجدار "
+"الناري معطَّل، و ``fstrim.timer`` مُفعَّل"
+
+#: aea3d27236214cffa8d33535c6ffe52f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:34
+#: images vdi virtualbox
+msgid ""
+"**Guest Additions** installed during the build (on Rocky Linux, kernel-"
+"devel/headers are kept for recompilation after kernel updates)"
+msgstr ""
+"**Guest Additions** مثبَّتة أثناء البناء (على Rocky Linux، يُحتفَظ بـ "
+"kernel-devel/headers لإعادة الترجمة بعد تحديثات النواة)"
+
+#: 00c037936fb443439c0345464a4a41d8 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:39
+#: images vdi virtualbox
+msgid "Why not use upstream Bento boxes directly?"
+msgstr "لماذا لا نستخدم صناديق Bento المصبوبة مباشرة؟"
+
+#: 8adaa4db4aec465b98990b4e80e9c3f3 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:41
+#: images vdi virtualbox
+msgid ""
+"Upstream Bento boxes are excellent base images, but they target the "
+"broadest possible audience. That means:"
+msgstr ""
+"صناديق Bento المصدّرة تعتبر صور أساسية ممتازة، لكنها تستهدف أوسع جمهور "
+"ممكن. وهذا يعني:"
+
+#: 0bb0192c8fae4c72b9572d355f526dc2 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:48
+#: images vdi virtualbox
+msgid "Concern"
+msgstr "القلق"
+
+#: 16194a7988fd419aa72a6a4d6b4314b0 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:49
+#: images vdi virtualbox
+msgid "Upstream Bento"
+msgstr "Bento الأصلي"
+
+#: and c631f2aa39cc48f7a00892c8a0ae135a
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:50
+#: images vdi virtualbox
+msgid "This Project"
+msgstr "هذا المشروع"
+
+#: 7acda4d495514674b15e730e031fcd5b and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:51
+#: images vdi virtualbox
+msgid "Disk format"
+msgstr "تنسيق القرص"
+
+#: 07f9624e333647eeb28455d403b698da and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:52
+#: images vdi virtualbox
+msgid "VMDK (OVF standard)"
+msgstr "VMDK (معيار OVF)"
+
+#: 28fd8c24bf384195a0e2df225aff9fcd and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:53
+#: images vdi virtualbox
+msgid ""
+"VMDK in the box, converted to VDI (VirtualBox native, supports compact) on"
+" first ``vagrant up``"
+msgstr ""
+"VMDK في الصندوق، يُحوَّل إلى VDI (الصيغة الأصلية لـ VirtualBox، تدعم "
+"الضغط) عند أول ``vagrant up``"
+
+#: 23945a1f8eb44fd1bd6e25b6256de760 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:55
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 4eabc5c9e81a4910ba4a0298450d8cea and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:56
+#: images vdi virtualbox
+msgid "XFS with LVM (RHEL family)"
+msgstr "XFS مع LVM (عائلة RHEL)"
+
+#: 97c4ac4c8387455997f08c3a89aefc9f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:57
+#: images vdi virtualbox
+msgid "ext4 (single partition on Rocky Linux)"
+msgstr "ext4 (قسم واحد على Rocky Linux)"
+
+#: 973c10f073044d339c993d32211b9e44 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:58
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: and e2aa9d370d4d41bdb7278672905bc5de
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:59
+#: images vdi virtualbox
+msgid "65 GB"
+msgstr "65 جيجابايت"
+
+#: and ed274dcfc34b4d7b89427ff7f171fc2b
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:60
+#: images vdi virtualbox
+msgid "64 GB (65536 MB)"
+msgstr "64 جيجابايت (65536 ميجابايت)"
+
+#: and dddc828de36e41fa9730282a18eb9973
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:61
+#: images vdi virtualbox
+msgid "CLI tools"
+msgstr "أدوات سطر الأوامر"
+
+#: and bdbef7ab4e174cc5ae7a718c40886b6c
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:62
+#: images vdi virtualbox
+msgid "Minimal"
+msgstr "أدنى حد"
+
+#: and edd9775ef1cd408b8a56dd084e58b854
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:63
+#: images vdi virtualbox
+msgid "bat, eza, btop, ncdu, fzf, termshark, htop, tmux, jq, tree"
+msgstr "bat، eza، btop، ncdu، fzf، termshark، htop، tmux، jq، tree"
+
+#: and d7e349c293ce4a78a9433453ec9dd0cd
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:64
+#: images vdi virtualbox
+msgid "Shell environment"
+msgstr "بيئة الشل"
+
+#: 25d587916c2f45008f32515c2520c521 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:65
+#: images vdi virtualbox
+msgid "Default"
+msgstr "افتراضي"
+
+#: 108e31a9b8fa442485332df94c2e1d7a and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:66
+#: images vdi virtualbox
+msgid "Colored prompt, aliases, history timestamps, MOTD"
+msgstr ""
+"نص إنجليزي:\n"
+"نص الأوامر الملونة، الأسماء المستعارة، طوابع زمنية للتاريخ، رسالة اليوم (MOTD)\n"
+"\n"
+"ترجمة عربية:"
+
+#: 7a99527d6a454242a662810a6366c1ae and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:67
+#: images vdi virtualbox
+msgid "TRIM/discard"
+msgstr "TRIM/تجاهل الكتل"
+
+#: and cee40a7da8e444bfabbcd8888e6c4080
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:68
+#: images vdi virtualbox
+msgid "Not configured"
+msgstr "غير مُهيأ"
+
+#: 80c4a0e4f9c047e19ab75d88ab020c3e and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:69
+#: images vdi virtualbox
+msgid "fstrim.timer + VirtualBox discard flags"
+msgstr "fstrim.timer + علامات تجاهل VirtualBox"
+
+#: and d1e7985bdc654deca7f59127a7920183
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:70
+#: images vdi virtualbox
+msgid "Guest Additions headers"
+msgstr "ترويسات Guest Additions"
+
+#: and b19a0ffbd0f34b1e8663ff79c1054c19
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:71
+#: images vdi virtualbox
+msgid "Removed after build"
+msgstr "تمت إزالته بعد البناء"
+
+#: 1a9ddd33180542029e2e4e51479fd83a and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:72
+#: images vdi virtualbox
+msgid "kernel-devel and kernel-headers kept (Rocky Linux)"
+msgstr "يُحتفَظ بـ kernel-devel وkernel-headers (Rocky Linux)"
+
+#: 0b02d469b45a41189aa187e7a4b9c5ff and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:76
+#: images vdi virtualbox
+msgid "Target audience"
+msgstr "الجمهور المستهدف"
+
+#: and e1f30f66de7f4cce991f378536a40fc1
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:78
+#: images vdi virtualbox
+msgid "These boxes are designed for:"
+msgstr "هذه الصناديق مصممة لـ:"
+
+#: 79542be34f164078bd32fcf549508d41 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:80
+#: images vdi virtualbox
+msgid "**DevOps engineers** building lab environments on their workstations"
+msgstr ""
+"مهندسو DevOps يقومون ببناء بيئات المختبر على محطات العمل الخاصة بهم."
+
+#: 63c3ffb816c14a10ac97105b23c2c972 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:81
+#: images vdi virtualbox
+msgid ""
+"**Students** learning Linux system administration, Ansible, Terraform, or "
+"Kubernetes"
+msgstr "طلاب يتعلمون إدارة نظام لينكس، Ansible، ترافورم، أو Kubernetes"
+
+#: 1c1b17e3bec94ea3b501f147a5301d9d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:82
+#: images vdi virtualbox
+msgid ""
+"**Developers** who need reproducible VirtualBox VMs with sensible defaults"
+msgstr ""
+"مطورين يحتاجون إلى أجهزة افتراضية قابلة للتكرار في VirtualBox مع قيم "
+"افتراضية منطقية"
+
+#: 9821ca707f944c00849537386624ea4d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:83
+#: images vdi virtualbox
+msgid ""
+"**Anyone** who wants a VM that feels ready to use the moment it boots"
+msgstr "أي شخص يريد آلة افتراضية تشعر بأنها جاهزة للاستخدام فور إقلاعها."
+
+#: 7800ba16358d40e79eb794b165132691 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:87
+#: images vdi virtualbox
+msgid "Supported operating systems"
+msgstr "أنظمة التشغيل المدعومة"
+
+#: and edb5a952bb4343fd8736522aacbeb919
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:89
+#: images vdi virtualbox
+msgid ""
+"Version 1.0.0 contains nine boxes, all built and tested. Five Linux boxes "
+"are published on the HCP Vagrant Registry (see :doc:`using-published-"
+"boxes`). Ubuntu 20.04 and 24.04 are not published in 1.0.0: they will be "
+"rebuilt with VirtIO storage (and a 64 GB disk for 20.04) and published in "
+"a later version. The Windows boxes are **not** published, because "
+"Microsoft's licence does not allow redistributing pre-built Windows "
+"images; build them yourself from the templates."
+msgstr ""
+"يحتوي الإصدار 1.0.0 على تسعة صناديق، جميعها مبنية ومختبرة. خمسة صناديق "
+"Linux منشورة على HCP Vagrant Registry (راجع :doc:`using-published-boxes`)."
+" أما Ubuntu 20.04 و 24.04 فغير منشورين في الإصدار 1.0.0: إذ سيُعاد بناؤهما"
+" بتخزين VirtIO (وبقرص 64 GB لـ 20.04) ثم يُنشران في إصدار لاحق. وصناديق "
+"Windows **غير** منشورة، لأن ترخيص Microsoft لا يسمح بإعادة توزيع صور "
+"Windows مبنية مسبقًا؛ ابنِها بنفسك من القوالب."
+
+#: 21d2f262f74749c7acea1cd8fc8f218a and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:100
+#: images vdi virtualbox
+msgid "Operating System"
+msgstr "نظام التشغيل"
+
+#: 6393477f1fe84e17ae9e0cfb61988d15 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:101
+#: images vdi virtualbox
+msgid "Status"
+msgstr "حالة"
+
+#: 8126928de0b04ceba238433b4f8abd2f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:102
+#: images vdi virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: 7fedaf7ae1da456da8a54b89741804ab and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:103
+#: images vdi virtualbox
+msgid "Published as"
+msgstr "منشور باسم"
+
+#: 4ec137c7c2ee4c50828136e943b056ac and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:104
+#: images vdi virtualbox
+msgid "Rocky Linux 8.10"
+msgstr "Rocky Linux 8.10"
+
+#: 2541f3cab1cf47f69feb87fecaf7de46 2f607c09bf8d4994a77e6de9bbd0ba0f
+#: 413b16e1f79c409fb920391b138debd8 511d5703fa234f8baaae80488baa91fc
+#: 6b130d03018d4c8896f413eca94736bf and bafe581b42e64ce684d312dd01fd6b9e
+#: dc0e978b10f14c22b27beebf36fddd14 eb7d84abf24b45c9a27b38703a562008
+#: ede175dfd7d2431ca3ce30e0f4d78c0b
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:105
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:109
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:113
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:117
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:121
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:125
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:129
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:133
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:137
+#: images vdi virtualbox
+msgid "Built"
+msgstr "مبني"
+
+#: 22fec4d8e30f4944b690343ac10e1a11 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:106
+#: images vdi virtualbox
+msgid "610 MB"
+msgstr "610 MB"
+
+#: 20401484de81472f86456f19fd58e6d1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:107
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-8``"
+msgstr "``abdelhaleemahmed/rockylinux-8``"
+
+#: and c96c16937d4941afb0cba653f2e17242
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:108
+#: images vdi virtualbox
+msgid "Rocky Linux 9.8"
+msgstr "Rocky Linux 9.8"
+
+#: 39ef4e3950fe4e9bb3a06314edc94024 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:110
+#: images vdi virtualbox
+msgid "447 MB"
+msgstr "447 MB"
+
+#: and f09e7f42170b49c0aab60f8ea4c93109
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:111
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-9``"
+msgstr "``abdelhaleemahmed/rockylinux-9``"
+
+#: 01563f8ffb7547acbd9b2c25fe015d75 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:112
+#: images vdi virtualbox
+msgid "Rocky Linux 10.2"
+msgstr "Rocky Linux 10.2"
+
+#: 30875f4d0a034bea8787f0ad33738433 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:114
+#: images vdi virtualbox
+msgid "464 MB"
+msgstr "464 MB"
+
+#: 8a40bce000504214b8b0b8a842e4cabf and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:115
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-10``"
+msgstr "``abdelhaleemahmed/rockylinux-10``"
+
+#: 8a1400ac72aa4a779970aa2acd01bb78 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:116
+#: images vdi virtualbox
+msgid "Ubuntu 20.04 LTS"
+msgstr "Ubuntu 20.04 LTS"
+
+#: and be3830de270644c3ace59b62868722ce
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:118
+#: images vdi virtualbox
+msgid "847 MB"
+msgstr "847 MB"
+
+#: and bbf72d5ac09449af8787379b9395f58f fefd60ea9ce44a1b9e66d73ac848c237
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:119
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:123
+#: images vdi virtualbox
+msgid "Not in 1.0.0 (to be rebuilt on VirtIO)"
+msgstr "غير منشور في 1.0.0 (ستُعاد بناؤه على VirtIO)"
+
+#: 000923589c874abba811b27c326524d7 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:120
+#: images vdi virtualbox
+msgid "Ubuntu 24.04 LTS"
+msgstr "Ubuntu 24.04 LTS"
+
+#: 98d883bfc5194984b7bbe24a905f6b2d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:122
+#: images vdi virtualbox
+msgid "738 MB"
+msgstr "738 MB"
+
+#: and cf0d5a68b15b4eab9fcc2f4f34de45f1
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:124
+#: images vdi virtualbox
+msgid "Ubuntu 26.04 LTS"
+msgstr "Ubuntu 26.04 LTS"
+
+#: 608b65214e4843d49a22fdd319f2b980 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:126
+#: images vdi virtualbox
+msgid "846 MB"
+msgstr "846 MB"
+
+#: 3657b0a2ba9349a687b59fb02764451d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:127
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/ubuntu-26.04``"
+msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+
+#: 0af9223e35724dec97af185ec4390ab9 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:128
+#: images vdi virtualbox
+msgid "Debian 13.5"
+msgstr "Debian 13.5"
+
+#: and c8d31bafbe814f5b951fefee466e0388
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:130
+#: images vdi virtualbox
+msgid "1.25 GB"
+msgstr "1.25 GB"
+
+#: and e46600cc306942a38cae8b32c85f7eb5
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:131
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/debian-13``"
+msgstr "``abdelhaleemahmed/debian-13``"
+
+#: and e1808bd3e17d4c59b4d1860f4c209d44
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:132
+#: images vdi virtualbox
+msgid "Windows 10 Enterprise LTSC 2021"
+msgstr "Windows 10 Enterprise LTSC 2021"
+
+#: 7af8758e374e42ccbbf5a4080113ec7c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:134
+#: images vdi virtualbox
+msgid "6.4 GB"
+msgstr "6.4 GB"
+
+#: and f2a2f45c5fcd4f1db08ba0e87fa5344b fe492cc4f147414f84d7dc1a4b7a7c34
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:135
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:139
+#: images vdi virtualbox
+msgid "Not published (build it yourself)"
+msgstr "غير منشور (ابنِه بنفسك)"
+
+#: 53a7bcfcab0b48e4afdaf9e66926f07e and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:136
+#: images vdi virtualbox
+msgid "Windows Server 2022"
+msgstr "Windows Server 2022"
+
+#: 78e1ac402b614ed3b9cdc5e8ce8815fb and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:138
+#: images vdi virtualbox
+msgid "6.1 GB"
+msgstr "6.1 GB"
+
+#: a7ca880cfa654e73a65c94c88ee7c39c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:140
+#: images vdi virtualbox
+msgid "Ubuntu 22.04 LTS"
+msgstr "Ubuntu 22.04 LTS"
+
+#: a051199f117241ffb69de18501e1b11e and b70152477519490faa7a637514ccee49
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:141
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:145
+#: images vdi virtualbox
+msgid "Planned"
+msgstr "مخطط"
+
+#: 3fd4fd0de6774539a3366de5b8d47534 4e6ba79f8a554721858acd9b4e83440d
+#: 5f8cde83d77f4e46bbefb9b2f0500a4e abb3e1efe5c547f09dfc69a258eeb812 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:142
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:143
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:146
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:147
+#: images vdi virtualbox
+msgid "--"
+msgstr "--"
+
+#: and cec364ebba82493da0d7df7dd9784b75
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:144
+#: images vdi virtualbox
+msgid "Windows 11"
+msgstr "Windows 11"
+
+#: 81480c794b4a429f83f45710bfb73434 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:151
+#: images vdi virtualbox
+msgid "How to read this documentation"
+msgstr "كيفية قراءة هذا التوثيق"
+
+#: 24ae7e272ac2435db0475590d65e2788 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:153
+#: images vdi virtualbox
+msgid "To use a ready-made box, read :doc:`using-published-boxes`."
+msgstr "لاستخدام صندوق جاهز، اقرأ :doc:`using-published-boxes`."
+
+#: and e95955bb59a54d54881b9c80c84ded5d
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:154
+#: images vdi virtualbox
+msgid ""
+"To build a box yourself, start with :doc:`prerequisites` and "
+":doc:`quickstart`."
+msgstr ""
+"لبناء صندوق بنفسك، ابدأ بـ :doc:`prerequisites` و :doc:`quickstart`."
+
+#: 42f1ff93c6d54e68a7dc5f74601de389 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:155
+#: images vdi virtualbox
+msgid ""
+"Read :doc:`/architecture/how-it-works` to understand the build pipeline."
+msgstr ""
+"اقرأ :doc:`/architecture/how-it-works` لفهم خط الأنابيب الخاص بالبناء."
+
+#: and eee86d8ac3d245cba3f04b58cd7e6c7c
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:156
+#: images vdi virtualbox
+msgid ""
+"Explore :doc:`/features/vdi-conversion` and :doc:`/features/modern-cli-"
+"tools` to see what makes these boxes different."
+msgstr ""
+"استكشف :doc:`/features/vdi-conversion` و :doc:`/features/modern-cli-tools`"
+" لمعرفة ما يجعل هذه الصناديق مختلفة."
+
+#: 50f7473c0249460ca83b946aa2126e50 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:158
+#: images vdi virtualbox
+msgid ""
+"Use :doc:`/reference/verification-checklist` after every build to confirm "
+"correctness."
+msgstr ""
+"استخدم :doc:`/reference/verification-checklist` بعد كل بناء لتأكيد الدقة."
+
+#: a0809cbabf5f4bc1a5e16f7e4272ecec and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:159
+#: images vdi virtualbox
+msgid "Consult :doc:`/reference/troubleshooting` when things go wrong."
+msgstr "استشر :doc:`/reference/troubleshooting` عند حدوث مشكلات."

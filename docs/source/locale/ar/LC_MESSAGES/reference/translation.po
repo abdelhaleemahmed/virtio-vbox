@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 77616d5b471d4dc884340da094ad4c9a and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:2
+#: images vdi virtualbox
+msgid "Translation"
+msgstr "الترجمة"
+
+#: 065057ba68934e999c42efd1166733c0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:4
+#: images vdi virtualbox
+msgid ""
+"Reference for translating the virtio-vbox documentation. The English "
+"source is written in reStructuredText; the Arabic version is produced with"
+" Sphinx's gettext workflow and ``sphinx-intl``. The English site is "
+"published at https://abdelhaleemahmed.github.io/virtio-vbox/ and the "
+"Arabic site at https://abdelhaleemahmed.github.io/virtio-vbox/ar/."
+msgstr ""
+"مرجع لترجمة توثيق virtio-vbox. المصدر الإنجليزي مكتوب بصيغة "
+"reStructuredText؛ وتُنتَج النسخة العربية باستخدام سير عمل gettext في "
+"Sphinx والأداة ``sphinx-intl``. يُنشر الموقع الإنجليزي على "
+"https://abdelhaleemahmed.github.io/virtio-vbox/ والموقع العربي على "
+"https://abdelhaleemahmed.github.io/virtio-vbox/ar/."
+
+#: 3cb6a51a7a314430a626167555f86735 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:12
+#: images vdi virtualbox
+msgid "Translation files"
+msgstr "ملفات الترجمة"
+
+#: 0b8cce6aa4ad421f9bc59413f5d84203 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:14
+#: images vdi virtualbox
+msgid "The Arabic translations live in ``.po`` files, one per page:"
+msgstr "توجد الترجمات العربية في ملفات ``.po`` ، ملف لكل صفحة:"
+
+#: and fad04834af0442769579d5a84954c093
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:20
+#: images vdi virtualbox
+msgid ""
+"Each entry pairs an English paragraph (``msgid``) with its Arabic "
+"translation (``msgstr``). Code, commands, file names and product names "
+"stay in English."
+msgstr ""
+"يربط كل إدخال فقرة إنجليزية (``msgid``) بترجمتها العربية (``msgstr``). "
+"وتبقى الشيفرات والأوامر وأسماء الملفات وأسماء المنتجات باللغة الإنجليزية."
+
+#: and c1bdb79b4c754c17b10f69d39d642d0d
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:23
+#: images vdi virtualbox
+msgid ""
+"You can edit the ``.po`` files with any PO editor (for example Poedit) or "
+"a text editor, or pre-translate them with a machine-translation tool and "
+"then review the result. Entries marked ``#, fuzzy`` are ignored by Sphinx "
+"until the translation is checked and the flag is removed."
+msgstr ""
+"يمكنك تحرير ملفات ``.po`` بأي محرر PO (مثل Poedit) أو بمحرر نصوص، أو "
+"ترجمتها مسبقًا بأداة ترجمة آلية ثم مراجعة النتيجة. يتجاهل Sphinx الإدخالات"
+" المعلَّمة بـ ``#, fuzzy`` إلى أن تُراجَع الترجمة ويُزال هذا الوسم."
+
+#: and fd1cd604f28d45519ace362e0cae1c55
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:29
+#: images vdi virtualbox
+msgid "How to translate the docs"
+msgstr "كيفية ترجمة التوثيق"
+
+#: and e977bc3da8584c13ade38f9a3a072740
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:31
+#: images vdi virtualbox
+msgid "**Step 1: Extract translatable strings**"
+msgstr "الخطوة 1: استخراج النصوص القابلة للترجمة"
+
+#: 828879400b4f4b6692bf667389b8689e and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:38
+#: images vdi virtualbox
+msgid "This creates ``.pot`` files in ``build/gettext/``."
+msgstr "هذا ينشئ ملفات ``.pot`` في ``build/gettext/``."
+
+#: 54f9b43bc70f46a89c6863770990815c and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:40
+#: images vdi virtualbox
+msgid "**Step 2: Create or update .po files for Arabic**"
+msgstr "الخطوة الثانية: إنشاء أو تحديث ملفات .po للغة العربية"
+
+#: and d5c72cf40e55447f89a30f4de9ba7dad
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:46
+#: images vdi virtualbox
+msgid ""
+"This creates or updates the ``.po`` files under "
+"``source/locale/ar/LC_MESSAGES/``. Changed English paragraphs are marked "
+"``#, fuzzy``; new ones get an empty ``msgstr``."
+msgstr ""
+"يُنشئ هذا ملفات ``.po`` أو يحدّثها تحت ``source/locale/ar/LC_MESSAGES/``. "
+"تُعلَّم الفقرات الإنجليزية المتغيرة بـ ``#, fuzzy`` ؛ أما الفقرات الجديدة "
+"فتحصل على ``msgstr`` فارغ."
+
+#: 29567ffe3a07465d9a6a0d3b7ae7a377 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:49
+#: images vdi virtualbox
+msgid "**Step 3: Translate the .po files**"
+msgstr "الخطوة 3: ترجمة ملفات .po"
+
+#: 2e2a87fd08954e8fb2279db85140d7b9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:51
+#: images vdi virtualbox
+msgid ""
+"Fill in every empty ``msgstr``, correct every fuzzy entry and remove its "
+"``#, fuzzy`` flag."
+msgstr ""
+"املأ كل ``msgstr`` فارغ، وصحّح كل إدخال fuzzy وأزل منه الوسم ``#, fuzzy``."
+
+#: 8901b4ec070b40269f10cf8a572b896e and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:53
+#: images vdi virtualbox
+msgid "**Step 4: Build the translated docs**"
+msgstr "الخطوة 4: بناء الوثائق المترجمة"
+
+#: 6660b9d2714e4976b8ddce4e3aedfbb0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:60
+#: images vdi virtualbox
+msgid ""
+"``SPHINX_LANG=ar`` makes ``conf.py`` load the right-to-left stylesheet and"
+" the Arabic UI strings. On Windows, ``build-docs.bat html-ar`` sets it for"
+" you."
+msgstr ""
+"يجعل ``SPHINX_LANG=ar`` الملف ``conf.py`` يحمّل ورقة الأنماط الخاصة "
+"بالكتابة من اليمين إلى اليسار ونصوص الواجهة العربية. وعلى Windows، يضبطه "
+"``build-docs.bat html-ar`` نيابةً عنك."
+
+#: and d29fa79a1b8242888791a66cc3d11206
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:63
+#: images vdi virtualbox
+msgid "**Step 5: Review the output**"
+msgstr "الخطوة الخامسة: مراجعة الناتج"
+
+#: and b54ac5f167794b22b3971b0d3fab1ab3
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:65
+#: images vdi virtualbox
+msgid ""
+"Open ``build/html/ar/index.html`` in a browser to check the translation "
+"and the RTL layout. The language switcher in the sidebar expects the "
+"Arabic build in the ``ar/`` folder inside the English build, the same "
+"layout as the published site."
+msgstr ""
+"افتح ``build/html/ar/index.html`` في متصفح للتحقق من الترجمة ومن تخطيط "
+"RTL. يتوقع مُبدِّل اللغة في الشريط الجانبي أن يكون البناء العربي في المجلد"
+" ``ar/`` داخل البناء الإنجليزي، وهو التخطيط نفسه المستخدم في الموقع "
+"المنشور."
+
+#: 801084cfe27e4aada91dcc723474e2d2 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:71
+#: images vdi virtualbox
+msgid "Quick command summary"
+msgstr "ملخص سريع للأوامر"
+
+#: and e0256d9af27345bcaf549c25089772d5
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:77
+#: images vdi virtualbox
+msgid "Task"
+msgstr "المهمة"
+
+#: 0c894bc69a0547c982366202282c48fb and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:78
+#: images vdi virtualbox
+msgid "Command"
+msgstr "الأمر"
+
+#: 4a610dbceb6b4868b3d9c0c101fa71ec and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:79
+#: images vdi virtualbox
+msgid "Extract strings"
+msgstr "استخراج النصوص"
+
+#: and e006ff322605481cacca064b88fd4114
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:80
+#: images vdi virtualbox
+msgid "``python -m sphinx -b gettext source build/gettext``"
+msgstr "``python -m sphinx -b gettext source build/gettext``"
+
+#: 3aa9e3ddc1434224926d8396ad1b7bc8 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:81
+#: images vdi virtualbox
+msgid "Create/update .po files"
+msgstr "إنشاء/تحديث ملفات .po"
+
+#: 91fc1be782104018be7ae315deae8264 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:82
+#: images vdi virtualbox
+msgid "``python -m sphinx_intl update -p build/gettext -l ar``"
+msgstr "``python -m sphinx_intl update -p build/gettext -l ar``"
+
+#: and cf27edaac5f6455abc4af2964c2d81ec
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:83
+#: images vdi virtualbox
+msgid "Build English HTML"
+msgstr "بناء HTML الإنجليزي"
+
+#: 0d58a6b311bf490f930026e50fd74b42 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:84
+#: images vdi virtualbox
+msgid "``python -m sphinx -b html source build/html``"
+msgstr "``python -m sphinx -b html source build/html``"
+
+#: 1fe19b5337d74283a6571a9baf58655c and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:85
+#: images vdi virtualbox
+msgid "Build Arabic HTML"
+msgstr "بناء HTML العربي"
+
+#: and ed252f064aa545fe9fed98adf5798730
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:86
+#: images vdi virtualbox
+msgid ""
+"``SPHINX_LANG=ar python -m sphinx -b html -D language=ar source "
+"build/html/ar``"
+msgstr ""
+"``SPHINX_LANG=ar python -m sphinx -b html -D language=ar source "
+"build/html/ar``"
+
+#: 4eed10706c6f4158a325643ef83b48a9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:90
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 9cdd9c400c3a461ca6667e280f80749b and
+#: guides/Packer_folder/bento-main/docs/source/reference/translation.rst:92
+#: images vdi virtualbox
+msgid ":doc:`contributing` -- how to modify the project"
+msgstr ":doc:`contributing` -- كيفية تعديل المشروع"

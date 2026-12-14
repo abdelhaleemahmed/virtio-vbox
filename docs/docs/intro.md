@@ -22,7 +22,7 @@ HCL templates. The resulting `.box` files can be used directly with
 
 | Provider | Format | Notes |
 |---|---|---|
-| VirtualBox | `.box` (VDI disk) | Default; supports compact/shrink |
+| VirtualBox | `.box` (VMDK disk, converted to VDI on first `vagrant up`) | Default; the VDI supports compact/shrink |
 | VMware | `.box` (VMDK) | Requires VMware provider plugin |
 | Parallels | `.box` | macOS only |
 | QEMU/libvirt | `.box` (qcow2) | KVM acceleration |

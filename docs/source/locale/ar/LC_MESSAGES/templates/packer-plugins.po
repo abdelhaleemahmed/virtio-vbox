@@ -1,0 +1,501 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 4711b4d3326d49f29fb9e6f3c95717ae and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:2
+#: images vdi virtualbox
+msgid "Packer Plugins (pkr-plugins.pkr.hcl)"
+msgstr "إضافات Packer (pkr-plugins.pkr.hcl)"
+
+#: 8ff8e0d0c9364bafab51fa68f59ac087 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:4
+#: images vdi virtualbox
+msgid ""
+"The plugins file declares the Packer plugins required to build boxes."
+msgstr "ملف الإضافات يعلن عن إضافات Packer المطلوبة لبناء الصناديق."
+
+#: 25647c5c28c64866b7b1f07ab379f91c and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:8
+#: images vdi virtualbox
+msgid "Full plugin list"
+msgstr "القائمة الكاملة للإضافات"
+
+#: 3f9b279107b840e6b171ba83c64dfec7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:10
+#: images vdi virtualbox
+msgid "pkr-plugins.pkr.hcl"
+msgstr "pkr-plugins.pkr.hcl"
+
+#: a820629a6f0343b69fcb89491d369944 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:16
+#: images vdi virtualbox
+msgid "Plugin descriptions"
+msgstr "وصف الإضافات"
+
+#: 4f461365e0494d29959185ed0e6dd261 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:22
+#: images vdi virtualbox
+msgid "Plugin"
+msgstr "إضافة"
+
+#: 9dd1b0a23dfe4a189c7e5011e25ab1f2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:23
+#: images vdi virtualbox
+msgid "Version"
+msgstr "النسخة"
+
+#: 10a60f63555242bd8d232bb70576dc66 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:24
+#: images vdi virtualbox
+msgid "Purpose"
+msgstr "الغرض"
+
+#: and e1b192e61052451f82ba6c0269a4216b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:25
+#: images vdi virtualbox
+msgid "``stromweld/host-info``"
+msgstr "``stromweld/host-info``"
+
+#: and f191afbc70dc4dc98118c2e13d777ec9
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:26
+#: images vdi virtualbox
+msgid ">= 1.0.0"
+msgstr ">= 1.0.0"
+
+#: 9fa8bde27da64e2aa316c792934136e5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:27
+#: images vdi virtualbox
+msgid ""
+"Data source that detects the host OS type. Used by ``pkr-sources.pkr.hcl``"
+" to set platform-specific defaults (e.g., macOS-specific QEMU paths)."
+msgstr ""
+"مصدر البيانات الذي يكتشف نوع نظام التشغيل المضيف. يستخدم بواسطة ``pkr-"
+"sources.pkr.hcl`` لتحديد القيم الافتراضية الخاصة بالمنصة (على سبيل المثال،"
+" مسارات QEMU الخاصة بـ macOS)."
+
+#: 3085e5f0a50243c59c9201afdaf6897a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:29
+#: images vdi virtualbox
+msgid "``hashicorp/hyperv``"
+msgstr "hashicorp/hyperv"
+
+#: 0322506d62114e4fbf6b3e2b8a3c6d34 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:30
+#: images vdi virtualbox
+msgid ">= 1.0.3"
+msgstr ">= 1.0.3"
+
+#: 5e04696264fc404fabdcae5f41536cc9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:31
+#: images vdi virtualbox
+msgid ""
+"Hyper-V builder. Not used in this project but required by the template."
+msgstr ""
+"مترجم هايبر-في. لا يُستخدم في هذا المشروع ولكنه مطلوب من قبل القالب."
+
+#: 6df048de1eba4b209ca326a8758edbd8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:32
+#: images vdi virtualbox
+msgid "``parallels/parallels``"
+msgstr "``parallels/parallels``"
+
+#: 7509b3f692eb4b009685b454d9dee7dc and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:33
+#: images vdi virtualbox
+msgid ">= 1.1.6"
+msgstr ">= 1.1.6"
+
+#: 120199dd5c664ac0b6bc70dc1717fe3f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:34
+#: images vdi virtualbox
+msgid "Parallels Desktop builder. Not used in this project."
+msgstr "مبني Parallels Desktop. لا يستخدم في هذا المشروع."
+
+#: 940c91eacde7499e8da24b4caacf88d2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:35
+#: images vdi virtualbox
+msgid "``hashicorp/qemu``"
+msgstr "``hashicorp/qemu``"
+
+#: 0615a1d920444caea0c3a9a4585143dc 9c918324aa014ed68b1097755a2b3d26 and
+#: b499110c925244d498613cdd6222aa1c
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:36
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:42
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:50
+#: images vdi virtualbox
+msgid ">= 1.1.0"
+msgstr ">= 1.1.0"
+
+#: 1421f22b555141049d34fc976afa1bf7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:37
+#: images vdi virtualbox
+msgid "QEMU/KVM builder. Not used in this project."
+msgstr "مترجم QEMU/KVM. لا يستخدم في هذا المشروع."
+
+#: and eaa8b7ca54a34fdf978ee5baa58baa8e
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:38
+#: images vdi virtualbox
+msgid "``naveenrajm7/utm``"
+msgstr "``naveenrajm7/utm``"
+
+#: and e33ed077b5d3473f88f0f325df019da2
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:39
+#: images vdi virtualbox
+msgid ">= 0.4.0"
+msgstr ">= 0.4.0"
+
+#: a979c6691074432fab4b2762967933b0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:40
+#: images vdi virtualbox
+msgid "UTM (macOS virtualization) builder. Not used in this project."
+msgstr "باني UTM (الافتراضية على نظام macOS). لا يستخدم في هذا المشروع."
+
+#: and d9a1f1ad381048dbba4f5954fece9c5b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:41
+#: images vdi virtualbox
+msgid "``hashicorp/vagrant``"
+msgstr "``hashicorp/vagrant``"
+
+#: 31989d7a7c8442f19476433fa2567d4d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:43
+#: images vdi virtualbox
+msgid ""
+"Vagrant post-processor. Packages the VM into a ``.box`` file. "
+"**Essential** for this project."
+msgstr ""
+"معالج ما بعد الVagrant. يقوم بتعبئة الجهاز الافتراضي في ملف \" .box \". "
+"**مهم للغاية** لهذا المشروع."
+
+#: 711e4f35d363482e8704bbe7769bc5c4 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:45
+#: images vdi virtualbox
+msgid "``hashicorp/virtualbox``"
+msgstr "``hashicorp/virtualbox``"
+
+#: and e5c275c2478940ea98ea59c3793452a9
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:46
+#: images vdi virtualbox
+msgid ">= 1.1.2"
+msgstr ">= 1.1.2"
+
+#: 0b49a52a24114640afb96a21970de01d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:47
+#: images vdi virtualbox
+msgid ""
+"VirtualBox builder. Provides ``virtualbox-iso`` and ``virtualbox-ovf`` "
+"source types. **Essential** for this project."
+msgstr ""
+"مترجم برنامج VirtualBox. يوفر أنواع المصادر \"virtualbox-iso\" و "
+"\"virtualbox-ovf\". **ضرورية** لهذا المشروع."
+
+#: 5f581aa124854d76903cdeff59fa1171 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:49
+#: images vdi virtualbox
+msgid "``hashicorp/vmware``"
+msgstr "``hashicorp/vmware``"
+
+#: 249a59fefff44c9e9478136701ddedf9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:51
+#: images vdi virtualbox
+msgid "VMware builder. Not used in this project."
+msgstr "مترجم البناء الخاص بـ VMware. لا يستخدم في هذا المشروع."
+
+#: 037f712d5ec04089a1ff3113d359d235 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:52
+#: images vdi virtualbox
+msgid "``rgl/windows-update``"
+msgstr "``rgl/windows-update``"
+
+#: a843373d33944eb6b7910d308916dfa8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:53
+#: images vdi virtualbox
+msgid ">= 0.14.1"
+msgstr ">= 0.14.1"
+
+#: and de86e0db8ee94441b9fcde68f176f825
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:54
+#: images vdi virtualbox
+msgid ""
+"Windows Update provisioner. Required for Windows builds. Installed for all"
+" builds because the plugin system requires all declared plugins to be "
+"present."
+msgstr ""
+"مزود تحديث Windows. مطلوب لبناء Windows. يتم تثبيته لجميع البناءات لأن "
+"نظام الإضافات يتطلب وجود جميع الإضافات المعلنة."
+
+#: 51e28fcd16b64dbea4e8625e827c46bb and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:59
+#: images vdi virtualbox
+msgid "Installing plugins"
+msgstr "تثبيت الإضافات"
+
+#: and eadea254a98446a5b3f0d67d03703d1b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:61
+#: images vdi virtualbox
+msgid "Run ``packer init`` to download all declared plugins:"
+msgstr "قم بتشغيل الأمر \"packer init\" لتنزيل جميع الإضافات المعلنة."
+
+#: a433d6727fb6446cab66e0e143625c43 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:68
+#: images vdi virtualbox
+msgid "This downloads plugins to the Packer plugin directory:"
+msgstr "هذا يقوم بتحميل الإضافات إلى دليل إضافات Packer:"
+
+#: and c502e653bdd840d39c89961cc8ba2333
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:70
+#: images vdi virtualbox
+msgid "**Linux/macOS**: ``~/.config/packer/plugins/``"
+msgstr "**Linux/macOS**: ``~/.config/packer/plugins/``"
+
+#: 4f7c0132e42940499bbd1ff1fd6ab0b7 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:71
+#: images vdi virtualbox
+msgid "**Windows**: ``%APPDATA%\\packer\\plugins\\``"
+msgstr "**Windows**: ``%APPDATA%\\packer\\plugins\\``"
+
+#: 0c770e251a604da4b132a9820d7c5ae5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:73
+#: images vdi virtualbox
+msgid ""
+"The ``-upgrade`` flag ensures you have the latest compatible version of "
+"each plugin."
+msgstr "العلم ``-upgrade`` يضمن أن لديك أحدث نسخة متوافقة من كل إضافة."
+
+#: and b3e7d1e8f3384986bde32449adddf0fd
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:77
+#: images vdi virtualbox
+msgid "Plugin version constraints"
+msgstr "قيود إصدار المكونات الإضافية"
+
+#: afe2200469cb4f60a6a09e1803309b53 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:79
+#: images vdi virtualbox
+msgid ""
+"The ``>=`` version constraint means \"this version or any newer compatible"
+" version.\" Packer uses semantic versioning, so ``>= 1.1.2`` accepts "
+"``1.1.2``, ``1.1.3``, ``1.2.0``, etc., but not ``2.0.0``."
+msgstr ""
+"قيود الإصدار \">=\" تعني \"هذه النسخة أو أي نسخة متوافقة أحدث\". يستخدم "
+"Packer ترقيم الإصدارات الدلالي، لذا فإن القيد \">= 1.1.2\" يقبل \"1.1.2\"،"
+" \"1.1.3\"، \"1.2.0\" وما إلى ذلك، ولكن ليس \"2.0.0\"."
+
+#: 709afd6d9f8645929a75f19ad5633474 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:83
+#: images vdi virtualbox
+msgid "To pin to an exact version (not recommended unless debugging):"
+msgstr "لتثبيت على إصدار دقيق (لا يُنصح به إلا للتصحيح):"
+
+#: 14d7e2b778344d4aa2acf3766cb39e3e and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:94
+#: images vdi virtualbox
+msgid "Why all plugins are declared"
+msgstr "لماذا يتم إعلان جميع الإضافات؟"
+
+#: 7508fdd9611548099a1d138412aac502 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:96
+#: images vdi virtualbox
+msgid ""
+"Even though we only use ``virtualbox-iso`` and ``vagrant``, all plugins "
+"are declared because:"
+msgstr ""
+"مع أن نستخدم فقط \"virtualbox-iso\" و \"vagrant\"، يتم الإعلان عن جميع "
+"الإضافات بسبب:"
+
+#: and fffbb39356f54cd8bf26450798d2d90a
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:98
+#: images vdi virtualbox
+msgid ""
+"The HCL templates reference all source types (``hyperv-iso``, ``qemu``, "
+"etc.)."
+msgstr ""
+"قوالب HCL تشير إلى جميع أنواع المصادر (``hyperv-iso`` ، ``qemu`` ، إلخ)."
+
+#: and fa8941886eda4b18af302d5baf18f288
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:99
+#: images vdi virtualbox
+msgid ""
+"Packer validates all source blocks at parse time, even if they are not "
+"selected for the build."
+msgstr ""
+"يؤكد المعبئ جميع الكتل المصدرية في وقت التحليل، حتى لو لم يتم اختيارها "
+"للبناء."
+
+#: 82c9131a05f34824bad32299379b1a72 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:101
+#: images vdi virtualbox
+msgid "Missing plugin declarations cause parse errors."
+msgstr "تسبب إعلانات المكونات المفقودة أخطاء في التحليل."
+
+#: and c59e0a486745420e8d7462c7ecc4a84f
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:103
+#: images vdi virtualbox
+msgid ""
+"The ``-only=\"virtualbox-iso.vm\"`` flag on ``packer build`` selects which"
+" source to actually build, but all plugins must be installed for parsing "
+"to succeed."
+msgstr ""
+"يحدد الخيار ``-only=\"virtualbox-iso.vm\"`` في ``packer build`` المصدر "
+"الذي سيُبنى فعليًا، لكن يجب تثبيت جميع الإضافات حتى ينجح التحليل."
+
+#: 99ceda8a2b934a5888769cd0808ea7f2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:108
+#: images vdi virtualbox
+msgid "The ``disk_format`` fork of the VirtualBox plugin"
+msgstr ""
+"النسخة المشتقة (fork) من إضافة VirtualBox ذات الخيار ``disk_format``"
+
+#: 391f05736bca46d0800825b42cba07d3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:110
+#: images vdi virtualbox
+msgid ""
+"The templates in this repository use the official "
+"``github.com/hashicorp/virtualbox`` plugin, as declared in ``pkr-"
+"plugins.pkr.hcl``. The upstream plugin always creates the build VM's disk "
+"as a VDI and has no option to change that."
+msgstr ""
+"تستخدم القوالب في هذا المستودع الإضافة الرسمية "
+"``github.com/hashicorp/virtualbox`` ، كما هو معرَّف في ``pkr-"
+"plugins.pkr.hcl``. وتنشئ الإضافة الأصلية قرص الجهاز الافتراضي الخاص "
+"بالبناء دائمًا بصيغة VDI ولا تتيح أي خيار لتغيير ذلك."
+
+#: 5bf9c301663a48bca2af989f39e67164 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:114
+#: images vdi virtualbox
+msgid ""
+"A fork, ``github.com/abdelhaleemahmed/virtualbox`` (current release "
+"v1.2.1, which is upstream 1.1.6 plus ``disk_format``; source: "
+"https://github.com/abdelhaleemahmed/packer-plugin-virtualbox), adds a "
+"single option, ``disk_format``, to the ``virtualbox-iso`` builder. It was "
+"proposed upstream as `hashicorp/packer-plugin-virtualbox#176 "
+"<https://github.com/hashicorp/packer-plugin-virtualbox/pull/176>`_."
+msgstr ""
+"تضيف نسخة مشتقة (fork)، وهي ``github.com/abdelhaleemahmed/virtualbox`` "
+"(إصدارها الحالي v1.2.1، وهو الإصدار الأصلي 1.1.6 مضافًا إليه "
+"``disk_format`` ؛ المصدر: https://github.com/abdelhaleemahmed/packer-"
+"plugin-virtualbox)، خيارًا واحدًا هو ``disk_format`` إلى الباني "
+"``virtualbox-iso``. وقد اقتُرحت على المشروع الأصلي في `hashicorp/packer-"
+"plugin-virtualbox#176 <https://github.com/hashicorp/packer-plugin-"
+"virtualbox/pull/176>`_."
+
+#: 08cba2df51074a2ba7306d9fc8256b62 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:120
+#: images vdi virtualbox
+msgid ""
+"``disk_format`` selects the format of the disks created **during the "
+"build**: ``VDI`` (the default, same as upstream), ``VMDK`` or ``VHD``."
+msgstr ""
+"يحدد ``disk_format`` صيغة الأقراص المنشأة **أثناء البناء**: ``VDI`` "
+"(الافتراضي، كما في الأصل)، أو ``VMDK`` ، أو ``VHD``."
+
+#: 9fb27581bbdb4824ba2ed7cd7fa6567a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:122
+#: images vdi virtualbox
+msgid ""
+"It does **not** change the exported box. ``VBoxManage export`` always "
+"writes VMDK, so a box built with the fork still contains a VMDK disk."
+msgstr ""
+"وهو **لا** يغيّر الصندوق المُصدَّر. إذ يكتب ``VBoxManage export`` دائمًا "
+"بصيغة VMDK، لذا يظل الصندوق المبني بالنسخة المشتقة يحتوي على قرص VMDK."
+
+#: 9b645af1dea2405b8437f0d04a07a5f8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:124
+#: images vdi virtualbox
+msgid ""
+"An earlier version of the fork also converted the exported disk to VDI. "
+"That was dropped, because VirtualBox's OVF importer accepts only VMDK and "
+"RAW disks -- importing an OVF whose disk is a VDI fails with::"
+msgstr ""
+"كانت نسخة سابقة من النسخة المشتقة تحوّل أيضًا القرص المُصدَّر إلى VDI. وقد"
+" أُلغي ذلك، لأن مستورد OVF في VirtualBox لا يقبل إلا أقراص VMDK وRAW -- إذ"
+" يفشل استيراد ملف OVF قرصه بصيغة VDI بالرسالة::"
+
+#: and f58ccafd8aa94a2180629dcce70961ce
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:131
+#: images vdi virtualbox
+msgid ""
+"This is why the boxes ship a VMDK and the embedded Vagrantfile converts it"
+" to VDI on the first ``vagrant up`` (see :doc:`/features/vdi-conversion`)."
+msgstr ""
+"لهذا تأتي الصناديق بقرص VMDK، ويحوّله ملف Vagrantfile المضمَّن إلى VDI عند"
+" أول ``vagrant up`` (راجع :doc:`/features/vdi-conversion`)."
+
+#: a45fab2a90d04e16b04f5c3ac0cbc873 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:135
+#: images vdi virtualbox
+msgid "When to use it"
+msgstr "متى تستخدمها"
+
+#: 93972352d9ad4f9c952323b5fa6d7ea3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:137
+#: images vdi virtualbox
+msgid ""
+"Use the fork only if you need the build-time disk in a format other than "
+"VDI -- for example a VHD or VMDK working disk for tooling on the build "
+"host that reads those formats, or to keep the build disk in the same "
+"format as the exported one. For the boxes in this repository it makes no "
+"difference to the result, so the official plugin is used."
+msgstr ""
+"لا تستخدم النسخة المشتقة إلا إذا احتجت إلى قرص وقت البناء بصيغة غير VDI --"
+" مثل قرص عمل بصيغة VHD أو VMDK لأدوات على جهاز البناء تقرأ تلك الصيغ، أو "
+"للإبقاء على قرص البناء بالصيغة نفسها للقرص المُصدَّر. أما بالنسبة إلى "
+"الصناديق في هذا المستودع فلا فرق في النتيجة، لذا تُستخدم الإضافة الرسمية."
+
+#: and fc10236d954243ec99ec336607dad7df
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:142
+#: images vdi virtualbox
+msgid ""
+"To try it, change the ``virtualbox`` entry in ``pkr-plugins.pkr.hcl`` and "
+"set the option in the ``virtualbox-iso`` source:"
+msgstr ""
+"لتجربتها، غيّر مدخل ``virtualbox`` في ``pkr-plugins.pkr.hcl`` واضبط الخيار"
+" في المصدر ``virtualbox-iso``:"
+
+#: and d376628a7f3742c38b841d6de929993c
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:159
+#: images vdi virtualbox
+msgid ""
+"Then run ``packer init -upgrade .`` again. The ``vbox_disk_format`` "
+"variable in ``pkr-variables.pkr.hcl`` is not connected to the source "
+"block; wire it to ``disk_format`` yourself if you want to set the format "
+"from a pkrvars file."
+msgstr ""
+"ثم شغّل ``packer init -upgrade .`` مجددًا. المتغير ``vbox_disk_format`` في"
+" ``pkr-variables.pkr.hcl`` غير مرتبط بكتلة المصدر؛ اربطه بـ "
+"``disk_format`` بنفسك إن أردت ضبط الصيغة من ملف pkrvars."
+
+#: 2e25d1f66e2b4217b58790cb5a0e741e and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:165
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 99933100e3bd4aacbec806482f3b3b46 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:167
+#: images vdi virtualbox
+msgid ":doc:`packer-sources` -- source blocks that use these plugins"
+msgstr ":doc:`packer-sources` -- كتل المصدر التي تستخدم هذه الإضافات"
+
+#: 6c2e01cfb7e3440baaaa9df42115ef0b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-plugins.rst:168
+#: images vdi virtualbox
+msgid ":doc:`/getting-started/prerequisites` -- installation instructions"
+msgstr ":doc:`/getting-started/prerequisites` -- تعليمات التثبيت"

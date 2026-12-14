@@ -488,6 +488,12 @@ source "virtualbox-iso" "vm" {
   guest_additions_path      = var.vbox_guest_additions_path
   guest_additions_mode      = local.vbox_guest_additions_mode
   guest_additions_interface = var.vbox_guest_additions_interface
+  # Optional override of the Guest Additions ISO. When null (default), Packer
+  # auto-uses the host's bundled VBoxGuestAdditions.iso (unchanged behavior).
+  # Set vbox_guest_additions_url to use a different/newer GA ISO -- e.g. when the
+  # host's GA version cannot compile against the guest kernel.
+  guest_additions_url       = var.vbox_guest_additions_url
+  guest_additions_sha256    = var.vbox_guest_additions_sha256
   guest_os_type             = var.vbox_guest_os_type
   hard_drive_interface      = local.vbox_hard_drive_interface
   iso_interface             = local.vbox_iso_interface
@@ -500,6 +506,10 @@ source "virtualbox-iso" "vm" {
   # Source block common options
   boot_command     = var.vbox_boot_command == null ? local.default_boot_command : var.vbox_boot_command
   boot_wait        = var.vbox_boot_wait == null ? local.default_boot_wait : var.vbox_boot_wait
+  # Delay between groups of scancodes when typing the boot command. Default null
+  # (= packer default 0, fast). On hosts that drop scancodes (flaky VBox), set this
+  # in the pkrvars (e.g. "250ms") so long boot commands type reliably.
+  boot_keygroup_interval = var.boot_keygroup_interval
   cd_content       = var.cd_content
   cd_files         = local.cd_files
   cd_label         = var.cd_label

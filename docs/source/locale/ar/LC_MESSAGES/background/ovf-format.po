@@ -1,0 +1,324 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 258c5090223340049a1e07e5ebf6e8d8 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:2
+#: images vdi virtualbox
+msgid "OVF Format and VMDK Requirement"
+msgstr "صيغة OVF ومتطلب VMDK"
+
+#: and c09d2dd2b32347849ba57acf567da8a2
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page explains why Packer exports VMs with VMDK disks and why we must "
+"convert to VDI after the fact."
+msgstr ""
+"هذه الصفحة تشرح لماذا تصدر Packer الآلات الافتراضية بأقراص VMDK ولماذا يجب"
+" علينا التحويل إلى VDI بعد ذلك."
+
+#: 00436494a7c647908b8038cacebd5a12 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:9
+#: images vdi virtualbox
+msgid "What is OVF?"
+msgstr "ما هو OVF؟"
+
+#: 4a0ff6cad3294d9e983fa936ee3acb8f and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:11
+#: images vdi virtualbox
+msgid ""
+"OVF (Open Virtualization Format) is a packaging standard for distributing "
+"virtual machine images across hypervisors. It was developed by the DMTF "
+"(Distributed Management Task Force) and is defined in the `OVF "
+"specification (DSP0243) <https://www.dmtf.org/standards/ovf>`_."
+msgstr ""
+"OVF (صيغة الافتراض المفتوحة) هو معيار لتعبئة صور الآلات الافتراضية "
+"لتوزيعها عبر المشرفين الافتراضيين. تم تطويره بواسطة DMTF (مجموعة عمل إدارة"
+" التوزيع) ويتم تعريفه في `مواصفات OVF (DSP0243) "
+"<https://www.dmtf.org/standards/ovf>`_."
+
+#: 40a0d7c24ca9492bb9d21d2b435c80b9 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:16
+#: images vdi virtualbox
+msgid "An OVF package consists of:"
+msgstr "يتكون الحزمة من:"
+
+#: 4c9bf8725484416a8a89905710183307 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:18
+#: images vdi virtualbox
+msgid ""
+"**OVF descriptor** (``.ovf``): an XML file describing the VM configuration"
+" (CPUs, RAM, network adapters, disk controllers)"
+msgstr ""
+"وصف OVF (`.ovf`): ملف XML يصف تكوين الجهاز الافتراضي (المعالج، الذاكرة "
+"العشوائية، محولات الشبكة، وحدات تحكم الأقراص)"
+
+#: 0af2b0480bb0472ab369875acf926f4a and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:20
+#: images vdi virtualbox
+msgid "**Virtual disk files** (``.vmdk``): the actual disk images"
+msgstr ""
+"الملفات الخاصة بالأقراص الافتراضية (``.vmdk``): الصور الفعلية للأقراص"
+
+#: 7aa801f774b34cffa257ed7725aaf235 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:21
+#: images vdi virtualbox
+msgid "**Manifest** (``.mf``): SHA checksums of all files (optional)"
+msgstr "**المنافذ** (``.mf``): مجموع التحقق SHA لجميع الملفات (اختياري)"
+
+#: 7355db660d91421192c93c458220b341 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:22
+#: images vdi virtualbox
+msgid "**Certificate** (``.cert``): digital signature (optional)"
+msgstr "شهادة (`.cert`): توقيع رقمي (اختياري)"
+
+#: and c8b79baf31944e71925e26c67b4fc4c2
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:24
+#: images vdi virtualbox
+msgid "An OVA file is simply a TAR archive containing all of the above."
+msgstr "ملف OVA هو ببساطة أرشيف TAR يحتوي على جميع ما سبق."
+
+#: 347c5f10e15e4e8c9f917609bcef4e00 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:28
+#: images vdi virtualbox
+msgid "Why the box disk is VMDK"
+msgstr "لماذا يكون قرص الصندوق بصيغة VMDK"
+
+#: 03c1435747e54850a303cbcf7d8b5715 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:30
+#: images vdi virtualbox
+msgid ""
+"The OVF descriptor names each disk's format with a URI, and in practice "
+"VMDK "
+"(``http://www.vmware.com/interfaces/specifications/vmdk.html#streamOptimized``)"
+" is the format every OVF tool understands. Two VirtualBox behaviours make "
+"it the only practical choice for a Vagrant box:"
+msgstr ""
+"يحدّد واصف OVF صيغة كل قرص باستخدام URI، وعمليًا فإن VMDK "
+"(``http://www.vmware.com/interfaces/specifications/vmdk.html#streamOptimized``)"
+" هي الصيغة التي تفهمها كل أدوات OVF. وهناك سلوكان في VirtualBox يجعلانها "
+"الخيار العملي الوحيد لصندوق Vagrant:"
+
+#: and c36e6459c99744e09bf34f1a72547716
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:35
+#: images vdi virtualbox
+msgid ""
+"**Export always writes VMDK.** ``VBoxManage export`` -- which Packer uses "
+"-- converts the disk to a stream-optimized VMDK regardless of the VM's "
+"internal disk format."
+msgstr ""
+"**التصدير يكتب دائمًا بصيغة VMDK.** يحوّل ``VBoxManage export`` -- الذي "
+"يستخدمه Packer -- القرص إلى VMDK مُحسَّن للتدفق (stream-optimized) بغض "
+"النظر عن صيغة القرص الداخلية للجهاز الافتراضي."
+
+#: 9e0b29ee14604516a75262df0cce90c1 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:37
+#: images vdi virtualbox
+msgid ""
+"**Import accepts only VMDK and RAW.** VirtualBox's OVF importer rejects "
+"any other disk format. This was verified by importing an OVF whose disk is"
+" a VDI:"
+msgstr ""
+"**الاستيراد يقبل VMDK وRAW فقط.** يرفض مستورد OVF في VirtualBox أي صيغة "
+"قرص أخرى. وقد جرى التحقق من ذلك باستيراد ملف OVF قرصه بصيغة VDI:"
+
+#: 12cff20493b94bf185b7b3c5e59180d4 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:45
+#: images vdi virtualbox
+msgid ""
+"VMDK is also the most portable format: VMware, VirtualBox, QEMU and most "
+"other hypervisors read it, while VDI is VirtualBox-only."
+msgstr ""
+"كما أن VMDK هي الصيغة الأكثر قابلية للنقل: إذ تقرؤها VMware وVirtualBox "
+"وQEMU ومعظم برامج المحاكاة الافتراضية الأخرى، بينما VDI خاصة بـ VirtualBox"
+" وحده."
+
+#: 72cb2c5de08847e68e514593dfb8d339 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:50
+#: images vdi virtualbox
+msgid "VirtualBox OVF export behavior"
+msgstr "سلوك تصدير OVF لـ VirtualBox"
+
+#: and bd7a19213a244ef391906172c3456257
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:52
+#: images vdi virtualbox
+msgid ""
+"When VirtualBox exports a VM to OVF/OVA (which is what Packer's "
+"``vagrant`` post-processor does), it:"
+msgstr ""
+"عند تصدير VirtualBox لـ VM إلى OVF/OVA (وهو ما يفعله معالج ما بعد "
+"\"vagrant\" في Packer)، فإنه يقوم بما يلي:"
+
+#: 70fc2afdecdb411889c114c6e44f27b8 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:55
+#: images vdi virtualbox
+msgid ""
+"Converts the VM's disk to VMDK format (regardless of the internal format)."
+msgstr ""
+"يحول القرص الخاص بالآلة الافتراضية إلى تنسيق VMDK (بغض النظر عن التنسيق "
+"الداخلي)."
+
+#: 07ee8189cd8f4a09a61e33bb973b7ce9 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:56
+#: images vdi virtualbox
+msgid "Writes an OVF descriptor with the VM configuration."
+msgstr "يكتب وصف OVF مع تكوين الجهاز الافتراضي."
+
+#: 9d5bebec7dae467f8d5e2a3ddd362fd8 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:57
+#: images vdi virtualbox
+msgid "Packages everything into the output directory."
+msgstr "يجمع كل شيء في دليل الإخراج."
+
+#: and d5e14b3b07594b1584ed1614c9664b05
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:59
+#: images vdi virtualbox
+msgid ""
+"This means even if you could build with VDI during the Packer build phase,"
+" the post-processor would convert it back to VMDK for the box file."
+msgstr ""
+"هذا يعني أنه حتى لو تمكنت من البناء باستخدام VDI خلال مرحلة بناء Packer، "
+"فإن المعالج اللاحق سيعيده إلى VMDK لملف الصندوق."
+
+#: 130268085c034faaa93fad01ccaccacd and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:62
+#: images vdi virtualbox
+msgid ""
+"You can verify this by examining a ``.box`` file (which is a TAR archive):"
+msgstr "يمكنك التحقق من ذلك عن طريق فحص ملف \"box\" (.box) (وهو أرشيف تار)."
+
+#: 312a02a150f84322b649919707202c86 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:78
+#: images vdi virtualbox
+msgid "Packer source block evidence"
+msgstr "دليل كتلة المصدر للحاوية"
+
+#: 7354ca8a32134664a9dc45ef3eccccd3 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:80
+#: images vdi virtualbox
+msgid "Looking at the VirtualBox source block in ``pkr-sources.pkr.hcl``:"
+msgstr "النظر إلى كتلة مصدر VirtualBox في \"pkr-sources.pkr.hcl\":"
+
+#: 44093143c116419cb26be94dc2d04ba9 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:90
+#: images vdi virtualbox
+msgid ""
+"Notice there is no ``format`` option. The Packer VirtualBox builder always"
+" creates the disk in the format VirtualBox uses internally during the "
+"build, then the post-processor exports to OVF (which forces VMDK)."
+msgstr ""
+"ملاحظة أنه لا يوجد خيار \"تنسيق\". يقوم باني Packer VirtualBox دائمًا "
+"بإنشاء القرص بالتنسيق الذي يستخدمه VirtualBox داخليًا أثناء البناء، ثم "
+"يقوم المعالج اللاحق بتصدير إلى OVF (الذي يجبر على VMDK)."
+
+#: and db99ad4368a547059b663dd5833bae46
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:94
+#: images vdi virtualbox
+msgid ""
+"The ``vbox_disk_format`` variable exists in the variables file but is not "
+"wired into the source block. Even when the build disk format is changed "
+"(see :doc:`/templates/packer-plugins`), the export still produces VMDK."
+msgstr ""
+"المتغير ``vbox_disk_format`` موجود في ملف المتغيرات لكنه غير موصول بكتلة "
+"المصدر. وحتى عند تغيير صيغة قرص البناء (انظر :doc:`/templates/packer-"
+"plugins`)، يظل التصدير يُنتج VMDK."
+
+#: 8452882b7c8341afb172a3b2c3028474 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:100
+#: images vdi virtualbox
+msgid "The conversion solution"
+msgstr "الحل لتحويل"
+
+#: and e24e5522e86643ff8f51d44c9a0b96b0
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:102
+#: images vdi virtualbox
+msgid ""
+"Since the box file always contains VMDK, the conversion must happen at "
+"``vagrant up`` time:"
+msgstr ""
+"بما أن ملف الصندوق يحتوي دائمًا على VMDK، يجب أن يحدث التحويل في وقت تشغيل"
+" الأمر \"vagrant up\"."
+
+#: 699bdc2883f54fb3b1e8d68d4db943f0 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:122
+#: images vdi virtualbox
+msgid "See :doc:`/features/vdi-conversion` for the trigger implementation."
+msgstr "انظر إلى :doc:`/features/vdi-conversion` لتنفيذ المُحفِّز."
+
+#: 9bf27fc377544c91a9edf2ee07fbbf41 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:126
+#: images vdi virtualbox
+msgid "Could we avoid VMDK entirely?"
+msgstr "هل يمكننا تجنب استخدام VMDK تمامًا؟"
+
+#: 80edcb682e814bf29af71350dc11b466 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:128
+#: images vdi virtualbox
+msgid ""
+"Not for a box that Vagrant imports. Vagrant's VirtualBox provider imports "
+"the box's ``box.ovf`` with VirtualBox's OVF importer, and that importer "
+"accepts only VMDK and RAW disks. A box that contains a VDI -- whether "
+"produced by repackaging the exported box or by a modified Packer plugin --"
+" fails at ``vagrant up`` with the ``Unsupported format for virtual disk "
+"image`` error shown above."
+msgstr ""
+"ليس لصندوق يستورده Vagrant. إذ يستورد مزوّد VirtualBox في Vagrant ملف "
+"``box.ovf`` الخاص بالصندوق باستخدام مستورد OVF في VirtualBox، وهذا "
+"المستورد لا يقبل إلا أقراص VMDK وRAW. لذا فإن الصندوق الذي يحتوي على VDI "
+"-- سواء نتج عن إعادة تحزيم الصندوق المُصدَّر أو عن إضافة Packer معدّلة -- "
+"يفشل عند ``vagrant up`` مع الخطأ ``Unsupported format for virtual disk "
+"image`` الموضّح أعلاه."
+
+#: 35666dec45c64716b461fedee78a7b72 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:134
+#: images vdi virtualbox
+msgid ""
+"The conversion therefore has to happen after the import, which is what the"
+" trigger in the embedded Vagrantfile does. It keeps the standard Packer "
+"workflow intact and handles the conversion transparently. The Packer "
+"plugin's ``disk_format`` option (available in a fork, see "
+":doc:`/templates/packer-plugins`) changes only the disk format used during"
+" the build, not the exported box."
+msgstr ""
+"لذلك يجب أن يتم التحويل بعد الاستيراد، وهو ما يقوم به المُحفِّز في ملف "
+"Vagrantfile المضمَّن. فهو يُبقي سير عمل Packer القياسي سليمًا ويتولى "
+"التحويل بشكل شفاف. أما الخيار ``disk_format`` في إضافة Packer (المتاح في "
+"نسخة مشتقة (fork)، انظر :doc:`/templates/packer-plugins`) فلا يغيّر إلا "
+"صيغة القرص المستخدمة أثناء البناء، وليس الصندوق المُصدَّر."
+
+#: and bd73651ff3c9462f9b4d0c180efb2ee7
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:142
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 7fa4443d82ad4988937b3b9bcc6f9c2f and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:144
+#: images vdi virtualbox
+msgid ":doc:`vdi-vs-vmdk` -- format comparison"
+msgstr ":doc:`vdi-vs-vmdk` -- مقارنة التنسيق"
+
+#: 8bc2e20968784d7a80b8009243390fd5 and
+#: guides/Packer_folder/bento-main/docs/source/background/ovf-format.rst:145
+#: images vdi virtualbox
+msgid ":doc:`/features/vdi-conversion` -- the conversion trigger"
+msgstr ":doc:`/features/vdi-conversion` -- المُحفِّز لعملية التحويل"

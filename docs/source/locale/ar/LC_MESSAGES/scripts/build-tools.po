@@ -1,0 +1,239 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/build-tools.rst:2
+msgid "build_tools.sh"
+msgstr "أدوات البناء.ش"
+
+#: ../../source/scripts/build-tools.rst:4
+msgid ""
+"This script installs the compilation tools needed to build VirtualBox "
+"Guest Additions kernel modules."
+msgstr ""
+"هذا النص يقوم بتثبيت أدوات التجميع اللازمة لبناء وحدات نواة إضافات ضيف "
+"VirtualBox."
+
+#: ../../source/scripts/build-tools.rst:7
+msgid "**Path**: ``scripts/_common/build_tools.sh``"
+msgstr "**المسار**: ``scripts/_common/build_tools.sh``"
+
+#: ../../source/scripts/build-tools.rst:9
+msgid "**Customized**: No (upstream Bento)"
+msgstr "**مخصص**: لا (بنكو من المصدر العلوي)"
+
+#: ../../source/scripts/build-tools.rst:13
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/build-tools.rst:15
+msgid "scripts/_common/build_tools.sh"
+msgstr "scripts/_common/build_tools.sh"
+
+#: ../../source/scripts/build-tools.rst:22
+msgid "What it does"
+msgstr "ماذا يفعل"
+
+#: ../../source/scripts/build-tools.rst:24
+msgid "**Detects the OS** and RHEL major version."
+msgstr "يكتشف نظام التشغيل ونسخة RHEL الرئيسية."
+
+#: ../../source/scripts/build-tools.rst:25
+msgid ""
+"**Checks the builder type** (``PACKER_BUILDER_TYPE``) to install "
+"appropriate tools."
+msgstr ""
+"يتحقق من نوع البناء (``PACKER_BUILDER_TYPE``) لتثبيت الأدوات المناسبة."
+
+#: ../../source/scripts/build-tools.rst:26
+msgid "**For VirtualBox builds** (``virtualbox-iso``):"
+msgstr "**لبناء VirtualBox** (``virtualbox-iso``):"
+
+#: ../../source/scripts/build-tools.rst:28
+msgid "Installs on RHEL/Rocky:"
+msgstr "تثبيت على RHEL/Rocky:"
+
+#: ../../source/scripts/build-tools.rst:35
+msgid "Installs on Ubuntu/Debian:"
+msgstr "تثبيت على Ubuntu/ديبيان:"
+
+#: ../../source/scripts/build-tools.rst:41
+msgid "Installs on openSUSE/SLES:"
+msgstr "يثبت على openSUSE/SLES:"
+
+#: ../../source/scripts/build-tools.rst:47
+msgid "**Checks if reboot is needed** and reboots if so."
+msgstr "يحدد ما إذا كان إعادة التشغيل مطلوبة ويعيد التشغيل إذا لزم الأمر."
+
+#: ../../source/scripts/build-tools.rst:51
+msgid "Why these packages?"
+msgstr "لماذا هذه الحزم؟"
+
+#: ../../source/scripts/build-tools.rst:57
+msgid "Package"
+msgstr "حزمة"
+
+#: ../../source/scripts/build-tools.rst:58
+msgid "Why needed"
+msgstr "لماذا مطلوب"
+
+#: ../../source/scripts/build-tools.rst:59
+msgid "``gcc``"
+msgstr "``gcc``"
+
+#: ../../source/scripts/build-tools.rst:60
+msgid "C compiler for building kernel modules"
+msgstr "مترجم لغة C لبناء وحدات النواة"
+
+#: ../../source/scripts/build-tools.rst:61
+msgid "``cpp``"
+msgstr "cpp"
+
+#: ../../source/scripts/build-tools.rst:62
+msgid "C preprocessor (dependency of gcc)"
+msgstr "المعالج المسبق للغة C (اعتماد على gcc)"
+
+#: ../../source/scripts/build-tools.rst:63
+msgid "``make``"
+msgstr "\"make\""
+
+#: ../../source/scripts/build-tools.rst:64
+msgid "Build system for compiling the GA source"
+msgstr "نظام البناء لتجميع مصدر GA"
+
+#: ../../source/scripts/build-tools.rst:65
+msgid "``perl``"
+msgstr "``perl``"
+
+#: ../../source/scripts/build-tools.rst:66
+msgid "Required by the GA installer script"
+msgstr "مطلوب بواسطة سكربت تثبيت GA"
+
+#: ../../source/scripts/build-tools.rst:67
+msgid "``bzip2``, ``tar``"
+msgstr "``bzip2`` ، ``tar``"
+
+#: ../../source/scripts/build-tools.rst:68
+msgid "Archive tools for extracting GA source"
+msgstr "أدوات الأرشيف لاستخراج مصدر GA"
+
+#: ../../source/scripts/build-tools.rst:69
+msgid "``kernel-headers``"
+msgstr "``kernel-headers``"
+
+#: ../../source/scripts/build-tools.rst:70
+msgid "Kernel header files for the running kernel"
+msgstr "ملفات رأس النواة للنواة الجارية"
+
+#: ../../source/scripts/build-tools.rst:71
+msgid "``kernel-devel``"
+msgstr "``kernel-devel``"
+
+#: ../../source/scripts/build-tools.rst:72
+msgid "Kernel development files (module symvers, build scripts)"
+msgstr "ملفات تطوير النواة (رموز الوحدة، سكربتات البناء)"
+
+#: ../../source/scripts/build-tools.rst:73
+msgid "``kernel-uek-devel``"
+msgstr "kernel-uek-devel"
+
+#: ../../source/scripts/build-tools.rst:74
+msgid "Oracle UEK kernel development files (skipped on Rocky)"
+msgstr "Oracle UEK ملفات تطوير نواة النظام (تم تخطيها في Rocky)"
+
+#: ../../source/scripts/build-tools.rst:78
+msgid "Why install here and in guest_tools?"
+msgstr "لماذا تثبيت هنا وفي أدوات الضيف؟"
+
+#: ../../source/scripts/build-tools.rst:80
+msgid ""
+"Both ``build_tools.sh`` and ``guest_tools_virtualbox.sh`` install similar "
+"packages. This is intentional:"
+msgstr ""
+"كلا من ``build_tools.sh`` و ``guest_tools_virtualbox.sh`` يقومان بتثبيت "
+"حزم مماثلة. هذا متعمد:"
+
+#: ../../source/scripts/build-tools.rst:83
+msgid ""
+"``build_tools.sh`` runs first and installs for the **current kernel** "
+"after updates."
+msgstr "\"runs first and installs for the **current kernel** after updates.\""
+
+#: ../../source/scripts/build-tools.rst:84
+msgid ""
+"``guest_tools_virtualbox.sh`` runs later and re-installs to be safe "
+"(``--skip-broken`` handles already-installed packages)."
+msgstr ""
+"يعمل ``guest_tools_virtualbox.sh`` لاحقًا ويعيد التثبيت احتياطًا (إذ "
+"يتعامل ``--skip-broken`` مع الحزم المثبتة مسبقًا)."
+
+#: ../../source/scripts/build-tools.rst:87
+msgid ""
+"This redundancy ensures the correct kernel-devel version is always present"
+" when Guest Additions are compiled."
+msgstr ""
+"هذا التكرار يضمن وجود النسخة الصحيحة من نواة التطوير دائمًا عند تجميع "
+"إضافات الضيف."
+
+#: ../../source/scripts/build-tools.rst:92
+msgid "Other builder types"
+msgstr "أنواع أخرى من البنائين"
+
+#: ../../source/scripts/build-tools.rst:94
+msgid ""
+"For non-VirtualBox builds, the script installs different packages or does "
+"nothing:"
+msgstr ""
+"للنصوص غير المبنية باستخدام VirtualBox، يقوم السكربت بتثبيت حزم مختلفة أو "
+"لا يفعل شيئًا:"
+
+#: ../../source/scripts/build-tools.rst:96
+msgid "**Parallels**: installs similar packages plus ``fuse-libs``"
+msgstr "**Parallels**: يقوم بتثبيت حزم مماثلة بالإضافة إلى \"fuse-libs\""
+
+#: ../../source/scripts/build-tools.rst:97
+msgid "**Hyper-V**: nothing (Hyper-V integration is in-kernel)"
+msgstr "**النظام الفرعي Hyper-V**: لا شيء (تكامل Hyper-V موجود داخل النواة)"
+
+#: ../../source/scripts/build-tools.rst:98
+msgid "**UTM/QEMU**: nothing (no guest tools to compile)"
+msgstr "UTM/QEMU: لا شيء (لا توجد أدوات ضيف للتجميع)"
+
+#: ../../source/scripts/build-tools.rst:99
+msgid "**VMware**: nothing (VMware Tools are pre-compiled)"
+msgstr "VMware: لا شيء (أدوات VMware مُجمّعة مسبقًا)"
+
+#: ../../source/scripts/build-tools.rst:103
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/build-tools.rst:105
+msgid ":doc:`guest-additions` -- uses these tools to compile GA modules"
+msgstr ":doc:`guest-additions` -- يستخدم هذه الأدوات لتجميع وحدات GA"
+
+#: ../../source/scripts/build-tools.rst:106
+msgid ""
+":doc:`update-packages` -- runs before this script to update the kernel"
+msgstr ":doc:`update-packages` -- يتم تشغيله قبل هذا السكربت لتحديث النواة"
+
+#: ../../source/scripts/build-tools.rst:107
+msgid ":doc:`cleanup` -- removes gcc/cpp after GA is installed"
+msgstr ":doc:`cleanup` -- يزيل gcc/cpp بعد تثبيت GA"

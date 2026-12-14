@@ -1,0 +1,349 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 900e8fc7494740c9830cc08b80f792fb and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:2
+#: images vdi virtualbox
+msgid "Vagrantfile Examples"
+msgstr "أمثلة Vagrantfile"
+
+#: and c534ea646c2c4a34b278dd60fd693d29
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:4
+#: images vdi virtualbox
+msgid ""
+"Complete, working Vagrantfile examples for use with our custom Bento "
+"boxes. Each example includes inline comments and can be copied directly "
+"into a project directory."
+msgstr ""
+"أمثلة كاملة وعملية لملف Vagrantfile للاستخدام مع صناديق Bento المخصصة "
+"لدينا. يتضمن كل مثال تعليقات مدمجة ويمكن نسخها مباشرة إلى دليل المشروع."
+
+#: 81daf722fbfb4f02b992e2482407f66c and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:9
+#: images vdi virtualbox
+msgid ""
+"Our boxes disable the default ``/vagrant`` synced folder to avoid "
+"VirtualBox shared folder mount errors. All examples that need synced "
+"folders use ``rsync`` or ``NFS`` type explicitly."
+msgstr ""
+"تعطل صناديقنا مجلد المزامنة الافتراضي لـ \"/vagrant\" لتجنب أخطاء تثبيت "
+"المجلدات المشتركة في VirtualBox. جميع الأمثلة التي تتطلب مجلدات متزامنة "
+"تستخدم نوع \"rsync\" أو \"NFS\" بشكل صريح."
+
+#: and dc2de539db7e4120b00f1a075ef17adb
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:16
+#: images vdi virtualbox
+msgid "On this page"
+msgstr "على هذه الصفحة"
+
+#: and c00600768a84405a995f91b5502e59af
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:19
+#: images vdi virtualbox
+msgid "Basic Single VM"
+msgstr "النص الأساسي لجهاز افتراضي واحد"
+
+#: and c986c872040244fba1228f35cd34fe3e
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:21
+#: images vdi virtualbox
+msgid ""
+"The simplest possible Vagrantfile. Boots a Rocky 9 box with default "
+"settings (3 GB RAM, 2 CPUs, 64 GB disk)."
+msgstr ""
+"أبسط ملف Vagrantfile ممكن. يُقلع صندوق Rocky 9 بالإعدادات الافتراضية (3 GB"
+" من RAM، و2 CPU، وقرص بحجم 64 GB)."
+
+#: and f4253f5c31ff40bca81e794b304141e2
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:45
+#: images vdi virtualbox
+msgid "Custom Resources"
+msgstr "الموارد المخصصة"
+
+#: 02ffd8df70c74154814a2e32bdb727f1 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:47
+#: images vdi virtualbox
+msgid ""
+"Override the default CPU count, RAM, and display settings. Useful when "
+"running memory-intensive workloads or compiling software inside the VM."
+msgstr ""
+"تجاوز عدد وحدات المعالجة المركزية الافتراضي، وذاكرة الوصول العشوائي، "
+"وإعدادات العرض. مفيد عند تشغيل أحمال العمل المكثفة للذاكرة أو تجميع "
+"البرمجيات داخل الجهاز الافتراضي."
+
+#: and d3c39d7f15314c0e87e4bee02029fc04
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:84
+#: images vdi virtualbox
+msgid "Multi-VM Setup"
+msgstr "إعداد متعدد الأجهزة الافتراضية"
+
+#: and d047783041284e369f384e39a7a6be8a
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:86
+#: images vdi virtualbox
+msgid ""
+"Three VMs on the same private network: a web server, a database server, "
+"and a load balancer. All three can communicate with each other by "
+"hostname."
+msgstr ""
+"ثلاثة أجهزة افتراضية على نفس الشبكة الخاصة: خادم ويب وخادم قاعدة بيانات "
+"وموزع حمل. يمكن لكل الثلاثة التواصل مع بعضها البعض باستخدام اسم المضيف."
+
+#: 0818aaacbc00496c95e67097fe3918e1 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:161
+#: images vdi virtualbox
+msgid "Private Networking"
+msgstr "الشبكة الخاصة"
+
+#: and f7bd95dc603b46c6aa2989a29553593a
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:163
+#: images vdi virtualbox
+msgid ""
+"Examples of host-only and internal network configurations. Host-only "
+"networks allow the host to reach the VM. Internal networks isolate VMs "
+"from the host."
+msgstr ""
+"أمثلة على تكوينات الشبكة الخاصة بالمضيف والشبكة الداخلية. تسمح الشبكات "
+"الخاصة بالمضيف فقط للمضيف بالوصول إلى الجهاز الافتراضي. تعزل الشبكات "
+"الداخلية الأجهزة الافتراضية عن المضيف."
+
+#: 864d0f2bf5a5495b996074f6e7caf1a3 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:219
+#: images vdi virtualbox
+msgid "Port Forwarding"
+msgstr "توجيه المنفذ"
+
+#: a1ffead47aea467da7a45c5cbd79a5a6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:221
+#: images vdi virtualbox
+msgid ""
+"Expose services running inside the VM to the host. Each forwarded port "
+"maps a guest port to a host port."
+msgstr ""
+"تعريض الخدمات التي تعمل داخل الجهاز الافتراضي إلى المضيف. كل منفذ موجه "
+"يربط منفذ ضيف بمنفذ مضيف."
+
+#: and d2d72809eeaa4d47a9bd0ddf2bbae99e
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:268
+#: images vdi virtualbox
+msgid "Provisioning with Shell"
+msgstr "توفير باستخدام شيل"
+
+#: 8efa137e908e42ec8af13f9ce607eb2d and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:270
+#: images vdi virtualbox
+msgid ""
+"Two approaches: inline scripts for short commands, and external script "
+"files for complex setup."
+msgstr ""
+"طريقتان: سكربتات مدمجة للأوامر القصيرة، وملفات سكربت خارجية للإعداد "
+"المعقد."
+
+#: and dc0341612a564799be2aab254cfbcc8e
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:274
+#: images vdi virtualbox
+msgid "Inline Provisioner"
+msgstr "موفر التهيئة الداخلي"
+
+#: 52103aeab5c84324bdc7ff3254ba7508 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:306
+#: images vdi virtualbox
+msgid "External Script Provisioner"
+msgstr "موفر السكريبت الخارجي"
+
+#: 0b65a4e0729443369e38436ff264e5aa and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:340
+#: images vdi virtualbox
+msgid "Provisioning with Ansible"
+msgstr "توفير الخدمة باستخدام Ansible"
+
+#: and bc7d0bc2c1e44c0e9051423b3e8c1669
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:342
+#: images vdi virtualbox
+msgid ""
+"Using the ``ansible_local`` provisioner, which installs Ansible inside the"
+" VM and runs playbooks there. This avoids requiring Ansible on the host "
+"(useful on Windows)."
+msgstr ""
+"باستخدام مزود ``ansible_local`` ، الذي يقوم بتثبيت Ansible داخل الجهاز "
+"الافتراضي وتشغيل الكتب البرمجية هناك. هذا يتجنب الحاجة إلى وجود Ansible "
+"على المضيف (مفيد في أنظمة Windows)."
+
+#: 19c4dc5c4dc340e2bbaca04da3aa3cd6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:379
+#: images vdi virtualbox
+msgid "Place a ``playbook.yml`` in the same directory as the Vagrantfile:"
+msgstr "ضع ملف \"playbook.yml\" في نفس الدليل مع ملف Vagrantfile:"
+
+#: 96bc4174349b44debcdf078e1208f0d8 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:405
+#: images vdi virtualbox
+msgid "Synced Folders"
+msgstr "المجلدات المتزامنة"
+
+#: 66176b53920f430882863c93e93a6054 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:407
+#: images vdi virtualbox
+msgid ""
+"Our boxes disable the default VirtualBox shared folder. Use ``rsync`` or "
+"``NFS`` type to sync files between host and guest."
+msgstr ""
+"تعطيل المجلدات المشتركة الافتراضية في صناديقنا. استخدم نوع \"rsync\" أو "
+"\"NFS\" لمزامنة الملفات بين المضيف والضيف."
+
+#: and d48383ea33c34b72905b127004a9f142
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:411
+#: images vdi virtualbox
+msgid "Rsync (Recommended for Windows Hosts)"
+msgstr "Rsync (يُوصى به للـ Windows Hosts)"
+
+#: 3cc972f76de148ba9344336a1299c0bc and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:443
+#: images vdi virtualbox
+msgid ""
+"Run ``vagrant rsync-auto`` in a separate terminal to automatically sync "
+"changes as you edit files on the host."
+msgstr ""
+"نفذ الأمر ``vagrant rsync-auto`` في نافذة طرفية منفصلة لمزامنة التغييرات "
+"تلقائيًا أثناء تحرير الملفات على المضيف."
+
+#: 505b70b5984040daaef9f1379ac5d42e and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:447
+#: images vdi virtualbox
+msgid "NFS (macOS and Linux Hosts)"
+msgstr "NFS (مضيفين ماك ولينكس)"
+
+#: 11566691dc074dc99d8fe133029adcf6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:476
+#: images vdi virtualbox
+msgid "NFS is not supported on Windows hosts. Use rsync on Windows."
+msgstr "NFS غير مدعوم على مضيفات Windows. استخدم rsync على Windows."
+
+#: and cf871e7e3e2d4ea79b4f7be04df8b1b3
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:480
+#: images vdi virtualbox
+msgid "Docker Inside Vagrant"
+msgstr "Docker داخل Vagrant"
+
+#: 3a426f7415a64ebf812f5a8ce425f4cb and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:482
+#: images vdi virtualbox
+msgid ""
+"Install Docker on first boot using a shell provisioner. Useful when you "
+"want an isolated Docker environment without installing Docker directly on "
+"your host."
+msgstr ""
+"تثبيت Docker في أول إقلاع باستخدام موفر الشل. مفيد عندما تريد بيئة Docker "
+"معزولة بدون تثبيت Docker مباشرة على المضيف."
+
+#: and fd4ff1d2487c426297a89b00ea6a9460
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:530
+#: images vdi virtualbox
+msgid "After ``vagrant up``, SSH in and run Docker commands:"
+msgstr ""
+"بعد تشغيل الأمر ``vagrant up`` ، استخدم SSH وقم بتشغيل أوامر Docker:"
+
+#: aed58e6b50b54149b0970a0e1f16afad and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:540
+#: images vdi virtualbox
+msgid "Kubernetes Lab"
+msgstr "مختبر Kubernetes"
+
+#: 7fe7975a7d5242ab9354647c2606905f and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:542
+#: images vdi virtualbox
+msgid ""
+"A multi-node Kubernetes cluster with one control plane and two worker "
+"nodes. Uses ``kubeadm`` for bootstrapping."
+msgstr ""
+"مجموعة كوبيرنيتيس متعددة العقد تحتوي على طائرة تحكم واحدة وعقدتي عمل. "
+"تستخدم \"kubeadm\" لإعادة التشغيل."
+
+#: 5a98ddb389f244619d8c8039572113d4 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:670
+#: images vdi virtualbox
+msgid "After ``vagrant up``, verify the cluster:"
+msgstr "بعد الأمر \"vagrant up\"، تحقق من المجموعة:"
+
+#: a704c52199fc4b7db9e47d7ba93450d4 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:678
+#: images vdi virtualbox
+msgid ""
+"Expected output shows one master and two worker nodes in ``Ready`` state "
+"after a few minutes for all pods to initialize."
+msgstr ""
+"النص المتوقع يظهر عقدة رئيسية واحدة وعقدتي عمل في حالة \"جاهزة\" بعد بضع "
+"دقائق حتى يتمكن جميع الكبسولات من التهيئة."
+
+#: a01644ec8c1b4dffacf631d522c4acb9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:683
+#: images vdi virtualbox
+msgid "Tips for All Examples"
+msgstr "نصائح لجميع الأمثلة"
+
+#: and c2f2ed07e29448678bfa651c3b727126
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:685
+#: images vdi virtualbox
+msgid ""
+"The examples use the published ``abdelhaleemahmed/rockylinux-9`` box. To "
+"use a box you built yourself, replace it with the name shown by ``vagrant "
+"box list``."
+msgstr ""
+"تستخدم الأمثلة الصندوق المنشور ``abdelhaleemahmed/rockylinux-9``. لاستخدام"
+" صندوق بنيته بنفسك، استبدله بالاسم الذي يعرضه ``vagrant box list``."
+
+#: 2c3c86fcf1104b2bb72d598e1e75193f and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:687
+#: images vdi virtualbox
+msgid ""
+"First ``vagrant up`` takes extra time for the VMDK-to-VDI conversion "
+"trigger."
+msgstr ""
+"أولاً، يأخذ الأمر \"vagrant up\" وقتاً إضافياً لتشغيل محفز تحويل VMDK إلى "
+"VDI."
+
+#: 7ab8bfdc62514d26b567ceea8747a254 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:688
+#: images vdi virtualbox
+msgid ""
+"Run ``vagrant provision`` to re-run provisioners without rebuilding the "
+"VM."
+msgstr ""
+"قم بتشغيل الأمر \"vagrant provision\" لإعادة تشغيل المؤقتين دون إعادة بناء"
+" الجهاز الافتراضي."
+
+#: and bf3d499ce3c141e3a59963baae03c27a
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:689
+#: images vdi virtualbox
+msgid ""
+"Run ``vagrant reload`` to reboot the VM and re-apply Vagrantfile network "
+"changes."
+msgstr ""
+"قم بتشغيل الأمر \"vagrant reload\" لإعادة تشغيل الجهاز الافتراضي وإعادة "
+"تطبيق تغييرات الشبكة في ملف Vagrantfile."
+
+#: 98b383c0905f4f78b07f1d5af06a4224 and
+#: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:690
+#: images vdi virtualbox
+msgid ""
+"Use ``vagrant snapshot save <name>`` before risky changes so you can roll "
+"back."
+msgstr ""
+"استخدم الأمر ``vagrant snapshot save <اسم>`` قبل التغييرات الخطرة لتتمكن "
+"من التراجع عنها."

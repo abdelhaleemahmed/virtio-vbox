@@ -1,0 +1,487 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and d918706a833f4ae6befaa88e7c3238a9
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:2
+#: images vdi virtualbox
+msgid "How It Works"
+msgstr "كيف يعمل"
+
+#: 362c6318b1cf4c88953accbb349e8889 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page explains the end-to-end flow from running ``packer build`` to "
+"having a working Vagrant box."
+msgstr ""
+"هذه الصفحة تشرح التدفق الكامل من تشغيل \"packer build\" إلى الحصول على "
+"صندوق Vagrant يعمل."
+
+#: 3dd0d465223948899224b1f70620d884 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:9
+#: images vdi virtualbox
+msgid "High-level flow"
+msgstr "التدفق العام"
+
+#: 1ce3de952d4340daba5b8d76cf71b0cb and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:38
+#: images vdi virtualbox
+msgid "Phase 1: VM creation"
+msgstr "المرحلة الأولى: إنشاء الجهاز الافتراضي"
+
+#: and d78fb8340f9849c19b41442b40f86583
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:40
+#: images vdi virtualbox
+msgid ""
+"Packer reads the source block from ``pkr-sources.pkr.hcl`` and tells "
+"VirtualBox to create a VM with these settings:"
+msgstr ""
+"Packer يقرأ الكتلة المصدر من ``pkr-sources.pkr.hcl`` ويخبر VirtualBox "
+"بإنشاء جهاز افتراضي بهذه الإعدادات:"
+
+#: 6d29f41dd5e643c58b6ec0945b759aa7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:43
+#: images vdi virtualbox
+msgid ""
+"**Firmware**: EFI (``vbox_firmware`` default; a pkrvars file can set "
+"``\"bios\"``, as the Ubuntu 20.04 one does)"
+msgstr ""
+"**البرنامج الثابت**: EFI (القيمة الافتراضية لـ ``vbox_firmware`` ؛ ويمكن "
+"لملف pkrvars أن يضبطه على ``\"bios\"`` ، كما يفعل ملف Ubuntu 20.04)"
+
+#: 56ab71ad49ba4b8f938dc8a3a32cfd9b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:45
+#: images vdi virtualbox
+msgid "**Chipset**: ICH9 (``local.vbox_chipset``)"
+msgstr "**الشريحة:** ICH9 (``local.vbox_chipset``)"
+
+#: 0dd9631f68fe4a2199d335dd0115b59d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:46
+#: images vdi virtualbox
+msgid "**Graphics**: VMSVGA (``local.vbox_gfx_controller``)"
+msgstr "الرسومات: VMSVGA (``local.vbox_gfx_controller``)"
+
+#: 8fcd82c07d784b91a97f1e32b1983111 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:47
+#: images vdi virtualbox
+msgid ""
+"**Disk**: 65536 MB (64 GB), VirtIO interface "
+"(``local.vbox_hard_drive_interface``)"
+msgstr ""
+"**القرص الصلب**: 65536 ميجابايت (64 جيجابايت)، واجهة VirtIO "
+"(``local.vbox_hard_drive_interface``)"
+
+#: 81af645ef8234636bb979c47a58e09a4 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:48
+#: images vdi virtualbox
+msgid "**ISO interface**: VirtIO (``local.vbox_iso_interface``)"
+msgstr "واجهة ISO: VirtIO (``local.vbox_iso_interface``)"
+
+#: a4f420d55d944179bf317288c42edf10 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:49
+#: images vdi virtualbox
+msgid ""
+"**Memory**: 3072 MB for Linux, 4096 MB for Windows (template defaults; "
+"override with ``-var memory=...``)"
+msgstr ""
+"**الذاكرة**: 3072 MB لأنظمة Linux، و4096 MB لأنظمة Windows (القيم "
+"الافتراضية في القالب؛ يمكن تجاوزها باستخدام ``-var memory=...``)"
+
+#: and fd918025815e436c813397029778b074
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:51
+#: images vdi virtualbox
+msgid "**CPUs**: 2"
+msgstr "**الـ CPU**: 2"
+
+#: 367c059963cf46e1a66102b466a4662a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:53
+#: images vdi virtualbox
+msgid ""
+"The VM boots from the ISO. Packer serves the kickstart file via a built-in"
+" HTTP server and types a boot command that passes the kickstart URL to the"
+" Anaconda installer."
+msgstr ""
+"يُقلع الجهاز الافتراضي من ملف ISO. ويقدّم Packer ملف kickstart عبر خادم "
+"HTTP مدمج، ويكتب أمر إقلاع يمرّر عنوان URL الخاص بملف kickstart إلى "
+"المثبِّت Anaconda."
+
+#: and ea2e96e86585452386f4e59e88a69a5c
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:58
+#: images vdi virtualbox
+msgid "Phase 2: OS installation"
+msgstr "المرحلة الثانية: تثبيت نظام التشغيل"
+
+#: 3ceaf1d94140487fb9a9be278ba00c2b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:60
+#: images vdi virtualbox
+msgid ""
+"The kickstart file (``http/rhel/ks.cfg``) drives the unattended "
+"installation:"
+msgstr ""
+"يتولى ملف kickstart (``http/rhel/ks.cfg``) إدارة التثبيت غير المراقَب:"
+
+#: 18d5b7e01f58418c80fdff494b6a7ffd and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:62
+#: images vdi virtualbox
+msgid ""
+"**Partitioning**: ``reqpart`` plus ``part / --fstype=ext4 --grow "
+"--size=1`` -- the platform boot partition (the EFI System Partition under "
+"EFI) and a single ext4 root partition that uses all remaining space; no "
+"swap, no LVM, no separate ``/boot``"
+msgstr ""
+"**التقسيم**: ``reqpart`` إضافةً إلى ``part / --fstype=ext4 --grow "
+"--size=1`` -- قسم الإقلاع الخاص بالمنصة (قسم نظام EFI عند استخدام EFI) "
+"وقسم جذر واحد بنظام ext4 يستخدم كل المساحة المتبقية؛ بلا ذاكرة تبديل "
+"(swap)، وبلا LVM، وبلا قسم ``/boot`` منفصل"
+
+#: 26df3b7b67a84d3aa332e9533e1404b8 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:65
+#: images vdi virtualbox
+msgid ""
+"**Bootloader**: ``bootloader --timeout=0 --location=mbr`` -- under EFI, "
+"Anaconda installs GRUB to the EFI System Partition"
+msgstr ""
+"**محمّل الإقلاع**: ``bootloader --timeout=0 --location=mbr`` -- عند "
+"استخدام EFI، يثبّت Anaconda محمّل الإقلاع GRUB في قسم نظام EFI"
+
+#: a25c8056e2b349788d415ad86745c194 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:67
+#: images vdi virtualbox
+msgid "**Network**: DHCP with IPv6 disabled"
+msgstr "**الشبكة**: بروتوكول التحكم في توزيع العناوين مع تعطيل IPv6"
+
+#: and faa67b9bcee842eb92fbb53d9416871a
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:68
+#: images vdi virtualbox
+msgid "**SELinux**: permissive"
+msgstr "SELinux: السماح"
+
+#: 40e27ca42e9947ca8e233cd02da031a1 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:69
+#: images vdi virtualbox
+msgid "**Firewall**: disabled"
+msgstr "**جدار الحماية**: معطل"
+
+#: and cea838da3ab649e1a5ff3134a266a74f
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:70
+#: images vdi virtualbox
+msgid ""
+"**Packages**: minimal environment plus networking tools, development "
+"prerequisites, and packages listed in the kickstart ``%packages`` section"
+msgstr ""
+"**الحزم**: بيئة الحد الأدنى بالإضافة إلى أدوات الشبكات، ومتطلبات التطوير "
+"المسبقة، والحزم المدرجة في قسم ``%packages`` في ملف kickstart"
+
+#: and fe1d3cc6a7bf444890079d47ec0b3932
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:73
+#: images vdi virtualbox
+msgid "See :doc:`/templates/kickstart` for a line-by-line explanation."
+msgstr "انظر إلى :doc:`/templates/kickstart` للحصول على شرح سطر بسطر."
+
+#: 4720d9cf6a8740c8a3009453eaecd8e5 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:77
+#: images vdi virtualbox
+msgid "Phase 3: Provisioning scripts"
+msgstr "المرحلة الثالثة: سكربتات التزويد"
+
+#: and e1e5e8bcea6c4b07a591b3d429aedd0e
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:79
+#: images vdi virtualbox
+msgid ""
+"After the OS installs and reboots, Packer connects via SSH and runs "
+"scripts in this order:"
+msgstr ""
+"بعد تثبيت نظام التشغيل وإعادة تشغيله، يتصل Packer عبر SSH ويقوم بتشغيل "
+"البرامج النصية بالترتيب التالي:"
+
+#: 7022d16d304447e6833be435f982d634 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:81
+#: images vdi virtualbox
+msgid "**update_packages.sh** -- ``dnf -y upgrade``, reboot if needed"
+msgstr ""
+"**update_packages.sh** -- ``dnf -y upgrade`` ، وإعادة الإقلاع عند الحاجة"
+
+#: 9164e55b1a3347379b1f7bcc25fb723f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:82
+#: images vdi virtualbox
+msgid ""
+"**build_tools.sh** -- install kernel-devel, kernel-headers, gcc, make for "
+"Guest Additions compilation"
+msgstr ""
+"**أدوات البناء.ش** -- تثبيت kernel-devel، kernel-headers، gcc، make لتجميع"
+" إضافات الضيف"
+
+#: and d6bba5ec16664a3c88a3e79a625f85bc
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:84
+#: images vdi virtualbox
+msgid "**motd.sh** -- write the Bento MOTD to ``/etc/motd``"
+msgstr "**موتد.ش** -- كتابة موتد Bento إلى ``/etc/motd``"
+
+#: a5a11ed8cb13414bb4060c57cfeb3d1f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:85
+#: images vdi virtualbox
+msgid ""
+"**vagrant.sh** -- download and install the Vagrant insecure public key"
+msgstr "**vagrant.sh** -- تنزيل وتثبيت المفتاح العام غير الآمن لـ Vagrant"
+
+#: 59c13b12762144a6a3cc63dd109c57b7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:86
+#: images vdi virtualbox
+msgid "**sshd.sh** -- set ``UseDNS no`` and ``GSSAPIAuthentication no``"
+msgstr "**sshd.sh** -- ضبط ``UseDNS no`` و ``GSSAPIAuthentication no``"
+
+#: 8702ddcef42d441395acfd0f1bc2a280 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:87
+#: images vdi virtualbox
+msgid ""
+"**guest_tools_virtualbox.sh** -- mount the Guest Additions ISO, compile "
+"kernel modules, remove compilers but **keep** kernel-devel and kernel-"
+"headers"
+msgstr ""
+"**guest_tools_virtualbox.sh** -- تركيب ملف ISO الخاص بـ Guest Additions، "
+"وترجمة وحدات النواة، وإزالة المترجمات مع **الإبقاء** على kernel-devel "
+"وkernel-headers"
+
+#: 9a4fcf787ba940ba81cd6184fbb8e58a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:89
+#: images vdi virtualbox
+msgid ""
+"**shell_environment.sh** -- install EPEL tools (bat, btop, ncdu, fzf, "
+"htop), download eza and termshark from GitHub, configure prompt, aliases, "
+"history, MOTD, journal limit, sysctl, disable auto-updates, enable "
+"cachefilesd"
+msgstr ""
+"**shell_environment.sh** -- تثبيت أدوات EPEL (bat، btop، ncdu، fzf، htop)،"
+" تنزيل eza و termshark من GitHub، تكوين البادئة، الأسماء المستعارة، "
+"التاريخ، رسالة اليوم، حد السجل، sysctl، تعطيل التحديثات التلقائية، تمكين "
+"cachefilesd"
+
+#: 90a024bac0a2481eb0693c8c3d8f06ca and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:92
+#: images vdi virtualbox
+msgid ""
+"**cleanup_dnf.sh** -- enable fstrim.timer, reduce GRUB timeout, remove old"
+" kernels and firmware, clean package caches, truncate logs, wipe machine-"
+"id"
+msgstr ""
+"**cleanup_dnf.sh** -- تمكين fstrim.timer، تقليل وقت انتظار GRUB، إزالة "
+"الكيرنلات والفيرموير القديمة، تنظيف مخابئ الحزم، اختصار السجلات، مسح معرف "
+"الجهاز"
+
+#: 09b52983dfe04887a94127f18949152f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:94
+#: images vdi virtualbox
+msgid ""
+"**minimize.sh** -- fill free space with zeros (``dd if=/dev/zero``), then "
+"delete the file to maximize compression in the box file"
+msgstr ""
+"**minimize.sh** -- ملء المساحة الحرة بالأصفار (``dd if=/dev/zero``)، ثم "
+"حذف الملف لتحقيق أقصى ضغط في ملف الصندوق"
+
+#: 54682fe59ff8413a95898708c8caafa7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:97
+#: images vdi virtualbox
+msgid ""
+"Each script group is followed by a reboot check. If the script installs "
+"kernel updates, the VM reboots before proceeding."
+msgstr ""
+"كل مجموعة سكربت يتبعها فحص لإعادة التشغيل. إذا قام السكربت بتثبيت تحديثات "
+"للنواة، فإن الجهاز الافتراضي يعيد التشغيل قبل المتابعة."
+
+#: 89be6263a0304dfd963fd8190983116c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:102
+#: images vdi virtualbox
+msgid "Phase 4: Box packaging"
+msgstr "المرحلة الرابعة: تغليف الصندوق"
+
+#: 899955fa43eb4bb9a1a2f494b52b237e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:104
+#: images vdi virtualbox
+msgid "The ``vagrant`` post-processor packages the VM into a ``.box`` file:"
+msgstr ""
+"يقوم معالج ما بعد \"vagrant\" بتعبئة الجهاز الافتراضي في ملف بامتداد "
+"\".box\":"
+
+#: and b978465723514861911d8933fd1a61c8
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:106
+#: images vdi virtualbox
+msgid "**Compression level**: 9 (maximum)"
+msgstr "مستوى الضغط: 9 (الأقصى)"
+
+#: 32ce28cd63a444a6a698dea49004b2f7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:107
+#: images vdi virtualbox
+msgid ""
+"**Output**: ``builds/build_complete/rockylinux-9.8-x86_64.virtualbox.box``"
+msgstr ""
+"**الناتج**: ``builds/build_complete/rockylinux-9.8-x86_64.virtualbox.box``"
+
+#: 9eb8ac08a4ec4f2f9139e7b23550fe22 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:108
+#: images vdi virtualbox
+msgid "**Vagrantfile template**: ``vagrantfile-linux-virtualbox.template``"
+msgstr "قالب Vagrantfile: ``vagrantfile-linux-virtualbox.template``"
+
+#: 3a667b7cad5c4399993f49de08c33eee and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:110
+#: images vdi virtualbox
+msgid ""
+"The Vagrantfile template is embedded inside the box and contains the VMDK-"
+"to-VDI conversion trigger."
+msgstr ""
+"القالب الخاص بملف Vagrantfile مدمج داخل الصندوق ويحتوي على مشغل تحويل VMDK"
+" إلى VDI."
+
+#: and e38cfdf31cb54db4826ef7e73eb62186
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:115
+#: images vdi virtualbox
+msgid "Phase 5: First ``vagrant up``"
+msgstr "المرحلة الخامسة: أول \"vagrant up\""
+
+#: 719128730998435e8a857e317f81937c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:117
+#: images vdi virtualbox
+msgid "When a user runs ``vagrant up`` with this box:"
+msgstr "عندما يقوم المستخدم بتشغيل `vagrant up` مع هذا الصندوق:"
+
+#: 51c3b8072c2c4993b0b024ae4c361dae and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:119
+#: images vdi virtualbox
+msgid "Vagrant extracts the box (VMDK + OVF + embedded Vagrantfile)."
+msgstr "يستخرج Vagrant الصندوق (VMDK + OVF + ملف Vagrant المدمج)."
+
+#: and f1d90672e83d45c5919d0d682d3cad50
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:120
+#: images vdi virtualbox
+msgid "VirtualBox imports the OVF and creates a new VM."
+msgstr "VirtualBox يستورد OVF وينشئ جهازاً افتراضياً جديداً."
+
+#: 806db679355d49f9a0f085297a5096fe and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:121
+#: images vdi virtualbox
+msgid "The VM boots with the VMDK disk."
+msgstr "يقوم الجهاز الافتراضي بالإقلاع باستخدام القرص VMDK."
+
+#: and da15a7d9ef064dd9af44943c364bd6f5
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:122
+#: images vdi virtualbox
+msgid "After boot, the ``trigger.after :up`` fires."
+msgstr "بعد الإقلاع، يتم تفعيل الأمر \"trigger.after :up\"."
+
+#: 51bc1e5ab60742b4b914e9a183016bbc and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:123
+#: images vdi virtualbox
+msgid ""
+"The trigger detects the VMDK, shuts down the VM, clones it to VDI, swaps "
+"the disk, enables discard/nonrotational flags, deletes the VMDK, and "
+"restarts."
+msgstr ""
+"يكتشف المُحفِّز الـVMDK، يقوم بإيقاف تشغيل الجهاز الافتراضي، ينسخه إلى "
+"VDI، يبدل القرص، يمكّن الأعلام الخاصة بالتخلص/غير الدورانية، يحذف الـVMDK،"
+" ويعيد التشغيل."
+
+#: 494449774f4045e5bf0010fc96327712 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:125
+#: images vdi virtualbox
+msgid ""
+"On subsequent boots, the trigger sees the VDI is already attached and only"
+" ensures the discard flags are set."
+msgstr ""
+"عند إعادة التشغيل التالية، يرى المُحفِّز أن الـVDI متصل بالفعل ويضمن فقط "
+"ضبط علامات التخلص."
+
+#: 2acd0704616c4bdc89bcf675b92e499a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:128
+#: images vdi virtualbox
+msgid ""
+"See :doc:`/features/vdi-conversion` for the complete trigger walkthrough."
+msgstr ""
+"انظر :doc:`/features/vdi-conversion` للحصول على الشرح الكامل للمحفز."
+
+#: 67a0a4855b2e453bb7dd11ba8c6bf9b3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:132
+#: images vdi virtualbox
+msgid "Why this order matters"
+msgstr "لماذا هذا الأمر مهم"
+
+#: 69881ce9abcb4d899a4cf7d175e13059 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:134
+#: images vdi virtualbox
+msgid "The script execution order is carefully chosen:"
+msgstr "يتم اختيار ترتيب تنفيذ السكريبت بعناية:"
+
+#: 4fcf808b9e534cd399a771044834a520 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:136
+#: images vdi virtualbox
+msgid ""
+"**Updates first**: kernel updates must happen before Guest Additions "
+"compilation, because GA modules are built against the running kernel."
+msgstr ""
+"**تحديثات أولاً**: يجب أن تحدث تحديثات النواة قبل تجميع إضافات الضيف، لأن "
+"الوحدات النمطية لإضافات الضيف مبنية ضد النواة الجارية."
+
+#: and fe6e1de5ffb54695af58b798d6f818bd
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:138
+#: images vdi virtualbox
+msgid ""
+"**Build tools before GA**: kernel-devel and gcc must be present for "
+"``VBoxLinuxAdditions.run``."
+msgstr ""
+"**أدوات البناء قبل الإصدار العام**: يجب أن تكون النواة وgcc موجودة لـ "
+"``VBoxLinuxAdditions.run``."
+
+#: 36e0a6cd6827471799155acc33813023 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:139
+#: images vdi virtualbox
+msgid ""
+"**GA before cleanup**: the cleanup script removes gcc but keeps kernel-"
+"devel/headers."
+msgstr ""
+"**GA قبل التنظيف**: يقوم سكريبت التنظيف بإزالة gcc ولكنه يحتفظ بـ kernel-"
+"devel/headers."
+
+#: and f87e03118b4a434e9d53120119ab9915
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:140
+#: images vdi virtualbox
+msgid ""
+"**Shell environment before cleanup**: EPEL packages are installed before "
+"cache cleanup."
+msgstr "**بيئة الشل قبل التنظيف**: يتم تثبيت حزم EPEL قبل تنظيف الكاش."
+
+#: 75d08949ad704e9eb9d414a90cd19ca7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:141
+#: images vdi virtualbox
+msgid ""
+"**Minimize last**: zeroing free space must be the final step for maximum "
+"compression."
+msgstr ""
+"**تقليل الأخير**: يجب أن يكون مسح المساحة الحرة الخطوة الأخيرة لتحقيق أقصى"
+" ضغط."
+
+#: and b7dee8ac875b421692e1eeddbd60edd0
+#: guides/Packer_folder/bento-main/docs/source/architecture/how-it-works.rst:143
+#: images vdi virtualbox
+msgid ""
+"See :doc:`/architecture/build-pipeline` for the detailed pipeline diagram."
+msgstr ""
+"انظر إلى :doc:`/architecture/build-pipeline` للحصول على مخطط خط الأنابيب "
+"المفصل."

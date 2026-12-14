@@ -1,0 +1,480 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 8fd4833e32e24a75a038ec6ec337781d and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:2
+#: images vdi virtualbox
+msgid "VDI vs VMDK"
+msgstr "VDI مقابل VMDK"
+
+#: and e464c879bd854b169f824f94ac17b5a2
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page compares VDI and VMDK disk formats for VirtualBox and explains "
+"why this project converts from VMDK to VDI."
+msgstr ""
+"هذه الصفحة تقارن بين تنسيقات أقراص VDI وVMDK لـ VirtualBox وتشرح لماذا "
+"يقوم هذا المشروع بالتحويل من VMDK إلى VDI."
+
+#: 5dc9b71f83774e97ba54f8e762236a52 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:9
+#: images vdi virtualbox
+msgid "Format overview"
+msgstr "نظرة عامة على التنسيق"
+
+#: and e6231468a06f43e38615577c00e8071e
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:15
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: and d118bfe974e54e1d9903a3b5fd99ce68
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:16
+#: images vdi virtualbox
+msgid "VDI (Virtual Disk Image)"
+msgstr "VDI (صورة القرص الافتراضي)"
+
+#: and b2551303f5024ca286c36b9fa277cf1a
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:17
+#: images vdi virtualbox
+msgid "VMDK (Virtual Machine Disk)"
+msgstr "VMDK (قرص الآلة الافتراضية)"
+
+#: 94398d4197004c638994b8a0301ca538 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:18
+#: images vdi virtualbox
+msgid "Origin"
+msgstr "الأصل"
+
+#: 877fdb381c3342caae8613e811c8e81c and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:19
+#: images vdi virtualbox
+msgid "VirtualBox (Oracle/InnoTek)"
+msgstr "VirtualBox (Oracle/InnoTek)"
+
+#: 311d239bcd0f40ac91329a128336a013 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:20
+#: images vdi virtualbox
+msgid "VMware"
+msgstr "VMware"
+
+#: 8f33405a3521472390df0cb0d4b43b1f and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:21
+#: images vdi virtualbox
+msgid "Specification"
+msgstr "المواصفة"
+
+#: and e52a1f8ee055400a85783855ae35e642
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:22
+#: images vdi virtualbox
+msgid "VirtualBox internal format"
+msgstr "صيغة VirtualBox الداخلية"
+
+#: and f28f238cf5454b0e93689eb0acc5c0e1
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:23
+#: images vdi virtualbox
+msgid "Open format (part of OVF/OVA standard)"
+msgstr "صيغة مفتوحة (جزء من معيار OVF/OVA)"
+
+#: 0a719b620c3143dd932a1f5880995b45 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:24
+#: images vdi virtualbox
+msgid "Used by"
+msgstr "يستخدم بواسطة"
+
+#: 587804fc106640348057451e1811b1b2 and fe33499311774e119b82e339a47ffa2b
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:25
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:43
+#: images vdi virtualbox
+msgid "VirtualBox only"
+msgstr "VirtualBox فقط"
+
+#: and b2d495fcc3734d6aa309f49df243045d
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:26
+#: images vdi virtualbox
+msgid "VMware, VirtualBox, QEMU, others"
+msgstr "VMware، VirtualBox، QEMU، وغيرهم"
+
+#: 6a5a9eec098f4a2f9bbcf41d2fef647f and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:27
+#: images vdi virtualbox
+msgid "Thin provisioning"
+msgstr "التهيئة الرقيقة"
+
+#: and f0d27abadbea4ee58d2a95530a4da911
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:28
+#: images vdi virtualbox
+msgid "Yes (dynamic allocation)"
+msgstr "نعم (التخصيص الديناميكي)"
+
+#: and ddd4b252c44348db8dad55aed565727b
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:29
+#: images vdi virtualbox
+msgid "Yes (dynamic/split modes)"
+msgstr "نعم (أنماط ديناميكية/مجزأة)"
+
+#: 4e1749c719594c33a3fb715a259d8566 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:30
+#: images vdi virtualbox
+msgid "Compact/shrink"
+msgstr "ضغط/تصغير"
+
+#: and e17657f5027a4a48b9a0d46c3e3c8ead
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:31
+#: images vdi virtualbox
+msgid "``VBoxManage modifymedium --compact``"
+msgstr "``VBoxManage modifymedium --compact``"
+
+#: 1a5784f80dec4613949facd45960071f 99f6338f651c4d5eadf8524ccffe10d9 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:32
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:35
+#: images vdi virtualbox
+msgid "Not supported in VirtualBox"
+msgstr "غير مدعوم في VirtualBox"
+
+#: and e55e1032c1b340fdb85dce22434c72e8
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:33
+#: images vdi virtualbox
+msgid "Discard (TRIM)"
+msgstr "تجاهل (قص)"
+
+#: 2503d318d21541edba990f6072f8e045 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:34
+#: images vdi virtualbox
+msgid "``--discard on`` on storageattach"
+msgstr "``--discard on`` في storageattach"
+
+#: 7c43f22c90184bae94c9b10a9dc63715 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:36
+#: images vdi virtualbox
+msgid "Snapshot support"
+msgstr "دعم اللcat"
+
+#: and e61cb86844f949ac9eee97d49836a685 f9dcf2077af145bc9ada8264f73afd4c
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:37
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:38
+#: images vdi virtualbox
+msgid "Yes"
+msgstr "نعم"
+
+#: a275669a7e4b4307b1a7e41d918986b0 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:39
+#: images vdi virtualbox
+msgid "Maximum size"
+msgstr "الحجم الأقصى"
+
+#: 45fc8429e86f422c96266771959cd273 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:40
+#: images vdi virtualbox
+msgid "2 TB (dynamic), larger with fixed"
+msgstr "2 تيرابايت (ديناميكي)، أكبر مع ثابت"
+
+#: 2a9f1447a1954f5581a72328e838bc8f and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:41
+#: images vdi virtualbox
+msgid "2 TB per extent, 256 TB total"
+msgstr "2 تيرابايت لكل امتداد، 256 تيرابايت إجمالاً"
+
+#: 3c3af366ce904488bf1db9b3678a2dd3 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:42
+#: images vdi virtualbox
+msgid "Portability"
+msgstr "قابلية النقل"
+
+#: 706b5e4db683441bb41b2236449f0fc2 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:44
+#: images vdi virtualbox
+msgid "Cross-hypervisor"
+msgstr ""
+"النص المترجم:\n"
+"تقاطع المشغلات الافتراضية"
+
+#: and ed01c8aee26a44ae94fa2f8f1947aafd
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:48
+#: images vdi virtualbox
+msgid "Why VDI wins for VirtualBox"
+msgstr "لماذا يفوز VDI لـ VirtualBox"
+
+#: 81b8025334af44a9a5a131dfd983dfed and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:50
+#: images vdi virtualbox
+msgid "For VirtualBox-only workflows, VDI has two critical advantages:"
+msgstr ""
+"لفوازير العمل الافتراضية التي تستخدم فقط VirtualBox، يتمتع VDI بميزتين "
+"حاسمتين:"
+
+#: and ff8207ba5c0e464c971bb98a84ce8ebf
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:52
+#: images vdi virtualbox
+msgid "**1. Compact operation**"
+msgstr "عملية الضغط"
+
+#: 4dfa71a1efdb49f29e69ac8851d9bed1 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:58
+#: images vdi virtualbox
+msgid ""
+"This scans the VDI for zero-filled blocks and releases them, shrinking the"
+" file on the host. After running ``fstrim`` inside the guest (which zeros "
+"freed blocks), compact reclaims that space permanently."
+msgstr ""
+"يفحص هذا ملف VDI بحثًا عن الكتل المملوءة بالأصفار ويحرّرها، مما يقلّص حجم "
+"الملف على المضيف. وبعد تشغيل ``fstrim`` داخل الضيف (الذي يُصفّر الكتل "
+"المحرَّرة)، يستعيد الضغط (compact) تلك المساحة بشكل دائم."
+
+#: 2141252e7ed94d8eada8f70b6d81871a and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:62
+#: images vdi virtualbox
+msgid ""
+"VMDK in VirtualBox does not support this operation. The only way to shrink"
+" a VMDK is to clone it to a new file:"
+msgstr ""
+"لا يدعم ملف VMDK في VirtualBox هذه العملية. الطريقة الوحيدة لتصغير حجم ملف"
+" VMDK هي نسخه إلى ملف جديد:"
+
+#: 58f589e2726742a595fdb6141dd296f8 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:69
+#: images vdi virtualbox
+msgid ""
+"This creates a new file without the unused blocks, but requires double the"
+" disk space during the operation."
+msgstr ""
+"هذا ينشئ ملفًا جديدًا بدون الكتل غير المستخدمة، ولكنه يتطلب مساحة قرص "
+"مضاعفة أثناء العملية."
+
+#: aec208400fae4b0e9b604758a817b7f6 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:72
+#: images vdi virtualbox
+msgid "**2. Discard (TRIM passthrough)**"
+msgstr "**2. تجاهل (تمرير TRIM)**"
+
+#: and d2321d9329c54402a870bf45e294d62f
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:79
+#: images vdi virtualbox
+msgid ""
+"The ``--discard on`` flag tells VirtualBox to honor TRIM/UNMAP commands "
+"from the guest and automatically release the corresponding space in the "
+"VDI. This means the VDI file shrinks in real time as the guest deletes "
+"files (after ``fstrim`` runs)."
+msgstr ""
+"العلمة \"--discard on\" تخبر VirtualBox بتكريم أوامر TRIM/UNMAP من الضيف "
+"وتحرير المساحة المقابلة تلقائيًا في VDI. هذا يعني أن ملف VDI يتقلص في "
+"الوقت الحقيقي بينما يحذف الضيف الملفات (بعد تشغيل fstrim)."
+
+#: and f27308aba8144475a40cf96c96c37386
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:83
+#: images vdi virtualbox
+msgid ""
+"VMDK does not support ``--discard`` in VirtualBox. TRIM commands from the "
+"guest are silently ignored."
+msgstr ""
+"VMDK لا يدعم الأمر ``--discard`` في VirtualBox. يتم تجاهل أوامر TRIM من "
+"الضيف بصمت."
+
+#: and f4af972e2fb64a71920b3308fd85388b
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:88
+#: images vdi virtualbox
+msgid "Why Packer uses VMDK"
+msgstr "لماذا يستخدم Packer VMDK"
+
+#: a594d32e2ed947c68f4b36899c3009f1 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:90
+#: images vdi virtualbox
+msgid ""
+"Despite VDI's advantages, the box must contain a VMDK: Packer's "
+"``vagrant`` post-processor exports the VM with ``VBoxManage export``, "
+"which always writes VMDK, and VirtualBox's OVF importer accepts only VMDK "
+"and RAW disks, so a box with a VDI would fail to import. See :doc:`ovf-"
+"format` for the technical details."
+msgstr ""
+"على الرغم من مزايا VDI، يجب أن يحتوي الصندوق على VMDK: إذ يُصدِّر مُعالِج "
+"ما بعد البناء ``vagrant`` في Packer الجهاز الافتراضي باستخدام ``VBoxManage"
+" export`` ، الذي يكتب دائمًا بصيغة VMDK، كما أن مستورد OVF في VirtualBox "
+"لا يقبل إلا أقراص VMDK وRAW، لذا سيفشل استيراد صندوق يحتوي على VDI. انظر "
+":doc:`ovf-format` للاطلاع على التفاصيل التقنية."
+
+#: 42df9467433e4057a63a39e492f06aff and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:95
+#: images vdi virtualbox
+msgid ""
+"The solution is to ship the VMDK in the box and convert it to VDI on the "
+"first ``vagrant up`` using the embedded Vagrantfile trigger. See "
+":doc:`/features/vdi-conversion`."
+msgstr ""
+"الحل هو شحن VMDK داخل الصندوق وتحويله إلى VDI عند أول ``vagrant up`` "
+"باستخدام المُحفِّز المضمَّن في ملف Vagrantfile. انظر :doc:`/features/vdi-"
+"conversion`."
+
+#: and e1ffa3fffea7467aa0a12be0e467ceb5
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:100
+#: images vdi virtualbox
+msgid "Performance comparison"
+msgstr "مقارنة الأداء"
+
+#: 8a46aa3d07b8427bbc8813662cc8dcae and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:102
+#: images vdi virtualbox
+msgid ""
+"In normal I/O benchmarks, VDI and VMDK perform identically in VirtualBox. "
+"Both use the same VirtualBox storage backend; the format only affects how "
+"data is mapped in the file."
+msgstr ""
+"في اختبارات الإدخال / الإخراج العادية، يؤدي VDI وVMDK بشكل متطابق في "
+"VirtualBox. يستخدم كلاهما نفس محرك التخزين الخلفي لـ VirtualBox؛ يؤثر "
+"التنسيق فقط على كيفية تعيين البيانات في الملف."
+
+#: and bbeac91c9fe649848ec051e547098520
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:105
+#: images vdi virtualbox
+msgid "The performance difference emerges over time:"
+msgstr "الفرق في الأداء يظهر بمرور الوقت:"
+
+#: 97a947b716544817a7b659d26b7236a9 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:107
+#: images vdi virtualbox
+msgid ""
+"**VMDK**: the file grows monotonically. Even if you delete files inside "
+"the guest, the VMDK file never shrinks. After weeks of use, a 64 GB VMDK "
+"might consume 30 GB on the host even though the guest only uses 5 GB."
+msgstr ""
+"**VMDK**: يزداد حجم الملف باستمرار. فحتى إذا حذفت ملفات داخل الضيف، لا "
+"يتقلص ملف VMDK أبدًا. وبعد أسابيع من الاستخدام، قد يشغل ملف VMDK بسعة 64 "
+"GB مساحة 30 GB على المضيف رغم أن الضيف لا يستخدم سوى 5 GB."
+
+#: 9e7c752eed4a414c81cc1ec4b4e723a5 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:110
+#: images vdi virtualbox
+msgid ""
+"**VDI with discard**: the file stays close to the guest's actual usage. "
+"The same workflow might result in a 6 GB VDI file."
+msgstr ""
+"**Virtual Disk مع تجاهل الكتل**: يبقى الملف قريبًا من الاستخدام الفعلي "
+"للضيف. قد يؤدي نفس سير العمل إلى ملف VDI بحجم 6 جيجابايت."
+
+#: 9e27629c940347e79dadc8cefa23e750 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:115
+#: images vdi virtualbox
+msgid "Conversion overhead"
+msgstr "الكلفة الإضافية للتحويل"
+
+#: and cc8f4e95d3ec410dbef943409cd0d5e8
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:117
+#: images vdi virtualbox
+msgid "The VMDK-to-VDI conversion during first ``vagrant up`` takes:"
+msgstr "تحويل VMDK إلى VDI خلال أول تشغيل لـ \"vagrant up\" يستغرق:"
+
+#: 50777bcec4ac4962ac58e29ac06a3016 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:119
+#: images vdi virtualbox
+msgid ""
+"**Time**: 30-90 seconds depending on disk size and host storage speed"
+msgstr "**الوقت**: 30-90 ثانية اعتمادًا على حجم القرص وسرعة تخزين المضيف"
+
+#: and f4d6218408d044d6a1e31be8d0384f82
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:120
+#: images vdi virtualbox
+msgid ""
+"**Space**: temporarily doubles disk usage (both VMDK and VDI exist during "
+"conversion)"
+msgstr ""
+"**المساحة**: مؤقتًا يضاعف استخدام القرص (توجد كل من VMDK وVDI أثناء "
+"التحويل)"
+
+#: and cad54bf3abe3401eafb9eb91acf679ec
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:121
+#: images vdi virtualbox
+msgid ""
+"**Frequency**: once per VM lifetime (subsequent boots skip conversion)"
+msgstr ""
+"**التردد**: مرة واحدة خلال عمر الجهاز الافتراضي (تخطي التحويل في عمليات "
+"الإقلاع التالية)"
+
+#: 9fccfd7809f547769a3dc51825217f7c and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:123
+#: images vdi virtualbox
+msgid ""
+"This is a one-time cost that pays for itself through smaller disk "
+"footprint over the VM's lifetime."
+msgstr ""
+"هذا هو تكلفة لمرة واحدة تدفع عن نفسها من خلال بصمة أصغر للقرص على مدار عمر"
+" الجهاز الافتراضي."
+
+#: and eecea83c82fb454589aa9f0b07b2673a
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:128
+#: images vdi virtualbox
+msgid "When to keep VMDK"
+msgstr "متى يجب الاحتفاظ بـ VMDK"
+
+#: 92e195f2d815434ea4e7738f023d229a and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:130
+#: images vdi virtualbox
+msgid "Keep VMDK if you need to:"
+msgstr "احتفظ بـ VMDK إذا كنت بحاجة إلى ذلك:"
+
+#: and de07d0d9fa5b4be3bc559929daca093a
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:132
+#: images vdi virtualbox
+msgid "Export the VM to VMware or another hypervisor"
+msgstr "تصدير الجهاز الافتراضي إلى VMware أو مشرف افتراضي آخر"
+
+#: 1584f0fa0d8a44a1b02739fd554851de and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:133
+#: images vdi virtualbox
+msgid "Share the VM with users who do not use VirtualBox"
+msgstr "مشاركة الجهاز الافتراضي مع المستخدمين الذين لا يستخدمون VirtualBox"
+
+#: 7da2f9c5278344bf9920e5e5ecee022e and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:134
+#: images vdi virtualbox
+msgid "Use the OVF/OVA format for distribution"
+msgstr "استخدم تنسيق OVF/OVA للتوزيع"
+
+#: and fe0d019f988445a58461e73897c34c3e
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:136
+#: images vdi virtualbox
+msgid "For VirtualBox-only lab environments, VDI is strictly better."
+msgstr ""
+"بالنسبة لبيئات المختبر التي تستخدم VirtualBox فقط، فإن VDI أفضل بكثير."
+
+#: 85208bb7a1664d55baf9484787f2c8a8 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:140
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 146796b463fe449e90eee1868e6a1deb and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:142
+#: images vdi virtualbox
+msgid ":doc:`/features/vdi-conversion` -- the conversion trigger"
+msgstr ":doc:`/features/vdi-conversion` -- المُحفِّز لتحويل VDI"
+
+#: 904dcc7a02f649f69e845b608aa6a0b2 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:143
+#: images vdi virtualbox
+msgid ":doc:`ovf-format` -- why OVF requires VMDK"
+msgstr ":doc:`ovf-format` -- لماذا يتطلب OVF VMDK"
+
+#: 6b5c73ecd441424b88dc0aed3f943332 and
+#: guides/Packer_folder/bento-main/docs/source/background/vdi-vs-vmdk.rst:144
+#: images vdi virtualbox
+msgid ":doc:`/features/trim-discard` -- TRIM/discard support"
+msgstr ":doc:`/features/trim-discard` -- دعم القص/التجاهل"

@@ -1,0 +1,264 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 4304ef44a90140cb91ccdc05df88e4d9 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:2
+#: images vdi virtualbox
+msgid "Repository Structure"
+msgstr "هيكل المستودع"
+
+#: 1c0ba615dcaf401eaa086541c67346ea and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page describes the directory layout of the virtio-vbox repository and"
+" the purpose of each file."
+msgstr ""
+"تصف هذه الصفحة بنية المجلدات في مستودع virtio-vbox والغرض من كل ملف."
+
+#: 036854ff996043d7a5a6aa9958630f55 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:9
+#: images vdi virtualbox
+msgid "Top-level layout"
+msgstr "التخطيط على المستوى الأعلى"
+
+#: and c0c6401a6f3c41de81ebe0122c4ea6dc
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:23
+#: images vdi virtualbox
+msgid "Packer templates directory"
+msgstr "دليل قوالب المعبئ"
+
+#: 991c9abb42454fd38812699527da1b7b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:80
+#: images vdi virtualbox
+msgid "OS variable files directory"
+msgstr "الدليل الخاص بملفات المتغيرات الخاصة بنظام التشغيل"
+
+#: 5ef9b5eaf47542678c138ba62e9ba610 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:88
+#: images vdi virtualbox
+msgid "Each ``.pkrvars.hcl`` file sets OS-specific variables such as:"
+msgstr "يضبط كل ملف ``.pkrvars.hcl`` متغيرات خاصة بنظام التشغيل مثل:"
+
+#: 38c299207661429e988aafbd22d2bdbb and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:90
+#: images vdi virtualbox
+msgid "``os_name``, ``os_version``, ``os_arch``"
+msgstr "``os_name`` ، ``os_version`` ، ``os_arch``"
+
+#: 2db4188d687d44d0ab50668ca925f8ca and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:91
+#: images vdi virtualbox
+msgid "``iso_url``, ``iso_checksum``"
+msgstr "``iso_url`` ، ``iso_checksum``"
+
+#: 6339f12b095b44fa9895dd992de38cea and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:92
+#: images vdi virtualbox
+msgid "``boot_command`` (kernel command line with kickstart URL)"
+msgstr "``boot_command`` (سطر أوامر النواة مع عنوان URL لملف kickstart)"
+
+#: and ecc7d3567944485db3292750db5ff607
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:93
+#: images vdi virtualbox
+msgid "``vbox_guest_os_type`` and the other hypervisors' guest OS types"
+msgstr ""
+"``vbox_guest_os_type`` وأنواع أنظمة تشغيل الضيف الخاصة ببرامج المحاكاة "
+"الافتراضية الأخرى"
+
+#: a4e8b87d64e246ba9a67c0c93b7ef67c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:94
+#: images vdi virtualbox
+msgid ""
+"optional overrides such as ``vbox_firmware = \"bios\"`` (Ubuntu 20.04) or "
+"``boot_keygroup_interval`` (Debian 13)"
+msgstr ""
+"تجاوزات اختيارية مثل ``vbox_firmware = \"bios\"`` (Ubuntu 20.04) أو "
+"``boot_keygroup_interval`` (Debian 13)"
+
+#: and dbbd504fc374417580d64415557293bc
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:99
+#: images vdi virtualbox
+msgid "Builds directory"
+msgstr "الدليل البنائي"
+
+#: 5b98206ac18f4e82846d1315b27f247b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:114
+#: images vdi virtualbox
+msgid ""
+"The ``builds/`` directory is in ``.gitignore`` and is created "
+"automatically during the first build."
+msgstr ""
+"الدليل \"builds/\" موجود في \"/.gitignore\" ويتم إنشاؤه تلقائيًا أثناء "
+"البناء الأول."
+
+#: 9d9a91278c9c4a7798b5ec7633c7d149 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:119
+#: images vdi virtualbox
+msgid "Key files for customization"
+msgstr "الملفات الرئيسية للتخصيص"
+
+#: 932dd3de76374585a90b67fbb74f5bef and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:121
+#: images vdi virtualbox
+msgid ""
+"If you want to customize these boxes, these are the files you will modify "
+"most often:"
+msgstr ""
+"إذا كنت ترغب في تخصيص هذه الصناديق، فإن هذه هي الملفات التي ستقوم بتعديلها"
+" بشكل متكرر."
+
+#: 88deab23e74a4d30ad1c80843773189d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:127
+#: images vdi virtualbox
+msgid "File"
+msgstr "الملف"
+
+#: aa40846c8f91494fb6b27f4bb6e62854 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:128
+#: images vdi virtualbox
+msgid "What to change"
+msgstr "ما الذي يجب تغييره"
+
+#: 3820ecc165e24083b55d0ebc1b1f07b6 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:129
+#: images vdi virtualbox
+msgid "``os_pkrvars/rockylinux/rockylinux-9-x86_64.pkrvars.hcl``"
+msgstr "``os_pkrvars/rockylinux/rockylinux-9-x86_64.pkrvars.hcl``"
+
+#: 0d2d9d1b4e6c4a758aafc49fd7d173fb and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:130
+#: images vdi virtualbox
+msgid "ISO URL, boot command, memory, firmware mode"
+msgstr "عنوان URL لملف ISO، وأمر الإقلاع، والذاكرة، ووضع البرنامج الثابت"
+
+#: 79e09c6e74ae4a1b9549d916e5660036 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:131
+#: images vdi virtualbox
+msgid "``packer_templates/http/rhel/ks.cfg``"
+msgstr "``packer_templates/http/rhel/ks.cfg``"
+
+#: and fdf6e7ad2d9a4d8087c654c0239c2066
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:132
+#: images vdi virtualbox
+msgid "Partitioning, packages, post-install steps"
+msgstr "تقسيم، حزم، خطوات ما بعد التثبيت"
+
+#: and ed6f877e6fb745a887a4b600a262262b
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:133
+#: images vdi virtualbox
+msgid "``packer_templates/scripts/rhel/shell_environment.sh``"
+msgstr "``packer_templates/scripts/rhel/shell_environment.sh``"
+
+#: and ed7f924bfa504ba58bb19a9f8b3601d6
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:134
+#: images vdi virtualbox
+msgid "CLI tools, aliases, prompt, sysctl"
+msgstr "CLI أدوات، أسماء مستعارة، موجه، sysctl"
+
+#: and f910e6d80dbe4defb533556157c41bed
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:135
+#: images vdi virtualbox
+msgid "``packer_templates/scripts/rhel/cleanup_dnf.sh``"
+msgstr "``packer_templates/scripts/rhel/cleanup_dnf.sh``"
+
+#: and b62c9549be40428eaa50573324538f75
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:136
+#: images vdi virtualbox
+msgid "Cleanup steps, fstrim, GRUB timeout"
+msgstr "خطوات التنظيف، fstrim، مهلة GRUB"
+
+#: 29ae0eb1076441b8b019f2ed4e26238e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:137
+#: images vdi virtualbox
+msgid "``packer_templates/vagrantfile-linux-virtualbox.template``"
+msgstr "``packer_templates/vagrantfile-linux-virtualbox.template``"
+
+#: a4b8e63e83d844429bbc3bc9af787d2a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:138
+#: images vdi virtualbox
+msgid "VDI conversion trigger behavior"
+msgstr "سلوك المُحفِّز لتحويل VDI"
+
+#: 9f6156e2a21a4e0b8c196e779b71b6a3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:142
+#: images vdi virtualbox
+msgid "Files we do NOT modify"
+msgstr "الملفات التي لا نقوم بتعديلها"
+
+#: 30d488cc20234916a170e3fbd09bbb8b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:144
+#: images vdi virtualbox
+msgid "These files are kept as close to upstream Bento as possible:"
+msgstr "يتم الاحتفاظ بهذه الملفات بأقرب ما يمكن إلى Bento الأصلي:"
+
+#: 3dc4fc827e2c4956b8b0739b01ba587f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:146
+#: images vdi virtualbox
+msgid ""
+"``pkr-sources.pkr.hcl`` -- source blocks for all hypervisors (our pkrvars "
+"override values)"
+msgstr ""
+"``pkr-sources.pkr.hcl`` -- كتل المصادر لجميع برامج الإشراف الافتراضي "
+"(ملفات pkrvars الخاصة بنا تتجاوز القيم)"
+
+#: 9a3a1053188a4946a2f1437dc79e91af and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:147
+#: images vdi virtualbox
+msgid "``pkr-builder.pkr.hcl`` -- build pipeline (script order is upstream)"
+msgstr ""
+"``pkr-builder.pkr.hcl`` -- مسار البناء (ترتيب السكربتات من المصدر الأصلي)"
+
+#: 9d21c29888f94d208c9f6e837d1e0b4e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:148
+#: images vdi virtualbox
+msgid "``pkr-plugins.pkr.hcl`` -- plugin versions"
+msgstr "``pkr-plugins.pkr.hcl`` -- إصدارات الإضافات"
+
+#: 89e59710a4d7493d8d71e28f8f839585 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:149
+#: images vdi virtualbox
+msgid ""
+"``pkr-variables.pkr.hcl`` -- variable declarations (we add new variables "
+"here only if needed)"
+msgstr ""
+"``pkr-variables.pkr.hcl`` -- تعريفات المتغيرات (نضيف متغيرات جديدة هنا عند"
+" الحاجة فقط)"
+
+#: 50a4cdd2293d4b3896f140a6d3acdc0f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:150
+#: images vdi virtualbox
+msgid ""
+"``scripts/_common/*`` -- cross-OS scripts like ``update_packages.sh``, "
+"``minimize.sh``"
+msgstr ""
+"``scripts/_common/*`` -- سكربتات مشتركة بين أنظمة التشغيل مثل "
+"``update_packages.sh`` و ``minimize.sh``"
+
+#: 10a324aa7fdf4236bbc0278114265c60 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/repository-structure.rst:152
+#: images vdi virtualbox
+msgid ""
+"This approach minimizes merge conflicts when pulling upstream Bento "
+"updates."
+msgstr ""
+"هذا النهج يقلل من تعارضات الدمج عند سحب تحديثات Bento من المصدر العلوي."

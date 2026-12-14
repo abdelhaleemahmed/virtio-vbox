@@ -1,0 +1,483 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:04+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 4a145399a9d64132818c1f228e8eff58 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:2
+#: images vdi virtualbox
+msgid "Ubuntu 20.04 LTS"
+msgstr "Ubuntu 20.04 LTS"
+
+#: 756c214f05eb49948c599931dd4551ec and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested -- ``ubuntu-20.04-x86_64.virtualbox.box`` "
+"(847 MB), but **not published in 1.0.0**. The box was built with the "
+":doc:`QEMU-assisted pipeline </architecture/qemu-assisted-build>`, BIOS "
+"firmware, 2 GB RAM, a 20 GB disk and the disk on a SATA controller. It "
+"will be rebuilt with VirtIO storage and a 64 GB disk and published in a "
+"later version; until then, build it yourself with the instructions below."
+msgstr ""
+"**الحالة**: مبني ومُختبَر -- ``ubuntu-20.04-x86_64.virtualbox.box`` (847 "
+"MB)، لكنه **غير منشور في الإصدار 1.0.0**. بُني الصندوق باستخدام "
+":doc:`المسار المدعوم بـ QEMU </architecture/qemu-assisted-build>` ، "
+"وببرنامج ثابت BIOS، و 2 GB من RAM، وقرص بحجم 20 GB موصول بوحدة تحكم SATA. "
+"وسيُعاد بناؤه بتخزين VirtIO وقرص بحجم 64 GB ثم يُنشر في إصدار لاحق؛ وحتى "
+"ذلك الحين، ابنِه بنفسك باتباع التعليمات أدناه."
+
+#: a9367cfd0eca4ca197e3a954cd9b047c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:13
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 210d4d7fca754b0cb4af0a68404abc11 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:15
+#: images vdi virtualbox
+msgid ""
+"Ubuntu 20.04 LTS (Focal Fossa) is a long-term support release supported "
+"until April 2025 (with extended security maintenance until 2030). Like the"
+" newer Ubuntu boxes it uses the Subiquity (cloud-init autoinstall) "
+"installer rather than kickstart, but it ships an older Subiquity that does"
+" not accept some of the autoinstall keys used by 22.04+."
+msgstr ""
+"Ubuntu 20.04 LTS (Focal Fossa) إصدار طويل الدعم، مدعوم حتى أبريل 2025 (مع "
+"صيانة أمنية ممتدة حتى 2030). ومثل صناديق Ubuntu الأحدث، يستخدم مثبِّت "
+"Subiquity (cloud-init autoinstall) بدلًا من kickstart، لكنه يأتي بإصدار "
+"أقدم من Subiquity لا يقبل بعض مفاتيح autoinstall المستخدمة في 22.04 وما "
+"بعده."
+
+#: 062c9810000040db8b2022b4bb1040ba and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:22
+#: images vdi virtualbox
+msgid "Why focal uses a separate autoinstall"
+msgstr "لماذا يستخدم focal ملف autoinstall منفصلًا"
+
+#: 5d4de7b8077a4bf8932559ce03b0d803 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:24
+#: images vdi virtualbox
+msgid ""
+"The shared ``packer_templates/http/ubuntu/user-data`` targets 22.04 and "
+"later. It uses the ``source.id`` / ``source.search_drivers`` and "
+"``kernel.package`` keys, which focal's older Subiquity rejects during "
+"schema validation. To keep the *same* package set and customizations while"
+" remaining installable, Ubuntu 20.04 is served its own autoinstall from "
+"``packer_templates/http/ubuntu-focal/`` with those unsupported keys "
+"removed. The boot command in the pkrvars file points the nocloud-net "
+"datasource at ``/ubuntu-focal/`` instead of ``/ubuntu/``."
+msgstr ""
+"يستهدف الملف المشترك ``packer_templates/http/ubuntu/user-data`` الإصدار "
+"22.04 وما بعده. فهو يستخدم المفاتيح ``source.id`` / "
+"``source.search_drivers`` و ``kernel.package`` ، التي يرفضها Subiquity "
+"الأقدم في focal أثناء التحقق من المخطط. وللحفاظ على *نفس* مجموعة الحزم "
+"والتخصيصات مع بقاء التثبيت ممكنًا، يُقدَّم لـ Ubuntu 20.04 ملف autoinstall"
+" خاص به من ``packer_templates/http/ubuntu-focal/`` بعد إزالة تلك المفاتيح "
+"غير المدعومة. ويوجّه أمر الإقلاع في ملف pkrvars مصدر البيانات nocloud-net "
+"إلى ``/ubuntu-focal/`` بدلًا من ``/ubuntu/``."
+
+#: 964d0bbde3d949bd91969ca0c423cb76 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:32
+#: images vdi virtualbox
+msgid ""
+"Everything else -- identity, the full package list, the ``vagrant`` "
+"sudoers entry, the netplan ``dhcp-identifier`` fix, and the security-only "
+"updates -- is identical to the other Ubuntu boxes."
+msgstr ""
+"كل ما عدا ذلك -- الهوية، وقائمة الحزم الكاملة، ومدخل sudoers للمستخدم "
+"``vagrant`` ، وإصلاح ``dhcp-identifier`` في netplan، والتحديثات الأمنية "
+"فقط -- مطابق لصناديق Ubuntu الأخرى."
+
+#: 05d73a6821fe482aa6269640c380b504 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:37
+#: images vdi virtualbox
+msgid "Differences from the Rocky Linux approach"
+msgstr "الاختلافات عن نهج Rocky Linux"
+
+#: 549dc13dd8a849ec8dbb8d9d9050fabc and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:43
+#: images vdi virtualbox
+msgid "Aspect"
+msgstr "الجانب"
+
+#: 656f5dfd45554ad29f69d8d206ab3205 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:44
+#: images vdi virtualbox
+msgid "Rocky Linux"
+msgstr "Rocky Linux"
+
+#: 30c604ca491b4452b3a15fda2417529b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:45
+#: images vdi virtualbox
+msgid "Ubuntu"
+msgstr "Ubuntu"
+
+#: 83ed4997a52e4533bf91be826da0b03e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:46
+#: images vdi virtualbox
+msgid "Installer"
+msgstr "المثبِّت"
+
+#: 59eea9be39a24f12a3e3378c31f10e8a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:47
+#: images vdi virtualbox
+msgid "Anaconda (kickstart)"
+msgstr "Anaconda (kickstart)"
+
+#: and fc7cd7c56da14f43af0303c4102e0790
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:48
+#: images vdi virtualbox
+msgid "Subiquity (cloud-init autoinstall)"
+msgstr "Subiquity (cloud-init autoinstall)"
+
+#: and f76babcc0964495283530b1defc3a590
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:49
+#: images vdi virtualbox
+msgid "Package manager"
+msgstr "مدير الحزم"
+
+#: and bd200ae75a3d465f8d5f609035ba5198
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:50
+#: images vdi virtualbox
+msgid "dnf"
+msgstr "dnf"
+
+#: 38adfbcbc97b4fb59e5e4f1ad3f4b1ca and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:51
+#: images vdi virtualbox
+msgid "apt"
+msgstr "apt"
+
+#: and e8c9ad13aef340769c258c821f7ecc3f
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:52
+#: images vdi virtualbox
+msgid "Security framework"
+msgstr "إطار الأمان"
+
+#: 8f62f5f496f84cca84cd0cf5061390ef and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:53
+#: images vdi virtualbox
+msgid "SELinux"
+msgstr "SELinux"
+
+#: 28a832457a1e44cc988eb519fafb30ec and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:54
+#: images vdi virtualbox
+msgid "AppArmor"
+msgstr "AppArmor"
+
+#: and fa23ceab5a9e46fda262193a4ca3f896
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:55
+#: images vdi virtualbox
+msgid "Network config"
+msgstr "إعداد الشبكة"
+
+#: and ec49c0132b7044aab3b44c5925660269
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:56
+#: images vdi virtualbox
+msgid "NetworkManager"
+msgstr "NetworkManager"
+
+#: 5135e8abc84c402cbbf1b9cb148bf64f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:57
+#: images vdi virtualbox
+msgid "Netplan"
+msgstr "Netplan"
+
+#: 9886140dd10d470fb6b68d5d7974dd5f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:61
+#: images vdi virtualbox
+msgid "Configuration files"
+msgstr "ملفات الإعداد"
+
+#: and cefa6f88bf7d465dabfd805442fc3f53
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:63
+#: images vdi virtualbox
+msgid ""
+"``os_pkrvars/ubuntu/ubuntu-20.04-x86_64.pkrvars.hcl`` -- ISO (20.04.6), "
+"checksum, guest OS types, and the focal boot command"
+msgstr ""
+"``os_pkrvars/ubuntu/ubuntu-20.04-x86_64.pkrvars.hcl`` -- صورة ISO "
+"(20.04.6)، والمجموع الاختباري، وأنواع نظام تشغيل الضيف، وأمر الإقلاع الخاص"
+" بـ focal"
+
+#: and c1452fbfe63c4465aa84f855bdc73769
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:65
+#: images vdi virtualbox
+msgid ""
+"``packer_templates/http/ubuntu-focal/user-data`` -- focal-compatible "
+"autoinstall"
+msgstr ""
+"``packer_templates/http/ubuntu-focal/user-data`` -- ملف autoinstall متوافق"
+" مع focal"
+
+#: 62fe2a2ecee049efac40b8297258ae62 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:66
+#: images vdi virtualbox
+msgid ""
+"``packer_templates/http/ubuntu-focal/meta-data`` -- empty (required by "
+"nocloud-net)"
+msgstr ""
+"``packer_templates/http/ubuntu-focal/meta-data`` -- فارغ (يتطلبه nocloud-"
+"net)"
+
+#: and d20eb45573234034841eb79e45d20091
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:70
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: 7e8a24a7a4e0414d9eb8a4d81aeae5a5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:72
+#: images vdi virtualbox
+msgid ""
+"The 1.0.0 box was produced by the QEMU-assisted pipeline, wrapped in "
+"``build-scripts/ubuntu-20.04-x86_64-virtualbox-build.sh`` (see "
+":doc:`/architecture/qemu-assisted-build`). The direct ``virtualbox-iso`` "
+"build below works only where VirtualBox delivers the boot keystrokes "
+"reliably (see `Build reliability note (this host)`_):"
+msgstr ""
+"أُنتج صندوق الإصدار 1.0.0 بواسطة المسار المدعوم بـ QEMU، المغلَّف في "
+"``build-scripts/ubuntu-20.04-x86_64-virtualbox-build.sh`` (راجع "
+":doc:`/architecture/qemu-assisted-build`). أما البناء المباشر عبر "
+"``virtualbox-iso`` أدناه فلا يعمل إلا حيث يوصل VirtualBox ضغطات مفاتيح "
+"الإقلاع بشكل موثوق (راجع `Build reliability note (this host)`_):"
+
+#: and cbf2264ddd3343219411160094e25699
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:88
+#: images vdi virtualbox
+msgid "Boot method: how upstream bento handled focal"
+msgstr "طريقة الإقلاع: كيف تعامل bento الأصلي مع focal"
+
+#: and c2e50e7ab28a4fcd89d2ab3a2cf18ca9
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:90
+#: images vdi virtualbox
+msgid ""
+"20.04 was **dropped from upstream bento** -- the current "
+"``os_pkrvars/ubuntu/`` starts at 22.04. The newer boxes (22.04+) interrupt"
+" the ISO's **GRUB** menu and edit the ``linux`` line (``e`` -> arrow to "
+"the kernel line -> append ``autoinstall ds=...`` -> ``F10``), which works "
+"because those ISOs ship ``set timeout=30`` in ``grub.cfg``."
+msgstr ""
+"الإصدار 20.04 **أُسقط من bento الأصلي** -- إذ يبدأ ``os_pkrvars/ubuntu/`` "
+"الحالي من 22.04. تقاطع الصناديق الأحدث (22.04+) قائمة **GRUB** في صورة ISO"
+" وتعدّل سطر ``linux`` (``e`` -> الانتقال بالأسهم إلى سطر النواة -> إلحاق "
+"``autoinstall ds=...`` -> ``F10``)، وهذا ينجح لأن صور ISO تلك تأتي مع "
+"``set timeout=30`` في ``grub.cfg``."
+
+#: 24b1af490c424af794f4cdd012f5d12f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:96
+#: images vdi virtualbox
+msgid ""
+"focal predates that. The last upstream tag that still carried focal, "
+"`v202302.22.0 "
+"<https://github.com/chef/bento/blob/v202302.22.0/os_pkrvars/ubuntu/ubuntu-20.04-x86_64.pkrvars.hcl>`_,"
+" used a **different boot method entirely** -- the **isolinux / gfxboot** "
+"menu (the text menu with the ``F1 Help … F6 Other Options`` bar), not "
+"GRUB:"
+msgstr ""
+"أما focal فأقدم من ذلك. فآخر وسم في المستودع الأصلي كان لا يزال يتضمن "
+"focal، وهو `v202302.22.0 "
+"<https://github.com/chef/bento/blob/v202302.22.0/os_pkrvars/ubuntu/ubuntu-20.04-x86_64.pkrvars.hcl>`_،"
+" استخدم **طريقة إقلاع مختلفة تمامًا** -- وهي قائمة **isolinux / gfxboot** "
+"(القائمة النصية ذات الشريط ``F1 Help … F6 Other Options``)، وليس GRUB:"
+
+#: 79c55c01d8d445aa9f1bb66adb70a477 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:118
+#: images vdi virtualbox
+msgid "What the sequence does, step by step:"
+msgstr "ما يفعله التسلسل، خطوة بخطوة:"
+
+#: and c8a8bb95a1a740f2acdada310f3cfd1d
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:120
+#: images vdi virtualbox
+msgid ""
+"``<esc><esc>`` -- leave the graphical gfxboot splash and drop to the text "
+"menu."
+msgstr ""
+"``<esc><esc>`` -- مغادرة شاشة gfxboot الرسومية والانتقال إلى القائمة "
+"النصية."
+
+#: 068dc39c7d0441129b80d5ffb2e4a730 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:121
+#: images vdi virtualbox
+msgid ""
+"``<f6>`` -- open the *Other Options* menu, which exposes the kernel "
+"command line."
+msgstr "``<f6>`` -- فتح قائمة *Other Options*، التي تكشف سطر أوامر النواة."
+
+#: 58ab6ea6fc914a8ab215fec475c944af and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:122
+#: images vdi virtualbox
+msgid ""
+"``<esc>`` -- close the F6 dropdown, leaving the editable boot line "
+"focused."
+msgstr ""
+"``<esc>`` -- إغلاق القائمة المنسدلة F6، مع إبقاء التركيز على سطر الإقلاع "
+"القابل للتعديل."
+
+#: and bb2da4d915634827889cd9950a4d6b19
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:123
+#: images vdi virtualbox
+msgid ""
+"``<bs><bs><bs><bs>`` -- backspace over the trailing ``---`` on the default"
+" line."
+msgstr ""
+"``<bs><bs><bs><bs>`` -- الحذف للخلف فوق ``---`` الموجودة في نهاية السطر "
+"الافتراضي."
+
+#: and f76234de35e54b1bb79048d6780fa9ce
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:124
+#: images vdi virtualbox
+msgid ""
+"append ``autoinstall ds=nocloud-net;s=http://HTTPIP:HTTPPort/ubuntu/ "
+"---``."
+msgstr ""
+"إلحاق ``autoinstall ds=nocloud-net;s=http://HTTPIP:HTTPPort/ubuntu/ ---``."
+
+#: 9ceefcf504e448ddb58b1ad8c6d284cd and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:125
+#: images vdi virtualbox
+msgid "``<enter>`` -- boot with autoinstall enabled."
+msgstr "``<enter>`` -- الإقلاع مع تفعيل autoinstall."
+
+#: 79d07f2ca7194a2da7cfc1390eb41b2c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:128
+#: images vdi virtualbox
+msgid "Implications for this repo"
+msgstr "الآثار المترتبة على هذا المستودع"
+
+#: and f5169ae61b224b9cb2da6b45692b6095
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:130
+#: images vdi virtualbox
+msgid ""
+"The historical method requires **BIOS firmware** (isolinux/gfxboot is the "
+"BIOS bootloader). Upstream focal also set ``hyperv_generation = 2`` and "
+"left ``vbox_firmware`` at its BIOS-era default. The modern templates here "
+"default ``vbox_firmware`` to ``efi``, where the ISO boots via **GRUB** "
+"instead -- so the isolinux ``F6`` keystrokes do **not** apply under EFI."
+msgstr ""
+"تتطلب الطريقة التاريخية **برنامجًا ثابتًا من نوع BIOS** (فـ "
+"isolinux/gfxboot هو محمّل الإقلاع الخاص بـ BIOS). كما ضبط focal في "
+"المستودع الأصلي ``hyperv_generation = 2`` وترك ``vbox_firmware`` على قيمته"
+" الافتراضية من حقبة BIOS. أما القوالب الحديثة هنا فتجعل القيمة الافتراضية "
+"لـ ``vbox_firmware`` هي ``efi`` ، حيث تُقلع صورة ISO عبر **GRUB** بدلًا من"
+" ذلك -- لذا فإن ضغطات المفاتيح ``F6`` الخاصة بـ isolinux **لا** تنطبق في "
+"وضع EFI."
+
+#: 29a74ec002274b509bc3a0009e94b2f2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:135
+#: images vdi virtualbox
+msgid ""
+"Upstream served the autoinstall from the shared ``/ubuntu/`` path. This "
+"repo serves focal from its own ``/ubuntu-focal/`` path because the shared "
+"``user-data`` uses ``source.id`` / ``search_drivers`` / ``kernel.package``"
+" keys that focal's older Subiquity rejects (see `Why focal uses a separate"
+" autoinstall`_)."
+msgstr ""
+"كان المستودع الأصلي يقدّم ملف autoinstall من المسار المشترك ``/ubuntu/``. "
+"أما هذا المستودع فيقدّم focal من مساره الخاص ``/ubuntu-focal/`` لأن "
+"``user-data`` المشترك يستخدم المفاتيح ``source.id`` / ``search_drivers`` /"
+" ``kernel.package`` التي يرفضها Subiquity الأقدم في focal (راجع `Why focal"
+" uses a separate autoinstall`_)."
+
+#: and c0054f8f73054116a4956891bd35905d
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:142
+#: images vdi virtualbox
+msgid "Build reliability note (this host)"
+msgstr "ملاحظة حول موثوقية البناء (هذا المضيف)"
+
+#: 02381cc0a3f24ed292b26bb0dda359e9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:144
+#: images vdi virtualbox
+msgid ""
+"The focal autoinstall config in this repo was verified end-to-end under "
+"QEMU (``subiquity`` applied the autoinstall non-interactively and curtin "
+"partitioned and wrote the disk). The remaining difficulty is purely the "
+"**installer boot-menu interrupt under VirtualBox**: focal's ISO uses a "
+"5-second GRUB timeout (EFI) / the isolinux menu (BIOS), and VirtualBox's "
+"POST timing on the build host is inconsistent, so injected keystrokes are "
+"not reliably delivered inside the menu window. Options, in order of "
+"robustness:"
+msgstr ""
+"جرى التحقق من إعداد autoinstall الخاص بـ focal في هذا المستودع من البداية "
+"إلى النهاية تحت QEMU (إذ طبّق ``subiquity`` ملف autoinstall دون تفاعل، "
+"وقسّم curtin القرص وكتب عليه). أما الصعوبة المتبقية فهي حصرًا **مقاطعة "
+"قائمة إقلاع المثبِّت تحت VirtualBox**: فصورة ISO الخاصة بـ focal تستخدم "
+"مهلة GRUB مدتها 5 ثوانٍ (EFI) / قائمة isolinux (BIOS)، وتوقيت POST في "
+"VirtualBox على جهاز البناء غير منتظم، لذا لا تصل ضغطات المفاتيح المحقونة "
+"بشكل موثوق داخل نافذة القائمة. الخيارات، مرتبةً حسب المتانة:"
+
+#: 40539d30801f44e381cbf2d4d2662bdd and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:152
+#: images vdi virtualbox
+msgid ""
+"Use the **isolinux/gfxboot boot command above with BIOS firmware** "
+"(``vbox_firmware = \"bios\"``), matching the retired upstream method."
+msgstr ""
+"استخدام **أمر الإقلاع isolinux/gfxboot أعلاه مع برنامج ثابت BIOS** "
+"(``vbox_firmware = \"bios\"``)، بما يطابق الطريقة الأصلية المتقاعدة."
+
+#: 34b0dac4501249bdadf037e1539cdd74 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:154
+#: images vdi virtualbox
+msgid ""
+"Remaster the ISO to raise the GRUB ``timeout`` (5 -> 30) so the EFI GRUB "
+"``e``-edit method used by the 22.04+ boxes applies."
+msgstr ""
+"إعادة بناء صورة ISO لرفع ``timeout`` في GRUB (من 5 إلى 30) بحيث تنطبق "
+"طريقة التعديل ``e`` في GRUB على EFI المستخدمة في صناديق 22.04+."
+
+#: 989d8b153dc54946bb80574064e832b1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:156
+#: images vdi virtualbox
+msgid ""
+"Install under QEMU (reliable on this host) and package the resulting disk "
+"via the ``virtualbox-ovf`` source -- see :doc:`/architecture/qemu-"
+"assisted-build` for the full step-by-step pipeline."
+msgstr ""
+"التثبيت تحت QEMU (وهو موثوق على هذا المضيف) ثم تحزيم القرص الناتج عبر "
+"المصدر ``virtualbox-ovf`` -- راجع :doc:`/architecture/qemu-assisted-build`"
+" للاطلاع على المسار الكامل خطوة بخطوة."
+
+#: 1dbb489c64114fac885f960824014930 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:162
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 1c0c1beee7194f2d9da635edc9414798 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:164
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2204` -- Ubuntu 22.04 box"
+msgstr ":doc:`ubuntu-2204` -- صندوق Ubuntu 22.04"
+
+#: 719396f6278c44eebdb1413973509bb9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:165
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2404` -- Ubuntu 24.04 box"
+msgstr ":doc:`ubuntu-2404` -- صندوق Ubuntu 24.04"
+
+#: 2d62efa9852148bfacd951f269a7dd1e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2004.rst:166
+#: images vdi virtualbox
+msgid ":doc:`/templates/cloud-init` -- Ubuntu autoinstall configuration"
+msgstr ":doc:`/templates/cloud-init` -- إعداد autoinstall في Ubuntu"

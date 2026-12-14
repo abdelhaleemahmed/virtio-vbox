@@ -1,0 +1,246 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/minimize.rst:2
+msgid "minimize.sh"
+msgstr "minimize.sh"
+
+#: ../../source/scripts/minimize.rst:4
+msgid ""
+"This script zeroes all free space on the filesystem to maximize "
+"compression in the final box file."
+msgstr ""
+"هذا السكربت يقوم بمسح جميع المساحات الحرة على نظام الملفات لزيادة الضغط في"
+" الملف النهائي."
+
+#: ../../source/scripts/minimize.rst:7
+msgid "**Path**: ``scripts/_common/minimize.sh``"
+msgstr "**المسار**: ``scripts/_common/minimize.sh``"
+
+#: ../../source/scripts/minimize.rst:9
+msgid "**Customized**: No (upstream Bento)"
+msgstr "**مخصص**: لا (Bento المصب)"
+
+#: ../../source/scripts/minimize.rst:13
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/minimize.rst:15
+msgid "scripts/_common/minimize.sh"
+msgstr "الملفات/_الكامل/minimize.sh"
+
+#: ../../source/scripts/minimize.rst:22
+msgid "What it does"
+msgstr "ماذا يفعل"
+
+#: ../../source/scripts/minimize.rst:24
+msgid "The script is the last one to run before Packer packages the box."
+msgstr "النص البرمجي هو الأخير الذي يعمل قبل أن يقوم Packer بتعبئة الصندوق."
+
+#: ../../source/scripts/minimize.rst:26
+msgid "**Skips UTM/QEMU builds** (compression is handled differently)."
+msgstr "**تخطي بناءات UTM/QEMU** (يتم التعامل مع الضغط بشكل مختلف)."
+
+#: ../../source/scripts/minimize.rst:28
+msgid ""
+"**Removes the packer sudoers file** (``/etc/sudoers.d/_packer_env``)."
+msgstr "يزيل ملف حزمة sudoers (``/etc/sudoers.d/_packer_env``)."
+
+#: ../../source/scripts/minimize.rst:30
+msgid "**Platform-specific handling**:"
+msgstr "**معالجة خاصة بالمنصة:**"
+
+#: ../../source/scripts/minimize.rst:32
+msgid ""
+"**FreeBSD**: disables ZFS compression, fills with zeros, re-enables "
+"compression"
+msgstr "FreeBSD: يعطل ضغط ZFS، ويملأه بالأصفار، ويعيد تمكين الضغط"
+
+#: ../../source/scripts/minimize.rst:33
+msgid ""
+"**macOS**: disables Spotlight, removes hibernation, screensaver videos, "
+"logs, swap"
+msgstr ""
+"**macOS**: يعطل سبوتلايت، يزيل التبيت، فيديوهات شاشة التوقف، السجلات، "
+"التبديل"
+
+#: ../../source/scripts/minimize.rst:34
+msgid "**Linux**: zeros free space on all partitions (our path)"
+msgstr "**لينكس**: يشغل مساحة حرة على جميع الأقسام (مسارنا)"
+
+#: ../../source/scripts/minimize.rst:36
+msgid "**For Linux, zeros the root filesystem**:"
+msgstr "**في Linux، يُصفِّر نظام الملفات الجذر**:"
+
+#: ../../source/scripts/minimize.rst:45
+msgid ""
+"This creates a file filled with zeros that takes up all free space, then "
+"deletes it. The ``|| echo`` suppresses the expected \"No space left on "
+"device\" error from ``dd``."
+msgstr ""
+"يُنشئ هذا ملفًا مملوءًا بالأصفار يشغل كل المساحة الحرة، ثم يحذفه. ويكتم "
+"``|| echo`` الخطأ المتوقَّع \"No space left on device\" الصادر عن ``dd``."
+
+#: ../../source/scripts/minimize.rst:48
+msgid "**Zeros the /boot filesystem**:"
+msgstr "يفرغ نظام الملفات /boot"
+
+#: ../../source/scripts/minimize.rst:57
+msgid ""
+"In our single-partition layout, ``/boot`` is on the same filesystem as "
+"``/``, so this step is somewhat redundant but harmless."
+msgstr ""
+"في تخطيط التقسيم الواحد، يكون \"/boot\" على نفس نظام الملفات مثل \"/\"، "
+"لذا فإن هذه الخطوة زائدة إلى حد ما ولكنها غير ضارة."
+
+#: ../../source/scripts/minimize.rst:60
+msgid "**Zeros the swap partition** (if one exists):"
+msgstr "يفرغ قسم التبديل (إذا كان موجودًا):"
+
+#: ../../source/scripts/minimize.rst:70
+msgid ""
+"Since our kickstart creates no swap partition, ``blkid`` finds nothing and"
+" this section is skipped."
+msgstr ""
+"بما أن نص التشغيل الأساسي لدينا لا ينشئ أي قسم مبادلة، فإن الأمر \"blkid\""
+" لن يجد شيئًا وسيتم تجاوز هذا القسم."
+
+#: ../../source/scripts/minimize.rst:73
+msgid "**Syncs to disk** to ensure all zeros are written."
+msgstr "**يدمج مع القرص** لضمان كتابة جميع الأصفار."
+
+#: ../../source/scripts/minimize.rst:77
+msgid "Why zeroing matters"
+msgstr "لماذا يهم ضبط الصفر"
+
+#: ../../source/scripts/minimize.rst:79
+msgid ""
+"Virtual disk files use thin provisioning: only blocks that have been "
+"written consume space in the host file. However, blocks that were written "
+"and then deleted are indistinguishable from blocks containing data -- they"
+" still consume space."
+msgstr ""
+"الملفات الافتراضية للأقراص تستخدم التزويد الرقيق: فقط الكتل التي تم "
+"كتابتها تستهلك مساحة في ملف المضيف. ومع ذلك، فإن الكتل التي تم كتابتها ثم "
+"حذفها لا يمكن تمييزها عن الكتل التي تحتوي على بيانات - فهي لا تزال تستهلك "
+"مساحة."
+
+#: ../../source/scripts/minimize.rst:83
+msgid ""
+"Zeroing converts all free blocks to a uniform pattern (all zeros). This "
+"has two benefits:"
+msgstr "تحويل الكتل الحرة إلى نمط موحد (جميع الأصفار). هذا له ميزتان:"
+
+#: ../../source/scripts/minimize.rst:85
+msgid ""
+"**Better compression**: the ``vagrant`` post-processor compresses the box "
+"file at level 9. Zero blocks compress to almost nothing, while random data"
+" (from deleted files) does not compress well."
+msgstr ""
+"**تحسين الضغط**: يقوم معالج ما بعد العملية \"vagrant\" بضغط ملف الصندوق "
+"عند المستوى 9. الكتل الصفرية تضغط إلى شبه لا شيء، بينما البيانات العشوائية"
+" (من الملفات المحذوفة) لا تضغط بشكل جيد."
+
+#: ../../source/scripts/minimize.rst:89
+msgid ""
+"**Smaller initial VDI**: after the VMDK-to-VDI conversion, the VDI file "
+"starts at the minimum size because VirtualBox knows that zero blocks are "
+"empty."
+msgstr ""
+"**أصغر حجم مبدئي لـ VDI**: بعد تحويل VMDK إلى VDI، يبدأ ملف VDI بحجم الحد "
+"الأدنى لأن VirtualBox يعرف أن الكتل الفارغة تساوي صفر."
+
+#: ../../source/scripts/minimize.rst:92
+msgid "Typical impact:"
+msgstr "التأثير النموذجي:"
+
+#: ../../source/scripts/minimize.rst:98
+msgid "Scenario"
+msgstr "السيناريو"
+
+#: ../../source/scripts/minimize.rst:99
+msgid "Box size without zeroing"
+msgstr "حجم الصندوق بدون تصفير"
+
+#: ../../source/scripts/minimize.rst:100
+msgid "Box size with zeroing"
+msgstr "حجم الصندوق مع الصفر"
+
+#: ../../source/scripts/minimize.rst:101
+msgid "Rocky 9 minimal + tools"
+msgstr "Rocky 9 مينيمال + أدوات"
+
+#: ../../source/scripts/minimize.rst:102
+msgid "~1.2 GB"
+msgstr "1.2 جيجابايت"
+
+#: ../../source/scripts/minimize.rst:103
+msgid "~900 MB"
+msgstr "900 ميجابايت"
+
+#: ../../source/scripts/minimize.rst:104
+msgid "Savings"
+msgstr "التوفير"
+
+#: ../../source/scripts/minimize.rst:106
+msgid "~25-30%"
+msgstr "~25-30%"
+
+#: ../../source/scripts/minimize.rst:110
+msgid "Performance considerations"
+msgstr "اعتبارات الأداء"
+
+#: ../../source/scripts/minimize.rst:112
+msgid ""
+"Zeroing takes 2-5 minutes depending on the free space and host disk speed."
+" It writes sequentially, so SSDs handle it quickly."
+msgstr ""
+"يستغرق التصفير من 2 إلى 5 دقائق اعتمادًا على المساحة الحرة وسرعة القرص "
+"المضيف. يكتب بشكل متسلسل، لذا تتعامل أقراص SSD معه بسرعة."
+
+#: ../../source/scripts/minimize.rst:115
+msgid ""
+"The ``dd`` command uses ``bs=1M`` (1 MB blocks) for efficient large "
+"writes. The ``count`` is calculated from the available free space minus 1 "
+"MB (to avoid completely filling the filesystem, which could cause system "
+"issues)."
+msgstr ""
+"يستخدم الأمر ``dd`` قيمة ``bs=1M`` (كتل بحجم 1 ميجابايت) لكتابة كبيرة "
+"بكفاءة. يتم حساب القيمة ``count`` من المساحة الحرة المتاحة مطروحًا منها 1 "
+"ميجابايت (لتجنب ملء نظام الملفات بالكامل، مما قد يسبب مشاكل في النظام)."
+
+#: ../../source/scripts/minimize.rst:121
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/minimize.rst:123
+msgid ":doc:`cleanup` -- runs before minimize"
+msgstr ":doc:`cleanup` -- يعمل قبل التقليل"
+
+#: ../../source/scripts/minimize.rst:124
+msgid ":doc:`/architecture/build-pipeline` -- minimize is the final step"
+msgstr ""
+":doc:`/architecture/build-pipeline` -- الخطوة النهائية هي تقليل الحجم"
+
+#: ../../source/scripts/minimize.rst:125
+msgid ":doc:`/features/vdi-conversion` -- VDI benefits from zeroed blocks"
+msgstr ":doc:`/features/vdi-conversion` -- فوائد VDI من الكتل الممسوحة"

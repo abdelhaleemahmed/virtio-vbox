@@ -1,0 +1,72 @@
+#cloud-config
+# Focal (20.04 LTS) autoinstall. Mirrors packer_templates/http/ubuntu/user-data
+# but omits the source.id/search_drivers/kernel keys that focal's older
+# Subiquity does not support and would reject during schema validation.
+autoinstall:
+  version: 1
+  identity:
+    hostname: vagrant
+    username: vagrant
+    password: '$6$rounds=4096$5CU3LEj/MQvbkfPb$LmKEF9pCfU8R.dA.GemgE/8GT6r9blge3grJvdsVTMFKyLEQwzEF3SGWqAzjawY/XHRpWj4fOiLBrRyxJhIRJ1'
+  keyboard:
+    layout: us
+  locale: en_US.UTF-8
+  network:
+    version: 2
+    ethernets:
+      enp0s3:
+        dhcp4: true
+  ssh:
+    install-server: true
+    allow-pw: true
+  storage:
+    layout:
+      name: direct
+  packages:
+    - build-essential
+    - dkms
+    - linux-headers-generic
+    - gcc
+    - make
+    - perl
+    - tar
+    - bzip2
+    - vim
+    - curl
+    - wget
+    - rsync
+    - git
+    - jq
+    - tree
+    - tmux
+    - htop
+    - lsof
+    - strace
+    - sysstat
+    - tcpdump
+    - traceroute
+    - telnet
+    - mtr
+    - net-tools
+    - nfs-common
+    - bash-completion
+    - python3-pip
+    - sudo
+    - ca-certificates
+  updates: security
+  early-commands:
+    - systemctl stop ssh.service
+    - systemctl stop ssh.socket
+    # Ensure name resolution during install. On some NAT setups (notably QEMU
+    # user-mode/SLIRP) the DHCP-provided DNS proxy fails while direct egress
+    # works, which breaks apt fetches from the Ubuntu archive. Pin a public
+    # resolver for the installer environment; harmless under VirtualBox NAT.
+    - rm -f /etc/resolv.conf
+    - echo 'nameserver 8.8.8.8' > /etc/resolv.conf
+  late-commands:
+    - echo 'vagrant ALL=(ALL) NOPASSWD:ALL' > /target/etc/sudoers.d/vagrant
+    - chmod 440 /target/etc/sudoers.d/vagrant
+    - |
+      if [ -f /target/etc/netplan/00-installer-config.yaml ]; then
+        sed -i "s/dhcp4: true/&\n      dhcp-identifier: mac/" /target/etc/netplan/00-installer-config.yaml
+      fi

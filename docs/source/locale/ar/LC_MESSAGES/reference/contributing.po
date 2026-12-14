@@ -1,0 +1,332 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/reference/contributing.rst:2
+msgid "Contributing"
+msgstr "المساهمة"
+
+#: ../../source/reference/contributing.rst:4
+msgid ""
+"This page explains how to add a new operating system, modify the package "
+"list, or make other changes to the project."
+msgstr ""
+"هذه الصفحة تشرح كيفية إضافة نظام تشغيل جديد، تعديل قائمة الحزم، أو إجراء "
+"تغييرات أخرى على المشروع."
+
+#: ../../source/reference/contributing.rst:9
+msgid "Adding a new Linux OS"
+msgstr "إضافة نظام تشغيل لينكس جديد"
+
+#: ../../source/reference/contributing.rst:11
+msgid ""
+"To add support for a new Linux distribution (e.g., Alma Linux, CentOS "
+"Stream):"
+msgstr ""
+"لإضافة دعم لتوزيع لينكس جديد (على سبيل المثال، ألما لينكس، سنت أو إس "
+"ستريم):"
+
+#: ../../source/reference/contributing.rst:13
+msgid "**Step 1: Create the pkrvars file**"
+msgstr "الخطوة 1: إنشاء ملف pkrvars"
+
+#: ../../source/reference/contributing.rst:15
+msgid ""
+"Create ``os_pkrvars/<os_name>/<os_name>-<version>-x86_64.pkrvars.hcl``:"
+msgstr ""
+"إنشاء ملف "
+"``os_pkrvars/<اسم_النظام_العام>/<اسم_النظام_العام>-<الإصدار>-x86_64.pkrvars.hcl``:"
+
+#: ../../source/reference/contributing.rst:34
+msgid "**Step 2: Create or reuse a kickstart file**"
+msgstr "الخطوة الثانية: إنشاء أو إعادة استخدام ملف Kickstart"
+
+#: ../../source/reference/contributing.rst:36
+msgid ""
+"If the OS uses Anaconda (RHEL family), you can likely reuse "
+"``http/rhel/ks.cfg``. If it uses a different installer (Debian, cloud-"
+"init), create a new file under ``http/<os>/``."
+msgstr ""
+"إذا كان نظام التشغيل يستخدم Anaconda (عائلة RHEL)، يمكنك على الأرجح إعادة "
+"استخدام \"http/rhel/ks.cfg\". إذا استخدم مثبتًا مختلفًا (Debian، cloud-"
+"init)، قم بإنشاء ملف جديد تحت \"http/<os>/\"."
+
+#: ../../source/reference/contributing.rst:39
+msgid "**Step 3: Create OS-specific scripts (if needed)**"
+msgstr "الخطوة 3: إنشاء نصوص خاصة بنظام التشغيل (إذا لزم الأمر)"
+
+#: ../../source/reference/contributing.rst:41
+msgid ""
+"If the OS uses ``dnf``, the existing ``scripts/rhel/shell_environment.sh``"
+" and ``scripts/rhel/cleanup_dnf.sh`` may work. For ``apt``-based systems, "
+"create new scripts under ``scripts/<os>/``."
+msgstr ""
+"إذا كان النظام يستخدم \"dnf\"، فقد تعمل الملفات الموجودة "
+"\"scripts/rhel/shell_environment.sh\" و \"scripts/rhel/cleanup_dnf.sh\". "
+"بالنسبة لأنظمة \"apt\"، أنشئ ملفات جديدة تحت \"scripts/<os>/\"."
+
+#: ../../source/reference/contributing.rst:45
+msgid "**Step 4: Update the builder script list**"
+msgstr "الخطوة 4: تحديث قائمة سكربتات البناء"
+
+#: ../../source/reference/contributing.rst:47
+msgid "In ``pkr-builder.pkr.hcl``, add the new OS to the ``scripts`` local:"
+msgstr ""
+"في ملف \"pkr-builder.pkr.hcl\"، أضف النظام الجديد إلى مجلد \"السكربتات\" "
+"المحلي."
+
+#: ../../source/reference/contributing.rst:56
+msgid "**Step 5: Build and test**"
+msgstr "الخطوة الخامسة: البناء والاختبار"
+
+#: ../../source/reference/contributing.rst:64
+msgid "**Step 6: Run the verification checklist**"
+msgstr "الخطوة 6: تشغيل قائمة التحقق من التحقق"
+
+#: ../../source/reference/contributing.rst:66
+msgid "See :doc:`verification-checklist`."
+msgstr "راجع :doc:`verification-checklist`."
+
+#: ../../source/reference/contributing.rst:68
+msgid "**Step 7: Create documentation**"
+msgstr "الخطوة السابعة: إنشاء التوثيق"
+
+#: ../../source/reference/contributing.rst:70
+msgid ""
+"Create ``docs/source/boxes/<os_name>-<version>.rst`` and add it to "
+"``index.rst``."
+msgstr ""
+"أنشئ ملف \"docs/source/boxes/<اسم_النظام>-<الإصدار>.rst\" وأضفه إلى "
+"\"index.rst\"."
+
+#: ../../source/reference/contributing.rst:74
+msgid "Adding a new Windows version"
+msgstr "إضافة إصدار جديد من Windows"
+
+#: ../../source/reference/contributing.rst:76
+msgid "**Step 1: Create the Autounattend.xml**"
+msgstr "الخطوة 1: إنشاء ملف Autounattend.xml"
+
+#: ../../source/reference/contributing.rst:78
+msgid ""
+"Place it in "
+"``packer_templates/win_answer_files/<version>/Autounattend.xml``."
+msgstr ""
+"ضعها في ``packer_templates/win_answer_files/<version>/Autounattend.xml``."
+
+#: ../../source/reference/contributing.rst:80
+msgid "**Step 2: Create the pkrvars file**"
+msgstr "الخطوة 2: إنشاء ملف pkrvars"
+
+#: ../../source/reference/contributing.rst:96
+msgid "**Step 3: Build and test**"
+msgstr "الخطوة 3: بناء واختبار"
+
+#: ../../source/reference/contributing.rst:106
+msgid "Modifying the package list"
+msgstr "تعديل قائمة الحزم"
+
+#: ../../source/reference/contributing.rst:108
+msgid "**To add a kickstart package** (installed during OS installation):"
+msgstr "لإضافة حزمة Kickstart (تثبت أثناء تثبيت النظام التشغيلي):"
+
+#: ../../source/reference/contributing.rst:110
+msgid ""
+"Edit ``packer_templates/http/rhel/ks.cfg`` and add the package name to the"
+" ``%packages`` section:"
+msgstr ""
+"تعديل ملف \"packer_templates/http/rhel/ks.cfg\" وإضافة اسم الحزمة إلى قسم "
+"\"%packages\":"
+
+#: ../../source/reference/contributing.rst:120
+msgid "**To add an EPEL package** (installed during provisioning):"
+msgstr "لإضافة حزمة EPEL (تثبت أثناء التزويد):"
+
+#: ../../source/reference/contributing.rst:122
+msgid ""
+"Edit ``packer_templates/scripts/rhel/shell_environment.sh`` and add to the"
+" dnf install line:"
+msgstr ""
+"تعديل ملف \"packer_templates/scripts/rhel/shell_environment.sh\" وإضافة "
+"سطر إلى أمر تثبيت dnf."
+
+#: ../../source/reference/contributing.rst:128
+msgid "**To add a GitHub binary** (not in EPEL):"
+msgstr "لإضافة ثنائي GitHub (ليس في EPEL):"
+
+#: ../../source/reference/contributing.rst:130
+msgid ""
+"Add a download block to ``shell_environment.sh`` following the "
+"eza/termshark pattern:"
+msgstr "إضافة كتلة تنزيل إلى \"shell_environment.sh\" وفقًا لنمط eza/termshark:"
+
+#: ../../source/reference/contributing.rst:143
+msgid "Modifying shell environment"
+msgstr "تعديل بيئة الشل"
+
+#: ../../source/reference/contributing.rst:145
+msgid ""
+"All shell environment files are in "
+"``packer_templates/scripts/rhel/shell_environment.sh``:"
+msgstr ""
+"جميع ملفات بيئة الشل موجودة في "
+"``packer_templates/scripts/rhel/shell_environment.sh``:"
+
+#: ../../source/reference/contributing.rst:147
+msgid ""
+"**Add an alias**: add to the ``/etc/profile.d/vagrant-aliases.sh`` heredoc"
+msgstr ""
+"إضافة اسم مستعار: أضف إلى مستند \"heredoc\" في ملف \"vagrant-aliases.sh\" "
+"في \"/etc/profile.d\""
+
+#: ../../source/reference/contributing.rst:148
+msgid ""
+"**Change the prompt**: modify the ``PS1`` in ``/etc/profile.d/vagrant-"
+"prompt.sh``"
+msgstr "تغيير الرسالة: تعديل النص \"PS1\" في \"/etc/profile.d/vagrant-prompt.sh\""
+
+#: ../../source/reference/contributing.rst:149
+msgid ""
+"**Add a sysctl parameter**: add to ``/etc/sysctl.d/99-vagrant-lab.conf``"
+msgstr "إضافة معلمة sysctl: أضف إلى ``/etc/sysctl.d/99-vagrant-lab.conf``"
+
+#: ../../source/reference/contributing.rst:150
+msgid ""
+"**Change journal limit**: modify "
+"``/etc/systemd/journald.conf.d/size.conf``"
+msgstr ""
+"**تغيير حد المجلة**: تعديل ``/etc/systemd/journald.conf.d/size.conf``"
+
+#: ../../source/reference/contributing.rst:154
+msgid "Modifying system configuration"
+msgstr "تعديل التكوين النظام"
+
+#: ../../source/reference/contributing.rst:156
+msgid "**SELinux**: change ``selinux --permissive`` in the kickstart"
+msgstr "**SELinux**: تغيير ``selinux --permissive`` في النص التشغيلي"
+
+#: ../../source/reference/contributing.rst:157
+msgid "**Firewall**: change ``firewall --disabled`` in the kickstart"
+msgstr "**جدار الحماية**: تغيير ``firewall --disabled`` في Kickstart"
+
+#: ../../source/reference/contributing.rst:158
+msgid ""
+"**Boot mode**: change ``vbox_firmware`` in the pkrvars file and "
+"``bootloader --location`` in the kickstart"
+msgstr ""
+"**وضع الإقلاع**: غيّر \"vbox_firmware\" في ملف pkrvars و\"محمل الإقلاع -- "
+"الموقع\" في أمر kickstart"
+
+#: ../../source/reference/contributing.rst:160
+msgid ""
+"**Disk size**: change ``disk_size`` in the pkrvars file or source block "
+"defaults"
+msgstr ""
+"**حجم القرص**: تغيير `disk_size` في ملف pkrvars أو بلوك المصدر الافتراضيات"
+
+#: ../../source/reference/contributing.rst:161
+msgid "**RAM**: change ``memory`` in the pkrvars file"
+msgstr "**الذاكرة العشوائية (RAM)**: قم بتغيير \"الذاكرة\" في ملف pkrvars"
+
+#: ../../source/reference/contributing.rst:165
+msgid "Testing changes"
+msgstr "اختبار التغييرات"
+
+#: ../../source/reference/contributing.rst:167
+msgid "After any change:"
+msgstr "بعد أي تغيير:"
+
+#: ../../source/reference/contributing.rst:169
+msgid "Run a full Packer build."
+msgstr "تشغيل بناء كامل باستخدام Packer."
+
+#: ../../source/reference/contributing.rst:170
+msgid "Add the box to Vagrant."
+msgstr "أضف الصندوق إلى Vagrant."
+
+#: ../../source/reference/contributing.rst:171
+msgid "Create a VM and run the :doc:`verification-checklist`."
+msgstr "أنشئ جهازًا افتراضيًا وشغِّل :doc:`verification-checklist`."
+
+#: ../../source/reference/contributing.rst:172
+msgid "Verify the VDI conversion works (first ``vagrant up``)."
+msgstr "التحقق من أن تحويل VDI يعمل (أولاً \"vagrant up\")."
+
+#: ../../source/reference/contributing.rst:173
+msgid "Verify TRIM works (``sudo fstrim -v /``)."
+msgstr "التحقق من أن TRIM يعمل (``sudo fstrim -v /``)."
+
+#: ../../source/reference/contributing.rst:177
+msgid ""
+"Do not test by modifying an existing VM. Always build from scratch to "
+"ensure reproducibility. This is the \"research first, no trial-and-error\""
+" approach."
+msgstr ""
+"لا تختبر عن طريق تعديل جهاز آلي موجود. دائمًا قم بالبناء من البداية لضمان "
+"قابلية التكرار. هذه هي نهج \"البحث أولاً، بدون تجربة وخطأ\"."
+
+#: ../../source/reference/contributing.rst:182
+msgid "Keeping up with upstream Bento"
+msgstr "متابعة تحديثات Bento"
+
+#: ../../source/reference/contributing.rst:184
+msgid "To pull upstream Bento changes:"
+msgstr "لجلب تغييرات Bento المصدرية:"
+
+#: ../../source/reference/contributing.rst:192
+msgid "Resolve any conflicts in the customized files:"
+msgstr "حل أي تعارضات في الملفات المخصصة:"
+
+#: ../../source/reference/contributing.rst:194
+msgid "``packer_templates/http/rhel/ks.cfg``"
+msgstr "``packer_templates/http/rhel/ks.cfg``"
+
+#: ../../source/reference/contributing.rst:195
+msgid "``packer_templates/scripts/rhel/shell_environment.sh``"
+msgstr "``packer_templates/scripts/rhel/shell_environment.sh``"
+
+#: ../../source/reference/contributing.rst:196
+msgid "``packer_templates/scripts/rhel/cleanup_dnf.sh``"
+msgstr "``packer_templates/scripts/rhel/cleanup_dnf.sh``"
+
+#: ../../source/reference/contributing.rst:197
+msgid "``packer_templates/vagrantfile-linux-virtualbox.template``"
+msgstr "``packer_templates/vagrantfile-linux-virtualbox.template``"
+
+#: ../../source/reference/contributing.rst:199
+msgid "The non-customized files should merge cleanly."
+msgstr "الملفات غير المخصصة يجب أن تندمج بدون مشاكل."
+
+#: ../../source/reference/contributing.rst:203
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/reference/contributing.rst:205
+msgid ":doc:`build-commands` -- all build command variants"
+msgstr ":doc:`build-commands` -- جميع متغيرات أوامر البناء"
+
+#: ../../source/reference/contributing.rst:206
+msgid ":doc:`verification-checklist` -- post-build testing"
+msgstr ":doc:`verification-checklist` -- اختبار ما بعد البناء"
+
+#: ../../source/reference/contributing.rst:207
+msgid ":doc:`/architecture/repository-structure` -- file layout"
+msgstr ":doc:`/architecture/repository-structure` -- تخطيط الملفات"

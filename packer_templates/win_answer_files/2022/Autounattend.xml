@@ -116,6 +116,11 @@
             </ImageInstall>
             <UserData>
                 <ProductKey>
+                    <!-- Windows Server 2022 Standard GVLK (KMS client). Installs the
+                         SERVERSTANDARD (Desktop Experience) image unattended on this
+                         VLSC/MSDN media without prompting; activate later by KMS or
+                         MAK. (Datacenter GVLK is WX4NM-KYWYW-QJJR4-XV3QB-6VM33.) -->
+                    <Key>VDYBN-27WPP-V4HQT-9VMD4-VMK7H</Key>
                     <WillShowUI>OnError</WillShowUI>
                 </ProductKey>
                 <AcceptEula>true</AcceptEula>

@@ -1,0 +1,503 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and c47e3e67f1ce4b56abfb1e80aac2fef6
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:2 images vdi
+#: virtualbox
+msgid "Migration Guide"
+msgstr "دليل الهجرة"
+
+#: 7c4641e95da545bd90e919ce934c63cd and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:4 images vdi
+#: virtualbox
+msgid ""
+"This guide covers how to migrate existing VirtualBox VMs and Vagrant boxes"
+" to use the VDI format with TRIM/discard support."
+msgstr ""
+"يغطي هذا الدليل كيفية نقل الأجهزة الافتراضية الحالية في VirtualBox وصناديق"
+" Vagrant إلى استخدام تنسيق VDI مع دعم TRIM/التجاهل."
+
+#: and d4dbbb32cc8b423baddbed656cefc78c
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:8 images vdi
+#: virtualbox
+msgid "Using the convert_vmdk_to_vdi.py Script"
+msgstr "استخدام سكربت convert_vmdk_to_vdi.py"
+
+#: and f22b2cb619d54e61bd854d7cd7e1a669
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:10 images vdi
+#: virtualbox
+msgid ""
+"The project includes a ``convert_vmdk_to_vdi.py`` script in the repository"
+" root that automates the VMDK to VDI conversion for existing VMs."
+msgstr ""
+"يتضمن المشروع سكربت \"convert_vmdk_to_vdi.py\" في جذر المستودع يقوم بأتمتة"
+" تحويل VMDK إلى VDI للأجهزة الافتراضية الحالية."
+
+#: 0c28368888e74f1a81f86fa8afdad3b4 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:21 images vdi
+#: virtualbox
+msgid "The script performs the following steps:"
+msgstr "النص البرمجي يقوم بالخطوات التالية:"
+
+#: 470e3cf3001140a28463036670952978 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:23 images vdi
+#: virtualbox
+msgid "Locates the VM's VMDK disk file."
+msgstr "يحدد ملف القرص الخاص بـ VMDK للماكينة الافتراضية."
+
+#: 5b39312ba4b04fdb98a86f810ab25351 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:24 images vdi
+#: virtualbox
+msgid "Clones the VMDK to a new VDI file using ``VBoxManage clonemedium``."
+msgstr "ينسخ الـ VMDK إلى ملف VDI جديد باستخدام \"VBoxManage clonemedium\"."
+
+#: 4e32799b62ce47119660f398c0e36dca and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:25 images vdi
+#: virtualbox
+msgid "Detaches the old VMDK from the VM's SATA controller."
+msgstr ""
+"ينفصل القرص القديم من نوع VMDK عن وحدة تحكم SATA في الجهاز الافتراضي."
+
+#: 178e5533f07f4442bfada6dd53fad072 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:26 images vdi
+#: virtualbox
+msgid "Attaches the new VDI in its place."
+msgstr "يثبت الـVDI الجديد في مكانه."
+
+#: 5d1d70e5389c4d7ab57e17b48eeb3e21 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:27 images vdi
+#: virtualbox
+msgid "Enables ``discard`` and ``nonrotational`` on the SATA port."
+msgstr "يتيح \"تجاهل الكتل\" و \"غير دوراني\" على منفذ SATA."
+
+#: 0973efcca14047b4993db9db2e4582bd and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:28 images vdi
+#: virtualbox
+msgid "Optionally deletes the original VMDK file."
+msgstr "يحذف اختياريًا ملف VMDK الأصلي."
+
+#: and f19ad01ce09a41eb96a75ce297ca101a
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:32 images vdi
+#: virtualbox
+msgid ""
+"The VM must be powered off before running the conversion. The script will "
+"refuse to operate on a running VM."
+msgstr ""
+"يجب أن يتم إيقاف تشغيل الجهاز الافتراضي قبل تشغيل عملية التحويل. سيرفض "
+"السكربت العمل على جهاز افتراضي قيد التشغيل."
+
+#: 8fb6c6a9e85e4b45b9961430b77f1ed3 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:36 images vdi
+#: virtualbox
+msgid "Manual VBoxManage Conversion"
+msgstr "دليل تحويل VBoxManage اليدوي"
+
+#: and c986ad67d4fe4690bacbca1a136d03ea
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:38 images vdi
+#: virtualbox
+msgid ""
+"If you prefer to run the conversion manually, or need to convert a disk "
+"that is not attached to a VM, use the following ``VBoxManage`` commands."
+msgstr ""
+"إذا كنت تفضل تشغيل التحويل يدويًا، أو تحتاج إلى تحويل قرص غير متصل بجهاز "
+"آلي افتراضي، استخدم الأوامر التالية \"VBoxManage\"."
+
+#: 4ae61954c3254f8cb3f446e4826ad321 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:42 images vdi
+#: virtualbox
+msgid "Step 1: Identify the VMDK Path"
+msgstr "الخطوة 1: تحديد مسار ملف VMDK"
+
+#: 98c319deca9d43228d3f34c4b7ebecca and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:53 images vdi
+#: virtualbox
+msgid "Step 2: Clone VMDK to VDI"
+msgstr "الخطوة 2: استنساخ VMDK إلى VDI"
+
+#: and eaa0f509866e433d95ed6ab06db9edea
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:73 images vdi
+#: virtualbox
+msgid "Step 3: Swap the Disks"
+msgstr "الخطوة 3: تبديل الأقراص"
+
+#: and be3d3b0849964ff7b04f35d7f998c6cd
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:90 images vdi
+#: virtualbox
+msgid "Step 4: Clean Up"
+msgstr "الخطوة 4: تنظيف"
+
+#: and fe4ec6dc1011410b9b82797244bff42e
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:102 images vdi
+#: virtualbox
+msgid "Step 5: Verify"
+msgstr "الخطوة 5: التحقق"
+
+#: and d0894870a5d24d9885c9a4c9e93ee8b7
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:116 images vdi
+#: virtualbox
+msgid "Enabling fstrim on Existing VMs"
+msgstr "تمكين fstrim على الأجهزة الافتراضية الحالية"
+
+#: 68bc633071464a81bfc0879394c32738 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:118 images vdi
+#: virtualbox
+msgid ""
+"If your existing Rocky Linux or Ubuntu VM already has a VDI disk but does "
+"not have ``fstrim`` configured, enable it with these steps."
+msgstr ""
+"إذا كانت الآلة الافتراضية الحالية من نوع Rocky Linux أو Ubuntu تحتوي "
+"بالفعل على قرص VDI ولكن لا يوجد فيها تكوين لـ ``fstrim`` ، فعّله بهذه "
+"الخطوات."
+
+#: and b722ea358593434c849a1ad65a66317f
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:122 images vdi
+#: virtualbox
+msgid "Rocky Linux / RHEL / CentOS"
+msgstr "لينكس الصخري / RHEL / CentOS"
+
+#: and fc3252b58b7d4096a7c0e750de2300c0
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:136 images vdi
+#: virtualbox
+msgid "Ubuntu / Debian"
+msgstr "Ubuntu/ديبيان"
+
+#: 24c647ab870c420b8690bbc4e78c1756 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:150 images vdi
+#: virtualbox
+msgid "Enabling discard/nonrotational on Existing VMs"
+msgstr "تمكين تجاهل/غير دوراني على الأجهزة الافتراضية الحالية"
+
+#: and ca46f32dfa79486f84cd294e2f1b6bfa
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:152 images vdi
+#: virtualbox
+msgid ""
+"If you have an existing VDI disk but the SATA controller flags are not "
+"set, you can add them without recreating the VM."
+msgstr ""
+"إذا كان لديك قرص VDI موجود ولكن علامات وحدة تحكم SATA غير محددة، يمكنك "
+"إضافتها دون إعادة إنشاء الجهاز الافتراضي."
+
+#: 02529cb911994f9f89db1391179a51df and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:177 images vdi
+#: virtualbox
+msgid ""
+"The storage controller name may differ. Common names include ``SATA "
+"Controller``, ``SATA``, ``SATAController``, or ``IDE Controller``. Use the"
+" ``showvminfo`` command above to find the exact name for your VM."
+msgstr ""
+"اسم المتحكم التخزيني قد يختلف. الأسماء الشائعة تشمل \"متحكم SATA\" "
+"و\"SATA\" و\"SATAController\" أو \"متحكم IDE\". استخدم أمر \"showvminfo\" "
+"أعلاه للعثور على الاسم الدقيق لجهازك الافتراضي."
+
+#: 08cf344eb1294a1a85591f2a02e335e6 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:182 images vdi
+#: virtualbox
+msgid "Compacting Existing VDI Disks"
+msgstr "ضغط الأقراص الافتراضية الموجودة"
+
+#: 14fda8a459314a89ae33b7b65cc2fe3d and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:184 images vdi
+#: virtualbox
+msgid ""
+"If you have a VDI disk that has grown over time, you can reclaim space by "
+"zeroing free blocks inside the guest and then compacting the VDI on the "
+"host."
+msgstr ""
+"إذا كان لديك قرص VDI نما بمرور الوقت، يمكنك استعادة المساحة عن طريق تعيين "
+"الأصفار للكتل الحرة داخل الضيف ثم ضغط VDI على المضيف."
+
+#: 28c46818364d41cd889b202b2a7f79fa and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:188 images vdi
+#: virtualbox
+msgid "Step 1: Zero Free Space (Inside the VM)"
+msgstr "الخطوة 1: المساحة الخالية من الصفر (داخل الجهاز الافتراضي)"
+
+#: 339d91ac296b449c840911ad84a086f7 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:201 images vdi
+#: virtualbox
+msgid "Step 2: Compact the VDI (On the Host)"
+msgstr "الخطوة 2: ضغط الـVDI (على المضيف)"
+
+#: 7e5881bf59bf4d42a749f8a497ce7ae6 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:214 images vdi
+#: virtualbox
+msgid ""
+"This can significantly reduce the VDI file size. For example, a VDI that "
+"has grown to 15 GB but only contains 2 GB of actual data may shrink back "
+"to ~2.5 GB after zeroing and compacting."
+msgstr ""
+"يمكن أن يقلل هذا بشكل كبير من حجم ملف VDI. على سبيل المثال، قد يعود VDI "
+"الذي نما إلى 15 جيجابايت ولكنه يحتوي فقط على 2 جيجابايت من البيانات "
+"الفعلية إلى حوالي 2.5 جيجابايت بعد الصفر والضغط."
+
+#: 1abd50a638174fdca712aadd0f087839 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:219 images vdi
+#: virtualbox
+msgid "Migrating from bento/rockylinux-9 Cloud Box"
+msgstr "الترحيل من صندوق bento/rockylinux-9 السحابي"
+
+#: 806409b092f74c76980921edff62ebd9 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:221 images vdi
+#: virtualbox
+msgid ""
+"If you are currently using the official ``bento/rockylinux-9`` box from "
+"Vagrant Cloud and want to switch to our custom box, follow these steps."
+msgstr ""
+"إذا كنت تستخدم حاليًا الصندوق الرسمي ``bento/rockylinux-9`` من Vagrant "
+"Cloud وترغب في التحول إلى صندوقنا المخصص، فاتبع الخطوات التالية."
+
+#: 54411870048740abbe2a1756a16543f8 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:225 images vdi
+#: virtualbox
+msgid "Step 1: Export Important Data"
+msgstr "الخطوة الأولى: تصدير البيانات المهمة"
+
+#: and e12bdb26401343788c628da2ce313b1e
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:227 images vdi
+#: virtualbox
+msgid "Before destroying the old VM, save any data you need:"
+msgstr "قبل تدمير الجهاز الافتراضي القديم، احفظ أي بيانات تحتاجها:"
+
+#: and dbbc2f3606424c28bb11b8349a455368
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:238 images vdi
+#: virtualbox
+msgid "Step 2: Add the Custom Box"
+msgstr "الخطوة الثانية: إضافة الصندوق المخصص"
+
+#: 703a6ab14d9a4d579d35d88016bd6400 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:246 images vdi
+#: virtualbox
+msgid "Step 3: Update the Vagrantfile"
+msgstr "الخطوة 3: تحديث ملف Vagrantfile"
+
+#: and b2acc4279ed9469ebcc77c6ea9fd336a
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:261 images vdi
+#: virtualbox
+msgid "Step 4: Recreate the VM"
+msgstr "الخطوة 4: إعادة إنشاء الجهاز الافتراضي"
+
+#: 0dcd2001a6fe403d8f0bc9385ed39e79 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:278 images vdi
+#: virtualbox
+msgid "Key Differences to Be Aware Of"
+msgstr "الفروقات الرئيسية التي يجب أن تكون على علم بها"
+
+#: and f9a4a88df63544a7ad5860340f91da68
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:280 images vdi
+#: virtualbox
+msgid ""
+"When migrating from the official Bento box to our custom box, note these "
+"differences:"
+msgstr ""
+"عند الانتقال من صندوق Bento الرسمي إلى صندوقنا المخصص، لاحظ هذه "
+"الاختلافات:"
+
+#: and c10a356ad0cf438ab728d5c4ba5aad93
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:287 images vdi
+#: virtualbox
+msgid "Feature"
+msgstr "الميزة"
+
+#: 9e10904e36d94dff870bdf9fe1a45b8a and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:288 images vdi
+#: virtualbox
+msgid "bento/rockylinux-9"
+msgstr "bento/rockylinux-9"
+
+#: and c1ad867b18004ea1a5ef1dd28286fa4e
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:289 images vdi
+#: virtualbox
+msgid "Custom Box"
+msgstr "صندوق مخصص"
+
+#: 83958b1188d64fdeab920952a724f44c and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:290 images vdi
+#: virtualbox
+msgid "Package group"
+msgstr "مجموعة الحزم"
+
+#: 365129d1b9f84d9e9cc090ae43cdb087 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:291 images vdi
+#: virtualbox
+msgid "server-product-environment"
+msgstr "بيئة المنتج الخدمي"
+
+#: 45714f55d46441658d2cbdaa81d675ff and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:292 images vdi
+#: virtualbox
+msgid "minimal-environment"
+msgstr "minimal-environment"
+
+#: ad91eb1e5d5b4607b65f05e3a1fbcf31 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:293 images vdi
+#: virtualbox
+msgid "Installed packages"
+msgstr "الحزم المثبتة"
+
+#: and fd64687cc1bf4e92ac11e24d4d004205
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:294 images vdi
+#: virtualbox
+msgid "~1200"
+msgstr "~1200"
+
+#: and f99719232d824bc4a22a6f22a00b0e53
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:295 images vdi
+#: virtualbox
+msgid "~300"
+msgstr "300"
+
+#: and cab113f9fd454457975795292cd5d0d2
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:296 images vdi
+#: virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 6f1eb16a77284bc6a2467d0b64820af6 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:297 images vdi
+#: virtualbox
+msgid "XFS"
+msgstr "XFS"
+
+#: 60e077305e284def80d41e20f70417c1 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:298 images vdi
+#: virtualbox
+msgid "ext4"
+msgstr "ext4"
+
+#: and f9dba9205d254b5a931b583738228f84
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:299 images vdi
+#: virtualbox
+msgid "Disk format"
+msgstr "تنسيق القرص"
+
+#: and dec5c156acf1423099741fa51c268ea7
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:300 images vdi
+#: virtualbox
+msgid "VMDK"
+msgstr "VMDK"
+
+#: ab2f1eb3123f4033b3c62bb8e40643af and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:301 images vdi
+#: virtualbox
+msgid "VDI (converted on first boot)"
+msgstr "VDI (يتم تحويله عند أول إقلاع)"
+
+#: 620610e303ac4df39e219c1bef6cd159 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:302 images vdi
+#: virtualbox
+msgid "TRIM support"
+msgstr "دعم التقطيع"
+
+#: 607b8b1356d946afa25d534f9b9f523d and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:303 images vdi
+#: virtualbox
+msgid "No"
+msgstr "لا"
+
+#: 3ef5bbea4a0e437089fcef7b2c99da73 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:304 images vdi
+#: virtualbox
+msgid "Yes (automatic)"
+msgstr "نعم (آلي)"
+
+#: and ec995afe6c96475a92f41bb83c380234
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:305 images vdi
+#: virtualbox
+msgid "SELinux"
+msgstr "SELinux"
+
+#: ae5134f5b09245d7919dd09f5dcce1e6 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:306 images vdi
+#: virtualbox
+msgid "Enforcing"
+msgstr "إنفاذ"
+
+#: and b1f5a47362654c2a89152399f7e82414
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:307 images vdi
+#: virtualbox
+msgid "Permissive"
+msgstr "سمح"
+
+#: and fb86290b2d7c4488ba0fa52bc1356495
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:308 images vdi
+#: virtualbox
+msgid "Firewall"
+msgstr "جدار الحماية"
+
+#: 4ddce584ae754486b98f282e89d52de1 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:309 images vdi
+#: virtualbox
+msgid "Enabled"
+msgstr "مفعل"
+
+#: a732371746284261b765f15ee9d54680 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:310 images vdi
+#: virtualbox
+msgid "Disabled"
+msgstr "معطل"
+
+#: 84061682f76749dea09e806752b8f718 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:311 images vdi
+#: virtualbox
+msgid "CLI tools"
+msgstr "أدوات سطر الأوامر"
+
+#: 3aaa9644706d40a69d8e16ff1e2bae40 and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:312 images vdi
+#: virtualbox
+msgid "Basic"
+msgstr "أساسي"
+
+#: and b46fb9d1366e4135a4682e6e79ef8a81
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:313 images vdi
+#: virtualbox
+msgid "bat, btop, ncdu, fzf, htop, eza, termshark"
+msgstr "bat، btop، ncdu، fzf، htop، eza، termshark"
+
+#: 9cae1e3c696649eda80fc1d982987c8b and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:314 images vdi
+#: virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: and bc561d6dd80547d181aa7f373be3f6d3
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:315 images vdi
+#: virtualbox
+msgid "~2.5 GB"
+msgstr "2.5 جيجابايت"
+
+#: and f798face644f45d5b929cec3d6f478ef
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:316 images vdi
+#: virtualbox
+msgid "447 MB (Rocky 9.8)"
+msgstr "447 MB (Rocky 9.8)"
+
+#: 604bc6fe44464dbc90e39e524dda266e and
+#: guides/Packer_folder/bento-main/docs/source/migration.rst:318 images vdi
+#: virtualbox
+msgid ""
+"Some packages available in the server environment may not be present in "
+"the minimal environment. If your workflow depends on specific packages, "
+"install them after provisioning:"
+msgstr ""
+"بعض الحزم المتاحة في بيئة الخادم قد لا تكون موجودة في البيئة الدنيا. إذا "
+"كان سير عملك يعتمد على حزم معينة، قم بتثبيتها بعد التزويد:"

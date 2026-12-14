@@ -1,0 +1,56 @@
+# Builds the English and Arabic documentation and publishes it on GitHub Pages:
+#   /            English
+#   /ar/         Arabic
+name: docs
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/docs.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq graphviz
+          pip install -q sphinx sphinx_rtd_theme
+
+      - name: Build English
+        run: python -m sphinx -b html docs/source site
+
+      - name: Build Arabic
+        env:
+          SPHINX_LANG: ar
+        run: python -m sphinx -b html -D language=ar docs/source site/ar
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

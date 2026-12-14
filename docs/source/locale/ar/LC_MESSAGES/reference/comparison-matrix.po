@@ -1,0 +1,1205 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:04+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 1821e4525c9c4a55b58ae5d6a7848b31 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:2
+#: images vdi virtualbox
+msgid "Box Comparison Matrix"
+msgstr "مصفوفة مقارنة الصناديق"
+
+#: 9b718bdcc50f474b853c694c42df6762 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:4
+#: images vdi virtualbox
+msgid ""
+"Side-by-side comparison of the nine boxes in virtio-vbox 1.0.0. All of "
+"them are built and tested. Five Linux boxes are published on the HCP "
+"Vagrant Registry; Ubuntu 20.04 and 24.04 are not published in 1.0.0 (they "
+"will be rebuilt with VirtIO storage and published later), and the two "
+"Windows boxes are not (Microsoft's licence does not allow redistributing "
+"pre-built Windows images), so build them yourself. Ubuntu 22.04 and "
+"Windows 11 are still planned and are not included."
+msgstr ""
+"مقارنة جنبًا إلى جنب بين الصناديق التسعة في virtio-vbox 1.0.0. جميعها "
+"مبنية ومختبرة. خمسة صناديق Linux منشورة على HCP Vagrant Registry؛ أما "
+"Ubuntu 20.04 و 24.04 فغير منشورين في الإصدار 1.0.0 (إذ سيُعاد بناؤهما "
+"بتخزين VirtIO ثم يُنشران لاحقًا)، وصندوقا Windows غير منشورين كذلك (إذ لا "
+"يسمح ترخيص Microsoft بإعادة توزيع صور Windows مبنية مسبقًا)، لذا ابنِهما "
+"بنفسك. لا يزال Ubuntu 22.04 و Windows 11 قيد التخطيط ولم يُضمَّنا."
+
+#: and e80fce82bd854b6e9ae8bfc644dfe058
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:10
+#: images vdi virtualbox
+msgid ""
+"The values below are those of the 1.0.0 boxes, read from their OVF "
+"descriptors."
+msgstr ""
+"القيم أدناه هي قيم صناديق الإصدار 1.0.0، مقروءة من واصفات OVF الخاصة بها."
+
+#: and b77e99df632547089453074581743487
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:15
+#: images vdi virtualbox
+msgid "On this page"
+msgstr "على هذه الصفحة"
+
+#: 6ebde9ec064544119baad66451420f12 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:18
+#: images vdi virtualbox
+msgid "Linux boxes"
+msgstr "صناديق Linux"
+
+#: 1e96757c7a8346c4b5f9979efe8da244 and ccf55deffd4941e887715c8b0cce4830
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:24
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:184
+#: images vdi virtualbox
+msgid "Feature"
+msgstr "الميزة"
+
+#: 7b5fd9222b064608948028b0670824c0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:25
+#: images vdi virtualbox
+msgid "Rocky 8"
+msgstr "Rocky 8"
+
+#: and ec5df713bed54f1bb6738796556aaf93
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:26
+#: images vdi virtualbox
+msgid "Rocky 9"
+msgstr "Rocky 9"
+
+#: and fd1b3ac8d3d441c2baf5217d16bbb23f
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:27
+#: images vdi virtualbox
+msgid "Rocky 10"
+msgstr "Rocky 10"
+
+#: 2a7afc6b05dc4fa99fd071f956ece273 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:28
+#: images vdi virtualbox
+msgid "Ubuntu 20.04"
+msgstr "Ubuntu 20.04"
+
+#: 469b83e092df4b5b99988c578606fa61 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:29
+#: images vdi virtualbox
+msgid "Ubuntu 24.04"
+msgstr "Ubuntu 24.04"
+
+#: ab227fb23d9a47ac84f5c8e500560907 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:30
+#: images vdi virtualbox
+msgid "Ubuntu 26.04"
+msgstr "Ubuntu 26.04"
+
+#: 23b79722333643b38556be2b6ab33ffe 6603070fb2d340369ba4add2adf50824
+#: 91245f8ba55f4243aed1f349ad91d9f1 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:31
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:235
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:315
+#: images vdi virtualbox
+msgid "Debian 13"
+msgstr "Debian 13"
+
+#: and ec47363110e94a1fb3ac234e1441297a
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:32
+#: images vdi virtualbox
+msgid "**Version**"
+msgstr "**الإصدار**"
+
+#: 332d57ef9e0b444bb25be389d1d3ea6f and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:33
+#: images vdi virtualbox
+msgid "8.10"
+msgstr "8.10"
+
+#: 189f00daa360491f94083488045d3164 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:34
+#: images vdi virtualbox
+msgid "9.8"
+msgstr "9.8"
+
+#: and b424e2ac98c142eab5735e466f9713bb
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:35
+#: images vdi virtualbox
+msgid "10.2"
+msgstr "10.2"
+
+#: and bf4abfa499474414b3e2de8609371107
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:36
+#: images vdi virtualbox
+msgid "20.04.6"
+msgstr "20.04.6"
+
+#: 1571f09a9c7049e4893a2bb1d7d5c9f5 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:37
+#: images vdi virtualbox
+msgid "24.04.3"
+msgstr "24.04.3"
+
+#: and e1986117c0b7417c92535ff6f8adc790
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:38
+#: images vdi virtualbox
+msgid "26.04"
+msgstr "26.04"
+
+#: 2b0860d87f7948fbb62c9435248c200f and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:39
+#: images vdi virtualbox
+msgid "13.5"
+msgstr "13.5"
+
+#: 311b8118deba4e41b2e90799527831aa and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:40
+#: images vdi virtualbox
+msgid "**Published as**"
+msgstr "**منشور باسم**"
+
+#: 0b79216921154eb28161385f8c216efc and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:41
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-8``"
+msgstr "``abdelhaleemahmed/rockylinux-8``"
+
+#: and dea576b955ce479c96bb0d547e09ce18
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:42
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-9``"
+msgstr "``abdelhaleemahmed/rockylinux-9``"
+
+#: and fe0b8064988f4f26bd5952e1bcdfed24
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:43
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-10``"
+msgstr "``abdelhaleemahmed/rockylinux-10``"
+
+#: 0672ce0611e347609b37cecef391780c 2ef6bf5a700d4b71bbdb390f85485b93 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:44
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:45
+#: images vdi virtualbox
+msgid "Not published in 1.0.0"
+msgstr "غير منشور في 1.0.0"
+
+#: and b9d97ac0c0d24a1a99444744fd7bb920
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:46
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/ubuntu-26.04``"
+msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+
+#: 6393dd596dad40248f27b072a2aa0db6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:47
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/debian-13``"
+msgstr "``abdelhaleemahmed/debian-13``"
+
+#: a87ee034eee54df4b3ba5bc339c9fcff and db8e722e68d94cbdb43d00ffe62b205e
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:48
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:190
+#: images vdi virtualbox
+msgid "**Box size**"
+msgstr "**حجم الصندوق**"
+
+#: and d698906d893c42fca1b7cd67ab3a08ea
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:49
+#: images vdi virtualbox
+msgid "610 MB"
+msgstr "610 MB"
+
+#: 4a92b73124bf4938b7ff54b927130c40 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:50
+#: images vdi virtualbox
+msgid "447 MB"
+msgstr "447 MB"
+
+#: and ea365930b6c2408f95c8429f9104fd01
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:51
+#: images vdi virtualbox
+msgid "464 MB"
+msgstr "464 MB"
+
+#: and e51c6cd65a7f4bb5a81c4012022ef746
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:52
+#: images vdi virtualbox
+msgid "847 MB"
+msgstr "847 MB"
+
+#: 5b40b7a37ed142a589b66a1b7fcc5086 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:53
+#: images vdi virtualbox
+msgid "738 MB"
+msgstr "738 MB"
+
+#: 47e42df5555a4d57a73ff02a06289012 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:54
+#: images vdi virtualbox
+msgid "846 MB"
+msgstr "846 MB"
+
+#: 9527c79a664c4ecbbe7355ad9a513d16 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:55
+#: images vdi virtualbox
+msgid "1.25 GB"
+msgstr "1.25 GB"
+
+#: 97ad774540474438b04578f1f3fe006e and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:56
+#: images vdi virtualbox
+msgid "**Installer**"
+msgstr "**المثبِّت**"
+
+#: 427d06f91f914d74829182102443f402 4dc11d4eb81e4846864e3aabee6a1a56
+#: 50a8b35899434c5d8c98fb458142c4f0 551ce8cb20124adb9b7e8aecb919d126
+#: a5465a2bad764d669798defd8c80c7bf ad0ecbd04066423e853df9c298eb1eaa
+#: af3487cad13542d1b448741825a6c9fd and c2c8c5c996e54c78a8cf5116f46cab14
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:57
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:58
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:59
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:257
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:265
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:269
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:277
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:281
+#: images vdi virtualbox
+msgid "Kickstart"
+msgstr "Kickstart"
+
+#: 38e313f876bb402b8e1ef204dbd5881f 71fcfd8b59134b6285f68f2f9eafa96f
+#: 74a5e13f469f4e21bd25de102f7a1680 9cd82529620b496498cea8fa26d84616 and
+#: d81f572f4c9d4f749422521ab831ade7 da40cb56b7634e6197e22a72d05dbf00
+#: e21b8590890042278e60f11b16aff38b e791712a4ca644f0b3a459e90cf37503
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:60
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:61
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:62
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:258
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:266
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:270
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:278
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:282
+#: images vdi virtualbox
+msgid "Autoinstall"
+msgstr "Autoinstall"
+
+#: 3c322c990da84c5daa01014411ff12ee 6715c88bef9a4ea59b8f243b782d265f and
+#: b0bab0203d2346c49b62658b9d5dc248
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:63
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:267
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:271
+#: images vdi virtualbox
+msgid "Preseed"
+msgstr "Preseed"
+
+#: 0310b3c5df3348759a183a10caacf12d and fb842cee148c4a248a7d9e9917716f07
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:64
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:196
+#: images vdi virtualbox
+msgid "**Firmware**"
+msgstr "البرنامج الثابت"
+
+#: 4fcf29a5a7aa4c2e9f99ae729e02bfbb 64757e32d50b4f54be91b827c5f7ade5
+#: 922669c36a054784bf677810e5f58938 and b23810556110419abfd04531a4c6f8b6
+#: d06a32e95e44492090c8284247e7bfe9 e178dbd2d07f4932916ab24c88e55f9a
+#: f232dba7974a4433ae93e90a5f1885d0
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:65
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:66
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:67
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:70
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:71
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:197
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:198
+#: images vdi virtualbox
+msgid "EFI"
+msgstr "EFI"
+
+#: 32ec3ba204194ca18c2a00388bb649ee 7938b620bb8948c4b55d1f68e4aca24b and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:68
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:69
+#: images vdi virtualbox
+msgid "BIOS"
+msgstr "BIOS"
+
+#: 4cc8738c7a504508a88e6a9496142027 6731dd1af0c04a598bb3935062cbaa6a and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:72
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:199
+#: images vdi virtualbox
+msgid "**RAM**"
+msgstr "ذاكرة الوصول العشوائي"
+
+#: 3b126e915c74469197537a2a41a1b878 801a7d72c8f64c13a5a18ce838976c99
+#: 85b6af3c3dc04434a012e36b40401601 9cc4485572464e15aca13a0d82b80ef7 and
+#: d6f24cff8f234c7bb4cd7b9cd9bda03b
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:73
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:74
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:75
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:78
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:79
+#: images vdi virtualbox
+msgid "3 GB"
+msgstr "3 GB"
+
+#: 381c2ff89dfc4e718b9468dea895fb4e 444132cf38f34290831f8f19844a919f and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:76
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:77
+#: images vdi virtualbox
+msgid "2 GB"
+msgstr "2 جيجابايت"
+
+#: 9476f6babb09426f83f75f98c81ba600 a31ce43dd8df4ac3a3f069a73123f73e and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:80
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:202
+#: images vdi virtualbox
+msgid "**CPUs**"
+msgstr "**وحدات CPU**"
+
+#: 017f9e8c9d4e4f3d95d0d6dbb4878a90 065414a92bee4e1083cc7c2c6fa97b3b
+#: 34b4d8a7d65540248545b960f364bd4d 56a598b69e534c6588884f98eadaa3e3
+#: 665e9ccf66e440d582987ff69cdb49d6 793de3b06d2c4e709e118afaee234e0a
+#: 9602d12c3ed5427fafff58cc1bdc5d6f and d80d0526bde64e88ae542edec7fb31db
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:81
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:82
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:83
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:84
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:85
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:86
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:87
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:203
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: 39dd2ef4fb5a41b9885b95928113e9b3 and c23fb43f00674574b6cca17565a20217
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:88
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:205
+#: images vdi virtualbox
+msgid "**Disk controller**"
+msgstr "**وحدة تحكم القرص**"
+
+#: 079320b3b914471cb399e693bc33559e 1266c38f46e04de38df22da710c6e775
+#: 4aa050d7a3ff462b8c63dd7599c316f6 670e4338c23c4c4d9221091069f0f09f and
+#: c84765d6c17a4ccbb55f9fbb02701f91
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:89
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:90
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:91
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:94
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:95
+#: images vdi virtualbox
+msgid "VirtIO"
+msgstr "VirtIO"
+
+#: 20bd1cbecf034d00acc345b792ac0853 3daec27498d64d099c5139f34d02f5be
+#: 80fd80771fff450287c4164c3c9e4176 ab86c3f47b334b5db7f7dc93cc18857d and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:92
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:93
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:206
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:207
+#: images vdi virtualbox
+msgid "SATA"
+msgstr "SATA"
+
+#: and c0b219c8a72a40a08a639b6989c94d22 e2cbc99e47504118a62405c24f5ec26d
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:96
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:208
+#: images vdi virtualbox
+msgid "**Disk size**"
+msgstr "**حجم القرص**"
+
+#: 1875fae7847b4aed9e8d76ba100e9aa1 4cff932cb168493d906f1d4632fb9839
+#: 58a83cce020545de997adfe9522f3524 8c3129055df6423e847d67823e09af66 and
+#: b013f0fd888f4ea9b4f0c7d505f82957 d626dea836944dee948a9732d6719787
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:97
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:98
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:99
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:101
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:102
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:103
+#: images vdi virtualbox
+msgid "64 GB"
+msgstr "64 جيجابايت"
+
+#: 2f3280b132a24cdcbbd1d7b43469733c and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:100
+#: images vdi virtualbox
+msgid "20 GB"
+msgstr "20 GB"
+
+#: and fff2f8287c7f4652b016cb0ef6d29a14
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:104
+#: images vdi virtualbox
+msgid "**Root filesystem**"
+msgstr "**نظام الملفات الجذري**"
+
+#: 0e31f79415a5458899ec2f2a391e26e8 4537f46a8055456f94f058a8885ba763
+#: 4cd9d641c0f54f8d8601d7108d49006c 4e17d4c7c09a4b85b7701811884a6ba9 and
+#: b1f4c06eca2c43edb185f7a2696dacb1 facab250aa6b4ea18690d4b2abaf69e0
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:105
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:106
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:107
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:108
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:109
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:110
+#: images vdi virtualbox
+msgid "ext4"
+msgstr "ext4"
+
+#: 39cab3f2e43147289a885e63231971cb and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:111
+#: images vdi virtualbox
+msgid "ext4 on LVM"
+msgstr "ext4 على LVM"
+
+#: and c6b483fab03047ddb7d1ee4683a87ca3
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:112
+#: images vdi virtualbox
+msgid "**Swap**"
+msgstr "**ذاكرة التبديل (swap)**"
+
+#: 2b3f10c0eb6045ddb06406942076c974 7b6cfd0d1bb8478dac014e7e9975d39b and
+#: f953d53dbda14b52a1ec74e531dfc215
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:113
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:114
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:115
+#: images vdi virtualbox
+msgid "None"
+msgstr "لا يوجد"
+
+#: 17991ef206514a1b9ba55ae4f91ed30d and b4dcbe2c4e794b3d959a72178ce9aefd
+#: d8d43df488ec4c03b3a8b3aadda6ae30
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:116
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:117
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:118
+#: images vdi virtualbox
+msgid "Installer default"
+msgstr "الافتراضي للمثبِّت"
+
+#: and f0f473f81aa9408b90a66e8de13bf763
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:119
+#: images vdi virtualbox
+msgid "LVM swap volume"
+msgstr "وحدة تخزين swap على LVM"
+
+#: and dbe52b02b5334e6d8605b84f503de6bb
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:120
+#: images vdi virtualbox
+msgid "**Package manager**"
+msgstr "**مدير الحزم**"
+
+#: 02ce2333c4b74f1282a522824aef67b4 a1dccfdb6c9b4e0aa77c3ffeb5a8f1ed and
+#: d10644de3bc049649072dc4d14b769b6
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:121
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:122
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:123
+#: images vdi virtualbox
+msgid "dnf"
+msgstr "dnf"
+
+#: 18eea1fc97944d0f88229f39aaaf63af 8d19929d164940119f97351ecd069555
+#: 930deec4327f4e3cab072613a9af32e7 976c9d61f2a445e796445ac41863d67c
+#: 991989fd641d405889064631cae3fb1f a3d6a6738f094c69a0be0b38f870d1df and
+#: c067e10cec884900bce2b1e19e6d9e01
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:124
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:125
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:126
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:127
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:247
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:250
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:251
+#: images vdi virtualbox
+msgid "apt"
+msgstr "apt"
+
+#: 4d346a4abd344aa09d960cf40ff2cae7 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:128
+#: images vdi virtualbox
+msgid "**SELinux / AppArmor**"
+msgstr "**SELinux / AppArmor**"
+
+#: 0c45eb89be3c4dfeb0af9ddc41ce5bf9 40cdddf1f65a41d7bc8852d8e9098571
+#: 7835a857329e4d07bba17dc65481fa4a and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:129
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:130
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:131
+#: images vdi virtualbox
+msgid "SELinux permissive"
+msgstr "SELinux في الوضع المتساهل (permissive)"
+
+#: 439bdd5f6a09420ab77d4efebc27087f 5487a5e53ab746ec85400767e8387db1
+#: 5f67a2212b984932ab03241bd1ae1e5f 9b349ffd2a034785a6bc387d4092688a and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:132
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:133
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:134
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:135
+#: images vdi virtualbox
+msgid "AppArmor (default)"
+msgstr "AppArmor (الافتراضي)"
+
+#: ac09a38d36254f54bba50c687ca9b1c1 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:136
+#: images vdi virtualbox
+msgid "**Firewall**"
+msgstr "جدار الحماية"
+
+#: 90f4cab785e3412fb73aff9f25a93320 and cad4031d1f4e402f9cad6d3b327dc755
+#: f33dd34ac4a24e87b7f322496e2a1d45
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:137
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:138
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:139
+#: images vdi virtualbox
+msgid "firewalld disabled"
+msgstr "firewalld معطَّل"
+
+#: 06d44be52c17413eac03b9f94b5d3eae 089b4a61d3924fe8b77ed05509c45116
+#: 182247723b1b424cad0fb20f00e4759e 2bf08fe411424ada9d29087374c166c1
+#: 7d8eb0d4711b478a8e78389f34c32f90 and b91657ae1a26450ca71449b998e6ccd5
+#: ee18cb777c554767b45baf0ff4387ac7 f311839c5088494884ce87264d35f39f
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:140
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:141
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:142
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:143
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:148
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:149
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:150
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:151
+#: images vdi virtualbox
+msgid "Distro default"
+msgstr "الافتراضي للتوزيعة"
+
+#: 7d8d76fdce3d43b28719f16a7026b8b5 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:144
+#: images vdi virtualbox
+msgid "**fstrim.timer**"
+msgstr "**fstrim.timer**"
+
+#: 06822b7e331c40c9b706751172f43b22 1d647013ba20430e93a43d02603a85a6 and
+#: c3b70cb9a1f04537a6b8794b338a19b5
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:145
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:146
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:147
+#: images vdi virtualbox
+msgid "Enabled by script"
+msgstr "مُفعَّل بواسطة سكربت"
+
+#: and ee296af3d694475f95b281161b9e2b0c
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:152
+#: images vdi virtualbox
+msgid "**Kernel headers kept**"
+msgstr "**الإبقاء على ترويسات النواة**"
+
+#: 0ebc628862af44b4b289d5ea9d829795 30bc325db836409998f05cb4ac838ff9
+#: 450e05763d3548f4adabacf2061a8a37 57d4729a300e4029af944dee17263032
+#: 5bc5ab05dabb4807b34d164011257f43 8ad144de7d934bb8b82dc101ff5a5ea1 and
+#: c73cdf13aa114dda9a166adbb3e7cd57 d0a5270409dd421d9f6ab11f2bc1de90
+#: df7efd0f116e4980babae50dbb87b097 ec363557de3e4bf191cecf19f2bff8b5
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:153
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:154
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:155
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:161
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:162
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:163
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:164
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:165
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:166
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:167
+#: images vdi virtualbox
+msgid "Yes"
+msgstr "نعم"
+
+#: 3a0f7e0a9d2d4e28845d3475a63b4f5f 5bf4e4c4ba6847cfb75a1373716bb9d6
+#: a8f4cac8e0d145eaacd3748447784535 and e6f61252eab04610b48a0a18c64f7413
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:156
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:157
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:158
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:159
+#: images vdi virtualbox
+msgid "No (purged)"
+msgstr "لا (أُزيلت)"
+
+#: 5f12a468da044a0eb4f166f4da0fbc65 adacd5ecbc1e414b99b715efe992f4ad and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:160
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:217
+#: images vdi virtualbox
+msgid "**VMDK -> VDI on first up**"
+msgstr "**تحويل VMDK -> VDI عند أول تشغيل up**"
+
+#: 55b49fa6f0224c4fae89464841551379 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:171
+#: images vdi virtualbox
+msgid ""
+"The Ubuntu 20.04 disk size comes from the QEMU-assisted build "
+"(``DISK_GB=20`` in ``build-scripts/ubuntu-20.04-x86_64-virtualbox-"
+"build.sh``). The Ubuntu 20.04 and 24.04 boxes were built with BIOS "
+"firmware, 2 GB RAM and a SATA disk; a new build of 24.04 from the current "
+"template uses the defaults (EFI, 3 GB, VirtIO)."
+msgstr ""
+"يأتي حجم قرص Ubuntu 20.04 من البناء بمساعدة QEMU (``DISK_GB=20`` في "
+"``build-scripts/ubuntu-20.04-x86_64-virtualbox-build.sh``). بُني صندوقا "
+"Ubuntu 20.04 و24.04 ببرنامج ثابت BIOS وذاكرة RAM بسعة 2 GB وقرص SATA؛ أما "
+"بناء جديد للإصدار 24.04 من القالب الحالي فيستخدم القيم الافتراضية (EFI و3 "
+"GB وVirtIO)."
+
+#: and e840fc837cb446a494e37aeab117c2f1
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:178
+#: images vdi virtualbox
+msgid "Windows boxes"
+msgstr "صناديق Windows"
+
+#: and ef2ee979cb9b459385140b173cb17ac4
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:185
+#: images vdi virtualbox
+msgid "Windows 10"
+msgstr "Windows 10"
+
+#: and b5f41b41c3674f8cbf6ceb72728d0a77
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:186
+#: images vdi virtualbox
+msgid "Windows Server 2022"
+msgstr "Windows Server 2022"
+
+#: 9921d28a6ef548229cd817dfdc095a32 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:187
+#: images vdi virtualbox
+msgid "**Edition**"
+msgstr "**النسخة**"
+
+#: 0b9feb95a9ea463c86f274b00b9fd9c9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:188
+#: images vdi virtualbox
+msgid "Enterprise LTSC 2021"
+msgstr "Enterprise LTSC 2021"
+
+#: 17519f1a2931442da1787bc429449e53 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:189
+#: images vdi virtualbox
+msgid "Standard (Desktop Experience)"
+msgstr "Standard (Desktop Experience)"
+
+#: 8a9f7b695b904e23af9e3376e7b34a73 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:191
+#: images vdi virtualbox
+msgid "6.4 GB"
+msgstr "6.4 GB"
+
+#: a57f711169b947699d52613fe8db7dba and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:192
+#: images vdi virtualbox
+msgid "6.1 GB"
+msgstr "6.1 GB"
+
+#: 74d6a4ef3ab244e6b59d0cf74a003e1d and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:193
+#: images vdi virtualbox
+msgid "**Published**"
+msgstr "**منشور**"
+
+#: a1b29b2a27bf40df8e8c9844dd7a83d3 a6e02395b6cc4952bc0d6a868a4deb69 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:194
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:195
+#: images vdi virtualbox
+msgid "No (build it yourself)"
+msgstr "لا (ابنِه بنفسك)"
+
+#: 3b2dd29385fd44d885f20a053e05a544 and fb074254745c418cabfadc1d77d5d02a
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:200
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:201
+#: images vdi virtualbox
+msgid "4 GB"
+msgstr "4 جيجابايت"
+
+#: 48d80dedc5f44cab89a1406472a12b41 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:204
+#: images vdi virtualbox
+msgid "4"
+msgstr "4"
+
+#: 2ce03b158bc34dd79fbc2f12cfc49428 71d54884f45742a19f71416beadd6458 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:209
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:210
+#: images vdi virtualbox
+msgid "128 GB"
+msgstr "128 GB"
+
+#: 85fa679ba9f54a97811cfbf5a7cbfd1b and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:211
+#: images vdi virtualbox
+msgid "**Filesystem**"
+msgstr "نظام الملفات"
+
+#: 711a4757d23644959754e1703bbf1c7f and ece90dee0fd647a091f812bb7a709708
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:212
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:213
+#: images vdi virtualbox
+msgid "NTFS"
+msgstr "NTFS"
+
+#: 711ae478b54a4ed79c3df3d9d03af61a and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:214
+#: images vdi virtualbox
+msgid "**Communicator**"
+msgstr "**وسيلة الاتصال (Communicator)**"
+
+#: 54aba66d4d72440eacbc06c03fbb82d7 7241f94b270b414a8a44cb67cbfaf105 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:215
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:216
+#: images vdi virtualbox
+msgid "WinRM"
+msgstr "WinRM"
+
+#: 2405db7abfb04a0b9985eae443c85d29 27723f7830c04ed88ca34556ce6bffab and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:218
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:219
+#: images vdi virtualbox
+msgid "No"
+msgstr "لا"
+
+#: 5e72b09d06d74bf5958f1e5ceadc4a7a and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:223
+#: images vdi virtualbox
+msgid "CLI tools"
+msgstr "أدوات سطر الأوامر"
+
+#: a5e5c6c30f59475783fbde48167bd1ba and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:225
+#: images vdi virtualbox
+msgid ""
+"Tools installed on each Linux box. \"apt\"/\"dnf\"/\"EPEL\" is the source "
+"of the package; \"GitHub\" means the latest release binary is downloaded "
+"during the build."
+msgstr ""
+"الأدوات المثبَّتة على كل صندوق Linux. تشير \"apt\"/\"dnf\"/\"EPEL\" إلى "
+"مصدر الحزمة؛ وتعني \"GitHub\" أن الملف التنفيذي لأحدث إصدار يُنزَّل أثناء "
+"البناء."
+
+#: and d35c489bf2c84099b91dee5baccbdabd
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:232
+#: images vdi virtualbox
+msgid "Tool"
+msgstr "الأداة"
+
+#: 57914255787143caa98b995b2f445b98 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:233
+#: images vdi virtualbox
+msgid "Rocky 8 / 9 / 10"
+msgstr "Rocky 8 / 9 / 10"
+
+#: 34d8fade568f4e99a4ecb5f0f3d1d9b9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:234
+#: images vdi virtualbox
+msgid "Ubuntu 20.04 / 24.04 / 26.04"
+msgstr "Ubuntu 20.04 / 24.04 / 26.04"
+
+#: and db8a5441bf104068b63582f501b4cda0
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:236
+#: images vdi virtualbox
+msgid "**bat** (cat replacement)"
+msgstr "فأر (استبدال cat)"
+
+#: 8911558b1c9446bd80294b3532c1cb11 9a3b05f470174af0bea9e3064b9f063e and
+#: d234dea885df4465b62a44210d472f3e
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:237
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:245
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:249
+#: images vdi virtualbox
+msgid "EPEL"
+msgstr "EPEL"
+
+#: 129cc3921f304a4db8a723f9b49db35a 93f0e624eed6432f83d323692156302d and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:238
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:239
+#: images vdi virtualbox
+msgid "apt (``batcat``, symlinked)"
+msgstr "apt (``batcat`` ، مع رابط رمزي)"
+
+#: and c8168d7d99e740a0997dd8c3a29c027a
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:240
+#: images vdi virtualbox
+msgid "**eza** (ls replacement)"
+msgstr "eza (بدل ls)"
+
+#: 909e008d2085490a92fa55ba35a2aac8 and d6fb9054b3ec4e1e99909e0398fa9406
+#: e257f98464214df8bfccd74e2f656e3c
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:241
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:242
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:243
+#: images vdi virtualbox
+msgid "GitHub"
+msgstr "GitHub"
+
+#: and fd04be9a20b44199b989a077cdf29916
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:244
+#: images vdi virtualbox
+msgid "**btop**"
+msgstr "**btop**"
+
+#: 9dc257eb29e04b7baa36162cec2f43ae and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:246
+#: images vdi virtualbox
+msgid "apt (snap fallback on 20.04)"
+msgstr "apt (مع snap كبديل على 20.04)"
+
+#: 780748ad029648a78268b0f21f4130cb and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:248
+#: images vdi virtualbox
+msgid "**ncdu**, **fzf**, **htop**"
+msgstr "**ncdu**، **fzf**، **htop**"
+
+#: and b398a80081c9487a8e87d95838c19078
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:252
+#: images vdi virtualbox
+msgid "**termshark** / **tshark**"
+msgstr "**termshark** / **tshark**"
+
+#: 55c49c5c334e43d185f336fbecf49635 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:253
+#: images vdi virtualbox
+msgid "GitHub / --"
+msgstr "GitHub / --"
+
+#: 7388e441ad674f7bbfec10529ff88275 and d6066406f2b742618823a9a10297651e
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:254
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:255
+#: images vdi virtualbox
+msgid "GitHub / apt"
+msgstr "GitHub / apt"
+
+#: 037a2ed9fb884349a5caee1f6818032c and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:256
+#: images vdi virtualbox
+msgid "**tmux**, **jq**, **tree**, **git**"
+msgstr "**tmux**، **jq**، **tree**، **git**"
+
+#: 5434aa688bd84495907b3d1c40b4308f 9c78cf9461c5459a92fb1413a01cbb77
+#: a0cdcf9e5ae84c10b02dc62258d1de69 a5e1147337d7404882c411e4bd096ed1 and
+#: d97f4ce880ef42208a9f25cf81aa2c6c
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:259
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:263
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:275
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:279
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:283
+#: images vdi virtualbox
+msgid "Not in preseed"
+msgstr "غير موجودة في preseed"
+
+#: and dcdd7e85c0c846d1b383189c462e2a96
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:260
+#: images vdi virtualbox
+msgid "**vim**"
+msgstr "**vim**"
+
+#: 658cb0cad0944678aed6be745f83efff and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:261
+#: images vdi virtualbox
+msgid "``vim-enhanced``"
+msgstr "``vim-enhanced``"
+
+#: 299a5d681da24491aa942bfe15afd8d0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:262
+#: images vdi virtualbox
+msgid "``vim``"
+msgstr "``vim``"
+
+#: 4c88403e467c4c85ae32ed45d47e7b34 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:264
+#: images vdi virtualbox
+msgid "**curl**, **wget**, **rsync**"
+msgstr "**curl**، **wget**، **rsync**"
+
+#: and d6f2040a7da24582b2eead47ff99298a
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:268
+#: images vdi virtualbox
+msgid "**net-tools**"
+msgstr "أدوات الشبكة"
+
+#: 8cffc69f517a4e9398cd501b3f62d735 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:272
+#: images vdi virtualbox
+msgid "**bind-utils** / **dnsutils**"
+msgstr "**bind-utils** / **dnsutils**"
+
+#: 59ec80e0c4de462bbea1a307e4359f02 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:273
+#: images vdi virtualbox
+msgid "``bind-utils``"
+msgstr "``bind-utils``"
+
+#: 241bc58f0bd54e66b77cd0add553efb9 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:274
+#: images vdi virtualbox
+msgid "Not in autoinstall list"
+msgstr "غير موجودة في قائمة autoinstall"
+
+#: 52bb445c71a640cc9f649e79ad02bf7c and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:276
+#: images vdi virtualbox
+msgid "**tcpdump**, **traceroute**, **mtr**, **telnet**"
+msgstr "**tcpdump**، **traceroute**، **mtr**، **telnet**"
+
+#: and cf2cbd78c7fc4c158e8b874d6eb90d91
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:280
+#: images vdi virtualbox
+msgid "**bash-completion**"
+msgstr "bash-completion"
+
+#: 81c67e1bc9b34fcd88f3692ac892a822 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:287
+#: images vdi virtualbox
+msgid ""
+"\"Not in preseed\" means the Debian build does not request the package; it"
+" may still be present if the Debian ``standard`` task pulls it in. Check "
+"with ``dpkg -l <package>``. termshark needs ``tshark`` at run time; the "
+"Rocky Linux scripts do not install it (install ``wireshark-cli`` with "
+"``dnf`` to use termshark there)."
+msgstr ""
+"تعني \"غير موجودة في preseed\" أن بناء Debian لا يطلب الحزمة؛ وقد تكون "
+"موجودة مع ذلك إذا جلبتها مهمة ``standard`` في Debian. تحقّق من ذلك "
+"باستخدام ``dpkg -l <package>``. يحتاج termshark إلى ``tshark`` وقت "
+"التشغيل؛ ولا تثبّته سكربتات Rocky Linux (ثبّت ``wireshark-cli`` باستخدام "
+"``dnf`` لاستخدام termshark هناك)."
+
+#: 2f667ed5ec6247e8a3129217912ebe61 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:294
+#: images vdi virtualbox
+msgid "Automated Install Comparison"
+msgstr "المقارنة التلقائية للتثبيت"
+
+#: 1d60607cba5c437484b3ddc472217598 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:296
+#: images vdi virtualbox
+msgid ""
+"Each OS family uses a different unattended installation method during the "
+"Packer build."
+msgstr ""
+"كل عائلة نظام تشغيل تستخدم طريقة تثبيت غير مراقبة مختلفة خلال عملية بناء "
+"Packer."
+
+#: 37456d8c4d434d479551faa487921847 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:302
+#: images vdi virtualbox
+msgid "Method"
+msgstr "الطريقة"
+
+#: and d4d14a20a1b441d1bc83ed5c0b20226f
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:303
+#: images vdi virtualbox
+msgid "Used By"
+msgstr "يستخدم بواسطة"
+
+#: 025b0cd30c594802b2b72b99776b5cd2 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:304
+#: images vdi virtualbox
+msgid "Format"
+msgstr "الصيغة"
+
+#: 3a498ec51d2b4f4aa699b0a8f57bd158 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:305
+#: images vdi virtualbox
+msgid "Location in Repo"
+msgstr "الموقع في المستودع"
+
+#: 748d9f30a15f46a3af31c453ce318499 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:306
+#: images vdi virtualbox
+msgid "**Kickstart**"
+msgstr "**Kickstart**"
+
+#: 17c16d9eaf0a403ea994ec845bcb5ffc and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:307
+#: images vdi virtualbox
+msgid "Rocky 8, 9, 10"
+msgstr "Rocky 8، 9، 10"
+
+#: 0fed825bb3d04047bd5cc19ff5d5c753 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:308
+#: images vdi virtualbox
+msgid "Plain text directives"
+msgstr "تعليمات النص العادي"
+
+#: 23fa413900f94ee08578e430da0a35ca and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:309
+#: images vdi virtualbox
+msgid "``http/rhel/`` (``8ks.cfg`` for Rocky 8, ``ks.cfg`` for 9 and 10)"
+msgstr "``http/rhel/`` (``8ks.cfg`` لـ Rocky 8، و ``ks.cfg`` لـ 9 و10)"
+
+#: 2d7c216eba834844bbfb4d3bb407e93c and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:310
+#: images vdi virtualbox
+msgid "**Cloud-init autoinstall**"
+msgstr "**Cloud-init autoinstall**"
+
+#: and c540440724f0486f97a27d19345a8f87
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:311
+#: images vdi virtualbox
+msgid "Ubuntu 20.04, 24.04, 26.04"
+msgstr "Ubuntu 20.04 و24.04 و26.04"
+
+#: 36b3471466b649d79b3a7373bc116bb1 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:312
+#: images vdi virtualbox
+msgid "YAML (user-data + meta-data)"
+msgstr "YAML (بيانات المستخدم + البيانات الوصفية)"
+
+#: 95c578a0f8a34b1780d6a08d433bbb12 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:313
+#: images vdi virtualbox
+msgid "``http/ubuntu/`` (``http/ubuntu-focal/`` for 20.04)"
+msgstr "``http/ubuntu/`` (``http/ubuntu-focal/`` للإصدار 20.04)"
+
+#: 4634a64d74f74bf9b09091da8468b846 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:314
+#: images vdi virtualbox
+msgid "**Preseed**"
+msgstr "**Preseed**"
+
+#: 6c6dfeb87acf47879cec28ac9346e5c3 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:316
+#: images vdi virtualbox
+msgid "debconf answers"
+msgstr "إجابات debconf"
+
+#: 81da14da4ede418eab32549e941c261f and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:317
+#: images vdi virtualbox
+msgid "``http/debian/preseed.cfg``"
+msgstr "``http/debian/preseed.cfg``"
+
+#: and f7a7fc39ce074386af5c012fc7ed0bc6
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:318
+#: images vdi virtualbox
+msgid "**Autounattend.xml**"
+msgstr "**Autounattend.xml**"
+
+#: and ff074ff52f494cb19e9e5c42cc1c9360
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:319
+#: images vdi virtualbox
+msgid "Windows 10, Windows Server 2022"
+msgstr "Windows 10 وWindows Server 2022"
+
+#: and f4e4bfb731824fbc9cc30429b9246a75
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:320
+#: images vdi virtualbox
+msgid "XML"
+msgstr "XML"
+
+#: and f4d0c8ba3fce44f881b36df606cc5f59
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:321
+#: images vdi virtualbox
+msgid "``win_answer_files/<version>/``"
+msgstr "``win_answer_files/<version>/``"
+
+#: 2e4662889b47457c8449a5874ecacd97 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:323
+#: images vdi virtualbox
+msgid "Key differences between the methods:"
+msgstr "الفروق الرئيسية بين الطرق:"
+
+#: and f62fe1c6e996485eba0a2a326ebb235c
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:325
+#: images vdi virtualbox
+msgid ""
+"**Kickstart** handles partitioning, package selection, user creation, and "
+"post-install scripts in a single file. Well-documented and mature for "
+"RHEL-family distributions."
+msgstr ""
+"**Kickstart** يتعامل مع تقسيم القرص، اختيار الحزم، إنشاء المستخدمين، "
+"والبرامج النصية بعد التثبيت في ملف واحد. موثق بشكل جيد وناضج لتوزيعات "
+"عائلة RHEL."
+
+#: aa87419a560440ea9bf1cd091e51b05c and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:327
+#: images vdi virtualbox
+msgid ""
+"**Cloud-init** separates identity (meta-data) from configuration (user-"
+"data). More flexible for cloud deployments but requires a different mental"
+" model."
+msgstr ""
+"**Cloud-init** يفصل الهوية (البيانات الوصفية) عن التكوين (بيانات "
+"المستخدم). أكثر مرونة في عمليات النشر السحابية ولكن يتطلب نموذج ذهني "
+"مختلف."
+
+#: 8efe4a3a07724fa6a73bcb21801f8d4f and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:329
+#: images vdi virtualbox
+msgid ""
+"**Preseed** answers the Debian Installer's debconf questions. Questions "
+"asked before the file is downloaded (language, keyboard) must be given on "
+"the kernel command line."
+msgstr ""
+"يجيب **Preseed** عن أسئلة debconf في مثبِّت Debian. أما الأسئلة التي تُطرح"
+" قبل تنزيل الملف (اللغة ولوحة المفاتيح) فيجب تمريرها في سطر أوامر النواة."
+
+#: 31dc5bb6ad3a499c8dc52d4b5af8faba and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:331
+#: images vdi virtualbox
+msgid ""
+"**Autounattend.xml** is verbose XML required by Windows Setup. Handles "
+"product keys, partitioning, user accounts, and first-boot commands. "
+"Significantly more complex than the Linux methods."
+msgstr ""
+"**Autounattend.xml** هو XML مفصل مطلوب بواسطة إعداد Windows. يتعامل مع "
+"مفاتيح المنتج، تقسيم القرص الصلب، حسابات المستخدمين، وأوامر الإقلاع "
+"الأولى. أكثر تعقيدًا بكثير من طرق لينكس."
+
+#: and c5d4b51598b741319cd0864053e1b9bb
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:337
+#: images vdi virtualbox
+msgid "Build Times"
+msgstr "أزمنة البناء"
+
+#: 6b3e202cca0240d6acc29dd745e49d9d and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:339
+#: images vdi virtualbox
+msgid ""
+"Build time depends mostly on the network (ISO download and package "
+"updates) and on the host. Rough figures for the native ``virtualbox-iso`` "
+"builds:"
+msgstr ""
+"يعتمد زمن البناء في الغالب على الشبكة (تنزيل ISO وتحديثات الحزم) وعلى "
+"المضيف. أرقام تقريبية لعمليات البناء الأصلية ``virtualbox-iso``:"
+
+#: and e510536f29614690a561b40dc8e28933
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:342
+#: images vdi virtualbox
+msgid ""
+"**Linux boxes**: typically 15-40 minutes once the ISO is cached (see "
+":doc:`/getting-started/quickstart` for a phase-by-phase breakdown)."
+msgstr ""
+"**صناديق Linux**: عادةً من 15 إلى 40 دقيقة بعد تخزين ISO مؤقتًا (راجع "
+":doc:`/getting-started/quickstart` للاطلاع على تفصيل لكل مرحلة)."
+
+#: 7c9f03686ed7445eb0400de63358ba36 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:344
+#: images vdi virtualbox
+msgid ""
+"**Windows boxes**: hours rather than minutes, because of Windows Updates "
+"and cleanup. The Windows Server 2022 box took 2 h 33 min (see "
+":doc:`/boxes/windows-server-2022`)."
+msgstr ""
+"**صناديق Windows**: ساعات لا دقائق، بسبب تحديثات Windows والتنظيف. استغرق "
+"صندوق Windows Server 2022 ساعتين و33 دقيقة (2 h 33 min) (راجع "
+":doc:`/boxes/windows-server-2022`)."
+
+#: 542c8649143f4c24899d993530f64c44 and
+#: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:349
+#: images vdi virtualbox
+msgid ""
+"The first build downloads the ISO, which adds significant time depending "
+"on mirror speed. Subsequent builds use the cached ISO. Windows ISOs are "
+"5-6 GB."
+msgstr ""
+"يُنزِّل البناء الأول ملف ISO، مما يضيف وقتًا كبيرًا بحسب سرعة المرآة. "
+"وتستخدم عمليات البناء اللاحقة نسخة ISO المخزَّنة مؤقتًا. يبلغ حجم ملفات "
+"ISO الخاصة بـ Windows من 5 إلى 6 GB."

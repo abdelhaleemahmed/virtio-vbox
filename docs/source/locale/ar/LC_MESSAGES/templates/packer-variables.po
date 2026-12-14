@@ -1,0 +1,841 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 82f9fe05c77c458a87c036523a213d93 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:2
+#: images vdi virtualbox
+msgid "Packer Variables (pkr-variables.pkr.hcl)"
+msgstr "متغيرات Packer (pkr-variables.pkr.hcl)"
+
+#: a492876d892c4fda9bbd7f0beff6d71f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:4
+#: images vdi virtualbox
+msgid ""
+"The variables file declares all input variables with their types, "
+"defaults, and descriptions. These variables are overridden by "
+"``.pkrvars.hcl`` files or ``-var`` command-line flags."
+msgstr ""
+"يُصرّح ملف المتغيرات عن جميع متغيرات الإدخال مع أنواعها وقيمها الافتراضية "
+"وأوصافها. وتُستبدل هذه المتغيرات بواسطة ملفات ``.pkrvars.hcl`` أو علامات "
+"سطر الأوامر ``-var``."
+
+#: 8a33d0cdadc24469be48c1c773f3c349 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:9
+#: images vdi virtualbox
+msgid "Variable categories"
+msgstr "الفئات المتغيرة"
+
+#: 22f03b0348224d6095c4cf826efe8363 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:11
+#: images vdi virtualbox
+msgid "The variables are organized into these categories:"
+msgstr "المتغيرات مرتبة في هذه الفئات:"
+
+#: 13f5c23b12c447b29cf747cb5e36d5ac and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:13
+#: images vdi virtualbox
+msgid ""
+"**General variables** -- OS identity, proxy settings, source selection"
+msgstr ""
+"المتغيرات العامة -- هوية نظام التشغيل، إعدادات البروكسي، اختيار المصدر"
+
+#: and bb7416977a144b549d9498b513054e20
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:14
+#: images vdi virtualbox
+msgid ""
+"**Hypervisor-specific variables** -- settings for each hypervisor "
+"(Hyper-V, Parallels, QEMU, UTM, VirtualBox, VMware)"
+msgstr ""
+"متغيرات خاصة بالمشرف الافتراضي -- إعدادات لكل مشرف افتراضي (Hyper-V، "
+"Parallels، QEMU، UTM، VirtualBox، VMware)"
+
+#: 8fb3d0bdeb624b99a1b01e43a92e1865 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:16
+#: images vdi virtualbox
+msgid ""
+"**Common source variables** -- shared across all hypervisors (boot, disk, "
+"network, SSH)"
+msgstr ""
+"المتغيرات المشتركة للمصادر -- مشتركة عبر جميع المشرفين الافتراضيين "
+"(التمهيد، القرص، الشبكة، SSH)"
+
+#: 90c8aadf84af4b9d86756b01fee923de and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:17
+#: images vdi virtualbox
+msgid "**Builder variables** -- script overrides"
+msgstr "المتغيرات البانية -- تجاوز السكريبت"
+
+#: a39f082f36ab4402b7fe1ce150ef1893 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:21
+#: images vdi virtualbox
+msgid "General variables"
+msgstr "المتغيرات العامة"
+
+#: 5e269512fa8b4a31a0249bf0ceddadb8 and ce6b73f489e5405caded9c941b2ac579
+#: e088c14d0752464b83886a22c672ed03
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:27
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:74
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:143
+#: images vdi virtualbox
+msgid "Variable"
+msgstr "المتغير"
+
+#: 153c77ba95aa44d9b395559838554ecf 34a771ff90bb42f78fd81d58617e0fdc
+#: 6828ff5ff3d54519b808bd8e690268b0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:28
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:75
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:144
+#: images vdi virtualbox
+msgid "Type"
+msgstr "نوع"
+
+#: 234d678c3c0149379a01f5f5841b66c3 28bd29c7b5f647e682f46ab08a1bd676
+#: 94eda81377b24759bdeccb1e98e6370b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:29
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:76
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:145
+#: images vdi virtualbox
+msgid "Default"
+msgstr "الافتراضي"
+
+#: and e500a52552f842188273d949bdfc9aec eb40379d311a4e65a1e4eda501ce3eeb
+#: ed2899be2c6d43bfa89ac3b9c54cfa68
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:30
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:77
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:146
+#: images vdi virtualbox
+msgid "Description"
+msgstr "الوصف"
+
+#: a6870cb419034f728edfb4f0aa086abe and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:31
+#: images vdi virtualbox
+msgid "``os_name``"
+msgstr "``os_name``"
+
+#: 0361aae00d784aa69b861cadb5c66d46 0e05d73f30e74e01864dfe2482b91ef0
+#: 1aa8b95771674d03a5ac07fe7e08993f 1f95eb7b53ae4db4a1edc5e637859f2a
+#: 3d74330887454a5d954dd069ec0f5028 4636a896401b467f941faa0af1f21891
+#: 476b4d2366114d26a31918c114c7575f 4fd181e5f5ac4a9c9aa14bbdf093fbbd
+#: 59c4ce9aa1c2491d93adaf65b49c20b1 66c9148c1f434e2aa154cb08146c64ee
+#: 691ec1d3030f4adf9421fef5ec72839e 8aa58d43028941058fb66b0048184627
+#: 8ca6194885a048fd81aeea955bb878cb 8e39ffb1a13941f6bba6a18b2f629297
+#: 90a4bb1c468d4733a8c5b59be5e20bcb 974a0713ebe0474aadea8efd964b6e82
+#: a053b95d4e034dc6b48b33f181122640 and cccaf7243e76492f9a6993de3d69986e
+#: d3499f5d1015414289f835d689fa373a d5debccc13a04fec84c623bdc59ae7c7
+#: fa0141c46c6043acb68b50ccb688b00e fbb6d1df457344d0be2653c43a239529
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:32
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:36
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:40
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:48
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:52
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:56
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:79
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:83
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:87
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:95
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:99
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:103
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:107
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:111
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:115
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:119
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:164
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:168
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:176
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:180
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:184
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:188
+#: images vdi virtualbox
+msgid "string"
+msgstr "نص (string)"
+
+#: 6eaf2514be3a44c99b7d8a0601954cf1 833986920e6e454092d583a7040f6bf4 and
+#: dc103783ea444465bb95214bd3f23ea7
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:33
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:37
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:41
+#: images vdi virtualbox
+msgid "(required)"
+msgstr "(مطلوب)"
+
+#: a01e0c49f3eb44ff8b237f4388489b49 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:34
+#: images vdi virtualbox
+msgid "OS brand name (e.g., ``rockylinux``, ``ubuntu``)"
+msgstr ""
+"اسم العلامة التجارية لنظام التشغيل (على سبيل المثال، \"rockylinux\"، "
+"\"ubuntu\")"
+
+#: a150ce6f9db240d4b67750cca8c5346d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:35
+#: images vdi virtualbox
+msgid "``os_version``"
+msgstr "``os_version``"
+
+#: 0af9cdeb8f0c4237946aa15c25ce412a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:38
+#: images vdi virtualbox
+msgid "OS version number (e.g., ``9``, ``22.04``)"
+msgstr "رقم إصدار النظام التشغيلي (على سبيل المثال، \"9\"، \"22.04\")"
+
+#: 669a8a7a301d49418a3db069e9ec8b04 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:39
+#: images vdi virtualbox
+msgid "``os_arch``"
+msgstr "نظام التشغيل والهندسة المعمارية"
+
+#: a76ff752d28d49aa87d4c3f612f1ca5a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:42
+#: images vdi virtualbox
+msgid "Architecture: ``x86_64`` or ``aarch64``"
+msgstr "المعمارية: ``x86_64`` أو ``aarch64``"
+
+#: and b335a663e9f74be28ccf80582bba63c0
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:43
+#: images vdi virtualbox
+msgid "``is_windows``"
+msgstr "``is_windows``"
+
+#: 3aad3ac74faf4b359b615203f2348e5f 430425bda54b4fab9c00b797c5dddfd6
+#: a236a98bee40443a88595408f5610ef0 and eef7fd71cd8a4a1ea3affea8dd1c87bb
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:44
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:123
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:127
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:160
+#: images vdi virtualbox
+msgid "bool"
+msgstr "boolean"
+
+#: 0995dc9761c74fd0a7067717a4171c67 550de533032b4d1d887eb935abb864e6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:45
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:124
+#: images vdi virtualbox
+msgid "``false``"
+msgstr "false"
+
+#: 39897c4b122d4f9d857607c7394c12ca and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:46
+#: images vdi virtualbox
+msgid "Switches between Linux and Windows provisioning"
+msgstr "تبديل بين تزويد لينكس وWindows"
+
+#: and dc44a9edb7f14ae381c6cdc72c9c91c7
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:47
+#: images vdi virtualbox
+msgid "``http_proxy``"
+msgstr "``http_proxy``"
+
+#: 690487366cd640bd8fb44dc9a2447fb9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:49
+#: images vdi virtualbox
+msgid "``env(\"http_proxy\")``"
+msgstr "env(\"http_proxy\")"
+
+#: 29809b6bebe04ff78938a55b4fdfaa24 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:50
+#: images vdi virtualbox
+msgid "HTTP proxy URL"
+msgstr "URL بروكسي HTTP"
+
+#: 5122e2aa523c41038eabf4d3eb232093 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:51
+#: images vdi virtualbox
+msgid "``https_proxy``"
+msgstr "``https_proxy``"
+
+#: a01fb3b18a2042b5a61b475f738e7d1d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:53
+#: images vdi virtualbox
+msgid "``env(\"https_proxy\")``"
+msgstr "env(\"https_proxy\")"
+
+#: and d5adb1e33a8648ec98a803492cd25148
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:54
+#: images vdi virtualbox
+msgid "HTTPS proxy URL"
+msgstr "عنوان URL لبروكسي HTTPS"
+
+#: 242d76649bd9478085b190136e5f307e and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:55
+#: images vdi virtualbox
+msgid "``no_proxy``"
+msgstr "لا proxy"
+
+#: 5b05b926065a427ca63ea66468e7d344 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:57
+#: images vdi virtualbox
+msgid "``env(\"no_proxy\")``"
+msgstr "env(\"no_proxy\")"
+
+#: 198b2c7ba17e477b929a7de3371a25b8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:58
+#: images vdi virtualbox
+msgid "No-proxy list"
+msgstr "القائمة السوداء"
+
+#: a4d5f8b7771c4420bc084d22a5230f76 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:59
+#: images vdi virtualbox
+msgid "``sources_enabled``"
+msgstr "``sources_enabled``"
+
+#: 05d5296771c34f1d837283dc9fc326bc 5db0146de3f74aada380876709415b0d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:60
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:148
+#: images vdi virtualbox
+msgid "list(string)"
+msgstr "قائمة (نص)"
+
+#: 062f3040f8bd4ec7ad330e7451d07126 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:61
+#: images vdi virtualbox
+msgid "all sources"
+msgstr "جميع المصادر"
+
+#: 1e606405cb6841d78f1e120caa7bab8d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:62
+#: images vdi virtualbox
+msgid "Which hypervisor sources to build"
+msgstr "من مصادر البناء للمشرف الافتراضي"
+
+#: and de7a1910bca747af8f56d625992e2058
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:66
+#: images vdi virtualbox
+msgid "VirtualBox-specific variables"
+msgstr "المتغيرات الخاصة بـ VirtualBox"
+
+#: and e787ea6632e7416186fec92575ce373f
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:68
+#: images vdi virtualbox
+msgid "These are the variables most relevant to this project:"
+msgstr "هذه هي المتغيرات الأكثر صلة بهذا المشروع:"
+
+#: 645efb4df49240dd8cb6b99b034a4802 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:78
+#: images vdi virtualbox
+msgid "``vbox_firmware``"
+msgstr "vbox_firmware"
+
+#: 6f68a8314a2840ca9034fa6225c0a0cd and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:80
+#: images vdi virtualbox
+msgid "``\"efi\"``"
+msgstr "\"efi\""
+
+#: and efebf73b84064856b95ffa1b232731fe
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:81
+#: images vdi virtualbox
+msgid "Boot firmware: ``\"bios\"`` or ``\"efi\"`` (we override to ``\"bios\"``)"
+msgstr "البرنامج الثابت للتمهيد: \"BIOS\" أو \"EFI\" (نحن نتجاوز إلى \"BIOS\")"
+
+#: and c1b7942b3f29446f837ee04a7695ea04
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:82
+#: images vdi virtualbox
+msgid "``vbox_chipset``"
+msgstr "vbox_chipset"
+
+#: 9f305861434743cda0b7617b20177277 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:84
+#: images vdi virtualbox
+msgid "null (-> ``\"ich9\"``)"
+msgstr "null (-> ``\"ich9\"``)"
+
+#: and fb2cf7e9b5ab469395d03077d2978bb7
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:85
+#: images vdi virtualbox
+msgid "Chipset type"
+msgstr "نوع مجموعة الشرائح"
+
+#: 6fdce67db50443178027d3a0a6817188 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:86
+#: images vdi virtualbox
+msgid "``vbox_gfx_controller``"
+msgstr "``vbox_gfx_controller``"
+
+#: 6d0a4e3cde6f4be5a5f18f7d7b9d090e and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:88
+#: images vdi virtualbox
+msgid "null (-> ``\"vboxsvga\"``)"
+msgstr "null (-> \"vboxsvga\")"
+
+#: and fc3a865f2f7c48e78847a68f340ba906
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:89
+#: images vdi virtualbox
+msgid "Graphics adapter"
+msgstr "محول الرسومات"
+
+#: 49a3e4ce985a4230a464ed51ba61bbb3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:90
+#: images vdi virtualbox
+msgid "``vbox_gfx_vram_size``"
+msgstr "vbox_gfx_vram_size"
+
+#: 40d9c438835d472787938ed673ff688c 5915e84c18c64e36b23fe8d9be406299
+#: a05682b6cab5483d88e8654e50f3073e a2a9840877294b94a1665316214d4f0a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:91
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:152
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:156
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:172
+#: images vdi virtualbox
+msgid "number"
+msgstr "رقم (number)"
+
+#: 7610dae66dc3416cb35a2839ae945b70 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:92
+#: images vdi virtualbox
+msgid "null (-> 33)"
+msgstr "null (-> 33)"
+
+#: 2bb6d952feef4f879c87baacdf30a5d1 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:93
+#: images vdi virtualbox
+msgid "Video RAM in MB"
+msgstr "ذاكرة الفيديو بالميغابايت"
+
+#: 12c0442aa1dc47fd8710b63ea4fde3fb and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:94
+#: images vdi virtualbox
+msgid "``vbox_hard_drive_interface``"
+msgstr "واجهة القرص الصلب في الـ VBox"
+
+#: 03c04fa40036422a84ac1fc1cb6c3bdb 14f67b89e4f1412b80f4b9c0b6a8daaf and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:96
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:100
+#: images vdi virtualbox
+msgid "null (-> ``\"virtio\"``)"
+msgstr "null (-> \"virtio\")"
+
+#: and e2fd06ab608f44bd954df361f353a43b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:97
+#: images vdi virtualbox
+msgid "Disk controller type"
+msgstr "نوع المتحكم بالقرص"
+
+#: 3038b74423f2409b8a0b6cc9eaba7dc3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:98
+#: images vdi virtualbox
+msgid "``vbox_iso_interface``"
+msgstr "vbox_iso_interface"
+
+#: and e11b472be32d452d9338b9006efcba77
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:101
+#: images vdi virtualbox
+msgid "ISO/CD controller type"
+msgstr "نوع المتحكم ISO/CD"
+
+#: 9792b4b08dd74deba20574e29159046b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:102
+#: images vdi virtualbox
+msgid "``vbox_guest_additions_mode``"
+msgstr "``vbox_guest_additions_mode``"
+
+#: a99b763d881b40509091e86b5872a779 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:104
+#: images vdi virtualbox
+msgid "null (-> ``\"upload\"``)"
+msgstr "null (-> \"تحميل\")"
+
+#: and b85d7720bc98448faf402f0317d14c1b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:105
+#: images vdi virtualbox
+msgid "How GA ISO is provided to the VM"
+msgstr "كيف يتم توفير GA ISO للجهاز الافتراضي"
+
+#: and e81f670e3a9149119ddf7da5024f8c79
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:106
+#: images vdi virtualbox
+msgid "``vbox_guest_additions_path``"
+msgstr "``vbox_guest_additions_path``"
+
+#: a0785ce89c7146c6ad3e295e3ffb6621 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:108
+#: images vdi virtualbox
+msgid "``\"VBoxGuestAdditions_{{ .Version }}.iso\"``"
+msgstr "\"VBoxGuestAdditions_{{ .Version }} .iso\""
+
+#: 8aef581e426b4369b6052413f0bbd942 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:109
+#: images vdi virtualbox
+msgid "Path where GA ISO is saved in the VM"
+msgstr "المسار الذي يتم حفظ فيه GA ISO في الجهاز الافتراضي"
+
+#: and f75a210641e5415a982c23adade02b0c
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:110
+#: images vdi virtualbox
+msgid "``vbox_guest_os_type``"
+msgstr "نوع نظام التشغيل الضيف"
+
+#: 1cb00c573d10420db4947b578bd7ee16 1ea1379d0daf4ed29f46aaee4643f667
+#: 8c508b6351bc40b1b771babb12e8b5b1 904503b46131427ba1622c1bea3e4790 and
+#: ce347707b5bb42fc9f6ddd0dfb39e04b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:112
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:128
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:149
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:165
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:169
+#: images vdi virtualbox
+msgid "null"
+msgstr "null"
+
+#: 9ec11e9ef92045a78f694b47153a0b61 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:113
+#: images vdi virtualbox
+msgid "VirtualBox guest OS type hint"
+msgstr "نوع تلميح نظام التشغيل الضيف لـ VirtualBox"
+
+#: and d33935ffa9474a02b56d33908756bb98
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:114
+#: images vdi virtualbox
+msgid "``vbox_disk_format``"
+msgstr "vbox_disk_format"
+
+#: and e6827fe288c64a56a50b7c06e1fe1a0d
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:116
+#: images vdi virtualbox
+msgid "``\"VDI\"``"
+msgstr "VDI"
+
+#: and e78e24ece6364a33b884df5938d98d4d
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:117
+#: images vdi virtualbox
+msgid "Disk format (reserved for future use)"
+msgstr "تنسيق القرص (مخصص للاستخدام المستقبلي)"
+
+#: 3cdb58b0dcd94433ade380bb0b3def35 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:118
+#: images vdi virtualbox
+msgid "``vbox_rtc_time_base``"
+msgstr "``vbox_rtc_time_base``"
+
+#: 4510c81c65c04975923038ef2786b6cd and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:120
+#: images vdi virtualbox
+msgid "``\"UTC\"``"
+msgstr "\"UTC\""
+
+#: 6105e5abc2c249b8b5e75e3fcb74e548 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:121
+#: images vdi virtualbox
+msgid "RTC time base"
+msgstr "قاعدة توقيت RTC"
+
+#: 438cd55f1bb64532b0722d0436d0730b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:122
+#: images vdi virtualbox
+msgid "``vbox_usb``"
+msgstr "vbox_usb"
+
+#: 427e99470b88407d98317e93f09485ff and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:125
+#: images vdi virtualbox
+msgid "Enable USB 2.0 controller"
+msgstr "تمكين المتحكم USB 2.0"
+
+#: and e09c07a8097f415385d84137e61eef14
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:126
+#: images vdi virtualbox
+msgid "``vbox_nested_virt``"
+msgstr "vbox_nested_virt"
+
+#: and e061346d61444f01acf19e6a5d6809a5
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:129
+#: images vdi virtualbox
+msgid "Enable nested virtualization"
+msgstr "تمكين المحاكاة الافتراضية المتداخلة"
+
+#: and c4b2b2abca404010b1f156c68a39b255
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:130
+#: images vdi virtualbox
+msgid "``vboxmanage``"
+msgstr "vboxmanage"
+
+#: 5768ca53c20a458694e1c30be1003c25 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:131
+#: images vdi virtualbox
+msgid "list(list(string))"
+msgstr "قائمة (قائمة (سلسلة))"
+
+#: 59335199ea28468291d8802aafc08c15 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:132
+#: images vdi virtualbox
+msgid "null (-> computed)"
+msgstr "null (-> محسوب)"
+
+#: 19768faded3f4e6da5805e20b9ef0cbf and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:133
+#: images vdi virtualbox
+msgid "Extra VBoxManage commands"
+msgstr "أوامر VBoxManage إضافية"
+
+#: 15b02f534746492f87c7ceeb4a58779d and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:137
+#: images vdi virtualbox
+msgid "Common source variables"
+msgstr "المتغيرات المصدر الشائعة"
+
+#: and d2b0348ec5f34e1f8a3f2c2f079c8282
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:147
+#: images vdi virtualbox
+msgid "``boot_command``"
+msgstr "``boot_command``"
+
+#: 220dbee7f2134ddbad4a7aed76c3ccb9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:150
+#: images vdi virtualbox
+msgid "Boot keystrokes (set in pkrvars)"
+msgstr "اختصارات التمهيد (محددة في pkrvars)"
+
+#: and edc215c541474bb7a6d279cb0c3157f8
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:151
+#: images vdi virtualbox
+msgid "``cpus``"
+msgstr "``cpus``"
+
+#: 1dbfd7fd41f04f3f9aa1c3c3efd81d68 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:153
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and fcc1529bf9e3436ea8d98025d6502eea
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:154
+#: images vdi virtualbox
+msgid "Number of virtual CPUs"
+msgstr "العدد من النوى الافتراضية"
+
+#: and c42358bd124e4ab5b0be46ce08016f27
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:155
+#: images vdi virtualbox
+msgid "``disk_size``"
+msgstr "قرص"
+
+#: 631b3a7fad1944d185470596c45d351f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:157
+#: images vdi virtualbox
+msgid "null (-> 65536 Linux, 131072 Windows)"
+msgstr "null (-> 65536 لينكس، 131072 Windows)"
+
+#: and d037d58eb5e04ba5ad7387458008a14b
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:158
+#: images vdi virtualbox
+msgid "Disk size in MB"
+msgstr "حجم القرص بالميجابايت"
+
+#: and d2b2ce918c2947d2b3c2fb0e4399315f
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:159
+#: images vdi virtualbox
+msgid "``headless``"
+msgstr "\"headless\""
+
+#: and b0fc2991cae14a2fab6e82a78810f3a7
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:161
+#: images vdi virtualbox
+msgid "``true``"
+msgstr "صحيح"
+
+#: and b12e92f8149a4bdaa590ff5e3ab3984d
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:162
+#: images vdi virtualbox
+msgid "Run without GUI window"
+msgstr "تشغيل بدون نافذة واجهة المستخدم الرسومية"
+
+#: and bc1a4b6a56184fa28a295c20e12f8fee
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:163
+#: images vdi virtualbox
+msgid "``iso_url``"
+msgstr "``iso_url``"
+
+#: 640e2b4ba6b04531861f070a123a03f0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:166
+#: images vdi virtualbox
+msgid "ISO download URL (set in pkrvars)"
+msgstr "عنوان تحميل ISO (محدد في pkrvars)"
+
+#: 5d8f002c105449d6ab26ecdca4b9f97a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:167
+#: images vdi virtualbox
+msgid "``iso_checksum``"
+msgstr "``iso_checksum``"
+
+#: and cadec130557648c69fdd0a13aea19d82
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:170
+#: images vdi virtualbox
+msgid "ISO checksum (set in pkrvars)"
+msgstr ""
+"نص إنجليزي:\n"
+"مجموع التحقق ISO (محدد في pkrvars)\n"
+"\n"
+"نص عربي:\n"
+"مجموع تحقق ISO (محدد في pkrvars)"
+
+#: and d15660915e494b3e8d4251a1a28ff0b1
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:171
+#: images vdi virtualbox
+msgid "``memory``"
+msgstr "``memory``"
+
+#: 9434c90b5f1343b9a3a7b63b7b553ee5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:173
+#: images vdi virtualbox
+msgid "null (-> 3072 Linux, 4096 Windows)"
+msgstr "null (-> 3072 لينكس، 4096 Windows)"
+
+#: 60f267665d824619907eaeba0fc752e3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:174
+#: images vdi virtualbox
+msgid "RAM in MB"
+msgstr "RAM بوحدة MB"
+
+#: 89a701381763486685ed8266620d0c9f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:175
+#: images vdi virtualbox
+msgid "``ssh_username``"
+msgstr "اسم المستخدم ssh"
+
+#: 22c9e058c8884022aae73baabd0ebd6e 2e2d5b429506479991976a2e4a7a2bb6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:177
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:181
+#: images vdi virtualbox
+msgid "``\"vagrant\"``"
+msgstr "\"vagrant\""
+
+#: 0146642fa2a541c9b3125a4da3435656 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:178
+#: images vdi virtualbox
+msgid "SSH user for provisioning"
+msgstr "مستخدم SSH للتزويد"
+
+#: a04a4e42269145ec87b202f3efdac023 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:179
+#: images vdi virtualbox
+msgid "``ssh_password``"
+msgstr "كلمة المرور لـ SSH"
+
+#: 9f8d97a52af54aa8832e99fba7a01707 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:182
+#: images vdi virtualbox
+msgid "SSH password for provisioning"
+msgstr "كلمة المرور لـ SSH للتزويد"
+
+#: 33c73aedfcdb45279f37140de924e5d3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:183
+#: images vdi virtualbox
+msgid "``ssh_timeout``"
+msgstr "``ssh_timeout``"
+
+#: 472d62e34a7c400980daee027f1fcf88 a765c550c01c48808099588e2214c005 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:185
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:189
+#: images vdi virtualbox
+msgid "``\"15m\"``"
+msgstr "\"15m\""
+
+#: and e65853c774724f0799cbeb69e3c6a522
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:186
+#: images vdi virtualbox
+msgid "SSH connection timeout"
+msgstr "توقيت انتهاء اتصال SSH"
+
+#: 6b1d375c0f9c4b32a03c1261e4c86a16 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:187
+#: images vdi virtualbox
+msgid "``shutdown_timeout``"
+msgstr "وقت انتهاء مهلة الإغلاق"
+
+#: 2abfae6f340a4b33b8efca5a239b3074 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:190
+#: images vdi virtualbox
+msgid "Shutdown wait timeout"
+msgstr "وقت انتظار الإغلاق"
+
+#: 57e9f50aea7e466287701128e6ded267 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:194
+#: images vdi virtualbox
+msgid "How variables are resolved"
+msgstr "كيف يتم حل المتغيرات"
+
+#: 8d03078ed6ea4db881dcc4656446135a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:196
+#: images vdi virtualbox
+msgid "Variables are resolved in this priority order (highest wins):"
+msgstr "المتغيرات تُحل بهذا الترتيب الأولوي (الأعلى يفوز):"
+
+#: 897ed891dacf49228f2962c9a350a6e6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:198
+#: images vdi virtualbox
+msgid "``-var 'key=value'`` on the command line"
+msgstr "``-var 'key=value'`` في سطر الأوامر"
+
+#: and f0c7afdab7af4ede85da7bb8e00342cf
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:199
+#: images vdi virtualbox
+msgid "``-var-file=\"path.pkrvars.hcl\"`` file"
+msgstr "ملف ``-var-file=\"path.pkrvars.hcl\"``"
+
+#: 30807de4e36249ed96834dd3f6a7b2a6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:200
+#: images vdi virtualbox
+msgid "``*.auto.pkrvars.hcl`` files in the working directory"
+msgstr "ملفات ``*.auto.pkrvars.hcl`` في دليل العمل"
+
+#: and d1d7395251e949cb9392666c6d92fe70
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:201
+#: images vdi virtualbox
+msgid "Environment variables (``PKR_VAR_key``)"
+msgstr "متغيرات البيئة (``PKR_VAR_key``)"
+
+#: 09a475dbbe0e45abba9d971ec94cd95f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:202
+#: images vdi virtualbox
+msgid "Default values in ``pkr-variables.pkr.hcl``"
+msgstr "القيم الافتراضية في ``pkr-variables.pkr.hcl``"
+
+#: aac30a5cee3844158ab01bfe093d3e51 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:204
+#: images vdi virtualbox
+msgid "Example:"
+msgstr "مثال:"
+
+#: and b641cd4c3ce24f818ad4ecc75cbf2faa
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:216
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and e053484a27f44e6a8c9906fcf816c9ef
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:218
+#: images vdi virtualbox
+msgid ":doc:`packer-sources` -- how variables are used in source blocks"
+msgstr ":doc:`packer-sources` -- كيف تُستخدم المتغيرات في كتل المصدر"
+
+#: 211b458f2e524eeebfa04b3e757ab8c4 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:219
+#: images vdi virtualbox
+msgid ":doc:`packer-builder` -- how variables control the build pipeline"
+msgstr ":doc:`packer-builder` -- كيف تتحكم المتغيرات في خط أنابيب البناء"
+
+#: and cacdb64da6c847eebc4f44583b22a903
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-variables.rst:220
+#: images vdi virtualbox
+msgid ":doc:`/reference/build-commands` -- complete build command examples"
+msgstr ":doc:`/reference/build-commands` -- أمثلة على أوامر البناء الكاملة"

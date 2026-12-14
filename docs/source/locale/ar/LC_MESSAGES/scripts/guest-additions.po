@@ -1,0 +1,283 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/guest-additions.rst:2
+msgid "guest_tools_virtualbox.sh"
+msgstr "أدوات الضيف لـ VirtualBox.sh"
+
+#: ../../source/scripts/guest-additions.rst:4
+msgid ""
+"This script installs VirtualBox Guest Additions and configures kernel "
+"module support for future recompilation."
+msgstr ""
+"يقوم هذا السكربت بتثبيت إضافات ضيف VirtualBox وتكوين دعم وحدة النواة "
+"لإعادة التجميع المستقبلية."
+
+#: ../../source/scripts/guest-additions.rst:7
+msgid "**Path**: ``scripts/_common/guest_tools_virtualbox.sh``"
+msgstr "**المسار**: ``scripts/_common/guest_tools_virtualbox.sh``"
+
+#: ../../source/scripts/guest-additions.rst:9
+msgid ""
+"**Customized**: No (upstream Bento -- the \"keep headers\" behavior is "
+"upstream)"
+msgstr "**مخصص**: لا (Bento المصب - سلوك الحفاظ على العناوين هو في المصب)"
+
+#: ../../source/scripts/guest-additions.rst:13
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/guest-additions.rst:15
+msgid "scripts/_common/guest_tools_virtualbox.sh"
+msgstr "scripts/_common/guest_tools_virtualbox.sh"
+
+#: ../../source/scripts/guest-additions.rst:22
+msgid "What it does"
+msgstr "ماذا يفعل"
+
+#: ../../source/scripts/guest-additions.rst:24
+msgid ""
+"The script only runs for VirtualBox builds (checks "
+"``PACKER_BUILDER_TYPE``)."
+msgstr ""
+"النص البرمجي يعمل فقط لبنايات VirtualBox (يتحقق من `PACKER_BUILDER_TYPE`)."
+
+#: ../../source/scripts/guest-additions.rst:26
+msgid ""
+"**Reads the VirtualBox version** from ``~/.vbox_version`` (placed by "
+"Packer)."
+msgstr "يقرأ إصدار VirtualBox من ``~/.vbox_version`` (الذي وضعه Packer)."
+
+#: ../../source/scripts/guest-additions.rst:28
+msgid "**Mounts the Guest Additions ISO**:"
+msgstr "**يثبت صورة ISO لإضافات الضيف**:"
+
+#: ../../source/scripts/guest-additions.rst:35
+msgid ""
+"**Installs compilation dependencies** (redundant with ``build_tools.sh`` "
+"for safety):"
+msgstr ""
+"**يثبّت اعتماديات التصريف** (مكرّرة مع ``build_tools.sh`` احتياطًا):"
+
+#: ../../source/scripts/guest-additions.rst:42
+msgid "**Runs the Guest Additions installer**:"
+msgstr "يبدأ تثبيت برنامج إضافات الضيف"
+
+#: ../../source/scripts/guest-additions.rst:48
+msgid ""
+"The ``--nox11`` flag skips X11/GUI components (our boxes are headless)."
+msgstr ""
+"العلمة ``--nox11`` تتجاوز مكونات X11/واجهة المستخدم الرسومية (صناديقنا بلا"
+" رأس)."
+
+#: ../../source/scripts/guest-additions.rst:50
+msgid ""
+"**Verifies installation** by checking for the ``vboxsf`` kernel module:"
+msgstr "يؤكد التثبيت عن طريق التحقق من وحدة النواة \"vboxsf\":"
+
+#: ../../source/scripts/guest-additions.rst:59
+msgid "**Cleans up** the ISO mount and temporary files."
+msgstr "ينظف **ISO mount** والملفات المؤقتة."
+
+#: ../../source/scripts/guest-additions.rst:61
+msgid "**Removes compilers but keeps kernel development packages**:"
+msgstr "يزيل المترجمات ولكنه يحتفظ بحزم تطوير النواة:"
+
+#: ../../source/scripts/guest-additions.rst:67
+msgid ""
+"Note what is **not** removed: ``kernel-devel`` and ``kernel-headers``."
+msgstr "ملاحظة ما هو **غير** محذوف: ``kernel-devel`` و ``kernel-headers``."
+
+#: ../../source/scripts/guest-additions.rst:69
+msgid "**Reboots if needed**."
+msgstr "إعادة التشغيل إذا لزم الأمر."
+
+#: ../../source/scripts/guest-additions.rst:73
+msgid "Why keep kernel-devel and kernel-headers?"
+msgstr "لماذا تحتفظ بـ kernel-devel و kernel-headers؟"
+
+#: ../../source/scripts/guest-additions.rst:75
+msgid ""
+"This is the key design decision. After Guest Additions are installed:"
+msgstr "هذا هو القرار الأساسي للتصميم. بعد تثبيت إضافات الضيوف:"
+
+#: ../../source/scripts/guest-additions.rst:77
+msgid ""
+"The ``vboxsf``, ``vboxguest``, and ``vboxvideo`` kernel modules are "
+"compiled and loaded."
+msgstr "يتم تجميع وتحميل الوحدات النواة \"vboxsf\" و \"vboxguest\" و \"vboxvideo\"."
+
+#: ../../source/scripts/guest-additions.rst:78
+msgid "These modules are built against the **current** kernel version."
+msgstr "هذه الوحدات تم بناؤها ضد **النسخة الحالية** من النواة."
+
+#: ../../source/scripts/guest-additions.rst:79
+msgid ""
+"If the user runs ``dnf update`` inside the VM and a new kernel is "
+"installed, the modules need to be recompiled."
+msgstr ""
+"إذا قام المستخدم بتشغيل الأمر \"dnf update\" داخل الجهاز الافتراضي وتم "
+"تثبيت نواة جديدة، يجب إعادة تجميع الوحدات."
+
+#: ../../source/scripts/guest-additions.rst:82
+msgid "With kernel-devel and kernel-headers present:"
+msgstr "مع وجود kernel-devel و kernel-headers:"
+
+#: ../../source/scripts/guest-additions.rst:90
+msgid "Without kernel-devel and kernel-headers:"
+msgstr "بدون kernel-devel و kernel-headers:"
+
+#: ../../source/scripts/guest-additions.rst:99
+msgid ""
+"Keeping these packages (~30 MB total) saves significant troubleshooting "
+"time."
+msgstr ""
+"حفظ هذه الحزم (مجموع 30 ميجابايت) يوفر وقتًا كبيرًا في استكشاف الأخطاء "
+"وإصلاحها."
+
+#: ../../source/scripts/guest-additions.rst:103
+msgid "What the installer creates"
+msgstr "ما ينشئه المثبت"
+
+#: ../../source/scripts/guest-additions.rst:105
+msgid "The ``VBoxLinuxAdditions.run`` script installs:"
+msgstr "النص البرمجي \"VBoxLinuxAdditions.run\" يقوم بتثبيت:"
+
+#: ../../source/scripts/guest-additions.rst:111
+msgid "Component"
+msgstr "المكون"
+
+#: ../../source/scripts/guest-additions.rst:112
+msgid "Purpose"
+msgstr "الغرض"
+
+#: ../../source/scripts/guest-additions.rst:113
+msgid "``vboxguest.ko``"
+msgstr "``vboxguest.ko``"
+
+#: ../../source/scripts/guest-additions.rst:114
+msgid "Core guest-host communication kernel module"
+msgstr "وحدة التواصل بين الضيف والمضيف في النواة"
+
+#: ../../source/scripts/guest-additions.rst:115
+msgid "``vboxsf.ko``"
+msgstr "vboxsf.ko"
+
+#: ../../source/scripts/guest-additions.rst:116
+msgid "Shared folder filesystem kernel module"
+msgstr "وحدة نظام ملفات مجلد مشترك نواة النظام"
+
+#: ../../source/scripts/guest-additions.rst:117
+msgid "``vboxvideo.ko``"
+msgstr "vboxvideo.ko"
+
+#: ../../source/scripts/guest-additions.rst:118
+msgid "Video driver kernel module (not used headless)"
+msgstr "وحدة kernel لمحرك الفيديو (غير مستخدمة في الوضع الخامل)"
+
+#: ../../source/scripts/guest-additions.rst:119
+msgid "``VBoxService``"
+msgstr "VBoxService"
+
+#: ../../source/scripts/guest-additions.rst:120
+msgid "Guest services daemon (time sync, clipboard, etc.)"
+msgstr "ديمون خدمات الضيوف (تزامن الوقت، الحافظة، إلخ)"
+
+#: ../../source/scripts/guest-additions.rst:121
+msgid "``VBoxClient``"
+msgstr "VBoxClient"
+
+#: ../../source/scripts/guest-additions.rst:122
+msgid "Client-side services (not used headless)"
+msgstr "خدمات الجانب العميل (غير مستخدمة بدون رأس)"
+
+#: ../../source/scripts/guest-additions.rst:123
+msgid "``mount.vboxsf``"
+msgstr "``mount.vboxsf``"
+
+#: ../../source/scripts/guest-additions.rst:124
+msgid "Mount helper for shared folders"
+msgstr "مساعد التثبيت للمجلدات المشتركة"
+
+#: ../../source/scripts/guest-additions.rst:125
+msgid "DKMS configuration"
+msgstr "تهيئة DKMS"
+
+#: ../../source/scripts/guest-additions.rst:126
+msgid "Automatic module rebuild on kernel updates"
+msgstr "إعادة بناء الوحدة تلقائيًا عند تحديثات النواة"
+
+#: ../../source/scripts/guest-additions.rst:130
+msgid "Guest Additions on other platforms"
+msgstr "إضافات الضيف على منصات أخرى"
+
+#: ../../source/scripts/guest-additions.rst:132
+msgid "The script handles multiple platforms:"
+msgstr "النص يتعامل مع منصات متعددة:"
+
+#: ../../source/scripts/guest-additions.rst:134
+msgid ""
+"**FreeBSD**: installs from ``pkg`` (``virtualbox-ose-additions-nox11``)"
+msgstr ""
+"**FreeBSD**: يتم التثبيت من ``pkg`` (``virtualbox-ose-additions-nox11``)"
+
+#: ../../source/scripts/guest-additions.rst:135
+msgid "**macOS**: skips (no GA for macOS)"
+msgstr "**macOS**: يتجاوز (لا يوجد إصدار عام لـ macOS)"
+
+#: ../../source/scripts/guest-additions.rst:136
+msgid "**aarch64**: uses ``VBoxLinuxAdditions-arm64.run``"
+msgstr "aarch64: يستخدم ``VBoxLinuxAdditions-arm64.run``"
+
+#: ../../source/scripts/guest-additions.rst:137
+msgid ""
+"**Other hypervisors**: the entire script is skipped (only runs for "
+"``virtualbox-iso`` and ``virtualbox-ovf``)"
+msgstr ""
+"**مشرفو التشغيل الوهمي الآخرون**: يتم تخطي النص بالكامل (تشغيل فقط لـ "
+"``virtualbox-iso`` و ``virtualbox-ovf``)"
+
+#: ../../source/scripts/guest-additions.rst:142
+msgid "Verification"
+msgstr "التحقق"
+
+#: ../../source/scripts/guest-additions.rst:144
+msgid "After the build, verify Guest Additions inside the VM:"
+msgstr "بعد البناء، تحقق من إضافات الضيف داخل الجهاز الافتراضي:"
+
+#: ../../source/scripts/guest-additions.rst:165
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/guest-additions.rst:167
+msgid ":doc:`build-tools` -- installs compilation prerequisites"
+msgstr ":doc:`build-tools` -- تثبيت المتطلبات الأساسية للتجميع"
+
+#: ../../source/scripts/guest-additions.rst:168
+msgid ":doc:`cleanup` -- further compiler removal"
+msgstr ":doc:`cleanup` -- مزيد من إزالة المترجم"
+
+#: ../../source/scripts/guest-additions.rst:169
+msgid ""
+":doc:`/features/system-configuration` -- kernel headers retention policy"
+msgstr ""
+":doc:`/features/system-configuration` -- سياسة الاحتفاظ برؤوس النواة"

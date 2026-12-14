@@ -1,0 +1,256 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/shell-environment.rst:2
+msgid "shell_environment.sh"
+msgstr "بيئة الشل"
+
+#: ../../source/scripts/shell-environment.rst:4
+msgid ""
+"This is one of two customized scripts. It installs modern CLI tools and "
+"configures the shell environment."
+msgstr ""
+"هذا هو أحد السكريبتات المخصصة الاثنتين. يقوم بتثبيت أدوات واجهة سطر "
+"الأوامر الحديثة ويقوم بتكوين بيئة الشل."
+
+#: ../../source/scripts/shell-environment.rst:7
+msgid "**Path**: ``scripts/rhel/shell_environment.sh``"
+msgstr "**المسار**: ``scripts/rhel/shell_environment.sh``"
+
+#: ../../source/scripts/shell-environment.rst:9
+msgid "**Customized**: Yes (fully custom for this project)"
+msgstr "**مخصص**: نعم (مخصص بالكامل لهذا المشروع)"
+
+#: ../../source/scripts/shell-environment.rst:13
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/shell-environment.rst:15
+msgid "scripts/rhel/shell_environment.sh"
+msgstr "الملفات/rhel/shell_environment.sh"
+
+#: ../../source/scripts/shell-environment.rst:22
+msgid "Section-by-section walkthrough"
+msgstr "شرح قسمًا بقسم"
+
+#: ../../source/scripts/shell-environment.rst:25
+msgid "EPEL packages (lines 3-7)"
+msgstr "حزم EPEL (الخطوط من 3 إلى 7)"
+
+#: ../../source/scripts/shell-environment.rst:32
+msgid ""
+"First installs the EPEL repository configuration, then installs five tools"
+" from it:"
+msgstr "أولاً، يتم تثبيت تكوين مستودع EPEL، ثم يتم تثبيت خمس أدوات منه."
+
+#: ../../source/scripts/shell-environment.rst:34
+msgid "**bat**: syntax-highlighting cat replacement"
+msgstr "**الفأرة**: بديل لتسليط الضوء على التركيب الخاص بالقط"
+
+#: ../../source/scripts/shell-environment.rst:35
+msgid "**btop**: modern resource monitor"
+msgstr "**ب توب**: مراقب موارد حديث"
+
+#: ../../source/scripts/shell-environment.rst:36
+msgid "**ncdu**: interactive disk usage analyzer"
+msgstr "**ncdu**: محلل استخدام القرص التفاعلي"
+
+#: ../../source/scripts/shell-environment.rst:37
+msgid "**fzf**: fuzzy finder"
+msgstr "**فَزَف**: باحث غير واضح"
+
+#: ../../source/scripts/shell-environment.rst:38
+msgid "**htop**: interactive process viewer"
+msgstr "**htop**: عارض العمليات التفاعلي"
+
+#: ../../source/scripts/shell-environment.rst:42
+msgid "GitHub binary installs (lines 12-25)"
+msgstr "تثبيتات GitHub الثنائية (الأسطر 12-25)"
+
+#: ../../source/scripts/shell-environment.rst:44
+msgid "**eza** (lines 13-17):"
+msgstr "**eza** (الأسطر 13-17):"
+
+#: ../../source/scripts/shell-environment.rst:54
+msgid ""
+"Downloads the latest eza release from GitHub. The version is auto-detected"
+" from the GitHub API. The binary is placed in ``/usr/local/bin/`` which is"
+" on the default PATH."
+msgstr ""
+"تحميل أحدث إصدار من eza من GitHub. يتم الكشف عن النسخة تلقائيًا من واجهة "
+"برمجة تطبيقات GitHub. يتم وضع الملف التنفيذي في ``/usr/local/bin/`` والذي "
+"موجود في المسار الافتراضي."
+
+#: ../../source/scripts/shell-environment.rst:57
+msgid "**termshark** (lines 20-25):"
+msgstr "**termshark** (الخطوط 20-25):"
+
+#: ../../source/scripts/shell-environment.rst:68
+msgid ""
+"Similar approach: downloads the latest release, extracts the binary to "
+"``/usr/local/bin/``."
+msgstr ""
+"نهج مشابه: يقوم بتحميل أحدث إصدار واستخراج الملف الثنائي إلى "
+"``/usr/local/bin/``."
+
+#: ../../source/scripts/shell-environment.rst:72
+msgid "Colored prompt (lines 30-36)"
+msgstr "الموجّه الملوّن (الأسطر 30-36)"
+
+#: ../../source/scripts/shell-environment.rst:82
+msgid ""
+"Creates a system-wide profile script that sets the prompt for all "
+"interactive shells. The ``if [ \"$PS1\" ]`` guard ensures it only runs in "
+"interactive sessions."
+msgstr ""
+"ينشئ سكربت لتحديد ملف تعريف النظام الذي يضبط الإشارة لجميع الشيل "
+"التفاعلية. يضمن جملة الشرط \"if [ \"$PS1\" ]\" أنه يعمل فقط في الجلسات "
+"التفاعلية."
+
+#: ../../source/scripts/shell-environment.rst:85
+msgid "Colors: green for user@host, blue for directory, default for ``$``."
+msgstr "الألوان: الأخضر للمستخدم@المضيف، الأزرق للدليل، الافتراضي للرمز \"$\"."
+
+#: ../../source/scripts/shell-environment.rst:89
+msgid "Aliases (lines 41-54)"
+msgstr "أسماء مستعارة (الخطوط من 41 إلى 54)"
+
+#: ../../source/scripts/shell-environment.rst:104
+msgid "System-wide aliases that:"
+msgstr "الأسماء العامة على مستوى النظام التي:"
+
+#: ../../source/scripts/shell-environment.rst:106
+msgid ""
+"Replace ``cat`` with ``bat`` (plain style, no paging -- acts like drop-in "
+"replacement)"
+msgstr "استبدال \"cat\" بـ \"bat\" (نمط عادي، بدون تصفح - يعمل كبديل مباشر)"
+
+#: ../../source/scripts/shell-environment.rst:107
+msgid "Replace ``ls`` with ``eza`` (colorized, Git-aware)"
+msgstr "استبدل \"ls\" بـ \"eza\" (مظلل، مدرك لـ Git)"
+
+#: ../../source/scripts/shell-environment.rst:108
+msgid "Add ``ll``, ``la``, ``tree`` shortcuts"
+msgstr "إضافة اختصارات \"ll\"، \"la\"، \"tree\""
+
+#: ../../source/scripts/shell-environment.rst:109
+msgid "Add human-readable defaults for ``df`` and ``free``"
+msgstr "إضافة قيم افتراضية قابلة للقراءة البشرية لـ ``df`` و ``free``"
+
+#: ../../source/scripts/shell-environment.rst:110
+msgid "Enable color for ``grep``"
+msgstr "تمكين الألوان لـ \"grep\""
+
+#: ../../source/scripts/shell-environment.rst:114
+msgid "History improvements (lines 59-64)"
+msgstr "تحسينات التاريخ (الخطوط من 59 إلى 64)"
+
+#: ../../source/scripts/shell-environment.rst:124
+#, python-format
+msgid ""
+"``HISTTIMEFORMAT=\"%F %T \"``: adds timestamps (``2024-01-15 14:30:22``) "
+"to ``history`` output"
+msgstr ""
+"``HISTTIMEFORMAT=\"%F %T \"``: يضيف طوابع زمنية (``2024-01-15 14:30:22``) "
+"إلى مخرجات ``history``"
+
+#: ../../source/scripts/shell-environment.rst:125
+msgid "``HISTSIZE=10000``: keep 10,000 commands in memory (default 500)"
+msgstr "HISTSIZE=10000: الاحتفاظ بـ 10,000 أمر في الذاكرة (الافتراضي 500)"
+
+#: ../../source/scripts/shell-environment.rst:126
+msgid "``HISTFILESIZE=20000``: keep 20,000 commands on disk (default 1000)"
+msgstr ""
+"``HISTFILESIZE=20000``: الاحتفاظ بـ 20,000 أمر على القرص (القيمة "
+"الافتراضية 1000)"
+
+#: ../../source/scripts/shell-environment.rst:130
+msgid "MOTD (lines 69-78)"
+msgstr "MOTD (السطران 69-78)"
+
+#: ../../source/scripts/shell-environment.rst:144
+msgid ""
+"Displays dynamic system information on every login. This is separate from "
+"the static Bento MOTD installed by ``motd.sh``."
+msgstr ""
+"يعرض معلومات النظام الديناميكية عند كل تسجيل دخول. هذا منفصل عن رسالة حالة"
+" النظام الثابتة المثبتة بواسطة `motd.sh`."
+
+#: ../../source/scripts/shell-environment.rst:149
+msgid "Journal size limit (lines 83-87)"
+msgstr "حد حجم المجلة (السطور من 83 إلى 87)"
+
+#: ../../source/scripts/shell-environment.rst:159
+#, python-format
+msgid ""
+"Caps the systemd journal at 50 MB. Without this, the journal can grow to "
+"10% of the filesystem (6.4 GB on a 64 GB disk)."
+msgstr ""
+"يحد من حجم سجل النظامd إلى 50 ميجابايت. بدون ذلك، يمكن أن ينمو السجل ليصل "
+"إلى 10٪ من نظام الملفات (6.4 جيجابايت على قرص بسعة 64 جيجابايت)."
+
+#: ../../source/scripts/shell-environment.rst:164
+msgid "Kernel parameters (lines 92-98)"
+msgstr "معايير النواة (الأسطر من 92 إلى 98)"
+
+#: ../../source/scripts/shell-environment.rst:174
+msgid ""
+"``vm.swappiness=0``: never attempt to swap (no swap partition exists)"
+msgstr ""
+"``vm.swappiness=0``: عدم محاولة استخدام ذاكرة التبديل (swap) مطلقًا (لا "
+"يوجد قسم تبديل)"
+
+#: ../../source/scripts/shell-environment.rst:175
+msgid "IPv6 disabled: reduces network complexity in labs"
+msgstr "IPv6 معطل: يقلل من تعقيد الشبكة في المختبرات"
+
+#: ../../source/scripts/shell-environment.rst:179
+msgid "Auto-updates disabled (lines 103-104)"
+msgstr "التحديثات التلقائية معطلة ( الأسطر 103-104 )"
+
+#: ../../source/scripts/shell-environment.rst:186
+msgid "Prevents unexpected package updates during lab work."
+msgstr "يمنع التحديثات غير المتوقعة للحزم أثناء العمل في المختبر."
+
+#: ../../source/scripts/shell-environment.rst:190
+msgid "cachefilesd enabled (line 109)"
+msgstr "تم تمكين cachefilesd (الخط 109)"
+
+#: ../../source/scripts/shell-environment.rst:196
+msgid "Enables local caching for NFS mounts."
+msgstr "يتيح التخزين المؤقت المحلي لتثبيتات NFS."
+
+#: ../../source/scripts/shell-environment.rst:200
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/shell-environment.rst:202
+msgid ":doc:`/features/modern-cli-tools` -- tool descriptions and sizes"
+msgstr ":doc:`/features/modern-cli-tools` -- وصف الأدوات وأحجامها"
+
+#: ../../source/scripts/shell-environment.rst:203
+msgid ":doc:`/features/shell-environment` -- shell configuration details"
+msgstr ":doc:`/features/shell-environment` -- تفاصيل تكوين الغلاف"
+
+#: ../../source/scripts/shell-environment.rst:204
+msgid ":doc:`/features/system-configuration` -- system-level settings"
+msgstr ":doc:`/features/system-configuration` -- إعدادات على مستوى النظام"

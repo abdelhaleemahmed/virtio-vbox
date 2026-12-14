@@ -1,0 +1,382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and f53480a31cb34112b451565712ce9319
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:2
+#: images vdi virtualbox
+msgid "Ubuntu 24.04 LTS"
+msgstr "Ubuntu 24.04 LTS"
+
+#: 4eb936f5fd334b908bc7fe86af961d88 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested -- ``ubuntu-24.04-x86_64.virtualbox.box`` "
+"(738 MB) via the native ``virtualbox-iso`` flow, but **not published in "
+"1.0.0**. The 1.0.0 build used BIOS firmware, 2 GB RAM and a SATA disk "
+"controller. It will be rebuilt with VirtIO storage and published in a "
+"later version; until then, build it yourself with the instructions below."
+msgstr ""
+"**الحالة**: مبني ومُختبَر -- ``ubuntu-24.04-x86_64.virtualbox.box`` (738 "
+"MB) عبر مسار ``virtualbox-iso`` الأصلي، لكنه **غير منشور في الإصدار "
+"1.0.0**. استخدم بناء الإصدار 1.0.0 برنامجًا ثابتًا من نوع BIOS، و 2 GB من "
+"RAM، ووحدة تحكم أقراص SATA. وسيُعاد بناؤه بتخزين VirtIO ثم يُنشر في إصدار "
+"لاحق؛ وحتى ذلك الحين، ابنِه بنفسك باتباع التعليمات أدناه."
+
+#: and d97bc8c0ae1f4a6eb79184fa6f3953ae
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:11
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 5e65ffe6bb2a414f8ac3f2505338da44 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:13
+#: images vdi virtualbox
+msgid ""
+"Ubuntu 24.04 LTS (Noble Numbat) is a long-term support release, supported "
+"until April 2029 (with extended security maintenance until 2034). It is "
+"installed with the Subiquity installer driven by a cloud-init autoinstall "
+"file, not kickstart."
+msgstr ""
+"Ubuntu 24.04 LTS (Noble Numbat) إصدار طويل الدعم، مدعوم حتى أبريل 2029 (مع"
+" صيانة أمنية ممتدة حتى 2034). ويُثبَّت باستخدام مثبِّت Subiquity الذي "
+"يوجّهه ملف cloud-init autoinstall، وليس kickstart."
+
+#: and ed1a2c0f35ca491db018cd60ddc4282b
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:19
+#: images vdi virtualbox
+msgid "Specifications"
+msgstr "المواصفات"
+
+#: 7d28a217320842a08cd0840276144627 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:25
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: 5eee4c47bdaf4347b513baf7835c9f1c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:26
+#: images vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: and e092d8371c30460eb63bd72f4660b32e
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:27
+#: images vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: 06841c735e7f47e89e02a9a8ae90e52c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:28
+#: images vdi virtualbox
+msgid "Ubuntu 24.04.3 LTS (``ubuntu-24.04.3-live-server-amd64.iso``)"
+msgstr "Ubuntu 24.04.3 LTS (``ubuntu-24.04.3-live-server-amd64.iso``)"
+
+#: and d5a4a21359ad43e5a606d39f7f6ffe55
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:29
+#: images vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: 13535cf6a08542f9bd4e5293ea8c0abe and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:30
+#: images vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: a6734864c4774e8cb5dc548631926b48 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:31
+#: images vdi virtualbox
+msgid "Boot mode"
+msgstr "وضع الإقلاع"
+
+#: and b4f60d04df3143de87ff14861595fefb
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:32
+#: images vdi virtualbox
+msgid "BIOS (the 1.0.0 build); the template default is EFI"
+msgstr "BIOS (بناء الإصدار 1.0.0)؛ والقيمة الافتراضية في القالب هي EFI"
+
+#: and fae62c0eb876482fb79c45ffe6e3bc1f
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:33
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 35bfc4b62e684052a92e7c84a1cb08d8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:34
+#: images vdi virtualbox
+msgid "ext4 root, Subiquity ``direct`` layout (no LVM)"
+msgstr "جذر ext4، بتخطيط Subiquity ``direct`` (دون LVM)"
+
+#: 7751c8df6b52451fb22f3ece134175be and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:35
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: 9ef4cdaefe244814afd14e761a386f28 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:36
+#: images vdi virtualbox
+msgid "64 GB (thin-provisioned)"
+msgstr "64 GB (مُخصَّص ديناميكيًا)"
+
+#: and beeddabc3c994ef7a287c287d8e972b2
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:37
+#: images vdi virtualbox
+msgid "RAM"
+msgstr "RAM"
+
+#: 8d64b38b2f13444dae9de59108b2b7e5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:38
+#: images vdi virtualbox
+msgid "2048 MB (2 GB) in the 1.0.0 build"
+msgstr "2048 MB (2 GB) في بناء الإصدار 1.0.0"
+
+#: 8ad9c966f3c74a2087ad26db19bcfb0d and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:39
+#: images vdi virtualbox
+msgid "CPUs"
+msgstr "وحدات CPU"
+
+#: 5cbbdbab677a4b2386964892e43db061 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:40
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and e1dce9e079264ea0a267a2cfe1bda815
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:41
+#: images vdi virtualbox
+msgid "Disk controller"
+msgstr "وحدة تحكم القرص"
+
+#: a25bd7e29cfc4a2a96a7a61fd6267e08 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:42
+#: images vdi virtualbox
+msgid ""
+"SATA (the 1.0.0 build); new builds from the current template use VirtIO"
+msgstr ""
+"SATA (بناء الإصدار 1.0.0)؛ أما عمليات البناء الجديدة من القالب الحالي "
+"فتستخدم VirtIO"
+
+#: 9af041ba24574797be7d669ecff51706 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:43
+#: images vdi virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: 4f35a2ea4b5b4b198cb1a9ce0dce03ce and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:44
+#: images vdi virtualbox
+msgid "738 MB"
+msgstr "738 MB"
+
+#: and de600278a5bf4af8868487ccf24f1d39
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:45
+#: images vdi virtualbox
+msgid "Published"
+msgstr "منشور"
+
+#: 021b7def3efb48d2b229ed032c4848d6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:46
+#: images vdi virtualbox
+msgid "No -- will be published after the VirtIO rebuild"
+msgstr "لا -- سيُنشر بعد إعادة بنائه بتخزين VirtIO"
+
+#: and d687643b03434fceb665f6b60d6bc733
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:50
+#: images vdi virtualbox
+msgid "Configuration files"
+msgstr "ملفات الإعداد"
+
+#: and db51e963875046f99f316a9f41c28ce0
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:52
+#: images vdi virtualbox
+msgid ""
+"``os_pkrvars/ubuntu/ubuntu-24.04-x86_64.pkrvars.hcl`` -- ISO URL and "
+"checksum, guest OS types, and the GRUB ``e``-edit boot command that "
+"appends ``autoinstall ds=nocloud-"
+"net;s=http://{{.HTTPIP}}:{{.HTTPPort}}/ubuntu/``"
+msgstr ""
+"``os_pkrvars/ubuntu/ubuntu-24.04-x86_64.pkrvars.hcl`` -- رابط ISO والمجموع"
+" الاختباري، وأنواع نظام تشغيل الضيف، وأمر الإقلاع القائم على التعديل ``e``"
+" في GRUB الذي يُلحق ``autoinstall ds=nocloud-"
+"net;s=http://{{.HTTPIP}}:{{.HTTPPort}}/ubuntu/``"
+
+#: 76b60a7323834c92944703229304cfd2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:55
+#: images vdi virtualbox
+msgid ""
+"``packer_templates/http/ubuntu/user-data`` -- the shared autoinstall file "
+"(also used by Ubuntu 26.04): ``vagrant`` user, ``direct`` storage layout, "
+"the extended package list, security updates, password-less sudo and the "
+"netplan ``dhcp-identifier: mac`` fix"
+msgstr ""
+"``packer_templates/http/ubuntu/user-data`` -- ملف autoinstall المشترك "
+"(يستخدمه أيضًا Ubuntu 26.04): المستخدم ``vagrant`` ، وتخطيط التخزين "
+"``direct`` ، وقائمة الحزم الموسّعة، والتحديثات الأمنية، وصلاحية sudo دون "
+"كلمة مرور، وإصلاح ``dhcp-identifier: mac`` في netplan"
+
+#: a002374ed1694ddb963e685e56cb1475 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:58
+#: images vdi virtualbox
+msgid ""
+"``packer_templates/scripts/ubuntu/`` -- networking, sudoers, systemd, "
+"shell environment and cleanup scripts run after installation"
+msgstr ""
+"``packer_templates/scripts/ubuntu/`` -- سكربتات الشبكة وsudoers وsystemd "
+"وبيئة الصدفة والتنظيف التي تُشغَّل بعد التثبيت"
+
+#: 2466cc0c17e4465ea8889ccf8fd9e975 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:63
+#: images vdi virtualbox
+msgid "Customizations"
+msgstr "التخصيصات"
+
+#: 276687b62e9044c1b4ab93f1e632b71b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:65
+#: images vdi virtualbox
+msgid ""
+"The box gets the same shell environment as the Rocky Linux boxes, adapted "
+"to apt:"
+msgstr ""
+"يحصل الصندوق على بيئة الصدفة نفسها التي تحصل عليها صناديق Rocky Linux، مع "
+"تكييفها لـ apt:"
+
+#: 4c85018a3ce44f24a20d5de1429158f7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:67
+#: images vdi virtualbox
+msgid ""
+"Modern CLI tools: ``bat`` (installed as ``batcat`` and symlinked to "
+"``bat``), ``ncdu``, ``fzf``, ``htop``, ``tshark`` and ``btop`` from apt "
+"(``btop`` falls back to snap where the apt package is unavailable), plus "
+"``eza`` and ``termshark`` from their GitHub releases"
+msgstr ""
+"أدوات سطر أوامر حديثة: ``bat`` (مثبَّتة باسم ``batcat`` مع رابط رمزي إلى "
+"``bat``)، و ``ncdu`` ، و ``fzf`` ، و ``htop`` ، و ``tshark`` ، و ``btop`` "
+"من apt (يُلجأ إلى snap لتثبيت ``btop`` حيث لا تتوفر حزمة apt)، إضافة إلى "
+"``eza`` و ``termshark`` من إصداراتهما على GitHub"
+
+#: and b7bde218731149649ebcc94ad4380f79
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:70
+#: images vdi virtualbox
+msgid ""
+"Packages from the autoinstall file: vim, git, jq, tree, tmux, curl, wget, "
+"rsync, lsof, strace, sysstat, tcpdump, traceroute, telnet, mtr, net-tools,"
+" nfs-common, bash-completion, python3-pip"
+msgstr ""
+"الحزم من ملف autoinstall: vim، git، jq، tree، tmux، curl، wget، rsync، "
+"lsof، strace، sysstat، tcpdump، traceroute، telnet، mtr، net-tools، nfs-"
+"common، bash-completion، python3-pip"
+
+#: and c44f8ed66f8d4ec594d697d217a49794
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:73
+#: images vdi virtualbox
+msgid "Colored prompt, aliases, history timestamps, MOTD"
+msgstr "موجّه ملوّن، وأسماء مستعارة، وطوابع وقت للسجل، وMOTD"
+
+#: and cafbcff0a12d487d8cde1063fc2deb86
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:74
+#: images vdi virtualbox
+msgid ""
+"Journal capped at 50 MB, ``vm.swappiness=0``, IPv6 disabled via sysctl"
+msgstr ""
+"تحديد حجم السجل (journal) بـ 50 MB، و ``vm.swappiness=0`` ، وتعطيل IPv6 "
+"عبر sysctl"
+
+#: 51c2658c4935455e962c96f844ea0bba and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:75
+#: images vdi virtualbox
+msgid "Unattended upgrades and the apt-daily timers disabled"
+msgstr "تعطيل الترقيات غير المراقَبة ومؤقتات apt-daily"
+
+#: 75d9df6f56964a94a728b5bbbc38e81c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:76
+#: images vdi virtualbox
+msgid "``cachefilesd`` installed and enabled"
+msgstr "تثبيت ``cachefilesd`` وتفعيله"
+
+#: a7142613fad84b63a4537118e4e83bad and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:78
+#: images vdi virtualbox
+msgid ""
+"As in upstream Bento, ``cleanup_ubuntu.sh`` removes the ``linux-headers`` "
+"packages at the end of the build. Install them again (``sudo apt-get "
+"install linux-headers-$(uname -r)``) before rebuilding Guest Additions "
+"inside the VM."
+msgstr ""
+"كما في Bento الأصلي، يزيل ``cleanup_ubuntu.sh`` حزم ``linux-headers`` في "
+"نهاية البناء. ثبّتها مجددًا (``sudo apt-get install linux-headers-$(uname "
+"-r)``) قبل إعادة بناء Guest Additions داخل الجهاز الافتراضي."
+
+#: 03821ba2d9fb42679a4d922587f59689 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:84
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: a0431437f0bd47c3a5cc699ed7bf7c6f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:94
+#: images vdi virtualbox
+msgid ""
+"The pkrvars file does not set ``vbox_firmware``, ``memory`` or "
+"``vbox_hard_drive_interface``, so a new build uses the template defaults "
+"(EFI, 3 GB RAM, VirtIO disk). To reproduce the 1.0.0 build, add ``-var "
+"'vbox_firmware=bios' -var 'memory=2048' -var "
+"'vbox_hard_drive_interface=sata'``."
+msgstr ""
+"لا يضبط ملف pkrvars المتغيرات ``vbox_firmware`` أو ``memory`` أو "
+"``vbox_hard_drive_interface`` ، لذا يستخدم البناء الجديد القيم الافتراضية "
+"في القالب (EFI، و 3 GB من RAM، وقرص VirtIO). ولإعادة إنتاج بناء الإصدار "
+"1.0.0، أضف ``-var 'vbox_firmware=bios' -var 'memory=2048' -var "
+"'vbox_hard_drive_interface=sata'``."
+
+#: 1b4dcfa23d584c19a5e31be6c1d89bd1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:101
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and ed631f691c594e3396c99f0e6a5317bc
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:103
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2604` -- Ubuntu 26.04 box (same autoinstall file)"
+msgstr ":doc:`ubuntu-2604` -- صندوق Ubuntu 26.04 (ملف autoinstall نفسه)"
+
+#: 7ae12e7ec8b444e99fd81cd7ac38c55c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:104
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2004` -- Ubuntu 20.04 box (focal-specific autoinstall)"
+msgstr ""
+":doc:`ubuntu-2004` -- صندوق Ubuntu 20.04 (ملف autoinstall خاص بـ focal)"
+
+#: 6be1b0af08a54297a52c0538723944e3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:105
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2204` -- planned Ubuntu 22.04 box"
+msgstr ":doc:`ubuntu-2204` -- صندوق Ubuntu 22.04 المخطط له"
+
+#: and f20ccbf3577742d889635cbd70bf6031
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2404.rst:106
+#: images vdi virtualbox
+msgid ":doc:`/templates/cloud-init` -- Ubuntu autoinstall configuration"
+msgstr ":doc:`/templates/cloud-init` -- تكوين التثبيت التلقائي لUbuntu"

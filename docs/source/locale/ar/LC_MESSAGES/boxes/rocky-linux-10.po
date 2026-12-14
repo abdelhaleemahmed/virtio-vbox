@@ -1,0 +1,464 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 811cd21684ae4e1e8bfbab4e713a810d and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:2
+#: images vdi virtualbox
+msgid "Rocky Linux 10"
+msgstr "Rocky Linux 10"
+
+#: 9cca128ea16e48df942f5bc44ee39bc5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0, Rocky 10.2) -- published as "
+"``abdelhaleemahmed/rockylinux-10``."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0، Rocky 10.2) -- منشور باسم "
+"``abdelhaleemahmed/rockylinux-10``."
+
+#: 5a92a81b6b0443d080799c2ff6f56f04 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:7
+#: images vdi virtualbox
+msgid ""
+"Rocky Linux 10 is built from the same kickstart and provisioning scripts "
+"as Rocky 8 and 9, so the box layout, tooling, and shell environment are "
+"identical across the three releases. The box currently tracks **Rocky "
+"10.2** (updated from the earlier 10.1 build)."
+msgstr ""
+"يُبنى Rocky Linux 10 من ملف kickstart وسكربتات التهيئة نفسها المستخدمة في "
+"Rocky 8 و9، لذا فإن تخطيط الصندوق وأدواته وبيئة الصدفة متطابقة عبر "
+"الإصدارات الثلاثة. يتتبّع الصندوق حاليًا **Rocky 10.2** (مُحدَّث من البناء"
+" السابق 10.1)."
+
+#: and d06c8289d5fa4fc195cf8ac313a923de
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:13
+#: images vdi virtualbox
+msgid "Specifications"
+msgstr "المواصفات"
+
+#: and f5685f03972c43b998fefe71f4f69e39
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:19
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: 5a40c3ed517043e2bc1ee93c2867d7a6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:20
+#: images vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: and d8462c1defde4504a02f70004ea858d3
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:21
+#: images vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: 46debcd4f0e64bb6a6262282a83b750e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:22
+#: images vdi virtualbox
+msgid "Rocky Linux 10.2"
+msgstr "Rocky Linux 10.2"
+
+#: 7665935807e74290bbfb4be4e7f7f865 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:23
+#: images vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: 9e486ea12eaf4f3a9c443a847a32240a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:24
+#: images vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: 065ff53d3e9942d0a5a60e8b16d47c53 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:25
+#: images vdi virtualbox
+msgid "Boot mode"
+msgstr "وضع الإقلاع"
+
+#: 60f1706c65884536879e9f753c1ba98a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:26
+#: images vdi virtualbox
+msgid "EFI (template default)"
+msgstr "EFI (الافتراضي في القالب)"
+
+#: 927e45f5a3684ad3896e007ea8caeb47 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:27
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: and cc0790514be842b4a9fae080e2986a08
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:28
+#: images vdi virtualbox
+msgid "ext4, single root partition (plus the EFI System Partition)"
+msgstr "ext4، قسم جذر واحد (إضافة إلى قسم نظام EFI)"
+
+#: 66536543484346ee996eb3682b170337 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:29
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: 69b2b42b37244920b4285df5ccad1507 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:30
+#: images vdi virtualbox
+msgid "64 GB (thin-provisioned)"
+msgstr "64 GB (مُخصَّص ديناميكيًا)"
+
+#: 026a1a2a10044411b3f5ad3f06caa492 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:31
+#: images vdi virtualbox
+msgid "RAM"
+msgstr "الذاكرة RAM"
+
+#: ae14c22345154d089b9f8b94b9064bed and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:32
+#: images vdi virtualbox
+msgid "3072 MB (3 GB)"
+msgstr "3072 MB (3 GB)"
+
+#: and d25155ee963c4971aa1ac0e1c90ec9e5
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:33
+#: images vdi virtualbox
+msgid "CPUs"
+msgstr "المعالجات (CPUs)"
+
+#: 3890e58e7f02462c9985594cdd26b0dc and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:34
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and fae9c68bdfa54cbcbe52329a817484ea
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:35
+#: images vdi virtualbox
+msgid "Disk controller"
+msgstr "وحدة تحكم القرص"
+
+#: and c112dedd15234ed48321e43e501d52f7
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:36
+#: images vdi virtualbox
+msgid "VirtIO"
+msgstr "VirtIO"
+
+#: a49286cfee1743bdaad14db4779626f4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:37
+#: images vdi virtualbox
+msgid "Graphics"
+msgstr "الرسوميات"
+
+#: and ca899c0b02d14e64b52bbd5baf179e64
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:38
+#: images vdi virtualbox
+msgid "VMSVGA (vboxsvga)"
+msgstr "VMSVGA (vboxsvga)"
+
+#: 605840a2564f4c589d6a766758761612 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:39
+#: images vdi virtualbox
+msgid "Chipset"
+msgstr "الشرائح (Chipset)"
+
+#: and ff65993887e74040a125a0909e56774c
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:40
+#: images vdi virtualbox
+msgid "ICH9"
+msgstr "ICH9"
+
+#: 6237095e928c4e8180be0557da911a51 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:41
+#: images vdi virtualbox
+msgid "Network"
+msgstr "الشبكة"
+
+#: 89b9ce2c3af54c399c0ef86546c9e368 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:42
+#: images vdi virtualbox
+msgid "NAT"
+msgstr "NAT"
+
+#: 5dadd36eb23140dc954e9db601dab52b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:43
+#: images vdi virtualbox
+msgid "SELinux"
+msgstr "SELinux"
+
+#: 46a5dd168d98438890ce324e7d83b8a3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:44
+#: images vdi virtualbox
+msgid "Permissive"
+msgstr "متساهل (Permissive)"
+
+#: 558ebe82a4194d899ea849a36c1de1fc and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:45
+#: images vdi virtualbox
+msgid "Firewall"
+msgstr "جدار الحماية"
+
+#: and f4e20bd6e1ec443c9c42b0aebf266067
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:46
+#: images vdi virtualbox
+msgid "Disabled"
+msgstr "معطَّل"
+
+#: and cef62008e5bd49f88c56f3a5e74b2b4b
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:47
+#: images vdi virtualbox
+msgid "Swap"
+msgstr "ذاكرة التبديل (swap)"
+
+#: 8e9c1c9dab5d44c6b4b1be2efc82a67a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:48
+#: images vdi virtualbox
+msgid "None"
+msgstr "لا يوجد"
+
+#: 74b458700c2d45d986fa0d58235d40e1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:49
+#: images vdi virtualbox
+msgid "Guest Additions"
+msgstr "Guest Additions"
+
+#: 7981fca5feaf43c8954c6497d34caeb0 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:50
+#: images vdi virtualbox
+msgid ""
+"7.2.9 (testbuild) -- required for the el10 kernel; see `Known issues`_"
+msgstr "7.2.9 (بناء تجريبي) -- مطلوب لنواة el10؛ راجع `Known issues`_"
+
+#: 50663d29353c4f35ae8e63f9f124111f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:51
+#: images vdi virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: 28be491f31ae4a6a98b3b19e5ffb19de and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:52
+#: images vdi virtualbox
+msgid "464 MB"
+msgstr "464 MB"
+
+#: 339432b3cefd41aea07630144af499b6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:53
+#: images vdi virtualbox
+msgid "Published as"
+msgstr "منشور باسم"
+
+#: and cefc600f71ec4eaabfe709f44ee10416
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:54
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-10`` (version 1.0.0)"
+msgstr "``abdelhaleemahmed/rockylinux-10`` (الإصدار 1.0.0)"
+
+#: 45615ff0cf6c47bc883ecaf2156a07fe and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:58
+#: images vdi virtualbox
+msgid "Use the published box"
+msgstr "استخدام الصندوق المنشور"
+
+#: 50ddbdb99cb840c79f82baacef3af347 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:60
+#: images vdi virtualbox
+msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
+msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على سجل HCP Vagrant Registry:"
+
+#: 5665adbafd22424ba408580de9284d38 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:67
+#: images vdi virtualbox
+msgid "See :doc:`/getting-started/using-published-boxes`."
+msgstr "راجع :doc:`/getting-started/using-published-boxes`."
+
+#: 1906898f80e44506a2820b40d3b9ec13 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:71
+#: images vdi virtualbox
+msgid "ISO download"
+msgstr "تنزيل ملف ISO"
+
+#: and e3c4f68475a442adbb1673386ad7a643
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:73
+#: images vdi virtualbox
+msgid ""
+"The 10.2 build used a minimal ISO downloaded ahead of time from a fast "
+"Rocky Linux mirror (any mirror listed at https://mirrors.rockylinux.org "
+"works), instead of letting Packer fetch the boot ISO from ``iso_url``. "
+"Pre-downloading avoids Packer's download timeout on slow mirrors."
+msgstr ""
+"استخدم بناء 10.2 ملف ISO مصغَّرًا (minimal) نُزِّل مسبقًا من مرآة سريعة لـ"
+" Rocky Linux (أي مرآة مدرجة في https://mirrors.rockylinux.org تفي بالغرض)،"
+" بدلًا من ترك Packer يجلب ملف ISO الإقلاع من ``iso_url``. يتجنّب التنزيل "
+"المسبق انتهاء مهلة التنزيل في Packer عند استخدام المرايا البطيئة."
+
+#: 3daa7c9abce44dfeb9c0c54a1f13f849 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:78
+#: images vdi virtualbox
+msgid ""
+"The downloaded ISO is checksum-verified against the official Rocky "
+"``CHECKSUM`` (``Rocky-10.2-x86_64-minimal.iso`` -> sha256 "
+"``aac6ac3c…f6c8``)."
+msgstr ""
+"يُتحقَّق من المجموع الاختباري لملف ISO المنزَّل مقابل ملف ``CHECKSUM`` "
+"الرسمي لـ Rocky (``Rocky-10.2-x86_64-minimal.iso`` -> sha256 "
+"``aac6ac3c…f6c8``)."
+
+#: 9fd7bcb4b8754196a2a5dc231cb7f1c8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:83
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: and e0dd655e5df1457e8e32dd092b802edc
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:85
+#: images vdi virtualbox
+msgid ""
+"As with Rocky 9.8, the el10 kernel dropped ``from_timer()`` in favour of "
+"the backported ``timer_container_of()``; the Guest Additions in VirtualBox"
+" 7.1.x / 7.2.8 fail to compile, so the build overrides the GA ISO with the"
+" 7.2.9 testbuild (see `Known issues`_). The repeatable wrapper ``build-"
+"scripts/rockylinux-10.2-x86_64-virtualbox-build.sh`` encodes this; it is "
+"equivalent to:"
+msgstr ""
+"كما في Rocky 9.8، أسقطت نواة el10 الدالة ``from_timer()`` لصالح الدالة "
+"المنقولة ``timer_container_of()`` ؛ ويفشل تصريف Guest Additions في "
+"VirtualBox 7.1.x / 7.2.8، لذا يستبدل البناء ملف ISO الخاص بـ GA بالبناء "
+"التجريبي 7.2.9 (راجع `Known issues`_). يُجسِّد السكربت المغلِّف القابل "
+"للتكرار ``build-scripts/rockylinux-10.2-x86_64-virtualbox-build.sh`` ذلك؛ "
+"وهو مكافئ لما يلي:"
+
+#: 67fa56fffba7443292785b3aded7b131 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:104
+#: images vdi virtualbox
+msgid ""
+"Once a stable VirtualBox release (>= 7.2.9) is installed on the build "
+"host, the GA overrides can be dropped."
+msgstr ""
+"بمجرد تثبيت إصدار مستقر من VirtualBox (>= 7.2.9) على جهاز البناء، يمكن "
+"الاستغناء عن تجاوزات GA."
+
+#: 1be98dd289d1400b9f70492a0cf383f1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:109
+#: images vdi virtualbox
+msgid "Add and use"
+msgstr "الإضافة والاستخدام"
+
+#: and c94c746246304fdaae65895e0897f149
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:123
+#: images vdi virtualbox
+msgid "Configuration parity with Rocky 8 / 9"
+msgstr "تطابق الإعدادات مع Rocky 8 / 9"
+
+#: 202f1e1c25484e3b93eada5d14a5f5b2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:125
+#: images vdi virtualbox
+msgid ""
+"The box uses the shared RHEL kickstart and ``shell_environment.sh``, so it"
+" matches the Rocky 8.10 and 9.8 boxes: ext4 single-partition layout (no "
+"swap), VirtIO disk, permissive SELinux, disabled firewall, "
+"``fstrim.timer`` enabled, journal capped at 50 MB, the same pre-installed "
+"tooling (bat, eza, btop, ncdu, fzf, termshark, htop, tmux, jq, tree, vim),"
+" colored prompt/aliases, and ``kernel-devel`` / ``kernel-headers`` "
+"retained for GA recompilation. See :doc:`rocky-linux-9` for the full tool "
+"and verification tables."
+msgstr ""
+"يستخدم الصندوق ملف kickstart المشترك لـ RHEL والملف "
+"``shell_environment.sh`` ، لذا فهو يطابق صندوقَي Rocky 8.10 و9.8: تخطيط "
+"ext4 بقسم واحد (دون ذاكرة تبديل)، وقرص VirtIO، وSELinux في الوضع المتساهل،"
+" وجدار حماية معطَّل، وتفعيل ``fstrim.timer`` ، وسجل يومي (journal) محدود "
+"بـ 50 MB، والأدوات نفسها المثبَّتة مسبقًا (bat وeza وbtop وncdu وfzf "
+"وtermshark وhtop وtmux وjq وtree وvim)، ومحث وأسماء مستعارة ملوَّنة، مع "
+"الإبقاء على ``kernel-devel`` / ``kernel-headers`` لإعادة تصريف GA. راجع "
+":doc:`rocky-linux-9` للاطلاع على جداول الأدوات والتحقق الكاملة."
+
+#: ab2f84b38fad4a6685d33c7975e4044e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:134
+#: images vdi virtualbox
+msgid "Known issues"
+msgstr "المشكلات المعروفة"
+
+#: 029b9c75a8d54a43b239ca970171cede and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:136
+#: images vdi virtualbox
+msgid ""
+"**Guest Additions fail to compile on the el10 kernel (from_timer).** The "
+"Rocky 10.x kernel dropped ``from_timer()`` in favour of "
+"``timer_container_of()`` (the same change Red Hat backported into the "
+"el9_8 kernel). VirtualBox Guest Additions older than 7.2.9 still call "
+"``from_timer()``, so ``vboxguest`` fails to build:"
+msgstr ""
+"**فشل تصريف Guest Additions على نواة el10 (from_timer).** أسقطت نواة Rocky"
+" 10.x الدالة ``from_timer()`` لصالح ``timer_container_of()`` (وهو التغيير "
+"نفسه الذي نقلته Red Hat إلى نواة el9_8). لا تزال إصدارات VirtualBox Guest "
+"Additions الأقدم من 7.2.9 تستدعي ``from_timer()`` ، لذا يفشل بناء "
+"``vboxguest``:"
+
+#: 6b15b84590d740dd976cfb30fd718b55 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:146
+#: images vdi virtualbox
+msgid ""
+"Both the host's bundled 7.1.18 GA and the latest stable 7.2.8 GA hit this."
+" The fix is to build the Guest Additions from the **VirtualBox 7.2.9 "
+"testbuild** ISO (``VBoxGuestAdditions_7.2.9-174038.iso``), overridden via "
+"``vbox_guest_additions_url`` as shown in `Build command`_. With 7.2.9 the "
+"module compiles and ``modinfo vboxsf`` succeeds. See :doc:`rocky-linux-9` "
+"for the identical fix on Rocky 9.8."
+msgstr ""
+"يتأثر بذلك كلٌّ من GA 7.1.18 المرفقة مع المضيف وأحدث إصدار مستقر GA 7.2.8."
+" والحل هو بناء Guest Additions من ملف ISO الخاص بـ **البناء التجريبي "
+"VirtualBox 7.2.9** (``VBoxGuestAdditions_7.2.9-174038.iso``)، مع تجاوزه "
+"عبر ``vbox_guest_additions_url`` كما هو موضح في `Build command`_. مع "
+"الإصدار 7.2.9 تُصرَّف الوحدة بنجاح وينجح الأمر ``modinfo vboxsf``. راجع "
+":doc:`rocky-linux-9` للاطلاع على الحل المطابق في Rocky 9.8."
+
+#: and e77f53e497f24872b75139a8b77c27de
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:152
+#: images vdi virtualbox
+msgid ""
+"If you encounter other issues, see :doc:`/reference/troubleshooting`."
+msgstr "إذا واجهت مشكلات أخرى، فراجع :doc:`/reference/troubleshooting`."
+
+#: 70b0e687613944aea8b10e9fe8c3529c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:156
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and e04c0a93836341978c4dbb46c90e5ee9
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:158
+#: images vdi virtualbox
+msgid ":doc:`rocky-linux-9` -- Rocky 9.8 box (same configuration + GA fix)"
+msgstr ""
+":doc:`rocky-linux-9` -- صندوق Rocky 9.8 (الإعدادات نفسها + إصلاح GA)"
+
+#: and ebf7abd873954194bf939e7b24277984
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:159
+#: images vdi virtualbox
+msgid ":doc:`rocky-linux-8` -- Rocky 8.10 box"
+msgstr ":doc:`rocky-linux-8` -- صندوق Rocky 8.10"
+
+#: and c7936771efc64e4685ad445651f20a11
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:160
+#: images vdi virtualbox
+msgid ":doc:`/templates/kickstart` -- shared kickstart configuration"
+msgstr ":doc:`/templates/kickstart` -- إعدادات kickstart المشتركة"

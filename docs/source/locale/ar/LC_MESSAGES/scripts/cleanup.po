@@ -1,0 +1,312 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/scripts/cleanup.rst:2
+msgid "cleanup_dnf.sh"
+msgstr "cleanup_dnf.sh"
+
+#: ../../source/scripts/cleanup.rst:4
+msgid ""
+"This is one of two customized scripts. It performs final system cleanup, "
+"enables TRIM, and removes unnecessary packages while preserving kernel "
+"development files."
+msgstr ""
+"هذا هو أحد البرنامجين المخصصين. يقوم بتنظيف النظام النهائي، وتمكين TRIM، "
+"وإزالة الحزم غير الضرورية مع الحفاظ على ملفات تطوير النواة."
+
+#: ../../source/scripts/cleanup.rst:7
+msgid "**Path**: ``scripts/rhel/cleanup_dnf.sh``"
+msgstr "**المسار**: ``scripts/rhel/cleanup_dnf.sh``"
+
+#: ../../source/scripts/cleanup.rst:9
+msgid "**Customized**: Yes (customized for this project)"
+msgstr "**مخصص**: نعم (مخصص لهذا المشروع)"
+
+#: ../../source/scripts/cleanup.rst:13
+msgid "Source code"
+msgstr "الشيفرة المصدرية"
+
+#: ../../source/scripts/cleanup.rst:15
+msgid "scripts/rhel/cleanup_dnf.sh"
+msgstr "scripts/rhel/cleanup_dnf.sh"
+
+#: ../../source/scripts/cleanup.rst:22
+msgid "Section-by-section walkthrough"
+msgstr "شرح قسمًا بقسم"
+
+#: ../../source/scripts/cleanup.rst:25
+msgid "Enable fstrim.timer (lines 3-4)"
+msgstr "تمكين fstrim.timer (الخطوط 3-4)"
+
+#: ../../source/scripts/cleanup.rst:32
+msgid ""
+"Enables the weekly TRIM timer. This is critical for keeping the VDI file "
+"small over time. See :doc:`/features/trim-discard`."
+msgstr ""
+"يمكّن المؤقت الأسبوعي لـ TRIM. هذا أمر حيوي للحفاظ على حجم ملف VDI صغيرًا "
+"بمرور الوقت. انظر إلى :doc:`/features/trim-discard`."
+
+#: ../../source/scripts/cleanup.rst:37
+msgid "Reduce GRUB timeout (lines 6-8)"
+msgstr "تخفيض مؤقت GRUB (الخطوط 6-8)"
+
+#: ../../source/scripts/cleanup.rst:44
+msgid ""
+"Changes GRUB timeout from 0 (set by kickstart) to 1 second. This provides "
+"a brief window to interrupt boot for rescue mode while keeping boot fast."
+msgstr ""
+"يغير وقت الانتظار لـ GRUB من 0 (الذي يحدده kickstart) إلى 1 ثانية. يوفر "
+"هذا نافذة قصيرة لتعطيل التشغيل لوضع الإنقاذ مع الحفاظ على سرعة التشغيل."
+
+#: ../../source/scripts/cleanup.rst:49
+msgid "Remove development packages (lines 10-11)"
+msgstr "إزالة حزم التطوير (الأسطر من 10 إلى 11)"
+
+#: ../../source/scripts/cleanup.rst:56
+msgid ""
+"Removes compilers and development libraries that were used to build Guest "
+"Additions. The comment explicitly documents that kernel-devel and kernel-"
+"headers are kept. This saves ~100 MB while preserving the ability to "
+"recompile GA after kernel updates."
+msgstr ""
+"يزيل المترجمات والمكتبات التطويرية التي تم استخدامها لبناء إضافات الضيف. "
+"التعليق يوثق صراحةً أنه يتم الاحتفاظ بـ kernel-devel و kernel-headers. هذا"
+" يوفر حوالي 100 ميجابايت مع الحفاظ على القدرة على إعادة تجميع GA بعد "
+"تحديثات النواة."
+
+#: ../../source/scripts/cleanup.rst:62
+msgid "Remove orphaned packages (lines 13-14)"
+msgstr "إزالة الحزم اليتيمة (السطور من 13 إلى 14)"
+
+#: ../../source/scripts/cleanup.rst:68
+msgid ""
+"Removes packages that were installed as dependencies but are no longer "
+"needed after the development packages were removed."
+msgstr ""
+"يزيل الحزم التي تم تثبيتها كاعتمادات ولكنها لم تعد مطلوبة بعد إزالة حزم "
+"التطوير."
+
+#: ../../source/scripts/cleanup.rst:73
+msgid "Remove old kernels (lines 16-17)"
+msgstr "إزالة الكيرنلات القديمة (السطور من 16 إلى 17)"
+
+#: ../../source/scripts/cleanup.rst:79
+msgid ""
+"Removes all kernels except the currently running one. RHEL keeps previous "
+"kernels for rollback, but in a Vagrant box, only the latest kernel is "
+"needed. This saves ~200 MB."
+msgstr ""
+"يزيل جميع النوى باستثناء النواة الجارية حاليًا. تحتفظ RHEL بالنوى السابقة "
+"للتراجع، ولكن في صندوق Vagrant، يكفي وجود نواة واحدة فقط. يوفر ذلك حوالي "
+"200 ميجابايت."
+
+#: ../../source/scripts/cleanup.rst:84
+msgid "Remove firmware packages (lines 20-26)"
+msgstr "إزالة حزم البرامج الثابتة (الأسطر 20-26)"
+
+#: ../../source/scripts/cleanup.rst:94
+msgid ""
+"Removes the ``linux-firmware`` package (~200 MB) which contains firmware "
+"for physical hardware (WiFi cards, GPUs, etc.) that does not exist in a "
+"VM. Oracle Linux is excluded because removing firmware there can break the"
+" UEK kernel."
+msgstr ""
+"يزيل حزمة \"linux-firmware\" (حوالي 200 ميجابايت) التي تحتوي على البرامج "
+"الثابتة للأجهزة الفعلية (بطاقات WiFi، وحدات معالجة الرسومات، إلخ.) التي لا"
+" توجد في الجهاز الافتراضي. يتم استبعاد Oracle Linux لأن إزالة البرامج "
+"الثابتة هناك يمكن أن تكسر نواة UEK."
+
+#: ../../source/scripts/cleanup.rst:100
+msgid ""
+"The ``-*firmware`` exclusion in the kickstart ``%packages`` section tries "
+"to prevent firmware installation, but some packages pull it in as a "
+"dependency. This cleanup step ensures it is removed."
+msgstr ""
+"يحاول الاستثناء ``-*firmware`` في القسم ``%packages`` من ملف kickstart منع"
+" تثبيت البرامج الثابتة، لكن بعض الحزم تجلبها كاعتمادية. وتضمن خطوة التنظيف"
+" هذه إزالتها."
+
+#: ../../source/scripts/cleanup.rst:106
+msgid "Clean package cache (lines 28-29)"
+msgstr "تنظيف ذاكرة التخزين المؤقت للحزمة (الخطوط من 28 إلى 29)"
+
+#: ../../source/scripts/cleanup.rst:112
+msgid ""
+"Removes all cached package data from all repositories. This cleans the "
+"``/var/cache/dnf/`` directory, saving several hundred MB."
+msgstr ""
+"يزيل جميع بيانات الحزم المخزنة مؤقتًا من جميع المستودعات. يقوم هذا بتنظيف "
+"دليل ``/var/cache/dnf/`` ، مما يوفر عدة مئات من الميجابايت."
+
+#: ../../source/scripts/cleanup.rst:117
+msgid "Network cleanup (lines 31-44)"
+msgstr "تنظيف الشبكة (الأسطر من 31 إلى 44)"
+
+#: ../../source/scripts/cleanup.rst:126
+msgid ""
+"Removes persistent network interface rules. When the VM is imported on a "
+"different host, the MAC address changes. Without this cleanup, the old "
+"rules would conflict with the new network interface."
+msgstr ""
+"يزيل قواعد الواجهة الشبكية المستمرة. عند استيراد الجهاز الافتراضي على مضيف"
+" مختلف، يتغير عنوان MAC. بدون هذا التنظيف، ستتعارض القواعد القديمة مع "
+"واجهة الشبكة الجديدة."
+
+#: ../../source/scripts/cleanup.rst:130
+msgid ""
+"The script also strips ``HWADDR`` and ``UUID`` lines from network "
+"interface configuration files for the same reason."
+msgstr ""
+"يقوم السكربت أيضًا بإزالة أسطر \"HWADDR\" و \"UUID\" من ملفات تكوين واجهات"
+" الشبكة لنفس السبب."
+
+#: ../../source/scripts/cleanup.rst:135
+msgid "Log truncation (line 47)"
+msgstr "اقتطاع السجلات (السطر 47)"
+
+#: ../../source/scripts/cleanup.rst:141
+msgid ""
+"Truncates all log files to zero bytes. Build-time logs are not useful in "
+"the final box and would waste space."
+msgstr ""
+"يحذف جميع ملفات السجل إلى صفر بايت. السجلات في وقت البناء ليست مفيدة في "
+"الصندوق النهائي وستهدر المساحة."
+
+#: ../../source/scripts/cleanup.rst:146
+msgid "Final cleanup (lines 49-65)"
+msgstr "التنظيف النهائي (الخطوط من 49 إلى 65)"
+
+#: ../../source/scripts/cleanup.rst:158
+msgid "**Kickstart files**: removes the installation kickstart copies"
+msgstr "**ملفات kickstart**: يزيل نسخ ملف kickstart الخاصة بالتثبيت"
+
+#: ../../source/scripts/cleanup.rst:159
+msgid "**Temp files**: cleans temporary directories"
+msgstr "الملفات المؤقتة: ينظف المجلدات المؤقتة"
+
+#: ../../source/scripts/cleanup.rst:160
+msgid "**Random seed**: forces a new seed on first boot (security)"
+msgstr "**البذرة العشوائية**: تجبر على بذرة جديدة في أول تشغيل (الأمان)"
+
+#: ../../source/scripts/cleanup.rst:161
+msgid ""
+"**Machine ID**: wipes the machine-id so each ``vagrant up`` gets a unique "
+"ID (important for DHCP and systemd-networkd)"
+msgstr ""
+"معرف الجهاز: يقوم بمسح معرف الجهاز بحيث يحصل كل أمر \"vagrant up\" على "
+"معرف فريد (مهم لـ DHCP وsystemd-networkd)"
+
+#: ../../source/scripts/cleanup.rst:163
+msgid "**History**: clears the shell history to remove build commands"
+msgstr "**التاريخ**: يقوم بمسح تاريخ الشل لإزالة أوامر البناء"
+
+#: ../../source/scripts/cleanup.rst:167
+msgid "What gets preserved"
+msgstr "ما يتم حفظه"
+
+#: ../../source/scripts/cleanup.rst:169
+msgid "After cleanup, these customizations survive:"
+msgstr "بعد التنظيف، تستمر هذه التخصيصات:"
+
+#: ../../source/scripts/cleanup.rst:175
+msgid "Preserved"
+msgstr "محفوظ"
+
+#: ../../source/scripts/cleanup.rst:176
+msgid "Reason"
+msgstr "عذر"
+
+#: ../../source/scripts/cleanup.rst:177
+msgid "kernel-devel, kernel-headers"
+msgstr "kernel-devel، kernel-headers"
+
+#: ../../source/scripts/cleanup.rst:178
+msgid "Guest Additions recompilation"
+msgstr "إعادة تجميع إضافات الضيف"
+
+#: ../../source/scripts/cleanup.rst:179
+msgid "bat, eza, btop, ncdu, fzf, termshark, htop"
+msgstr "bat, eza, btop, ncdu, fzf, termshark, htop"
+
+#: ../../source/scripts/cleanup.rst:180
+msgid "Modern CLI tools"
+msgstr "أدوات واجهة سطر الأوامر الحديثة"
+
+#: ../../source/scripts/cleanup.rst:181
+msgid "``/etc/profile.d/vagrant-*.sh``"
+msgstr "``/etc/profile.d/vagrant-*.sh``"
+
+#: ../../source/scripts/cleanup.rst:182
+msgid "Shell environment"
+msgstr "بيئة الشل"
+
+#: ../../source/scripts/cleanup.rst:183
+msgid "``/etc/sysctl.d/99-vagrant-lab.conf``"
+msgstr "``/etc/sysctl.d/99-vagrant-lab.conf``"
+
+#: ../../source/scripts/cleanup.rst:184
+msgid "Kernel parameters"
+msgstr "معلمات النواة"
+
+#: ../../source/scripts/cleanup.rst:185
+msgid "``/etc/systemd/journald.conf.d/size.conf``"
+msgstr "``/etc/systemd/journald.conf.d/size.conf``"
+
+#: ../../source/scripts/cleanup.rst:186
+msgid "Journal limit"
+msgstr "حد المجلة"
+
+#: ../../source/scripts/cleanup.rst:187
+msgid "fstrim.timer (enabled)"
+msgstr "fstrim.timer (تمكين)"
+
+#: ../../source/scripts/cleanup.rst:188
+msgid "TRIM support"
+msgstr "دعم القص"
+
+#: ../../source/scripts/cleanup.rst:189
+msgid "cachefilesd (enabled)"
+msgstr "cahcefilesd (تمكين)"
+
+#: ../../source/scripts/cleanup.rst:190
+msgid "NFS caching"
+msgstr "التخزين المؤقت لـ NFS"
+
+#: ../../source/scripts/cleanup.rst:194
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/scripts/cleanup.rst:196
+msgid ":doc:`/features/trim-discard` -- fstrim.timer details"
+msgstr ":doc:`/features/trim-discard` -- تفاصيل fstrim.timer"
+
+#: ../../source/scripts/cleanup.rst:197
+msgid ":doc:`/features/system-configuration` -- kernel headers policy"
+msgstr ":doc:`/features/system-configuration` -- سياسة رؤوس النواة"
+
+#: ../../source/scripts/cleanup.rst:198
+msgid ":doc:`guest-additions` -- what packages GA needs"
+msgstr ":doc:`guest-additions` -- ما الحزم التي يحتاجها GA"
+
+#: ../../source/scripts/cleanup.rst:199
+msgid ":doc:`minimize` -- runs after cleanup"
+msgstr ":doc:`minimize` -- يعمل بعد التنظيف"

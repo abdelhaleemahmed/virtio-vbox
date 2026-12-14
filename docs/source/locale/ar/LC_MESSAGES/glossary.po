@@ -1,0 +1,716 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 6ddaccb916484737bdd2ef9ef3961ba4 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:2 images vdi
+#: virtualbox
+msgid "Glossary"
+msgstr "المصطلحات"
+
+#: 1d3b3baeb2054f61b5a32699a647ccd6 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:4 images vdi
+#: virtualbox
+msgid ""
+"This glossary defines technical terms used throughout the documentation."
+msgstr "هذا القاموس يعرف المصطلحات الفنية المستخدمة في جميع أنحاء الوثائق."
+
+#: 313bb572b81a44f6a172dfbefc9f2cf7 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:164 images vdi
+#: virtualbox
+msgid "BIOS"
+msgstr "BIOS"
+
+#: 9c56c648affb43d6b91eb1b3f1c53679 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:166 images vdi
+#: virtualbox
+msgid ""
+"Basic Input/Output System. The legacy firmware interface for x86 "
+"computers. BIOS uses :term:`MBR` partitioning and is simpler to configure "
+"in virtual environments. The Ubuntu 20.04 and 24.04 boxes use BIOS boot "
+"mode; the other boxes use :term:`EFI`."
+msgstr ""
+"نظام الإدخال/الإخراج الأساسي (Basic Input/Output System). واجهة البرنامج "
+"الثابت القديمة لأجهزة x86. يستخدم BIOS تقسيم :term:`MBR` وهو أبسط في "
+"الإعداد ضمن البيئات الافتراضية. يستخدم صندوقا Ubuntu 20.04 و24.04 وضع "
+"الإقلاع BIOS؛ بينما تستخدم بقية الصناديق :term:`EFI`."
+
+#: 243710e406414b9a84d77732be54c043 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:52 images vdi
+#: virtualbox
+msgid "cloud-init"
+msgstr "cloud-init"
+
+#: and e2a6ad1790114ee79dcd7d18050a9cea
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:54 images vdi
+#: virtualbox
+msgid ""
+"A multi-distribution package that handles early initialization of cloud "
+"and virtual machine instances. It can configure users, SSH keys, package "
+"installation, and run custom scripts on first boot. Newer versions of "
+"Ubuntu and some Rocky Linux configurations use cloud-init with "
+"``autoinstall`` instead of traditional :term:`Preseed` or "
+":term:`Kickstart`."
+msgstr ""
+"حزمة توزيع متعددة تتعامل مع تهيئة السحابة وحالات الآلة الافتراضية في وقت "
+"مبكر. يمكنها تكوين المستخدمين ومفاتيح SSH وتثبيت الحزم وتشغيل السكربتات "
+"المخصصة عند الإقلاع الأول. تستخدم الإصدارات الأحدث من Ubuntu وبعض إعدادات "
+"Rocky Linux \"cloud-init\" مع \"autoinstall\" بدلاً من التقليدية: "
+":term:`Preseed` أو :term:`Kickstart`."
+
+#: 35d09d326b9943bd90bab9ca451b2994 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:197 images vdi
+#: virtualbox
+msgid "DHCP"
+msgstr "DHCP"
+
+#: 89a6cc8c45704449a542c591d33009ba and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:199 images vdi
+#: virtualbox
+msgid ""
+"Dynamic Host Configuration Protocol. A network protocol that automatically"
+" assigns IP addresses to devices on a network. VirtualBox's NAT and host-"
+"only networks include built-in DHCP servers that assign addresses to VMs."
+msgstr ""
+"بروتوكول تكوين المضيف الديناميكي. بروتوكول شبكة يقوم تلقائيًا بتعيين "
+"عناوين IP للأجهزة على الشبكة. تتضمن شبكات NAT والشبكات الخاصة بـ "
+"VirtualBox خوادم DHCP مدمجة تقوم بتعيين العناوين للـ VM."
+
+#: 637091c9ef414a298aad19cf576e389f and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:87 images vdi
+#: virtualbox
+msgid "discard"
+msgstr "تجاهل الكتل"
+
+#: 93553fb110dd4a4c91cfce5a6b318b6e and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:89 images vdi
+#: virtualbox
+msgid ""
+"A mount option or SATA controller flag that enables :term:`TRIM` "
+"passthrough. In VirtualBox, the ``discard`` flag on a SATA port tells the "
+"virtual controller to pass TRIM commands from the guest through to the "
+":term:`VDI` file. Can also be used as a filesystem mount option (``-o "
+"discard``) for continuous TRIM, though periodic ``fstrim`` is generally "
+"preferred."
+msgstr ""
+"خيار تركيب أو علامة لوحدة تحكم SATA تُفعِّل تمرير :term:`TRIM`. في "
+"VirtualBox، تُخبر العلامة ``discard`` على منفذ SATA وحدةَ التحكم "
+"الافتراضية بتمرير أوامر TRIM من الضيف إلى ملف :term:`VDI`. ويمكن استخدامها"
+" أيضًا خيارَ تركيب لنظام الملفات (``-o discard``) لتنفيذ TRIM بشكل مستمر، "
+"وإن كان تشغيل ``fstrim`` دوريًا هو المفضَّل عمومًا."
+
+#: and f8d214be2f47460c8b7e99bc5f0ed2e6
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:74 images vdi
+#: virtualbox
+msgid "DKMS"
+msgstr "DKMS"
+
+#: and f780a78ca1eb430cbfee3989afc8bdd6
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:76 images vdi
+#: virtualbox
+msgid ""
+"Dynamic Kernel Module Support. A framework that automatically rebuilds "
+"kernel modules (like VirtualBox Guest Additions) when a new kernel is "
+"installed. Requires ``kernel-devel`` and ``kernel-headers`` packages to be"
+" present, which is why our builds retain these packages."
+msgstr ""
+"دعم الوحدة النمطية للنواة الديناميكية. إطار عمل يقوم بإعادة بناء الوحدات "
+"النمطية للنواة تلقائيًا (مثل إضافات الضيف لـ VirtualBox) عند تثبيت نواة "
+"جديدة. يتطلب وجود حزمتي ``kernel-devel`` و ``kernel-headers`` ، وهذا هو "
+"السبب في أن عمليات البناء لدينا تحتفظ بهذه الحزم."
+
+#: 9f1c6d6f3ba74581a9e5b5523d732c78 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:158 images vdi
+#: virtualbox
+msgid "EFI"
+msgstr "EFI"
+
+#: and f53a26e0d10b4886a3502b9983ddd8ee
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:160 images vdi
+#: virtualbox
+msgid ""
+"Extensible Firmware Interface (specifically UEFI -- Unified EFI). A modern"
+" firmware interface that replaces legacy :term:`BIOS`. EFI uses "
+":term:`GPT` partitioning and supports secure boot. EFI is the template "
+"default and is used by most of our boxes (secure boot off)."
+msgstr ""
+"واجهة البرنامج الثابت القابلة للتوسعة (Extensible Firmware Interface)، "
+"وتحديدًا UEFI -- Unified EFI. واجهة برنامج ثابت حديثة تحل محل :term:`BIOS`"
+" القديم. يستخدم EFI تقسيم :term:`GPT` ويدعم الإقلاع الآمن. EFI هو "
+"الافتراضي في القالب وتستخدمه معظم صناديقنا (مع تعطيل الإقلاع الآمن)."
+
+#: 5c38aaeab52643649cc99652c94660e5 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:152 images vdi
+#: virtualbox
+msgid "EPEL"
+msgstr "EPEL"
+
+#: 4c9589c5a4744dbdbbcc1372d110a150 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:154 images vdi
+#: virtualbox
+msgid ""
+"Extra Packages for Enterprise Linux. A community-maintained repository "
+"that provides additional packages for RHEL-based distributions. Many of "
+"the modern CLI tools installed in our boxes (``bat``, ``btop``, ``eza``, "
+"``fzf``, ``htop``, ``ncdu``) come from EPEL."
+msgstr ""
+"الحزم الإضافية لنظام لينكس المؤسسي. مستودع يتم صيانته من قبل المجتمع ويوفر"
+" حزم إضافية للتوزيعات المستندة إلى RHEL. تأتي العديد من أدوات CLI الحديثة "
+"المثبتة في صناديقنا (EPEL، eza، fzf، ncdu، btop، htop) من EPEL."
+
+#: and f2adee1854cb4190b3343db8088ba7a3
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:180 images vdi
+#: virtualbox
+msgid "ext4"
+msgstr "ext4"
+
+#: 4a56e4fd8271486386f764fe96feb593 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:182 images vdi
+#: virtualbox
+msgid ""
+"Fourth Extended Filesystem. A journaling filesystem and the default for "
+"many Linux distributions. We use ext4 instead of :term:`XFS` because it "
+"compacts better in virtual disk images and works reliably with "
+":term:`fstrim` in VirtualBox."
+msgstr ""
+"الرابع نظام الملفات الممتد. إنه نظام ملفات تسجيل الدخول والافتراضي للعديد "
+"من توزيعات لينكس. نستخدم ext4 بدلاً من :term:`XFS` لأنه يضغط بشكل أفضل في "
+"صور الأقراص الافتراضية ويعمل بثقة مع :term:`fstrim` في VirtualBox."
+
+#: 5bbf4253e5374affa22d2c36c09afcf3 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:80 images vdi
+#: virtualbox
+msgid "fstrim"
+msgstr "fstrim"
+
+#: 0617853e5ab6491cb73d230cb8bc0b08 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:82 images vdi
+#: virtualbox
+msgid ""
+"A Linux utility that sends :term:`TRIM` commands to the storage device for"
+" all unused blocks on a mounted filesystem. Running ``fstrim -av`` trims "
+"all mounted filesystems. A systemd timer (``fstrim.timer``) can run this "
+"weekly. In VirtualBox with :term:`VDI` and proper controller flags, fstrim"
+" reclaims space on the host."
+msgstr ""
+"أداة Linux ترسل أوامر :term:`TRIM` إلى جهاز التخزين لجميع الكتل غير "
+"المستخدمة في نظام ملفات مُركَّب. يؤدي تشغيل ``fstrim -av`` إلى تنفيذ TRIM "
+"على جميع أنظمة الملفات المُركَّبة. ويمكن لمؤقِّت systemd "
+"(``fstrim.timer``) تشغيل ذلك أسبوعيًا. في VirtualBox مع :term:`VDI` "
+"وعلامات وحدة التحكم الصحيحة، يستعيد fstrim المساحة على المضيف."
+
+#: a3b3488a3ae544b0b6480ce5195b5a56 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:175 images vdi
+#: virtualbox
+msgid "GPT"
+msgstr "GPT"
+
+#: 547fa72be47849628d7230b637d2f0a6 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:177 images vdi
+#: virtualbox
+msgid ""
+"GUID Partition Table. A modern partition table format used with "
+":term:`EFI` boot. GPT supports disks larger than 2TB and up to 128 "
+"partitions. Used by the EFI-firmware boxes."
+msgstr ""
+"جدول أقسام GUID (GUID Partition Table). صيغة حديثة لجدول الأقسام تُستخدم "
+"مع الإقلاع عبر :term:`EFI`. يدعم GPT أقراصًا أكبر من 2TB وحتى 128 قسمًا. "
+"تستخدمه الصناديق ذات البرنامج الثابت EFI."
+
+#: and b245eb40b19c4ff2922df0bc0f79d235
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:146 images vdi
+#: virtualbox
+msgid "HCL"
+msgstr "HCL"
+
+#: 02f144a394a148a4adda4a8a5ea4aab9 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:148 images vdi
+#: virtualbox
+msgid ""
+"HashiCorp Configuration Language. The configuration language used by "
+"Packer (and Terraform). Packer templates (``.pkr.hcl``) and variable files"
+" (``.pkrvars.hcl``) are written in HCL. It supports variables, "
+"expressions, blocks, and functions."
+msgstr ""
+"لغة تكوين شركة هاشيكورب. لغة التكوين التي يستخدمها Packer (وتيرافورم). "
+"تُستخدم قوالب Packer (`.pkr.hcl`) وملفات المتغيرات (`.pkrvars.hcl`) "
+"المكتوبة بلغة HCL. تدعم المتغيرات، التعبيرات، الكتل، والدوال."
+
+#: 1f4303a591264b0484bab92d4d4942f6 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:114 images vdi
+#: virtualbox
+msgid "ICH9"
+msgstr "ICH9"
+
+#: 1d32bdd73631463c8a1f79e909a0dd92 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:116 images vdi
+#: virtualbox
+msgid ""
+"Intel I/O Controller Hub 9. A chipset emulated by VirtualBox for the SATA "
+"controller. ICH9 provides AHCI support, which is required for :term:`TRIM`"
+" passthrough and modern disk features."
+msgstr ""
+"Intel I/O Controller Hub 9. مجموعة شرائح يحاكيها VirtualBox لوحدة تحكم "
+"SATA. توفِّر ICH9 دعم AHCI، وهو مطلوب لتمرير :term:`TRIM` ولميزات الأقراص "
+"الحديثة."
+
+#: 9486b9f9c55a4fbb9d195f11af58edcd and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:38 images vdi
+#: virtualbox
+msgid "Kickstart"
+msgstr "Kickstart"
+
+#: 21c892af4f2c42708d4403bb709e9943 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:40 images vdi
+#: virtualbox
+msgid ""
+"An automated installation method for Red Hat-based Linux distributions "
+"(RHEL, CentOS, Rocky Linux, Fedora, AlmaLinux). A kickstart file (``.ks``)"
+" contains all the answers to the installer's questions: disk layout, "
+"package selection, network configuration, user accounts, and post-"
+"installation scripts. Packer serves the kickstart file via HTTP to the VM "
+"during OS installation."
+msgstr ""
+"طريقة تثبيت تلقائية لتوزيعات نظام التشغيل لينكس المستندة إلى Red Hat "
+"(RHEL، CentOS، Rocky Linux، Fedora، AlmaLinux). يحتوي ملف الركستارت "
+"(``.ks``) على جميع الإجابات لأسئلة المثبت: تخطيط القرص، اختيار الحزم، "
+"تكوين الشبكة، حسابات المستخدمين، وبرامج ما بعد التثبيت. يقوم Packer بخدمة "
+"ملف الركستارت عبر HTTP للـ VM أثناء تثبيت نظام التشغيل."
+
+#: and b3744e331f9046d2b6af8fdd64d84f4e
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:170 images vdi
+#: virtualbox
+msgid "MBR"
+msgstr "MBR"
+
+#: 33900a8efa8449d9b54cf5f7bb2a8afe and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:172 images vdi
+#: virtualbox
+msgid ""
+"Master Boot Record. A legacy partition table format used with :term:`BIOS`"
+" boot. MBR supports disks up to 2TB and up to four primary partitions. "
+"Used by the BIOS-firmware boxes."
+msgstr ""
+"سجل الإقلاع الرئيسي (Master Boot Record). صيغة قديمة لجدول الأقسام تُستخدم"
+" مع الإقلاع عبر :term:`BIOS`. يدعم MBR أقراصًا حتى 2TB وحتى أربعة أقسام "
+"أساسية. تستخدمه الصناديق ذات البرنامج الثابت BIOS."
+
+#: a7796154aa0f4212aa9be9ef04a1cdf6 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:209 images vdi
+#: virtualbox
+msgid "NAT"
+msgstr "NAT"
+
+#: 230c62e12f2442d3b2658aedf2c77ccb and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:211 images vdi
+#: virtualbox
+msgid ""
+"Network Address Translation. A networking mode in VirtualBox where the VM "
+"shares the host's IP address for outbound connections. NAT is the default "
+"network mode and provides internet access without exposing the VM on the "
+"local network. Port forwarding can be configured to access VM services "
+"from the host."
+msgstr ""
+"ترجمة عناوين الشبكة (Network Address Translation). وضع شبكة في VirtualBox "
+"يتشارك فيه الجهاز الافتراضي عنوان IP الخاص بالمضيف للاتصالات الصادرة. "
+"يُعدّ NAT وضع الشبكة الافتراضي، ويوفّر الوصول إلى الإنترنت دون كشف الجهاز "
+"الافتراضي على الشبكة المحلية. ويمكن إعداد إعادة توجيه المنافذ للوصول إلى "
+"خدمات الجهاز الافتراضي من المضيف."
+
+#: 93d47630c9fc4ed3b30c47eb47b25f5a and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:216 images vdi
+#: virtualbox
+msgid "NFS"
+msgstr "NFS"
+
+#: 920d75afdc8f47e88a898a4ae2f92956 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:218 images vdi
+#: virtualbox
+msgid ""
+"Network File System. A distributed filesystem protocol that allows sharing"
+" directories between machines. Vagrant can use NFS for synced folders, "
+"though our boxes disable synced folders by default."
+msgstr ""
+"نظام ملفات الشبكة. بروتوكول نظام ملفات موزع يسمح بمشاركة المجلدات بين "
+"الآلات. يمكن لـ Vagrant استخدام NFS للمجلدات المتزامنة، على الرغم من أن "
+"الصناديق لدينا تعطل المجلدات المتزامنة افتراضيًا."
+
+#: 3845f09a877a4e24afa6403ccc0fded6 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:95 images vdi
+#: virtualbox
+msgid "nonrotational"
+msgstr "غير دوراني"
+
+#: 1361dbb73a434e96b3ab153cc96f5651 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:97 images vdi
+#: virtualbox
+msgid ""
+"A SATA controller flag in VirtualBox that tells the guest OS the "
+"underlying storage is not a spinning disk (i.e., it behaves like an SSD). "
+"This hint causes the OS to enable TRIM-related optimizations and skip "
+"unnecessary seek optimizations designed for rotational media."
+msgstr ""
+"علامة لوحدة تحكم SATA في VirtualBox تُخبر نظام تشغيل الضيف بأن وسيط "
+"التخزين الأساسي ليس قرصًا دوّارًا (أي أنه يتصرف كقرص SSD). يدفع هذا "
+"التلميح نظام التشغيل إلى تفعيل التحسينات المتعلقة بـ TRIM وتخطي تحسينات "
+"البحث غير الضرورية المصمَّمة للوسائط الدوّارة."
+
+#: 0bf9548057484000bbf969e7ad9ea40a and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:192 images vdi
+#: virtualbox
+msgid "OUI"
+msgstr "OUI"
+
+#: 6bcb8ae81d6a473aa917f9663575854d and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:194 images vdi
+#: virtualbox
+msgid ""
+"Organizationally Unique Identifier. The first three octets of a MAC "
+"address that identify the manufacturer. VirtualBox uses the OUI "
+"``08:00:27`` for its virtual network adapters."
+msgstr ""
+"معرف فريد تنظيميًا. أول ثلاثة بايتات من عنوان MAC التي تحدد الشركة "
+"المصنعة. يستخدم VirtualBox القيمة \"08:00:27\" لمحول الشبكة الافتراضية "
+"الخاصة به."
+
+#: and df82433a84b64349a24d1538a4a871a7
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:15 images vdi
+#: virtualbox
+msgid "OVA"
+msgstr "OVA"
+
+#: 8dc979d7d7a948f89d2621652e2e26a5 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:17 images vdi
+#: virtualbox
+msgid ""
+"Open Virtual Appliance. A single-file archive (tar) containing all the "
+"files of an :term:`OVF` package. OVA files are convenient for distribution"
+" but are functionally identical to an unpacked OVF directory."
+msgstr ""
+"الجهاز الافتراضي المفتوح. أرشيف ملف واحد (tar) يحتوي على جميع ملفات حزمة "
+":term:`OVF`. ملفات OVA ملائمة للتوزيع ولكنها من الناحية الوظيفية متساوية "
+"مع دليل OVF غير مضغوط."
+
+#: and e6d538efe12143b99878c830e1420b68
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:8 images vdi
+#: virtualbox
+msgid "OVF"
+msgstr "OVF"
+
+#: 0447325ceba544349152854c94ea7ebc and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:10 images vdi
+#: virtualbox
+msgid ""
+"Open Virtualization Format. An open standard for packaging and "
+"distributing virtual machines. An OVF package consists of multiple files: "
+"an ``.ovf`` descriptor (XML), one or more disk images (``.vmdk``), and "
+"optionally a manifest (``.mf``) with checksums. Packer exports VirtualBox "
+"VMs in OVF format before packaging them into Vagrant boxes."
+msgstr ""
+"صيغة التبادل الافتراضية المفتوحة. معيار مفتوح لتغليف وتوزيع الآلات "
+"الافتراضية. يتكون حزمة OVF من ملفات متعددة: ملف وصف ``.ovf`` (XML)، وصور "
+"أقراص واحدة أو أكثر (``.vmdk``)، وملف بيان اختياري (``.mf``) يحتوي على "
+"تجزئة البيانات. يصدر Packer VMs VirtualBox بتنسيق OVF قبل تغليفها في "
+"صناديق Vagrant."
+
+#: 5cb3c6e939394a6ca95c673c2205fd33 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:125 images vdi
+#: virtualbox
+msgid "Packer"
+msgstr "Packer"
+
+#: 6e575d25155b4507ba31001cf3b632ca and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:127 images vdi
+#: virtualbox
+msgid ""
+"An open-source tool by HashiCorp for creating identical machine images for"
+" multiple platforms from a single source configuration. Packer automates "
+"the creation of VirtualBox VMs by booting an ISO, running the installer "
+"with a :term:`Kickstart` or :term:`Preseed` file, executing provisioning "
+"scripts, and exporting the result as a Vagrant box."
+msgstr ""
+"أداة مفتوحة المصدر من HashiCorp لإنشاء صور آلات متطابقة لمنصات متعددة من "
+"تكوين مصدر واحد. يقوم Packer بأتمتة إنشاء أجهزة الكمبيوتر الافتراضية في "
+"VirtualBox عن طريق تشغيل ISO، وتشغيل المثبت مع ملف :term:`Kickstart` أو "
+":term:`Preseed` ، وتنفيذ سكربتات التزويد، وتصدير النتيجة كصندوق Vagrant."
+
+#: 03b81513cae944eaaf6bd3327c4a840b and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:46 images vdi
+#: virtualbox
+msgid "Preseed"
+msgstr "Preseed"
+
+#: 1c9723bf55a54b17b57cfeb8bb6c622d and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:48 images vdi
+#: virtualbox
+msgid ""
+"The Debian/Ubuntu equivalent of :term:`Kickstart`. A preseed file provides"
+" automated answers to the Debian installer (``d-i``) questions. Used for "
+"building Ubuntu boxes in this project's upstream Bento framework."
+msgstr ""
+"المكافئ لـDebian/Ubuntu لـ :term:`Kickstart`. ملف مسبق الإعداد يوفر إجابات"
+" آلية على أسئلة مثبت Debian (``d-i``). يستخدم لبناء صناديق Ubuntu في إطار "
+"عمل Bento الأصلي لهذا المشروع."
+
+#: and d9b9fc0994fb449eb094e47ebb20a59e
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:60 images vdi
+#: virtualbox
+msgid "PXE"
+msgstr "PXE"
+
+#: 6925867e0a6b45869f0f30fb8cfce8a3 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:62 images vdi
+#: virtualbox
+msgid ""
+"Preboot Execution Environment. A standard for booting computers over a "
+"network. PXE uses :term:`DHCP` for IP assignment and :term:`TFTP` to "
+"download a boot image. Packer uses PXE-like boot sequences to deliver "
+"kickstart/preseed URLs to the VM installer."
+msgstr ""
+"بيئة تنفيذ الإقلاع المسبق. معيار لتشغيل الحواسيب عبر الشبكة. يستخدم PXE "
+":term:`DHCP` لتعيين عناوين IP و :term:`TFTP` لتنزيل صورة إقلاع. يستخدم "
+"Packer تسلسلات إقلاع تشبه PXE لتسليم روابط kickstart/preseed إلى مثبت "
+"الجهاز الافتراضي."
+
+#: and ea98bfc089c34e688c0c85b094c71604
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:108 images vdi
+#: virtualbox
+msgid "SATA"
+msgstr "SATA"
+
+#: and d3ffd78ac08e40a2b56f6f1609664432
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:110 images vdi
+#: virtualbox
+msgid ""
+"Serial ATA. A bus interface for connecting storage devices. In VirtualBox,"
+" the SATA controller (emulating an ICH9 or AHCI chipset) connects virtual "
+"disks to the VM. The ``discard`` and ``nonrotational`` flags are set on "
+"individual SATA ports."
+msgstr ""
+"واجهة الحافلة التسلسلية العامة ATA. واجهة لربط أجهزة التخزين. في "
+"VirtualBox، يتصل المتحكم التسلسلي ATA (الذي يحاكي شريحة ICH9 أو AHCI) "
+"بالأقراص الافتراضية إلى الجهاز الافتراضي. يتم تعيين الأعلام \"discard\" و "
+"\"nonrotational\" على المنافذ التسلسلية ATA الفردية."
+
+#: 069f65122d184682a822c35a6162f62a and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:203 images vdi
+#: virtualbox
+msgid "TFTP"
+msgstr "TFTP"
+
+#: 5cc9b93f9b4846d3b8771786e8242843 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:205 images vdi
+#: virtualbox
+msgid ""
+"Trivial File Transfer Protocol. A simple file transfer protocol used in "
+":term:`PXE` boot environments to transfer boot images and configuration "
+"files. Packer's built-in HTTP server serves a similar role, delivering "
+"kickstart files to the VM installer."
+msgstr ""
+"بروتوكول نقل الملفات البسيط. بروتوكول بسيط لنقل الملفات يستخدم في بيئات "
+"إقلاع :term:`PXE` لنقل صور الإقلاع وملفات التكوين. يقوم خادم HTTP المدمج "
+"في Packer بأداء دور مشابه، حيث يقوم بتسليم ملفات بدء التشغيل إلى مثبت "
+"الآلة الافتراضية."
+
+#: and b7570cfa85764db88a6a58eb9ec0e7b6
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:66 images vdi
+#: virtualbox
+msgid "TRIM"
+msgstr "TRIM"
+
+#: and ef8b3711e19c4d2aabe800b70285a99d
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:68 images vdi
+#: virtualbox
+msgid ""
+"A command that allows an operating system to inform the storage device "
+"which blocks of data are no longer in use. In virtual environments, TRIM "
+"(via ``fstrim`` or the ``discard`` mount option) tells the hypervisor that"
+" the guest has freed certain blocks, allowing the host to reclaim the "
+"space in the virtual disk file. Requires :term:`VDI` format and proper "
+"SATA controller flags in VirtualBox."
+msgstr ""
+"أمر يسمح لنظام التشغيل بإعلام جهاز التخزين بأن الكتل التي لم تعد قيد "
+"الاستخدام لم تعد مستخدمة. في البيئات الافتراضية، يخبر TRIM (عبر \"fstrim\""
+" أو خيار التثبيت \"discard\") المشرف الافتراضي بأن الضيف قد حرر بعض الكتل،"
+" مما يسمح للمضيف بإعادة استخدام المساحة في ملف القرص الافتراضي. يتطلب "
+"تنسيق :term:`VDI` وعلم متحكم SATA الصحيح في VirtualBox."
+
+#: 62aff250218b4bad92dabd876f2f7761 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:132 images vdi
+#: virtualbox
+msgid "Vagrant"
+msgstr "Vagrant"
+
+#: 1eb1647af6e542ea8355374a1ff4675c and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:134 images vdi
+#: virtualbox
+msgid ""
+"An open-source tool by HashiCorp for building and managing portable "
+"virtual development environments. Vagrant uses a ``Vagrantfile`` to define"
+" VM configuration and integrates with providers like VirtualBox, VMware, "
+"and libvirt. The boxes produced by this project are consumed by Vagrant."
+msgstr ""
+"أداة مفتوحة المصدر من قبل HashiCorp لبناء وإدارة بيئات تطوير افتراضية "
+"محمولة. يستخدم Vagrant ملف \"Vagrantfile\" لتعريف تكوين الجهاز الافتراضي "
+"ويتكامل مع موفري الخدمة مثل VirtualBox وVMware وlibvirt. يتم استهلاك "
+"الصناديق التي ينتجها هذا المشروع بواسطة Vagrant."
+
+#: and e4a715fb5f9d44d5bf690332f385d44d
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:139 images vdi
+#: virtualbox
+msgid "VBoxManage"
+msgstr "VBoxManage"
+
+#: 7b68e3980cb34676a06338c08fa2569a and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:141 images vdi
+#: virtualbox
+msgid ""
+"The command-line interface for VirtualBox. ``VBoxManage`` can create, "
+"modify, and control VMs and virtual disks. Key commands used in this "
+"project include ``clonemedium`` (VMDK to VDI conversion), "
+"``storageattach`` (attaching disks), ``storagectl`` (controller settings),"
+" and ``modifymedium --compact`` (compacting VDI files)."
+msgstr ""
+"واجهة سطر الأوامر لـ VirtualBox. يمكن لأمر \"VBoxManage\" إنشاء وتعديل "
+"والتحكم في الأجهزة الافتراضية والأقراص الافتراضية. تشمل الأوامر الرئيسية "
+"المستخدمة في هذا المشروع أمر \"clonemedium\" (تحويل VMDK إلى VDI)، وأمر "
+"\"storageattach\" (إرفاق الأقراص)، وأمر \"storagectl\" (إعدادات المتحكم)، "
+"وأمر \"modifymedium --compact\" (تصغير ملفات VDI)."
+
+#: and eb4e84cc0d1f4d1891f6d79678d382f3
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:27 images vdi
+#: virtualbox
+msgid "VDI"
+msgstr "VDI"
+
+#: and de1a0107479c4b3db9b22173bf28d07a
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:29 images vdi
+#: virtualbox
+msgid ""
+"VirtualBox Disk Image. The native disk format for VirtualBox. VDI supports"
+" online compaction (``VBoxManage modifymedium --compact``) and "
+"TRIM/discard passthrough, making it the preferred format for VirtualBox "
+"VMs that need efficient disk space management."
+msgstr ""
+"صورة القرص الافتراضية. تنسيق القرص الأصلي لـ VirtualBox. يدعم VDI التصغير "
+"عبر الإنترنت (``VBoxManage modifymedium --compact``) وتمرير TRIM/التجاهل، "
+"مما يجعله التنسيق المفضل لأجهزة الكمبيوتر الافتراضية في VirtualBox التي "
+"تحتاج إلى إدارة فعالة لمساحة القرص."
+
+#: 4bdaa0c4574440a4a34dbbb66028b2a7 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:33 images vdi
+#: virtualbox
+msgid "VHD"
+msgstr "VHD"
+
+#: 26a2100950164aa5a7babf414b081a14 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:35 images vdi
+#: virtualbox
+msgid ""
+"Virtual Hard Disk. A disk image format developed by Microsoft, used by "
+"Hyper-V and Azure. Not used in this project but commonly encountered in "
+"virtualization contexts."
+msgstr ""
+"القرص الصلب الافتراضي. صيغة صورة قرص طورتها مايكروسوفت، يستخدمها هايبر-ف "
+"وآزور. لا تُستخدم في هذا المشروع ولكن يتم مواجهتها بشكل شائع في سياقات "
+"المحاكاة الافتراضية."
+
+#: 7c634b88063341eea39ea07b6a14a1f7 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:101 images vdi
+#: virtualbox
+msgid "VirtIO"
+msgstr "VirtIO"
+
+#: 2c4bad20e3f44224a0f83ee1a7771fc0 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:103 images vdi
+#: virtualbox
+msgid ""
+"A virtualization standard for network and disk device drivers. VirtIO "
+"drivers are paravirtualized, meaning they are designed specifically for "
+"virtual environments and avoid the overhead of emulating real hardware. "
+"Using VirtIO for disk (``virtio-scsi``) and network controllers provides "
+"better I/O performance than emulated SATA or Intel E1000 adapters."
+msgstr ""
+"معيار افتراضي لمحركات أجهزة الشبكة والقرص. برامج التشغيل VirtIO هي "
+"افتراضية فرعية، مما يعني أنها مصممة خصيصًا للبيئات الافتراضية وتتجنب عبء "
+"محاكاة الأجهزة الفعلية. استخدام VirtIO لمحركات القرص (``virtio-scsi``) "
+"ومحركات التحكم في الشبكة يوفر أداءً أفضل لعمليات الإدخال والإخراج مقارنة "
+"بمحركات SATA المحاكاة أو محولات Intel E1000."
+
+#: 8c5c4adeb1534d6982a18d04acc05259 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:20 images vdi
+#: virtualbox
+msgid "VMDK"
+msgstr "VMDK"
+
+#: 4105599cb1b846fe8fceff3a6a645d78 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:22 images vdi
+#: virtualbox
+msgid ""
+"Virtual Machine Disk. A disk image format originally developed by VMware "
+"and also supported by VirtualBox. VMDK is the default disk format used by "
+"Packer when building VirtualBox images. It does not support online "
+"compaction or TRIM passthrough in VirtualBox, which is why we convert to "
+":term:`VDI`."
+msgstr ""
+"قرص الآلة الافتراضية. صيغة صورة القرص التي تم تطويرها أصلاً بواسطة VMware "
+"وتدعمها أيضًا VirtualBox. VMDK هو تنسيق القرص الافتراضي الذي يستخدمه "
+"Packer عند بناء صور VirtualBox. لا يدعم التضمين عبر الإنترنت أو تمرير TRIM"
+" في VirtualBox، وهذا هو السبب في أننا نقوم بالتحويل إلى :term:`VDI`."
+
+#: 7796aa83802d4f8a863951da226e032a and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:119 images vdi
+#: virtualbox
+msgid "VMSVGA"
+msgstr "VMSVGA"
+
+#: 7767226afc394b3694036f8920ba75f7 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:121 images vdi
+#: virtualbox
+msgid ""
+"A graphics controller type in VirtualBox that emulates a VMware SVGA "
+"adapter. VMSVGA is the recommended graphics controller for Linux guests as"
+" it provides better performance and compatibility than the legacy VBoxVGA "
+"or VBoxSVGA options."
+msgstr ""
+"نوع من وحدات التحكم الرسومية في VirtualBox يحاكي محوّل VMware SVGA. ويُعدّ"
+" VMSVGA وحدة التحكم الرسومية الموصى بها لأنظمة Linux الضيفة، إذ يوفّر "
+"أداءً وتوافقًا أفضل من الخيارين القديمين VBoxVGA و VBoxSVGA."
+
+#: 4ccf2309da7d4ad6975050c8a27f4bf3 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:186 images vdi
+#: virtualbox
+msgid "XFS"
+msgstr "XFS"
+
+#: 2f3cf7e31b30462dae9cf07ff1f00214 and
+#: guides/Packer_folder/bento-main/docs/source/glossary.rst:188 images vdi
+#: virtualbox
+msgid ""
+"A high-performance 64-bit journaling filesystem. XFS is the default "
+"filesystem in RHEL/Rocky Linux. While excellent for production servers, it"
+" does not compact as well as :term:`ext4` in virtual disk images, which is"
+" why our boxes use ext4."
+msgstr ""
+"نظام ملفات عالي الأداء ذو 64 بت مع كتابة يومية. XFS هو نظام الملفات "
+"الافتراضي في RHEL/Rocky Linux. بينما يعتبر ممتازًا لخوادم الإنتاج، فإنه لا"
+" يضغط بشكل جيد مثل :term:`ext4` في صور الأقراص الافتراضية، ولهذا السبب "
+"تستخدم صناديقنا ext4."

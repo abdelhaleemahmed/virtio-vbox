@@ -1,0 +1,131 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 65e17e7f1359478793b27dfcac381ea3 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:2
+#: images vdi virtualbox
+msgid "Verification Checklist"
+msgstr "قائمة مراجعة التحقق"
+
+#: 2df914e2e3774483a8ab060e198c04b0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:4
+#: images vdi virtualbox
+msgid ""
+"Run these checks after every build to confirm the box is correctly "
+"configured."
+msgstr ""
+"قم بتشغيل هذه الفحوصات بعد كل عملية بناء لتأكيد تكوين الصندوق بشكل صحيح."
+
+#: 5108ba886003485bbd85b999063fc43f and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:8
+#: images vdi virtualbox
+msgid "Linux checks (23 items)"
+msgstr "فحوصات Linux (23 عنصرًا)"
+
+#: 17c66a70c20c40cf8811928030861682 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:10
+#: images vdi virtualbox
+msgid "Run these inside the VM after ``vagrant ssh``:"
+msgstr "قم بتنفيذ هذه الأوامر داخل الجهاز الافتراضي بعد الأمر \"vagrant ssh\":"
+
+#: 083f26ea1cc6493a8cd05f56156439c8 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:14
+#: images vdi virtualbox
+msgid "1. Filesystem and disk"
+msgstr "نظام الملفات والقرص"
+
+#: 4b08f2a332114d4d8aeb7dda13fba660 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:41
+#: images vdi virtualbox
+msgid "2. TRIM and discard"
+msgstr "2. قص وتجاهل"
+
+#: 941777680d6345ca89abea177c2f45c2 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:59
+#: images vdi virtualbox
+msgid "3. CLI tools"
+msgstr "أدوات سطر الأوامر"
+
+#: 4302bd5cc8b0445c82d1bd056a39d446 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:109
+#: images vdi virtualbox
+msgid "4. Shell environment"
+msgstr "بيئة الشل"
+
+#: 999808dc27a24e95bb7246beafe128cc and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:124
+#: images vdi virtualbox
+msgid "5. System configuration"
+msgstr "التهيئة النظامية"
+
+#: 65c35a827d0c4e459d14a28a6d81bb71 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:150
+#: images vdi virtualbox
+msgid "Windows checks (3 items)"
+msgstr "فحوصات Windows (3 عناصر)"
+
+#: and f33c4ad3d7214170b17bf07e1550fb63
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:152
+#: images vdi virtualbox
+msgid ""
+"Run these in PowerShell inside the Windows 10 and Windows Server 2022 "
+"boxes:"
+msgstr ""
+"شغّل هذه الأوامر في PowerShell داخل صندوقَي Windows 10 وWindows Server "
+"2022:"
+
+#: 148f2e921be2427486c7664ace848d74 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:169
+#: images vdi virtualbox
+msgid "Quick verification script"
+msgstr "نص سكريبت للتحقق السريع"
+
+#: 9156af8fff12401dbb8e3f419cc0bf42 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:171
+#: images vdi virtualbox
+msgid "Copy and paste this one-liner to run all Linux checks at once:"
+msgstr ""
+"انسخ والصق هذا السطر الواحد لتشغيل جميع فحوصات نظام لينكس مرة واحدة:"
+
+#: and b58a931a600d4cf2aa09f83919d4bce4
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:199
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 17f974c651dc4093981a810d77e96292 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:201
+#: images vdi virtualbox
+msgid ":doc:`/getting-started/quickstart` -- build and test walkthrough"
+msgstr ":doc:`/getting-started/quickstart` -- شرح بناء واختبار"
+
+#: and b915c8249d5a4e4ba13dcc9ae330b455
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:202
+#: images vdi virtualbox
+msgid ":doc:`troubleshooting` -- when checks fail"
+msgstr ":doc:`troubleshooting` -- عند فشل الفحوصات"
+
+#: 577ddafb15744dc5b0f02a872c7f5ed6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/verification-checklist.rst:203
+#: images vdi virtualbox
+msgid ":doc:`/boxes/rocky-linux-9` -- Rocky 9 specific details"
+msgstr ":doc:`/boxes/rocky-linux-9` -- تفاصيل خاصة بـ Rocky 9"

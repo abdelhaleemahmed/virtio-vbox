@@ -1,0 +1,505 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:04+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and e1f68aa256a24a8a9daaee0903e79f38
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:2 images
+#: vdi virtualbox
+msgid "Windows 10"
+msgstr "Windows 10"
+
+#: a878edbfbea743d695a0321bc607d5b1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:4 images
+#: vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0) -- "
+"``windows-10-x86_64.virtualbox.box`` (6.4 GB), Windows 10 Enterprise LTSC "
+"2021."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0) -- ``windows-10-x86_64.virtualbox.box``"
+" (6.4 GB)، Windows 10 Enterprise LTSC 2021."
+
+#: 6e46d51a363c44ff84baf7fdce72573c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:9 images
+#: vdi virtualbox
+msgid ""
+"This box is **not published**. Microsoft's licence does not allow "
+"redistributing pre-built Windows images, so you must build it yourself "
+"from the templates, using your own Windows 10 Enterprise LTSC 2021 "
+"installation media."
+msgstr ""
+"هذا الصندوق **غير منشور**. لا يسمح ترخيص Microsoft بإعادة توزيع صور "
+"Windows المبنية مسبقًا، لذا عليك بناؤه بنفسك من القوالب باستخدام وسائط "
+"تثبيت Windows 10 Enterprise LTSC 2021 الخاصة بك."
+
+#: 2a57a7d3679b417abc5e74b187a7a145 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:15
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 0ea6d692fed8476ea08b6622ec838272 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:17
+#: images vdi virtualbox
+msgid ""
+"The box uses Windows 10 Enterprise LTSC 2021 (21H2, build 19044), the "
+"long-term servicing channel release, which receives security updates until"
+" January 2027 and has no Microsoft Store/UWP app churn. The installation "
+"is unattended through "
+"``packer_templates/win_answer_files/10/Autounattend.xml``; provisioning "
+"uses the upstream Bento PowerShell scripts."
+msgstr ""
+"يستخدم الصندوق Windows 10 Enterprise LTSC 2021 (21H2، البناء 19044)، وهو "
+"إصدار قناة الخدمة طويلة الأمد الذي يتلقى تحديثات الأمان حتى يناير 2027 ولا"
+" يتضمن تقلّبات تطبيقات Microsoft Store/UWP. يتم التثبيت دون مراقبة عبر "
+"``packer_templates/win_answer_files/10/Autounattend.xml`` ؛ وتستخدم "
+"التهيئة سكربتات PowerShell الخاصة بمشروع Bento الأصلي."
+
+#: and e07a91a7b26242f3b76cf752d0fabedf
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:25
+#: images vdi virtualbox
+msgid "Specifications"
+msgstr "المواصفات"
+
+#: and df037190df3548199efb845e2d0e2d73
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:31
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: 6b3911da004345d58af14d9d8a55d830 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:32
+#: images vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: 03f7f478e77647f8bf58450f863b5043 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:33
+#: images vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: 4c6d21f9e2ec472b93db7398ef71ccfa and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:34
+#: images vdi virtualbox
+msgid "Windows 10 Enterprise LTSC 2021 (en-US, x64)"
+msgstr "Windows 10 Enterprise LTSC 2021 (en-US، x64)"
+
+#: and fc54f5cbdb36435d96acbeac3749df3a
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:35
+#: images vdi virtualbox
+msgid "Image name"
+msgstr "اسم الصورة"
+
+#: and b5dd1419eaba4eeaa9980d34c5b1a4ca
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:36
+#: images vdi virtualbox
+msgid "``Windows 10 Enterprise LTSC 2021``"
+msgstr "``Windows 10 Enterprise LTSC 2021``"
+
+#: and da1ece76769b42d6bb59e51ad20bdf88
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:37
+#: images vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: 4e1a1902b7b447e5886537edebb838a6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:38
+#: images vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: and f7fe87c74e9948f29cf606e18d65a1c7
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:39
+#: images vdi virtualbox
+msgid "Boot mode"
+msgstr "الوضع الإقلاع"
+
+#: a0fa3365b2234d5188ebc66f18670135 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:40
+#: images vdi virtualbox
+msgid "EFI"
+msgstr "EFI"
+
+#: 1284977753384bf89ded5417010256c3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:41
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: and e3f502f05cea4469ac9f5ec9dcfba2e8
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:42
+#: images vdi virtualbox
+msgid "NTFS (GPT: EFI 500 MB + MSR 128 MB + Windows)"
+msgstr "NTFS (GPT: EFI 500 MB + MSR 128 MB + Windows)"
+
+#: 2dbc90b8fc7849049ca198536b160b55 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:43
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: and f8cf927f73a140328227eea9b0effc8c
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:44
+#: images vdi virtualbox
+msgid "128 GB (131072 MB)"
+msgstr "128 جيجابايت (131072 ميجابايت)"
+
+#: 7f41d8c183c44037bef8b882b9ac6445 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:45
+#: images vdi virtualbox
+msgid "RAM"
+msgstr "ذاكرة الوصول العشوائي"
+
+#: 17e936396dd344e7a1a6b9ff259306d6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:46
+#: images vdi virtualbox
+msgid "4096 MB (4 GB)"
+msgstr "4096 ميجابايت (4 جيجابايت)"
+
+#: and e381d295e81144078494fc2cd0d047d3
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:47
+#: images vdi virtualbox
+msgid "CPUs"
+msgstr "معالجات"
+
+#: and babf24ec3fac47a9accd92226d01899a
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:48
+#: images vdi virtualbox
+msgid "2"
+msgstr "2"
+
+#: and bf4a005e80754521b8aa3f7209a8efbe
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:49
+#: images vdi virtualbox
+msgid "Disk controller"
+msgstr "المتحكم بالقرص"
+
+#: 800f2447446243e8aca162b46d8b90ce and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:50
+#: images vdi virtualbox
+msgid "SATA (Windows has no VirtIO storage driver out of the box)"
+msgstr "SATA (لا يتضمن Windows برنامج تشغيل تخزين VirtIO افتراضيًا)"
+
+#: a4525b7e67e94da29947531cf846288a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:51
+#: images vdi virtualbox
+msgid "Communicator"
+msgstr "مترجم"
+
+#: 8e9775e411a14bc9ab5a60b5735b7540 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:52
+#: images vdi virtualbox
+msgid "WinRM"
+msgstr "WinRM"
+
+#: 5a24a0956eae4ed2955b50b7c3f995e9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:53
+#: images vdi virtualbox
+msgid "Box size"
+msgstr "حجم الصندوق"
+
+#: 437ccdbcc6894f3592c2673c5ae90b81 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:54
+#: images vdi virtualbox
+msgid "6.4 GB"
+msgstr "6.4 GB"
+
+#: 69b455e06b014a1cafbd9054d64064de and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:55
+#: images vdi virtualbox
+msgid "Published"
+msgstr "منشور"
+
+#: 5dc7328506e8474b876adfd7410c75e7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:56
+#: images vdi virtualbox
+msgid "No -- build it yourself (licensing)"
+msgstr "لا -- ابنه بنفسك (لأسباب الترخيص)"
+
+#: 23f82639c09c40f7a026b0c52b50c63a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:60
+#: images vdi virtualbox
+msgid "Activation"
+msgstr "التفعيل"
+
+#: 6b4ac5a77d444c3297ca9aa95980a45a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:62
+#: images vdi virtualbox
+msgid ""
+"The answer file sets the public Windows 10 Enterprise LTSC 2021 KMS client"
+" setup key (GVLK) ``M7XTQ-FN8P6-TTKYV-9D4CC-J462D``. It lets the "
+"unattended installation proceed on volume media without a product-key "
+"prompt; the installed system still needs to be activated by your own KMS "
+"host or MAK."
+msgstr ""
+"يضبط ملف الإجابة مفتاح إعداد عميل KMS العام (GVLK) الخاص بـ Windows 10 "
+"Enterprise LTSC 2021 ``M7XTQ-FN8P6-TTKYV-9D4CC-J462D``. يتيح ذلك للتثبيت "
+"غير المراقَب المتابعة على وسائط الترخيص الجماعي دون طلب مفتاح المنتج؛ لكن "
+"النظام المثبَّت لا يزال بحاجة إلى التفعيل عبر مضيف KMS أو مفتاح MAK خاص "
+"بك."
+
+#: and eaad624a5cef481582bb95807b0e627b
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:69
+#: images vdi virtualbox
+msgid "Key differences from the Linux boxes"
+msgstr "الاختلافات الرئيسية عن صناديق Linux"
+
+#: 9d8f26a06f924ef5b5972b831f0e0540 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:71
+#: images vdi virtualbox
+msgid ""
+"**No VDI conversion**: the box uses ``vagrantfile-windows.template``, "
+"which has no conversion trigger; the disk stays VMDK on the SATA "
+"controller."
+msgstr ""
+"**دون تحويل إلى VDI**: يستخدم الصندوق ``vagrantfile-windows.template`` ، "
+"الذي لا يحتوي على مُحفِّز تحويل؛ ويبقى القرص بصيغة VMDK على وحدة تحكم "
+"SATA."
+
+#: and f80bfd978b93463585d543972048375e
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:73
+#: images vdi virtualbox
+msgid "**No fstrim**: Windows uses ``Optimize-Volume`` for TRIM."
+msgstr ""
+"**دون fstrim**: يستخدم Windows الأمر ``Optimize-Volume`` لتنفيذ TRIM."
+
+#: 727018903ae943c9a019221231217bfb and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:74
+#: images vdi virtualbox
+msgid ""
+"**No shell environment customization**: the Linux shell setup does not "
+"apply."
+msgstr "**دون تخصيص لبيئة الصدفة**: لا ينطبق إعداد الصدفة الخاص بـ Linux."
+
+#: and cd42f4e8aa73446d876cc0c1bfbf6ff6
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:75
+#: images vdi virtualbox
+msgid ""
+"**Larger box, longer build**: Windows Updates and the cleanup steps make "
+"the build take hours rather than minutes."
+msgstr ""
+"**صندوق أكبر وبناء أطول**: تجعل تحديثات Windows وخطوات التنظيف البناء "
+"يستغرق ساعات بدلًا من دقائق."
+
+#: 40dcc93ab0fa4295a9ee8b3b0dddc476 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:80
+#: images vdi virtualbox
+msgid "Provisioning scripts"
+msgstr "سكربتات التهيئة"
+
+#: ac81e0ed987a4f8ab10f50a331587ef5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:82
+#: images vdi virtualbox
+msgid "The Windows provisioning chain in ``pkr-builder.pkr.hcl`` runs:"
+msgstr "تُشغِّل سلسلة تهيئة Windows في ``pkr-builder.pkr.hcl`` ما يلي:"
+
+#: 7b5f851b3d344cd7a6bdf52fe9dbd167 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:84
+#: images vdi virtualbox
+msgid "``provision.ps1`` -- initial system configuration"
+msgstr "``provision.ps1`` -- التهيئة الأولية للنظام"
+
+#: 0ac744da29d446c0b5c143d3be03fa29 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:85
+#: images vdi virtualbox
+msgid "``remove-one-drive-and-teams.ps1`` -- remove OneDrive and Teams"
+msgstr "``remove-one-drive-and-teams.ps1`` -- إزالة OneDrive وTeams"
+
+#: 52a841970b594718bbfce22891e1a9db and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:86
+#: images vdi virtualbox
+msgid "``remove-apps.ps1`` -- remove Windows Store apps"
+msgstr "``remove-apps.ps1`` -- إزالة تطبيقات Windows Store"
+
+#: 6cf17c6390234702aaec53e877220402 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:87
+#: images vdi virtualbox
+msgid "``remove-capabilities.ps1`` -- remove optional capabilities"
+msgstr "``remove-capabilities.ps1`` -- إزالة القدرات الاختيارية"
+
+#: 7afea8257cfd4f749f3e53a3e087b23b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:88
+#: images vdi virtualbox
+msgid "``remove-features.ps1`` -- remove Windows features"
+msgstr "``remove-features.ps1`` -- إزالة ميزات Windows"
+
+#: and e042dbe6fc7349b397c57f6938cdcfd3
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:89
+#: images vdi virtualbox
+msgid "Windows Update (``rgl/windows-update`` provisioner), with restarts"
+msgstr ""
+"Windows Update (أداة التهيئة ``rgl/windows-update``)، مع عمليات إعادة "
+"التشغيل"
+
+#: a5a49a8d3e684c08a219f541083a9366 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:90
+#: images vdi virtualbox
+msgid "``configure-power.ps1`` -- power settings for VMs"
+msgstr "``configure-power.ps1`` -- إعدادات الطاقة للأجهزة الافتراضية"
+
+#: 5cdaafae71cb45359301a51c1edf8b31 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:91
+#: images vdi virtualbox
+msgid "``disable-windows-uac.ps1`` -- disable User Account Control"
+msgstr "``disable-windows-uac.ps1`` -- تعطيل التحكم في حساب المستخدم (UAC)"
+
+#: 511244454597411893ccd70e59d14dc3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:92
+#: images vdi virtualbox
+msgid "``disable-system-restore.ps1`` -- disable System Restore"
+msgstr "\"disable-system-restore.ps1\" -- تعطيل استعادة النظام"
+
+#: 52828357e6eb4b46ac19e5a028a6017b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:93
+#: images vdi virtualbox
+msgid "``disable-screensaver.ps1`` -- disable screensaver"
+msgstr "\"disable-screensaver.ps1\" - تعطيل شاشة التوقف"
+
+#: and e25fc852012041b1ad89d3c235afa9a7
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:94
+#: images vdi virtualbox
+msgid "``ui-tweaks.ps1`` -- Explorer and UI settings"
+msgstr "``ui-tweaks.ps1`` -- إعدادات المستكشف (Explorer) وواجهة المستخدم"
+
+#: 2fe34e174e1a41d9a5ec7ed99ce7d887 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:95
+#: images vdi virtualbox
+msgid "``disable-windows-updates.ps1`` -- disable automatic updates"
+msgstr "``disable-windows-updates.ps1`` -- تعطيل التحديثات التلقائية"
+
+#: and d5fa2e75810f462abe8ac78bd8d39261
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:96
+#: images vdi virtualbox
+msgid "``disable-windows-defender.ps1`` -- disable Defender"
+msgstr "``disable-windows-defender.ps1`` -- تعطيل Defender"
+
+#: 0da7df013da94a3a830b2886dac504ed and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:97
+#: images vdi virtualbox
+msgid "``enable-remote-desktop.ps1`` -- enable RDP"
+msgstr "``enable-remote-desktop.ps1`` -- تفعيل RDP"
+
+#: and c67c4e48670b4b919425cfdfe2c48168
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:98
+#: images vdi virtualbox
+msgid "``enable-file-sharing.ps1`` -- enable file sharing"
+msgstr "``enable-file-sharing.ps1`` -- تفعيل مشاركة الملفات"
+
+#: 0f235d164c3445dd90a4dcd4042aed34 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:99
+#: images vdi virtualbox
+msgid "``eject-media.ps1`` -- eject the installation media"
+msgstr "``eject-media.ps1`` -- إخراج وسائط التثبيت"
+
+#: 2d9bb660e1514778a701926cff4c15d5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:100
+#: images vdi virtualbox
+msgid ""
+"``cleanup.ps1`` -- disk cleanup (CleanMgr on workstation editions) and "
+"DISM component cleanup"
+msgstr ""
+"``cleanup.ps1`` -- تنظيف القرص (CleanMgr في إصدارات محطات العمل) وتنظيف "
+"مكونات DISM"
+
+#: 3fb0e6024eca441c8a375351488dd174 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:102
+#: images vdi virtualbox
+msgid "``optimize.ps1`` -- CompactOS and volume optimization"
+msgstr "``optimize.ps1`` -- CompactOS وتحسين وحدة التخزين"
+
+#: 9c4bd282319b4655a6d399c479a6c113 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:106
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: 8637961e378e43fea8ff1daab8c12880 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:108
+#: images vdi virtualbox
+msgid ""
+"Copy the ISO to a path without spaces or brackets (Packer's URL parser "
+"does not accept them), then point the build at it. The answer file is "
+"delivered on a CD that Packer creates with ``oscdimg`` from the Windows "
+"ADK Deployment Tools, so ``oscdimg`` must be on ``PATH``:"
+msgstr ""
+"انسخ ملف ISO إلى مسار لا يحتوي على مسافات أو أقواس (لا يقبلها محلّل عناوين"
+" URL في Packer)، ثم وجّه البناء إليه. يُسلَّم ملف الإجابة على قرص مضغوط "
+"ينشئه Packer باستخدام ``oscdimg`` من أدوات النشر (Deployment Tools) في "
+"Windows ADK، لذا يجب أن يكون ``oscdimg`` ضمن ``PATH``:"
+
+#: 39949b029504460cbb12e5d13e5e6c86 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:123
+#: images vdi virtualbox
+msgid ""
+"The wrapper ``build-scripts/windows-10-x86_64-virtualbox-build.sh`` "
+"encodes the same command."
+msgstr ""
+"يُجسِّد السكربت المغلِّف ``build-scripts/windows-10-x86_64-virtualbox-"
+"build.sh`` الأمر نفسه."
+
+#: 19a5f59dad44494ca9f9fbc63d3ae048 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:125
+#: images vdi virtualbox
+msgid ""
+"**Without the Windows ADK**: ``build-scripts/windows-10-x86_64-virtualbox-"
+"build-noadk.sh`` builds the answer-file ISO with ``tools/New-"
+"AnswerIso.ps1`` (IMAPI2, built into Windows) and layers "
+"``os_pkrvars/windows/windows-10-x86_64-noadk-overlay.pkrvars.hcl`` on top "
+"of the normal pkrvars. The overlay disables ``cd_files`` and attaches the "
+"generated ISO through ``vboxmanage`` instead."
+msgstr ""
+"**دون Windows ADK**: يبني ``build-scripts/windows-10-x86_64-virtualbox-"
+"build-noadk.sh`` ملف ISO الخاص بملف الإجابة باستخدام ``tools/New-"
+"AnswerIso.ps1`` (IMAPI2، المدمج في Windows) ويضيف "
+"``os_pkrvars/windows/windows-10-x86_64-noadk-overlay.pkrvars.hcl`` كطبقة "
+"فوق ملف pkrvars العادي. تعطّل هذه الطبقة ``cd_files`` وتُرفق ملف ISO "
+"المُنشأ عبر ``vboxmanage`` بدلًا من ذلك."
+
+#: and de26e115c10541d49e5881bb2a131792
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:131
+#: images vdi virtualbox
+msgid "Then add the box locally:"
+msgstr "ثم أضف الصندوق محليًا:"
+
+#: 552840112e154a66a91e2e914bc5bb46 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:139
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and c55fe7ddb9ea4e128cc294a22f6a4847
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:141
+#: images vdi virtualbox
+msgid ":doc:`windows-server-2022` -- Windows Server 2022 box"
+msgstr ":doc:`windows-server-2022` -- صندوق Windows Server 2022"
+
+#: 02f240e606d145daaeb914b8562f5cc4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:142
+#: images vdi virtualbox
+msgid ":doc:`windows-11` -- planned Windows 11 box"
+msgstr ":doc:`windows-11` -- علبة الWindows 11 المخطط لها"
+
+#: a950c28611c7409ca632d2c5f177ca24 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-10.rst:143
+#: images vdi virtualbox
+msgid ":doc:`/templates/packer-builder` -- Windows provisioner chain"
+msgstr ":doc:`/templates/packer-builder` -- سلسلة موفر Windows"

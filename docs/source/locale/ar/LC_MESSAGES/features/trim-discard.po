@@ -1,0 +1,273 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/features/trim-discard.rst:2
+msgid "TRIM and Discard Support"
+msgstr "دعم القص والتجاهل"
+
+#: ../../source/features/trim-discard.rst:4
+msgid ""
+"This project configures end-to-end TRIM support so that when files are "
+"deleted inside the guest VM, the VDI file on the host shrinks "
+"automatically."
+msgstr ""
+"يعد هذا المشروع دعمًا كاملاً لـ TRIM بحيث عندما يتم حذف الملفات داخل "
+"الجهاز الافتراضي الضيف، يتقلص ملف VDI على المضيف تلقائيًا."
+
+#: ../../source/features/trim-discard.rst:9
+msgid "What is TRIM?"
+msgstr "ما هو تقليم؟"
+
+#: ../../source/features/trim-discard.rst:11
+msgid ""
+"TRIM is a command that tells a storage device which data blocks are no "
+"longer in use. On physical SSDs, TRIM allows the drive controller to erase"
+" unused blocks proactively, improving write performance. In virtual "
+"machines, TRIM tells the hypervisor to release the corresponding space in "
+"the virtual disk file."
+msgstr ""
+"TRIM هو أمر يُبلغ جهاز التخزين عن الكتل التي لم تعد قيد الاستخدام. في "
+"أقراص SSD الفعلية، يسمح TRIM لوحدة التحكم في القرص بمسح الكتل غير "
+"المستخدمة بشكل استباقي، مما يحسن أداء الكتابة. في الآلات الافتراضية، يخبر "
+"TRIM المشرف الافتراضي بتحرير المساحة المقابلة في ملف القرص الافتراضي."
+
+#: ../../source/features/trim-discard.rst:16
+msgid ""
+"Without TRIM, a 64 GB virtual disk file will grow toward 64 GB over time "
+"as blocks are written, even if files are later deleted. The hypervisor has"
+" no way to know which blocks are free. With TRIM, the virtual disk file "
+"stays close to the actual used space."
+msgstr ""
+"مع عدم استخدام TRIM، سيتزايد حجم ملف القرص الافتراضي 64 جيجابايت بمرور "
+"الوقت بينما يتم كتابة الكتل، حتى لو تم حذف الملفات لاحقًا. لا يستطيع "
+"المشرف الافتراضي معرفة أي الكتل فارغة. باستخدام TRIM، يظل ملف القرص "
+"الافتراضي قريبًا من المساحة المستخدمة الفعلية."
+
+#: ../../source/features/trim-discard.rst:22
+msgid "Three-layer TRIM stack"
+msgstr "ثلاث طبقات من كومة TRIM"
+
+#: ../../source/features/trim-discard.rst:24
+msgid "TRIM must be configured at three layers:"
+msgstr "يجب تكوين TRIM على ثلاثة طبقات:"
+
+#: ../../source/features/trim-discard.rst:43
+msgid "Layer 1: Guest -- fstrim.timer"
+msgstr "الطبقة الأولى: الضيف -- fstrim.timer"
+
+#: ../../source/features/trim-discard.rst:45
+msgid "The ``cleanup_dnf.sh`` script enables the systemd timer:"
+msgstr "يفعّل السكربت ``cleanup_dnf.sh`` مؤقِّت systemd:"
+
+#: ../../source/features/trim-discard.rst:51
+msgid ""
+"This timer runs ``fstrim`` on all mounted filesystems once a week. You can"
+" also run it manually:"
+msgstr ""
+"يشغّل هذا المؤقِّت ``fstrim`` على جميع أنظمة الملفات المركَّبة مرة واحدة "
+"أسبوعيًا. ويمكنك أيضًا تشغيله يدويًا:"
+
+#: ../../source/features/trim-discard.rst:58
+msgid "Expected output:"
+msgstr "المخرجات المتوقعة:"
+
+#: ../../source/features/trim-discard.rst:64
+msgid ""
+"The number reported is the amount of space freed. On a fresh VM, this will"
+" be close to (disk size minus used space)."
+msgstr ""
+"العدد المبلغ هو مقدار المساحة المفرغة. في جهاز افتراضي جديد، سيكون هذا "
+"قريبًا من (حجم القرص ناقص المساحة المستخدمة)."
+
+#: ../../source/features/trim-discard.rst:69
+msgid "Layer 2: VirtualBox -- discard and nonrotational"
+msgstr "الطبقة 2: VirtualBox - تجاهل وغير دوراني"
+
+#: ../../source/features/trim-discard.rst:71
+msgid ""
+"The VDI conversion trigger (see :doc:`vdi-conversion`) sets two flags when"
+" attaching the disk:"
+msgstr ""
+"المُحفِّز لتحويل واجهة سطح المكتب الافتراضية (انظر :doc:`vdi-conversion`) "
+"يقوم بتعيين علامتين عند إرفاق القرص:"
+
+#: ../../source/features/trim-discard.rst:79
+msgid "**--discard on**"
+msgstr "**--تجاهل على**"
+
+#: ../../source/features/trim-discard.rst:81
+msgid ""
+"Enables VirtualBox to process TRIM commands from the guest. When the guest"
+" sends an UNMAP command (the SCSI equivalent of TRIM), VirtualBox marks "
+"the corresponding blocks in the VDI file as free. On VDI format, these "
+"blocks are actually released back to the host filesystem."
+msgstr ""
+"يمكّن VirtualBox من معالجة أوامر TRIM من الضيف. عندما يرسل الضيف أمرًا "
+"UNMAP (ما يعادله SCSI لأوامر TRIM)، يقوم VirtualBox بوضع علامة على الكتل "
+"المقابلة في ملف VDI كمحررة. على تنسيق VDI، يتم بالفعل تحرير هذه الكتل مرة "
+"أخرى إلى نظام الملفات المضيف."
+
+#: ../../source/features/trim-discard.rst:87
+msgid ""
+"The ``--discard`` flag only works with **VDI** format. VMDK does not "
+"support discard in VirtualBox. This is the primary reason for the VMDK-to-"
+"VDI conversion."
+msgstr ""
+"لا تعمل العلامة ``--discard`` إلا مع صيغة **VDI**. إذ لا يدعم VMDK خاصية "
+"discard في VirtualBox. وهذا هو السبب الرئيسي للتحويل من VMDK إلى VDI."
+
+#: ../../source/features/trim-discard.rst:90
+msgid "**--nonrotational on**"
+msgstr "--nonrotational على"
+
+#: ../../source/features/trim-discard.rst:92
+msgid ""
+"Tells the guest OS that the underlying storage is non-rotational (SSD-"
+"like). This has two effects:"
+msgstr ""
+"يُخبر نظام تشغيل الضيف بأن وحدة التخزين الأساسية غير دوّارة (شبيهة بـ "
+"SSD). ولهذا أثران:"
+
+#: ../../source/features/trim-discard.rst:95
+msgid ""
+"The Linux kernel uses the ``none`` or ``mq-deadline`` I/O scheduler "
+"instead of ``bfq`` or ``cfq``, which is more efficient for non-rotational "
+"media."
+msgstr ""
+"يستخدم نواة لينكس مجدول الإدخال والإخراج \"none\" أو \"mq-deadline\" بدلاً"
+" من \"bfq\" أو \"cfq\"، وهو أكثر كفاءة لوسائط غير الدورانية."
+
+#: ../../source/features/trim-discard.rst:97
+msgid "The kernel enables TRIM-related optimizations."
+msgstr "النواة تمكن التحسينات المتعلقة بـ TRIM."
+
+#: ../../source/features/trim-discard.rst:99
+msgid "You can verify this inside the guest:"
+msgstr "يمكنك التحقق من ذلك داخل الضيف:"
+
+#: ../../source/features/trim-discard.rst:111
+msgid "Layer 3: Host -- VDI file behavior"
+msgstr "الطبقة 3: المضيف -- سلوك ملف VDI"
+
+#: ../../source/features/trim-discard.rst:113
+msgid "When all three layers are configured:"
+msgstr "عندما يتم تكوين جميع الطبقات الثلاث:"
+
+#: ../../source/features/trim-discard.rst:115
+msgid ""
+"The guest runs ``fstrim /`` (either manually or via the weekly timer)."
+msgstr "يقوم الضيف بتنفيذ الأمر \"fstrim /\" إما يدويًا أو عبر المؤقت الأسبوعي."
+
+#: ../../source/features/trim-discard.rst:116
+msgid "The kernel sends UNMAP commands to the VirtIO block device."
+msgstr "النواة ترسل أوامر UNMAP إلى جهاز الكتلة VirtIO."
+
+#: ../../source/features/trim-discard.rst:117
+msgid ""
+"VirtualBox receives the UNMAP and marks the blocks in the VDI as free."
+msgstr "VirtualBox يستقبل أمر UNMAP ويضع علامة على الكتل في الـVDI كمحررة."
+
+#: ../../source/features/trim-discard.rst:118
+msgid "The VDI file shrinks (or at least does not grow for those blocks)."
+msgstr "يتقلّص ملف VDI (أو على الأقل لا يكبر بسبب تلك الكتل)."
+
+#: ../../source/features/trim-discard.rst:120
+msgid "You can observe this on the host:"
+msgstr "يمكنك ملاحظة ذلك على المضيف:"
+
+#: ../../source/features/trim-discard.rst:132
+msgid "Why not mount with discard option?"
+msgstr "لماذا لا تركب مع خيار تجاهل الكتل؟"
+
+#: ../../source/features/trim-discard.rst:134
+msgid ""
+"Some guides suggest mounting filesystems with the ``discard`` mount option"
+" in ``/etc/fstab``. This sends TRIM commands inline with every delete "
+"operation. We do **not** use this approach because:"
+msgstr ""
+"بعض الأدلة تقترح تثبيت أنظمة الملفات باستخدام خيار التثبيت \"discard\" في "
+"\"/etc/fstab\". هذا يرسل أوامر TRIM مدمجة مع كل عملية حذف. نحن لا نستخدم "
+"هذه الطريقة لأنها:"
+
+#: ../../source/features/trim-discard.rst:138
+msgid ""
+"**Performance impact**: inline TRIM adds latency to every file deletion."
+msgstr "التأثير على الأداء: يضيف TRIM في الخط تأخيرًا لكل عملية حذف ملف."
+
+#: ../../source/features/trim-discard.rst:139
+msgid ""
+"**fstrim.timer is sufficient**: batching TRIM operations weekly has "
+"negligible impact on disk growth and avoids the performance penalty."
+msgstr ""
+"**التوقيت fstrim كافٍ**: تجميع عمليات TRIM أسبوعيًا له تأثير ضئيل على نمو "
+"القرص ويتجنب عقوبة الأداء."
+
+#: ../../source/features/trim-discard.rst:141
+msgid ""
+"**Compatibility**: ``fstrim.timer`` works with all filesystem types and "
+"storage controllers."
+msgstr ""
+"**التوافق**: يعمل ``fstrim.timer`` مع جميع أنواع أنظمة الملفات ومتحكمات "
+"التخزين."
+
+#: ../../source/features/trim-discard.rst:143
+msgid ""
+"The ``fstrim.timer`` approach is recommended by Red Hat, SUSE, and the "
+"VirtualBox documentation."
+msgstr ""
+"يوصى باستخدام نهج ``fstrim.timer`` من قبل Red Hat وSUSE ووثائق VirtualBox."
+
+#: ../../source/features/trim-discard.rst:147
+msgid "Verifying TRIM works"
+msgstr "التحقق من عمل TRIM"
+
+#: ../../source/features/trim-discard.rst:149
+msgid "Complete verification procedure:"
+msgstr "إجراء التحقق الكامل:"
+
+#: ../../source/features/trim-discard.rst:171
+msgid ""
+"The VDI file size may not decrease immediately on all host filesystems. "
+"NTFS (Windows) and ext4 (Linux) handle this well. The key indicator is "
+"that the VDI does not permanently grow by 1 GB after the test."
+msgstr ""
+"قد لا ينخفض حجم ملف VDI على الفور في جميع أنظمة الملفات المضيفة. يتعامل "
+"نظام NTFS (Windows) وext4 (لينكس) مع هذا الأمر بشكل جيد. المؤشر الرئيسي هو"
+" أن VDI لا ينمو دائمًا بمقدار 1 جيجابايت بعد الاختبار."
+
+#: ../../source/features/trim-discard.rst:177
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/features/trim-discard.rst:179
+msgid ":doc:`vdi-conversion` -- how the VDI disk is created"
+msgstr ":doc:`vdi-conversion` -- كيف يتم إنشاء القرص VDI"
+
+#: ../../source/features/trim-discard.rst:180
+msgid ""
+":doc:`/background/trim-how-it-works` -- deep dive into the TRIM protocol"
+msgstr ":doc:`/background/trim-how-it-works` -- غوص عميق في بروتوكول TRIM"
+
+#: ../../source/features/trim-discard.rst:181
+msgid ":doc:`/background/vdi-vs-vmdk` -- why VDI is needed for discard"
+msgstr ""
+":doc:`/background/vdi-vs-vmdk` -- لماذا يلزم استخدام VDI للتخلص من الكتل"

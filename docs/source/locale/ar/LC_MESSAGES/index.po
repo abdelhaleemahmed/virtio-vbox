@@ -1,0 +1,122 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:14 images vdi
+#: virtualbox
+msgid "Getting Started"
+msgstr "البدء"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:23 images vdi
+#: virtualbox
+msgid "Architecture"
+msgstr "البنية المعمارية"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:32 images vdi
+#: virtualbox
+msgid "Packer Templates"
+msgstr "قوالب المعبئ"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:44 images vdi
+#: virtualbox
+msgid "Provisioning Scripts"
+msgstr "سكربتات التزويد"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:56 images vdi
+#: virtualbox
+msgid "Available Boxes"
+msgstr "الصناديق المتاحة"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:72 images vdi
+#: virtualbox
+msgid "Features"
+msgstr "ميزات"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:83 images vdi
+#: virtualbox
+msgid "Technical Background"
+msgstr "خلفية فنية"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:92 images vdi
+#: virtualbox
+msgid "Reference"
+msgstr "المرجع"
+
+#: and guides/Packer_folder/bento-main/docs/source/index.rst:106 images vdi
+#: virtualbox
+msgid "Additional Resources"
+msgstr "موارد إضافية"
+
+#: and c55ecae799d74a5bac963da08ebcefba
+#: guides/Packer_folder/bento-main/docs/source/index.rst:2 images vdi
+#: virtualbox
+msgid "virtio-vbox"
+msgstr "virtio-vbox"
+
+#: 0486c3aed8ca4566bc3070c3bc748809 and
+#: guides/Packer_folder/bento-main/docs/source/index.rst:4 images vdi
+#: virtualbox
+msgid ""
+"Vagrant boxes for VirtualBox, built with Packer from Chef's `Bento "
+"<https://github.com/chef/bento>`_ templates (Apache 2.0). Each box uses a "
+"VirtIO disk controller, an ext4 root filesystem, TRIM/discard support, and"
+" a set of modern CLI tools, and converts its disk from VMDK to VDI on the "
+"first ``vagrant up`` -- ready for DevOps lab environments."
+msgstr ""
+"صناديق Vagrant لـ VirtualBox، مبنية باستخدام Packer من قوالب `Bento "
+"<https://github.com/chef/bento>`_ الخاصة بـ Chef (Apache 2.0). يستخدم كل "
+"صندوق وحدة تحكم قرص VirtIO، ونظام ملفات جذري ext4، ودعم TRIM/discard، "
+"ومجموعة من أدوات سطر الأوامر الحديثة، ويحوّل قرصه من VMDK إلى VDI عند أول "
+"``vagrant up`` -- جاهز لبيئات مختبرات DevOps."
+
+#: 3cc7144398a646abb45d648b9705422f and
+#: guides/Packer_folder/bento-main/docs/source/index.rst:10 images vdi
+#: virtualbox
+msgid "Source code: https://github.com/abdelhaleemahmed/virtio-vbox"
+msgstr "الشيفرة المصدرية: https://github.com/abdelhaleemahmed/virtio-vbox"
+
+#: 80bed15d3a404362a681855c0266bd4e and
+#: guides/Packer_folder/bento-main/docs/source/index.rst:11 images vdi
+#: virtualbox
+msgid ""
+"Pre-built Linux boxes: the ``abdelhaleemahmed`` namespace on the HCP "
+"Vagrant Registry (see :doc:`getting-started/using-published-boxes`)"
+msgstr ""
+"صناديق Linux المبنية مسبقًا: نطاق الأسماء ``abdelhaleemahmed`` على HCP "
+"Vagrant Registry (راجع :doc:`getting-started/using-published-boxes`)"
+
+#: and f273ae9bcb9d42a0a625d51196ec8022
+#: guides/Packer_folder/bento-main/docs/source/index.rst:121 images vdi
+#: virtualbox
+msgid "Indices and tables"
+msgstr "الفهارس والجداول"
+
+#: 2d369ec25d5c42fa9a369aaba6d71e9d and
+#: guides/Packer_folder/bento-main/docs/source/index.rst:123 images vdi
+#: virtualbox
+msgid ":ref:`genindex`"
+msgstr ":ref:`genindex`"
+
+#: 9843bfe22f444d028c1e7422f35ff820 and
+#: guides/Packer_folder/bento-main/docs/source/index.rst:124 images vdi
+#: virtualbox
+msgid ":ref:`search`"
+msgstr ":ref:`search`"

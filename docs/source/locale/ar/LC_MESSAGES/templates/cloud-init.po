@@ -1,0 +1,410 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and c5d901d6ff284f4cad2b761fb775df9e
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:2
+#: images vdi virtualbox
+msgid "Cloud-Init Configuration (Ubuntu)"
+msgstr "تكوين Cloud-Init (Ubuntu)"
+
+#: and edac37883e114c4e82b1ca48d114bef6
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:4
+#: images vdi virtualbox
+msgid ""
+"Ubuntu uses cloud-init autoinstall instead of kickstart for unattended "
+"installation. This page explains the ``user-data`` file."
+msgstr ""
+"يستخدم Ubuntu cloud-init لتثبيت البرامج تلقائيًا بدلاً من استخدام "
+"kickstart للتثبيت غير المراقب. تشرح هذه الصفحة ملف \"user-data\"."
+
+#: and e54033f7bfac4651b6a749f8f3f5505f
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:9
+#: images vdi virtualbox
+msgid "Full user-data file"
+msgstr "الملف الكامل لبيانات المستخدم"
+
+#: and ddf586b832764b02948ed386d4e473ea
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:11
+#: images vdi virtualbox
+msgid "http/ubuntu/user-data -- Ubuntu autoinstall configuration"
+msgstr "http/ubuntu/user-data -- تكوين التثبيت التلقائي لـ Ubuntu"
+
+#: 5b65294b5d504c64b3cb24141603520b and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:18
+#: images vdi virtualbox
+msgid "Section-by-section explanation"
+msgstr "شرح قسم بفقرة"
+
+#: 484e819b4b3d4986a1d395ebc907db9f and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:21
+#: images vdi virtualbox
+msgid "Header"
+msgstr "الترويسة"
+
+#: 69508f10983e44c7813e79d09dffed98 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:29
+#: images vdi virtualbox
+msgid ""
+"The ``#cloud-config`` header identifies this as a cloud-init configuration"
+" file. The ``autoinstall`` key triggers Ubuntu's Subiquity installer in "
+"automated mode. ``version: 1`` is the only supported autoinstall schema "
+"version."
+msgstr ""
+"الرأس \"#cloud-config\" يحدد هذا كملف تكوين باستخدام cloud-init. المفتاح "
+"\"autoinstall\" يقوم بتشغيل برنامج تثبيت Subiquity الخاص بـ Ubuntu في "
+"الوضع الآلي. الإصدار \"1\" هو الإصدار الوحيد المدعوم لإصدار autoinstall."
+
+#: 2491875781d94f3d8c952bb2ef035b55 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:35
+#: images vdi virtualbox
+msgid "Identity"
+msgstr "الهوية"
+
+#: 9bb98cccecbd4001bcd19e966a49d770 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:44
+#: images vdi virtualbox
+msgid ""
+"Sets the hostname and creates the ``vagrant`` user with an encrypted "
+"password. The password hash is SHA-512 (``$6$``), which is the standard "
+"format for ``/etc/shadow``. The plaintext password is ``vagrant``."
+msgstr ""
+"يحدد اسم المضيف وينشئ مستخدم \"vagrant\" بكلمة مرور مشفرة. يكون تجزئة كلمة"
+" المرور بصيغة SHA-512 (``$6$``)، وهي الصيغة القياسية لملف \"/etc/shadow\"."
+" كلمة المرور النصية العادية هي \"vagrant\"."
+
+#: 574ce6f08e88429595de9fb9cc81e11d and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:50
+#: images vdi virtualbox
+msgid "Early commands"
+msgstr "الأوامر المبكرة"
+
+#: and dff4b3c9803d4cb881819b33e12d55db
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:58
+#: images vdi virtualbox
+msgid ""
+"Stops the SSH service during installation. Without this, Packer's SSH "
+"connection attempts would start too early and exceed the maximum retry "
+"count before the installer finishes."
+msgstr ""
+"يتوقف خدمة SSH أثناء التثبيت. بدون ذلك، ستبدأ محاولات الاتصال بـ Packer "
+"عبر SSH في وقت مبكر جدًا وستتجاوز الحد الأقصى لعدد المحاولات قبل أن ينتهي "
+"المثبت."
+
+#: 6feee59460f34fa0858c8f460e489e39 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:63
+#: images vdi virtualbox
+msgid "SSH"
+msgstr "SSH"
+
+#: 463bb2114e154aa7b1ca22226fcc2ee0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:71
+#: images vdi virtualbox
+msgid ""
+"Installs the OpenSSH server and allows password authentication (required "
+"for Packer to connect with the ``vagrant`` password)."
+msgstr ""
+"يثبت خادم OpenSSH ويسمح بالتحقق باستخدام كلمة المرور (المطلوب لربط Packer "
+"بكلمة مرور \"vagrant\")."
+
+#: 0966ff137c144960a08439b6b81d2637 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:76
+#: images vdi virtualbox
+msgid "Late commands"
+msgstr "Late commands"
+
+#: aefdd802ee3441db901bb8f37a0a272b and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:87
+#: images vdi virtualbox
+msgid ""
+"Late commands run in the installed system (``/target`` prefix). These:"
+msgstr "الأوامر المتأخرة تعمل في النظام المثبت (بادئة ``/target``). هذه:"
+
+#: 54e4a072c3d149d0bec6affd7e3ab019 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:89
+#: images vdi virtualbox
+msgid ""
+"**Fix DHCP identifier**: adds ``dhcp-identifier: mac`` to the Netplan "
+"configuration. This ensures the VM gets a consistent IP address based on "
+"its MAC address rather than a DUID, which changes on every ``vagrant "
+"destroy``/``vagrant up`` cycle."
+msgstr ""
+"إصلاح معرف DHCP: يضيف `dhcp-identifier: mac` إلى تكوين Netplan. يضمن ذلك "
+"حصول الجهاز الافتراضي على عنوان IP ثابت بناءً على عنوان MAC الخاص به بدلاً"
+" من DUID، الذي يتغير في كل دورة `vagrant destroy`/`vagrant up`."
+
+#: and c33bc21654174cf893fc2eb3f376ff7d
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:93
+#: images vdi virtualbox
+msgid "**Configure sudo**: grants passwordless sudo to the vagrant user."
+msgstr "تكوين sudo: يمنح صلاحيات sudo بدون كلمة مرور للمستخدم vagrant."
+
+#: and df407fa67a6d4507804a7355fd169bf5
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:95
+#: images vdi virtualbox
+msgid ""
+"**Hyper-V daemons**: conditionally installs Hyper-V daemons if running on "
+"Hyper-V (not applicable for VirtualBox builds)."
+msgstr ""
+"**الشياطين هايبر-في**: يقوم بتثبيت الشياطين هايبر-في بشكل مشروط إذا كان "
+"يعمل على هايبر-في (غير قابل للتطبيق على بناءات VirtualBox)."
+
+#: 9d89c68f51534fee8b834876d1dbf7d0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:100
+#: images vdi virtualbox
+msgid "Differences from Rocky Linux kickstart"
+msgstr "الاختلافات من بدء تشغيل Rocky Linux"
+
+#: 899d1be7883f494c8c7fcd65f852051c and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:106
+#: images vdi virtualbox
+msgid "Feature"
+msgstr "الميزة"
+
+#: 567be4ff49da43658c584ecbbf7bd518 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:107
+#: images vdi virtualbox
+msgid "Rocky (kickstart)"
+msgstr "Rocky (إطلاق البداية)"
+
+#: 20ab2a8bb6344dd99bab90775384d864 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:108
+#: images vdi virtualbox
+msgid "Ubuntu (cloud-init)"
+msgstr "Ubuntu (cloud-init)"
+
+#: and f3aca62980cb4f148f307376a3b3b4b3
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:109
+#: images vdi virtualbox
+msgid "Installer"
+msgstr "مثبت"
+
+#: and de244b9ac7e8449cae437d7f9ee20ae3
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:110
+#: images vdi virtualbox
+msgid "Anaconda"
+msgstr "أناكوندا"
+
+#: and e8bec04020ab4d8b83cf9299c5c49244
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:111
+#: images vdi virtualbox
+msgid "Subiquity (autoinstall)"
+msgstr "Subiquity (التثبيت التلقائي)"
+
+#: 8eee75e963e34476a9b5a6f5f66f548a and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:112
+#: images vdi virtualbox
+msgid "Format"
+msgstr "التنسيق"
+
+#: and c3063bee884f4ccb824044cd4c3825ea
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:113
+#: images vdi virtualbox
+msgid "INI-like directives"
+msgstr "تعليمات شبيهة بـ INI"
+
+#: 2b939772953a40bfb9568b13ad13e85a and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:114
+#: images vdi virtualbox
+msgid "YAML"
+msgstr "YAML"
+
+#: a5f68b751f844e4f8aa660e51c7641db and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:115
+#: images vdi virtualbox
+msgid "Partitioning"
+msgstr "تقسيم"
+
+#: 0610172a74774c66a23b7831a292f2df and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:116
+#: images vdi virtualbox
+msgid "Explicit (ext4, single part)"
+msgstr "نصي صريح (ext4، جزء واحد)"
+
+#: a4f7071bcb684015b5df06593cf3bb1f and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:117
+#: images vdi virtualbox
+msgid "Default (ext4 with LVM by default)"
+msgstr "الافتراضي (ext4 مع LVM افتراضيًا)"
+
+#: and d02b9346ecf24a788942fb8dfa3a13fa
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:118
+#: images vdi virtualbox
+msgid "Packages"
+msgstr "الحزم"
+
+#: 41908a70450a4d63be611d2cea491f85 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:119
+#: images vdi virtualbox
+msgid "``%packages`` section"
+msgstr "قسم \"%packages\""
+
+#: and b9f2cfb2a225481da6c4767acfe3d66c
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:120
+#: images vdi virtualbox
+msgid "``packages`` key (not shown -- uses defaults)"
+msgstr "مفتاح \"packages\" (لم يظهر - يستخدم القيم الافتراضية)"
+
+#: 75bcc64192e34c0e91d05718a6eed086 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:121
+#: images vdi virtualbox
+msgid "Post-install"
+msgstr "ما بعد التثبيت"
+
+#: 8a55bc311179476fb7cbce39e0ebd6dd and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:122
+#: images vdi virtualbox
+msgid "``%post`` script"
+msgstr "نص سكريبت \"%post\""
+
+#: ac46a6c6766c4a41acbd0a57b3498094 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:123
+#: images vdi virtualbox
+msgid "``late-commands`` list"
+msgstr "قائمة الأوامر المتأخرة"
+
+#: and e8917f0e5a82494fb5fe1f0a2649e7e8
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:124
+#: images vdi virtualbox
+msgid "File location"
+msgstr "موقع الملف"
+
+#: ab0ee1c469ba4bbf8d07d6cfee77393c and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:125
+#: images vdi virtualbox
+msgid "Served via HTTP (kickstart URL)"
+msgstr "مقدم عبر HTTP (رابط Kickstart)"
+
+#: and d47d4565be3e4ed88f758c1c6061777e
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:126
+#: images vdi virtualbox
+msgid "Served as cloud-init NoCloud data source"
+msgstr "served as cloud-init NoCloud data source"
+
+#: 792d8bda75c845939740822067106adc and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:130
+#: images vdi virtualbox
+msgid "Customizations in this repository"
+msgstr "التخصيصات في هذا المستودع"
+
+#: 13cc96cd89424aa18f024a2ec28844b5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:132
+#: images vdi virtualbox
+msgid ""
+"The shared ``http/ubuntu/user-data`` (used by Ubuntu 24.04 and 26.04) "
+"differs from the upstream Bento file:"
+msgstr ""
+"يختلف الملف المشترك ``http/ubuntu/user-data`` (الذي يستخدمه Ubuntu 24.04 "
+"و26.04) عن ملف Bento الأصلي فيما يلي:"
+
+#: 98c3b30c20814bf8bda3aa1f0214f9a2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:135
+#: images vdi virtualbox
+msgid ""
+"``storage.layout: direct`` -- a plain partition layout with an ext4 root, "
+"no LVM"
+msgstr "``storage.layout: direct`` -- تخطيط أقسام بسيط بجذر ext4، دون LVM"
+
+#: a0f8494cfcef4d6c914243adc4b8cc2d and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:136
+#: images vdi virtualbox
+msgid ""
+"``source.id: ubuntu-server-minimal`` and ``kernel.package: linux-generic``"
+msgstr ""
+"``source.id: ubuntu-server-minimal`` و ``kernel.package: linux-generic``"
+
+#: and d1493f5f28074880ab830c52dcab2b85
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:137
+#: images vdi virtualbox
+msgid ""
+"An extended ``packages`` list that mirrors the Rocky Linux tool set (vim, "
+"git, jq, tree, tmux, htop, tcpdump, traceroute, mtr, net-tools, nfs-"
+"common, bash-completion, and others)"
+msgstr ""
+"قائمة ``packages`` موسّعة تحاكي مجموعة أدوات Rocky Linux (vim، git، jq، "
+"tree، tmux، htop، tcpdump، traceroute، mtr، net-tools، nfs-common، bash-"
+"completion، وغيرها)"
+
+#: and dee388d623134141ad8ec5194fc5b918
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:139
+#: images vdi virtualbox
+msgid ""
+"``updates: security`` and a ``late-commands`` step that adds password-less"
+" sudo for ``vagrant`` and the netplan ``dhcp-identifier: mac`` fix"
+msgstr ""
+"``updates: security`` وخطوة ``late-commands`` تضيف صلاحية sudo دون كلمة "
+"مرور للمستخدم ``vagrant`` وإصلاح ``dhcp-identifier: mac`` في netplan"
+
+#: 03d2df95b8184df7a230057d58bbbacb and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:142
+#: images vdi virtualbox
+msgid ""
+"Ubuntu 20.04 uses its own copy in ``http/ubuntu-focal/user-data`` without "
+"the ``source`` and ``kernel`` keys, which focal's older Subiquity rejects "
+"(see :doc:`/boxes/ubuntu-2004`). The modern CLI tools, shell environment "
+"and sysctl settings are added later by "
+"``scripts/ubuntu/shell_environment.sh``."
+msgstr ""
+"يستخدم Ubuntu 20.04 نسخته الخاصة في ``http/ubuntu-focal/user-data`` دون "
+"المفتاحين ``source`` و ``kernel`` ، اللذين يرفضهما Subiquity الأقدم في "
+"focal (راجع :doc:`/boxes/ubuntu-2004`). أما أدوات سطر الأوامر الحديثة "
+"وبيئة الصدفة وإعدادات sysctl فيضيفها لاحقًا "
+"``scripts/ubuntu/shell_environment.sh``."
+
+#: 3d525fce34a04bc38703bdeb6ce6297e and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:149
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 98ed51b800d446f7b447fb048623940f and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:151
+#: images vdi virtualbox
+msgid ":doc:`kickstart` -- Rocky Linux kickstart (fully customized)"
+msgstr ":doc:`kickstart` -- كيسستارت Rocky Linux (مخصص بالكامل)"
+
+#: 9c8b6a2abed14f6cb86eddd07096fd96 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:152
+#: images vdi virtualbox
+msgid ""
+":doc:`/boxes/ubuntu-2004` -- Ubuntu 20.04 box status (focal-specific "
+"autoinstall)"
+msgstr ""
+":doc:`/boxes/ubuntu-2004` -- حالة صندوق Ubuntu 20.04 (ملف autoinstall خاص "
+"بـ focal)"
+
+#: 66bfc9e2a8594655994c1aba52d14ea6 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:153
+#: images vdi virtualbox
+msgid ":doc:`/boxes/ubuntu-2204` -- Ubuntu 22.04 box status"
+msgstr ":doc:`/boxes/ubuntu-2204` -- حالة صندوق Ubuntu 22.04"
+
+#: 6af04a35d8af4bffa19e9a4fbf776d56 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:154
+#: images vdi virtualbox
+msgid ":doc:`/boxes/ubuntu-2404` -- Ubuntu 24.04 box status"
+msgstr ":doc:`/boxes/ubuntu-2404` -- حالة صندوق Ubuntu 24.04"
+
+#: 08fc75a635ca473d8ce7eaba5f332041 and
+#: guides/Packer_folder/bento-main/docs/source/templates/cloud-init.rst:155
+#: images vdi virtualbox
+msgid ":doc:`/boxes/ubuntu-2604` -- Ubuntu 26.04 box status"
+msgstr ":doc:`/boxes/ubuntu-2604` -- حالة صندوق Ubuntu 26.04"

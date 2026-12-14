@@ -1,0 +1,424 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 22:19+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/reference/convert-script.rst:2
+#: 1c3a398391334db29925546bd5b01e9e
+msgid "Convert Script Reference"
+msgstr "تحويل مرجع السكريبت"
+
+#: ../../source/reference/convert-script.rst:4
+#: 95164ef10d884dd18a9f3cc4b500b427
+msgid ""
+"API reference for ``convert_vmdk_to_vdi.py``, a standalone Python script "
+"that converts VMDK virtual disks to VDI format and enables discard (TRIM) "
+"support on existing VirtualBox VMs. This is the batch/standalone "
+"counterpart to the per-VM Vagrant trigger described in "
+":doc:`/features/vdi-conversion`."
+msgstr ""
+"مرجع API لـ ``convert_vmdk_to_vdi.py`` ، وهو برنامج نصي مستقل بلغة Python "
+"يقوم بتحويل أقراص VMDK الافتراضية إلى تنسيق VDI ويدعم ميزة تجاهل الكتل "
+"(TRIM) على أجهزة VirtualBox الافتراضية الحالية. هذا هو النسخة "
+"المستقلة/الدفعة من المحفز الخاص بكل جهاز افتراضي وصف في "
+":doc:`/features/vdi-conversion`."
+
+#: ../../source/reference/convert-script.rst:9
+#: b4e3d6edd0bc4ad590b03600fda479ee
+msgid "The script lives at the repository root: ``convert_vmdk_to_vdi.py``."
+msgstr "النص البرمجي موجود في جذر المستودع: ``convert_vmdk_to_vdi.py``."
+
+#: ../../source/reference/convert-script.rst:13
+#: 07e070090b3b4414860f8dc5348bdf1c
+msgid "What it does"
+msgstr "ماذا يفعل"
+
+#: ../../source/reference/convert-script.rst:15
+#: 85ea0aa88e1a4928b884ff5de0ee6fb6
+msgid "Finds all VMDK disks attached to a VirtualBox VM."
+msgstr "يبحث عن جميع أقراص VMDK المتصلة بجهاز افتراضي VirtualBox."
+
+#: ../../source/reference/convert-script.rst:16
+#: 0d1e182acd734ef09203063e83027e27
+msgid "Clones each VMDK to VDI format using ``VBoxManage clonemedium``."
+msgstr "ينسخ كل VMDK إلى تنسيق VDI باستخدام \"VBoxManage clonemedium\"."
+
+#: ../../source/reference/convert-script.rst:17
+#: 8c823e10e42d4bee96c1dfc40b4b5e2c
+msgid ""
+"Detaches the old VMDK and attaches the new VDI with ``--discard on "
+"--nonrotational on``."
+msgstr ""
+"يفصل القرص القديم VMDK ويلتصق بالقرص الجديد VDI باستخدام الخيارين "
+"``--discard on --nonrotational on``."
+
+#: ../../source/reference/convert-script.rst:18
+#: 154fa49b53264264ba20e9e5f1fce27a
+msgid "Deletes the old VMDK file (optional)."
+msgstr "يحذف ملف VMDK القديم (اختياري)."
+
+#: ../../source/reference/convert-script.rst:19
+#: 1ec831aa02f64ac2bc5cf473d1a747c8
+msgid "Can also compact existing VDI disks and swap disks between VMs."
+msgstr ""
+"يمكن أيضًا ضغط الأقراص الموجودة في الـVDI وتبادل الأقراص بين الأجهزة "
+"الافتراضية."
+
+#: ../../source/reference/convert-script.rst:23
+#: 34ad41175c024490a74e40f0a7dafcfc
+msgid "CLI Arguments"
+msgstr "CLI Arguments"
+
+#: ../../source/reference/convert-script.rst:33
+#: 937db951bf0349afbe39a3905bc9fa9e
+msgid "Argument / Flag"
+msgstr "الوسيط / العلامة"
+
+#: ../../source/reference/convert-script.rst:34
+#: 1a02da1fbb2145d49c66c27a6abf54eb
+msgid "Description"
+msgstr "الوصف"
+
+#: ../../source/reference/convert-script.rst:35
+#: bb34221d08c14573814d5dc6809ca2ea
+msgid "``vm_name``"
+msgstr "``vm_name``"
+
+#: ../../source/reference/convert-script.rst:36
+#: 7fa359ee76dd460693e7085f5b499bfa
+msgid "Name of the VirtualBox VM to convert (positional argument)."
+msgstr "اسم الجهاز الافتراضي لـ VirtualBox المراد تحويله (حجة موضعية)."
+
+#: ../../source/reference/convert-script.rst:37
+#: c52fc2a6f10a426e97ab93217faf71b7
+msgid "``--target-dir``"
+msgstr "--target-dir"
+
+#: ../../source/reference/convert-script.rst:38
+#: 6f9ee07312cc4896b600ee3722e30d1d
+msgid ""
+"Directory where the new VDI file is written. Defaults to the same "
+"directory as the original VMDK."
+msgstr ""
+"الدليل الذي يتم فيه كتابة ملف VDI الجديد. الإفتراضي هو نفس دليل الملف "
+"الأصلي VMDK."
+
+#: ../../source/reference/convert-script.rst:40
+#: cf227a593b07430482f1d6d5b1a34f0e
+msgid "``--compact``"
+msgstr "``--compact``"
+
+#: ../../source/reference/convert-script.rst:41
+#: 9377996ae17244619adcd56510cf0b94
+msgid "Compact the VDI after conversion to reclaim unused space."
+msgstr "ضغط الـVDI بعد التحويل لاستعادة المساحة غير المستخدمة."
+
+#: ../../source/reference/convert-script.rst:42
+#: 4c4fbb0f6c2e453b89436c69f2c367b6
+msgid "``--delete-old``"
+msgstr "``--delete-old``"
+
+#: ../../source/reference/convert-script.rst:43
+#: 7cd93c9ff96349fea6cdd2af0869f0ae
+msgid "Delete the original VMDK file after successful conversion."
+msgstr "احذف ملف VMDK الأصلي بعد التحويل الناجح."
+
+#: ../../source/reference/convert-script.rst:44
+#: ae1f330ea1b249f2906a604b175e12af
+msgid "``--list``"
+msgstr "--list"
+
+#: ../../source/reference/convert-script.rst:45
+#: 71845b3a8bd4432baeaebb1d06330957
+msgid "List all registered VirtualBox VMs and exit (no conversion)."
+msgstr ""
+"قائمة جميع الأجهزة الافتراضية المسجلة في VirtualBox والخروج (بدون تحويل)."
+
+#: ../../source/reference/convert-script.rst:46
+#: 6c9af0f05f9f4671a8e5070f079b2e4c
+msgid "``--dry-run``"
+msgstr "--mode-test"
+
+#: ../../source/reference/convert-script.rst:47
+#: 4e14fe7135fe4accac4e4b901ee376e7
+msgid "Show what would be done without executing any VBoxManage commands."
+msgstr "أظهر ما سيتم القيام به دون تنفيذ أي أوامر VBoxManage."
+
+#: ../../source/reference/convert-script.rst:48
+#: e7af2aa9a8444bb19e4c0af8f90ccc7b
+msgid "``--compact-only``"
+msgstr "--ضغط-فقط"
+
+#: ../../source/reference/convert-script.rst:49
+#: b0975b05c7d6442c8d2fbe35531efbd9
+msgid ""
+"Compact an existing VDI disk without performing any conversion. The VM "
+"must already have a VDI attached."
+msgstr ""
+"ضغط قرص VDI الحالي دون إجراء أي تحويل. يجب أن يكون الجهاز الافتراضي قد تم "
+"إرفاق قرص VDI به بالفعل."
+
+#: ../../source/reference/convert-script.rst:51
+#: e08a310f867f49ebb9556d57d591f43c
+msgid "``--swap-disk``"
+msgstr "``--swap-disk``"
+
+#: ../../source/reference/convert-script.rst:52
+#: 0abf273e46f34e328f3da958fd1cc2fe
+msgid ""
+"Swap the disk of a VM with a VDI from another location. Provide the path "
+"to the replacement VDI as the value."
+msgstr "تبديل قرص الـVM بقرص VDI من موقع آخر. قدم مسار القرص البديل كقيم."
+
+#: ../../source/reference/convert-script.rst:57
+#: ae23e01dd05f4e25a588336726a71b9e
+msgid "Functions"
+msgstr "الوظائف"
+
+#: ../../source/reference/convert-script.rst:60
+#: 90bf878b87b149238e4120955c117a64
+msgid "find_vboxmanage()"
+msgstr "find_vboxmanage()"
+
+#: ../../source/reference/convert-script.rst:62
+#: 566eed48438b4430a702dd54638acdde
+msgid ""
+"Locates the ``VBoxManage`` executable on the system. Searches standard "
+"installation paths on Windows (``Program Files\\Oracle\\VirtualBox``), "
+"macOS (``/usr/local/bin``), and Linux (``/usr/bin``). Returns the full "
+"path to the executable or raises an error if not found."
+msgstr ""
+"يحدد موقع ملف التنفيذ \"VBoxManage\" على النظام. يبحث في مسارات التثبيت "
+"القياسية على نظام التشغيل Windows (``Program Files\\Oracle\\VirtualBox``)،"
+" وماك أو إس (``/usr/local/bin``)، ولينكس (``/usr/bin``). يعيد المسار "
+"الكامل للتنفيذ أو يرفع خطأ إذا لم يتم العثور عليه."
+
+#: ../../source/reference/convert-script.rst:67
+#: ae7a3fb507cf4a2aae1259cd94cdf259
+msgid "run_vbox(\\*args)"
+msgstr "run_vbox(\\*args)"
+
+#: ../../source/reference/convert-script.rst:69
+#: 07d0d5e87ff94c9883f8eb9e0b3080f0
+msgid ""
+"Runs a ``VBoxManage`` command with the given arguments. Wraps "
+"``subprocess.run`` with error handling and returns the captured stdout. "
+"All other functions use this to interact with VirtualBox."
+msgstr ""
+"تشغيل أمر \"VBoxManage\" بالمعاملات المحددة. تغلف \"subprocess.run\" مع "
+"معالجة الأخطاء وتعيد المخرجات الملتcat. جميع الوظائف الأخرى تستخدم هذا "
+"للتفاعل مع VirtualBox."
+
+#: ../../source/reference/convert-script.rst:74
+#: 0165a269237e4f9980ec6ce0f3a02ea0
+msgid "get_vm_state(vm_name)"
+msgstr "الحصول على حالة الجهاز الافتراضي (vm_name)"
+
+#: ../../source/reference/convert-script.rst:76
+#: 0bf1cc4ddb4d45a09405f03d9ebfeb6c
+msgid ""
+"Returns the current state of a VM (``running``, ``poweroff``, ``saved``, "
+"etc.) by parsing the output of ``VBoxManage showvminfo "
+"--machinereadable``."
+msgstr ""
+"يعيد حالة الجهاز الافتراضي الحالية (مثل \"تشغيل\"، \"إيقاف تشغيل\"، \"موفر"
+" الطاقة\"، إلخ) عن طريق تحليل ناتج الأمر ``VBoxManage showvminfo "
+"--machinereadable``."
+
+#: ../../source/reference/convert-script.rst:80
+#: 728c104cfde7421f95a6b9dbd35b71fa
+msgid "get_vm_disk_info(vm_name)"
+msgstr "الحصول على معلومات القرص الخاص بالجهاز الافتراضي (vm_name)"
+
+#: ../../source/reference/convert-script.rst:82
+#: 16c18140d587437886a52963b68601ae
+msgid ""
+"Returns information about all disks attached to a VM, including the "
+"storage controller name, port, device number, file path, and format (VMDK "
+"or VDI). Parses ``VBoxManage showvminfo --machinereadable`` output."
+msgstr ""
+"يعيد معلومات حول جميع الأقراص المتصلة بالآلة الافتراضية، بما في ذلك اسم "
+"وحدة التحكم التخزينية والمنفذ ورقم الجهاز ومسار الملف والتنسيق (VMDK أو "
+"VDI). يقوم بتحليل ناتج الأمر \"VBoxManage showvminfo --machinereadable\"."
+
+#: ../../source/reference/convert-script.rst:87
+#: d696fd336dbb4b7aad6630b26ac17760
+msgid "list_vms()"
+msgstr "list_vms()"
+
+#: ../../source/reference/convert-script.rst:89
+#: 1b5237a4dcfb493782b55da8ebb78d59
+msgid ""
+"Lists all VirtualBox VMs registered on the system. Calls ``VBoxManage list"
+" vms`` and prints each VM name and UUID."
+msgstr ""
+"يعرض جميع أجهزة الضيوف الافتراضية المسجلة على النظام. يستدعي الأمر "
+"``VBoxManage list vms`` ويطبع اسم كل جهاز افتراضي ومعرف التعريف الفريد "
+"الخاص به."
+
+#: ../../source/reference/convert-script.rst:93
+#: 27b95ffe92fe4097bd99ee4d23948d37
+msgid "convert_vm(vm_name, target_dir, compact, delete_old, dry_run)"
+msgstr ""
+"تحويل الجهاز الافتراضي (اسم الجهاز الافتراضي، المجلد الهدف، ضغط، حذف "
+"القديم، تشغيل جاف)"
+
+#: ../../source/reference/convert-script.rst:95
+#: d3f0bdb06e1b4d34ba0c75ae6b5033fe
+msgid "The main conversion function. For each VMDK disk attached to the VM:"
+msgstr ""
+"الوظيفة الرئيسية لتحويل البيانات. لكل قرص VMDK متصل بالآلة الافتراضية:"
+
+#: ../../source/reference/convert-script.rst:97
+#: 5a10d578a83245afa864f5be5a450ae3
+msgid "Powers off the VM if it is running."
+msgstr "إيقاف تشغيل الجهاز الافتراضي إذا كان قيد التشغيل"
+
+#: ../../source/reference/convert-script.rst:98
+#: af315061a19b498a9e267a205c1c0054
+msgid "Clones the VMDK to VDI using ``VBoxManage clonemedium disk``."
+msgstr "ينسخ القرص VMDK إلى VDI باستخدام الأمر \"VBoxManage clonemedium disk\"."
+
+#: ../../source/reference/convert-script.rst:99
+#: 6e132a3c3a474e199c82640f3f55f369
+msgid "Detaches the old VMDK from the storage controller."
+msgstr "ينفصل القرص القديم من نوع VMDK عن المتحكم في التخزين."
+
+#: ../../source/reference/convert-script.rst:100
+#: 2d96ad58d65f4066bc77123cf4a1a0e2
+msgid "Closes the VMDK from the media registry."
+msgstr "يغلق القرص الصلب الافتراضي من سجل الوسائط."
+
+#: ../../source/reference/convert-script.rst:101
+#: f5daa4b592554d1e9ad95f306f4fd330
+msgid "Attaches the new VDI with ``--discard on --nonrotational on``."
+msgstr "يعلق على الـVDI الجديد بـ ``--تجاهل الكتل`` و ``--غير دوراني``."
+
+#: ../../source/reference/convert-script.rst:102
+#: 94b14762742748a582edb28aa8903e38
+msgid "Optionally compacts the VDI (``--compact``)."
+msgstr "اختياريًا يضغط الـ VDI (``--compact``)."
+
+#: ../../source/reference/convert-script.rst:103
+#: 8a09ad97363f473eae0a4c1e14331784
+msgid "Optionally deletes the old VMDK file (``--delete-old``)."
+msgstr "يحذف اختياريًا ملف VMDK القديم (``--delete-old``)."
+
+#: ../../source/reference/convert-script.rst:106
+#: bfc3775594b342d8995b954392205e03
+msgid "compact_vdi(vm_name, dry_run)"
+msgstr "ضغط_vdi(اسم_الآلة_افتراضية, تشغيل_جاف)"
+
+#: ../../source/reference/convert-script.rst:108
+#: 60435dfcc50d42898d28c1c428a92a03
+msgid ""
+"Compacts all VDI disks attached to a VM using ``VBoxManage modifymedium "
+"--compact``. The VM must be powered off. This reclaims host disk space "
+"that was allocated but is no longer used by the guest filesystem."
+msgstr ""
+"يضغط جميع أقراص VDI المتصلة بالآلة الافتراضية باستخدام الأمر \"VBoxManage "
+"modifymedium --compact\". يجب أن تكون الآلة الافتراضية متوقفة عن التشغيل. "
+"يتم استعادة مساحة القرص المضيف التي تم تخصيصها ولكن لم تعد مستخدمة بواسطة "
+"نظام الملفات الضيف."
+
+#: ../../source/reference/convert-script.rst:113
+#: e4e530ca4f784276a7079c93f9085b9e
+msgid "swap_vm_disk(vm_name, new_vdi_path, dry_run)"
+msgstr "تبادل القرص الافتراضي (اسم الـVM، مسار الـVDI الجديد، تشغيل تجريبي)"
+
+#: ../../source/reference/convert-script.rst:115
+#: c261e6c105124619ab121b19c1314995
+msgid ""
+"Replaces the current disk of a VM with a different VDI file. Detaches the "
+"old disk, closes it from the media registry, and attaches the new VDI with"
+" ``--discard on --nonrotational on``. Useful for replacing a disk with a "
+"pre-compacted or pre-converted copy."
+msgstr ""
+"يستبدل القرص الحالي للجهاز الافتراضي بملف VDI مختلف. يفصل القرص القديم، "
+"ويغلق من سجل الوسائط، ويثبت ملف VDI الجديد مع ``--discard on "
+"--nonrotational on``. مفيد لاستبدال قرص بنسخة مضغوطة مسبقًا أو محولة "
+"مسبقًا."
+
+#: ../../source/reference/convert-script.rst:121
+#: 8eafc3ff5af54d0c9982f71f72c85673
+msgid "Usage Examples"
+msgstr "أمثلة على الاستخدام"
+
+#: ../../source/reference/convert-script.rst:124
+#: c1b9be0038fd4fb0b71ee3181d418226
+msgid "List all VMs"
+msgstr "قائمة جميع الأجهزة الافتراضية"
+
+#: ../../source/reference/convert-script.rst:131
+#: 0e993b2d2d8441fdb4d257d2bdab2900
+msgid "Convert a single VM"
+msgstr "تحويل جهاز افتراضي واحد"
+
+#: ../../source/reference/convert-script.rst:138
+#: dc29aa2ed8fb4a859696516a7683ee04
+msgid "Convert and compact"
+msgstr "تحويل وضغط"
+
+#: ../../source/reference/convert-script.rst:145
+#: 0578ad0f948640fcbc1f6ab8bac190fe
+msgid "Dry run (preview only)"
+msgstr "تجربة جافة (عرض فقط)"
+
+#: ../../source/reference/convert-script.rst:152
+#: 7f1e70ffc4f04cdf83b0255d85bb6b4c
+msgid "Convert to a different directory"
+msgstr "تحويل إلى دليل مختلف"
+
+#: ../../source/reference/convert-script.rst:159
+#: 102137c274f449fc8e1090efaa1be78f
+msgid "Compact an existing VDI"
+msgstr "ضغط الـVDI الحالي"
+
+#: ../../source/reference/convert-script.rst:166
+#: c1430103d89a4701b4c2f7f408b70ee9
+msgid "Swap a VM disk"
+msgstr "تبديل قرص الـ VM"
+
+#: ../../source/reference/convert-script.rst:174
+#: 7172af8357f9496a918508466017c7c1
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/reference/convert-script.rst:176
+#: fd06ad82874e46d08ffcf93fa8ed090c
+msgid ""
+":doc:`/features/vdi-conversion` -- how the automatic Vagrant trigger works"
+msgstr ""
+":doc:`/features/vdi-conversion` -- كيف يعمل المُحفِّز الافتراضي في Vagrant"
+
+#: ../../source/reference/convert-script.rst:177
+#: c2b46458d90149f39d6dc7b89a08733b
+msgid ":doc:`/background/vdi-vs-vmdk` -- why VDI is preferred over VMDK"
+msgstr ":doc:`/background/vdi-vs-vmdk` -- لماذا يُفضل استخدام VDI على VMDK"
+
+#: ../../source/reference/convert-script.rst:178
+#: e14e9b3d419842939e240e440cf23345
+msgid ":doc:`/features/trim-discard` -- TRIM/discard support details"
+msgstr ":doc:`/features/trim-discard` -- تفاصيل دعم TRIM/تجاهل الكتل"
+
+#: ../../source/reference/convert-script.rst:179
+#: 4774df4053e24a87bf15ce566719463d
+msgid ":doc:`build-commands` -- VBoxManage debugging commands"
+msgstr ":doc:`build-commands` -- أوامر تصحيح الأخطاء VBoxManage"

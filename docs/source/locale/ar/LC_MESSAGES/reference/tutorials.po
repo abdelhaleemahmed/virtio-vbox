@@ -1,0 +1,570 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 5479fe633ad84960972438057d0aadf2 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:2
+#: images vdi virtualbox
+msgid "Tutorials"
+msgstr "الدروس التعليمية"
+
+#: 3578a4317e5746cfa261e5ffcfa9e91e and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:4
+#: images vdi virtualbox
+msgid "Step-by-step tutorials for common tasks with the virtio-vbox boxes."
+msgstr "دروس خطوة بخطوة للمهام الشائعة مع صناديق virtio-vbox."
+
+#: 2c6cf9388b0441c3867ab908f2e938c7 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:9
+#: images vdi virtualbox
+msgid "On this page"
+msgstr "على هذه الصفحة"
+
+#: and ca604ca70d284a83ab64b029362dc67a
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:12
+#: images vdi virtualbox
+msgid "Build Your First Rocky Linux Box"
+msgstr "ابني أول صندوق Rocky Linux"
+
+#: and f9860a38405243d59bacfdb9a113b1cd
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:14
+#: images vdi virtualbox
+msgid ""
+"Build a Rocky Linux 9 Vagrant box from scratch using Packer and the Bento "
+"framework."
+msgstr ""
+"بناء صندوق Vagrant باستخدام إطار عمل Bento ونظام التشغيل Rocky Linux 9 من "
+"الصفر باستخدام Packer."
+
+#: 619971547f2c4a7e8bb0ed112f599cf2 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:16
+#: images vdi virtualbox
+msgid "**Prerequisites**: VirtualBox 7.x, Packer 1.9+, Vagrant 2.4+, Git."
+msgstr ""
+"**الترجمات المسبقة**: VirtualBox 7.x، Packer 1.9+، Vagrant 2.4+، Git."
+
+#: 38c27ac080fc4be6b76569b93a41d0e0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:18
+#: images vdi virtualbox
+msgid "**Step 1: Clone the repository**"
+msgstr "الخطوة 1: استنساخ المستودع"
+
+#: 98c8a2dff5ff4219b637686d1a1916d7 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:25
+#: images vdi virtualbox
+msgid "**Step 2: Initialize Packer plugins**"
+msgstr "الخطوة الثانية: تهيئة إضافات المشغل"
+
+#: and fe47683331654a6c961f71a0349a0d1d
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:32
+#: images vdi virtualbox
+msgid "**Step 3: Run the build**"
+msgstr "الخطوة 3: تشغيل البناء"
+
+#: 4f43e38df93f46d99ec974a66cff3c79 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:40
+#: images vdi virtualbox
+msgid ""
+"This downloads the Rocky Linux 9 ISO, runs the kickstart installation, "
+"provisions the VM with shell scripts, and exports a ``.box`` file. The "
+"build takes 15--30 minutes depending on your hardware and internet speed."
+msgstr ""
+"يحمل هذا ملف ISO الخاص بـ Rocky Linux 9، ويقوم بتشغيل تثبيت kickstart، "
+"ويوفر الجهاز الافتراضي باستخدام نصوص الشل، ويصدر ملف ``.box``. تستغرق "
+"عملية البناء من 15 إلى 30 دقيقة اعتمادًا على عتادك وسرعة الإنترنت لديك."
+
+#: 371a91fbd0844154b90efe2f9038eb24 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:44
+#: images vdi virtualbox
+msgid "**Step 4: Add the box to Vagrant**"
+msgstr "الخطوة الرابعة: إضافة الصندوق إلى Vagrant"
+
+#: 4aed0c29806e4cb280cb1f5561b8847e and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:51
+#: images vdi virtualbox
+msgid "**Step 5: Create a VM**"
+msgstr "الخطوة الخامسة: إنشاء جهاز افتراضي"
+
+#: 1c14985e2f074d399829a84f7ea3278b and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:59
+#: images vdi virtualbox
+msgid ""
+"The first ``vagrant up`` triggers the automatic VMDK-to-VDI conversion. "
+"This adds a few minutes to the initial boot."
+msgstr ""
+"يؤدي أول ``vagrant up`` إلى إطلاق التحويل التلقائي من VMDK إلى VDI. ويضيف "
+"هذا بضع دقائق إلى الإقلاع الأول."
+
+#: and c319d2e4d1494a8aa20b9b061b6508cd
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:62
+#: images vdi virtualbox
+msgid "**Step 6: Connect and verify**"
+msgstr "الخطوة 6: الاتصال والتحقق"
+
+#: 54face4ce90448cbbe614e5d4063aad7 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:72
+#: images vdi virtualbox
+msgid ""
+"You should see TRIM output, non-zero discard values, and the modern CLI "
+"tools working."
+msgstr ""
+"يجب أن ترى ناتج TRIM، وقيم التخلص غير الصفرية، وأدوات واجهة سطر الأوامر "
+"الحديثة تعمل."
+
+#: 8d42a90942ca4634b223d1740832afb6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:74
+#: images vdi virtualbox
+msgid "**Step 7: Clean up when done**"
+msgstr "الخطوة 7: تنظيف بعد الانتهاء"
+
+#: 8ef407ce0778444a9542ff76e39c7e14 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:83
+#: images vdi virtualbox
+msgid "Convert Existing VMDK VMs to VDI"
+msgstr "تحويل أجهزة VMDK الحالية إلى VDI"
+
+#: 1b2e4483b98e45fc84728a363163de02 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:85
+#: images vdi virtualbox
+msgid ""
+"Convert VMs that were created before VDI conversion was added, or VMs "
+"imported from other sources."
+msgstr ""
+"تحويل الآلات الافتراضية التي تم إنشاؤها قبل إضافة تحويل VDI، أو الآلات "
+"الافتراضية المستوردة من مصادر أخرى."
+
+#: and b4782046c3f44df39f44b73dd24d63ca
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:88
+#: images vdi virtualbox
+msgid "**Step 1: List your VMs**"
+msgstr "الخطوة 1: سرد أجهزتك الافتراضية"
+
+#: 30848c731d5745d5a419c63d16879de0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:94
+#: images vdi virtualbox
+msgid "This shows all registered VirtualBox VMs and their UUIDs."
+msgstr ""
+"هذا يعرض جميع أجهزة VM المسجلة في VirtualBox ومعرفاتها الفريدة (UUID)."
+
+#: 80c4ee174f6048a2856a848c2033b959 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:96
+#: images vdi virtualbox
+msgid "**Step 2: Preview the conversion**"
+msgstr "الخطوة الثانية: معاينة التحويل"
+
+#: 985b29805681463ca02ab58aa4fabc0a and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:102
+#: images vdi virtualbox
+msgid ""
+"Review the output to confirm which disks will be converted and where the "
+"new VDI files will be placed."
+msgstr ""
+"مراجعة الناتج لتأكيد الأقراص التي سيتم تحويلها ومكان وضع ملفات الـVDI "
+"الجديدة."
+
+#: 941cb53a09744b19ab2a075d52e583d7 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:105
+#: images vdi virtualbox
+msgid "**Step 3: Run the conversion**"
+msgstr "الخطوة 3: تشغيل عملية التحويل"
+
+#: and bf204de1db424ad39695a372415e3bee
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:111
+#: images vdi virtualbox
+msgid ""
+"The script powers off the VM, clones the VMDK to VDI, swaps the disk "
+"attachment with discard enabled, compacts the new VDI, and deletes the old"
+" VMDK."
+msgstr ""
+"النص البرمجي يقوم بإيقاف تشغيل الآلة الافتراضية، ويقوم بنسخ VMDK إلى VDI، "
+"ويبدل ارتباط القرص مع تمكين تجاهل الكتل، ويضغط على الـVDI الجديد، ويحذف "
+"الـVMDK القديم."
+
+#: 4f110df1db5643f38c6041801aca4998 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:114
+#: images vdi virtualbox
+msgid "**Step 4: Verify**"
+msgstr "الخطوة 4: التحقق"
+
+#: 34e9a2476a2b4398af14130df74b8651 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:121
+#: images vdi virtualbox
+msgid "You should see the VDI path and ``discard=\"on\"`` in the output."
+msgstr "يجب أن ترى مسار الـ VDI و \"التجاهل=تشغيل\" في الناتج."
+
+#: and c0379ba8fe4e4bb2b02d9a9557bd3eb0
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:123
+#: images vdi virtualbox
+msgid "**Step 5: Start the VM and test TRIM**"
+msgstr "الخطوة 5: بدء الجهاز الافتراضي واختبار TRIM"
+
+#: 0f2b62b706284c5d942472bd5a296ed0 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:129
+#: images vdi virtualbox
+msgid "SSH into the VM and run:"
+msgstr "SSH إلى الجهاز الافتراضي وتشغيل:"
+
+#: 09525a1b23c04196ac429d656c2c6f3f and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:135
+#: images vdi virtualbox
+msgid ""
+"See :doc:`convert-script` for the full API reference of the convert "
+"script."
+msgstr ""
+"انظر :doc:`convert-script` للإشارة الكاملة لواجهة برمجة التطبيقات الخاصة "
+"ببرنامج التحويل."
+
+#: 2777cf8d3b324e8e92ac749c4858c9ca and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:139
+#: images vdi virtualbox
+msgid "Set Up a Multi-VM Lab"
+msgstr "إعداد مختبر متعدد الأجهزة الافتراضية"
+
+#: 60a1039d96444710af5028e5d1353fad and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:141
+#: images vdi virtualbox
+msgid ""
+"Create a three-node lab environment with a web server, database, and load "
+"balancer on a private network."
+msgstr ""
+"إنشاء بيئة مختبرية مكونة من ثلاث عقد مع خادم ويب، وقاعدة بيانات، وموزع حمل"
+" على شبكة خاصة."
+
+#: and d179511dde2c41fcb0665391d24af930
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:144
+#: images vdi virtualbox
+msgid "**Step 1: Ensure the box is installed**"
+msgstr "الخطوة الأولى: التأكد من تثبيت الصندوق"
+
+#: 78f7851139d64e1382985e1c09707715 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:150
+#: images vdi virtualbox
+msgid ""
+"If ``rockylinux-9`` is not listed, build it using the first tutorial "
+"above."
+msgstr "إذا لم يتم سرد \"rockylinux-9\"، قم ببنائه باستخدام أول درس أعلاه."
+
+#: 056071b8421542b4b65e8a7b0bb173cb and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:152
+#: images vdi virtualbox
+msgid "**Step 2: Create the project directory**"
+msgstr "**الخطوة 2: إنشاء مجلد المشروع**"
+
+#: and b5e28cc2ebe5426e8edd56f5ee4df370
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:158
+#: images vdi virtualbox
+msgid "**Step 3: Create the Vagrantfile**"
+msgstr "الخطوة 3: إنشاء ملف Vagrantfile"
+
+#: 3037f060be844304985310da4db1c010 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:160
+#: images vdi virtualbox
+msgid ""
+"Create a ``Vagrantfile`` with three VM definitions. See the Multi-VM Setup"
+" example in :doc:`examples` for a complete working Vagrantfile."
+msgstr ""
+"أنشئ ملف \"Vagrantfile\" يحتوي على ثلاث تعريفات للـ VM. انظر إلى مثال "
+"إعداد الـ VM المتعددة في :doc:`examples` للحصول على ملف Vagrantwork كامل."
+
+#: and e7e2abc7d3324deeb2f0b99eed663fe5
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:167
+#: images vdi virtualbox
+msgid ""
+"Then replace the generated Vagrantfile contents with the Multi-VM example "
+"from the examples page, or create your own:"
+msgstr ""
+"ثم استبدل محتويات ملف Vagrantfile الناتج بمثال Multi-VM من صفحة الأمثلة، "
+"أو قم بإنشاء مثال خاص بك."
+
+#: 3593bff556af46e3a5bad1ba288f63de and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:204
+#: images vdi virtualbox
+msgid "**Step 4: Bring up all VMs**"
+msgstr "الخطوة الرابعة: تشغيل جميع الأجهزة الافتراضية"
+
+#: a47e430332574812858e7b9659932e57 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:210
+#: images vdi virtualbox
+msgid ""
+"This creates all three VMs. Each one goes through the VDI conversion on "
+"first boot."
+msgstr ""
+"هذا ينشئ جميع الأجهزة الافتراضية الثلاثة. يمر كل واحد منها بعملية تحويل "
+"VDI عند الإقلاع الأول."
+
+#: and db03a1be562a4da09259f5a70aeb5465
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:212
+#: images vdi virtualbox
+msgid "**Step 5: Verify networking**"
+msgstr "الخطوة الخامسة: التحقق من الشبكة"
+
+#: 1942957970f645c58614badcef965595 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:220
+#: images vdi virtualbox
+msgid ""
+"All three VMs should be able to reach each other on the private network."
+msgstr ""
+"يجب أن تكون جميع الأجهزة الافتراضية الثلاثة قادرة على الوصول إلى بعضها "
+"البعض عبر الشبكة الخاصة."
+
+#: 44cc8b120e0c4fb68bea5ed7ca32f332 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:222
+#: images vdi virtualbox
+msgid "**Step 6: Manage individual VMs**"
+msgstr "الخطوة السادسة: إدارة الأجهزة الافتراضية الفردية"
+
+#: and be8026dffcf94bda94809ccb98e35f6b
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:233
+#: images vdi virtualbox
+msgid "Customize a Box"
+msgstr "تخصيص صندوق"
+
+#: 4c52dd23fcc94f15b35f50b91aecd984 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:235
+#: images vdi virtualbox
+msgid ""
+"Modify the Packer templates to add your own packages, change system "
+"settings, or adjust the VM configuration."
+msgstr ""
+"تعديل قوالب Packer لإضافة حزمك الخاصة، تغيير إعدادات النظام، أو ضبط تكوين "
+"الجهاز الافتراضي."
+
+#: 46ab3b464c414c8f9386c536e61a1bbd and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:238
+#: images vdi virtualbox
+msgid "**Step 1: Choose what to customize**"
+msgstr "الخطوة 1: اختر ما سيتم تخصيصه"
+
+#: and c1b0e51f2cfa402f8dd262c12d9e79eb
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:240
+#: images vdi virtualbox
+msgid "Common customizations:"
+msgstr "التعديلات الشائعة:"
+
+#: 3c9fcc4d624e46749443b01411065d2b and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:242
+#: images vdi virtualbox
+msgid "Add packages to the kickstart ``%packages`` section."
+msgstr "أضف الحزم إلى قسم \"kickstart\" \"%packages\"."
+
+#: 199447096e1c4dfb891ba6be37fd2e65 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:243
+#: images vdi virtualbox
+msgid "Add EPEL or GitHub-hosted tools to ``shell_environment.sh``."
+msgstr "أضف أدوات EPEL أو المستضافة على GitHub إلى \"shell_environment.sh\"."
+
+#: 40ff15d1cec2486989b9161152716b4e and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:244
+#: images vdi virtualbox
+msgid "Change VM resources (RAM, disk size) in the pkrvars file."
+msgstr ""
+"تغيير موارد الجهاز الافتراضي (الذاكرة العشوائية، حجم القرص) في ملف "
+"pkrvars."
+
+#: and ec1ce0668d3d4d33bdd27f5daa12a76a
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:245
+#: images vdi virtualbox
+msgid "Modify the shell prompt or aliases."
+msgstr "تعديل موجه الأوامر أو الأسماء المستعارة."
+
+#: 0eee4c8d3ac343a3b682a5c672b291cb and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:247
+#: images vdi virtualbox
+msgid "**Step 2: Edit the kickstart (OS-level packages)**"
+msgstr "الخطوة الثانية: تحرير Kickstart (حزم على مستوى النظام التشغيلي)"
+
+#: 25972913291b415f95cae01b81235f04 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:249
+#: images vdi virtualbox
+msgid "To add a package installed during OS installation:"
+msgstr "لإضافة حزمة تم تثبيتها أثناء تثبيت نظام التشغيل:"
+
+#: and eaf6f67f7bd24cdeafb33c1e5d87cd54
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:256
+#: images vdi virtualbox
+msgid "Add your package to the ``%packages`` section:"
+msgstr "أضف حزمتك إلى قسم \"%packages\":"
+
+#: 495f63e6a87e49a5a4fb7e8a9e30988c and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:265
+#: images vdi virtualbox
+msgid ""
+"**Step 3: Edit the shell environment script (post-install packages)**"
+msgstr "الخطوة 3: تحرير سكربت بيئة الشل (حزم ما بعد التثبيت)"
+
+#: 1ede3ef4d0914114a2f1a73289bb39e6 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:267
+#: images vdi virtualbox
+msgid "To add a package installed during provisioning:"
+msgstr "لإضافة حزمة تم تثبيتها أثناء التزويد:"
+
+#: 7d36638ebc564714b47d8979b4b4cdb8 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:273
+#: images vdi virtualbox
+msgid ""
+"Add to the ``dnf install`` line or add a new download block for GitHub "
+"binaries (see :doc:`contributing` for the pattern)."
+msgstr ""
+"أضف إلى سطر \"dnf install\" أو أضف كتلة تنزيل جديدة لملفات GitHub الثنائية"
+" (انظر :doc:`contributing` للنمط)."
+
+#: and b89c5511157f4cde82119c4ef862dd11
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:276
+#: images vdi virtualbox
+msgid "**Step 4: Change VM resources**"
+msgstr "الخطوة 4: تغيير موارد الجهاز الافتراضي"
+
+#: 1e47b53b4a674ef3a8d51f40a3aeb790 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:278
+#: images vdi virtualbox
+msgid "Edit the pkrvars file for your OS:"
+msgstr "تحرير ملف pkrvars لنظام التشغيل الخاص بك:"
+
+#: 51c9829375ce4afaa4de3ad63ed45e6e and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:284
+#: images vdi virtualbox
+msgid "Change ``memory``, ``disk_size``, or other variables."
+msgstr "تغيير \"ذاكرة\" أو \"حجم_القرص\" أو متغيرات أخرى."
+
+#: and c4ac42f3d91c4f2f9677915bfe62615e
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:286
+#: images vdi virtualbox
+msgid "**Step 5: Build and test**"
+msgstr "الخطوة 5: البناء والاختبار"
+
+#: 7bb3b661ddb04700a82f858c5ea62531 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:295
+#: images vdi virtualbox
+msgid "**Step 6: Replace the old box and test**"
+msgstr "الخطوة 6: استبدال الصندوق القديم واختباره"
+
+#: and eaa54758e2f549bb977ed5bd18d119d8
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:308
+#: images vdi virtualbox
+msgid "Run the :doc:`verification-checklist` to confirm everything works."
+msgstr "قم بتشغيل :doc:`verification-checklist` لتأكيد أن كل شيء يعمل."
+
+#: and f25f1c8f532e44daa93c9d0af3302328
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:312
+#: images vdi virtualbox
+msgid "Update to a Newer Box Version"
+msgstr "تحديث إلى إصدار جديد من الصندوق"
+
+#: 4e085eb8cbca4620b9fa761a0b8b55f4 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:314
+#: images vdi virtualbox
+msgid ""
+"Replace an existing box with a newer build without losing your Vagrantfile"
+" or project configuration."
+msgstr ""
+"استبدل الصندوق الحالي ببنية أحدث دون فقدان ملف Vagrant أو تكوين المشروع."
+
+#: 1efb66053d954d7e8e7f353a531f8976 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:317
+#: images vdi virtualbox
+msgid "**Step 1: Build the new box**"
+msgstr "الخطوة الأولى: بناء الصندوق الجديد"
+
+#: a57a3519dd984a388cd6f320dc37827c and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:326
+#: images vdi virtualbox
+msgid "**Step 2: Destroy the old VM**"
+msgstr "الخطوة 2: تدمير الجهاز الافتراضي القديم"
+
+#: 66f72aef64114f5d8a74772a7b00466f and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:335
+#: images vdi virtualbox
+msgid ""
+"Back up any data inside the VM before destroying it. ``vagrant destroy`` "
+"deletes the virtual hard disk."
+msgstr ""
+"قم بعمل نسخة احتياطية لأي بيانات داخل الجهاز الافتراضي قبل تدميره. أمر "
+"``vagrant destroy`` يحذف القرص الصلب الافتراضي."
+
+#: 1ab3c6b6d44c402b9d37c42744b97445 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:338
+#: images vdi virtualbox
+msgid "**Step 3: Remove the old box**"
+msgstr "الخطوة 3: إزالة الصندوق القديم"
+
+#: 49e7eacced514edebf094c668044ee63 and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:344
+#: images vdi virtualbox
+msgid "**Step 4: Add the new box**"
+msgstr "الخطوة الرابعة: إضافة الصندوق الجديد"
+
+#: and d0ee12268cd344f6a28a21179e54f84d
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:351
+#: images vdi virtualbox
+msgid "**Step 5: Create a fresh VM**"
+msgstr "الخطوة الخامسة: إنشاء جهاز آلي جديد"
+
+#: and e5b99fab036241d38c9516d4a7e2951b
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:358
+#: images vdi virtualbox
+msgid ""
+"The Vagrantfile stays the same. The new box is used automatically because "
+"the box name matches."
+msgstr ""
+"يبقى ملف Vagrantfile كما هو. ويُستخدم الصندوق الجديد تلقائيًا لأن اسم "
+"الصندوق مطابق."
+
+#: 166aed295fdb4d4aab037d794af3615e and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:361
+#: images vdi virtualbox
+msgid "**Step 6: Verify the update**"
+msgstr "الخطوة 6: التحقق من التحديث"
+
+#: and d14018d0378d41f2a139e00dd2ae1293
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:369
+#: images vdi virtualbox
+msgid "Confirm the OS version and tools match the latest build."
+msgstr "تأكيد أن نسخة نظام التشغيل والأدوات تتطابق مع أحدث إصدار للبناء."
+
+#: a2e84e5230ed4d259c06bc85d8f1e89b and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:373
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "صفحات ذات صلة"
+
+#: and dfb6f48b3293448c85cc84198e38c205
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:375
+#: images vdi virtualbox
+msgid ":doc:`build-commands` -- all build and Vagrant command variants"
+msgstr ":doc:`build-commands` -- جميع متغيرات أوامر البناء وVagrant"
+
+#: 4cc71b87ca3b483bab78b86f6910ccec and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:376
+#: images vdi virtualbox
+msgid ":doc:`examples` -- complete Vagrantfile examples"
+msgstr ":doc:`examples` -- أمثلة كاملة لملف Vagrantfile"
+
+#: 3e0961c48e214709b74ab117df2d887d and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:377
+#: images vdi virtualbox
+msgid ":doc:`contributing` -- how to add new OSes and customize the project"
+msgstr ":doc:`contributing` -- كيفية إضافة أنظمة تشغيل جديدة وتخصيص المشروع"
+
+#: 5327417ff0c249f8b75f06c20b2572ba and
+#: guides/Packer_folder/bento-main/docs/source/reference/tutorials.rst:378
+#: images vdi virtualbox
+msgid ":doc:`verification-checklist` -- post-build verification steps"
+msgstr ":doc:`verification-checklist` -- خطوات التحقق بعد البناء"

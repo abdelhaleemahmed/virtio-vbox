@@ -1,0 +1,560 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and e38cc57a72ba4b1d800634ab981bfeb7
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:2
+#: images vdi virtualbox
+msgid "ext4 Filesystem"
+msgstr "نظام الملفات ext4"
+
+#: 2bc3d982698f426fbcbd322787cc06d8 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:4
+#: images vdi virtualbox
+msgid ""
+"This project uses ext4 with a single root partition and no swap. This page"
+" explains why."
+msgstr ""
+"يستخدم هذا المشروع ext4 مع قسم جذري واحد وبدون تبديل. تشرح هذه الصفحة "
+"السبب."
+
+#: 7d2397d4e594480ea095952672eb67c7 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:8
+#: images vdi virtualbox
+msgid "Kickstart partitioning"
+msgstr "تقسيم Kickstart"
+
+#: 1c2ab3e6825e40de8417073160b6fdcc and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:10
+#: images vdi virtualbox
+msgid "The kickstart file defines the disk layout:"
+msgstr "يحدد ملف الركسارت تخطيط القرص:"
+
+#: 37021829de3148ab96b4eceb29fb0404 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:18
+#: images vdi virtualbox
+msgid "This creates:"
+msgstr "هذا ينشئ:"
+
+#: 1312ab7dd27d4946a426ca4909694116 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:20
+#: images vdi virtualbox
+msgid "A single root partition (``/``) using the entire disk"
+msgstr "قسم جذري واحد (``/``) يستخدم كامل القرص"
+
+#: 02ad3d4ecb704d739f62ebd3991b46b3 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:21
+#: images vdi virtualbox
+msgid "ext4 filesystem"
+msgstr "ext4 نظام الملفات"
+
+#: 793371fd290146fba414017bada575ec and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:22
+#: images vdi virtualbox
+msgid "No ``/boot`` partition (boot files live on ``/``)"
+msgstr "لا يوجد قسم ``/boot`` (ملفات الإقلاع تعيش في ``/``)"
+
+#: 152e734c948845c1b86e40deb3c69722 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:23
+#: images vdi virtualbox
+msgid "No swap partition"
+msgstr "لا يوجد قسم تبادل"
+
+#: and e4eff8adae474206b2769fe2eb8632e7
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:24
+#: images vdi virtualbox
+msgid "No LVM"
+msgstr "لا يوجد LVM"
+
+#: 21924c5452ad4633b2db7ea36dad1f0b and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:25
+#: images vdi virtualbox
+msgid ""
+"Plus the platform boot partition added by ``reqpart`` (the EFI System "
+"Partition on the EFI-firmware boxes)"
+msgstr ""
+"إضافةً إلى قسم الإقلاع الخاص بالمنصة الذي يضيفه ``reqpart`` (قسم نظام EFI "
+"في الصناديق ذات البرنامج الثابت EFI)"
+
+#: and df27908cff9346edba3572e90960695e
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:30
+#: images vdi virtualbox
+msgid "Why ext4 over XFS?"
+msgstr "لماذا ext4 بدلاً من XFS؟"
+
+#: 5e797583af7b4b6a90d8beabdf70eb01 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:32
+#: images vdi virtualbox
+msgid ""
+"RHEL/Rocky Linux defaults to XFS. We override this to ext4 for several "
+"reasons:"
+msgstr ""
+"RHEL/Rocky Linux الإفتراضي هو XFS. نقوم بتجاوز هذا إلى ext4 لعدة أسباب:"
+
+#: 04a2330aa69f450caac013e73b5e9748 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:38
+#: images vdi virtualbox
+msgid "Feature"
+msgstr "الميزة"
+
+#: and e40d334613f743369f47c48991749f77
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:39
+#: images vdi virtualbox
+msgid "ext4"
+msgstr "ext4"
+
+#: and d154796c287c42ddaaf4833082aa02fe
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:40
+#: images vdi virtualbox
+msgid "XFS"
+msgstr "XFS"
+
+#: and ffaab2bde6914f67b86ad969ad91a9ce
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:41
+#: images vdi virtualbox
+msgid "Shrink filesystem"
+msgstr "تقليص نظام الملفات"
+
+#: 1c9c6dac16d64035a4f3d92bb522a4cb and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:42
+#: images vdi virtualbox
+msgid "Supported (``resize2fs``)"
+msgstr "مدعوم (``resize2fs``)"
+
+#: 3f25c7499ac64c50af2a09798a7c3da0 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:43
+#: images vdi virtualbox
+msgid "Not supported"
+msgstr "غير مدعوم"
+
+#: and bf88524b7f6f4a3b9c3a0ad6ebd54229
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:44
+#: images vdi virtualbox
+msgid "``fsck`` speed"
+msgstr "سرعة \"fsck\""
+
+#: 8423845a11b24fb98f475b1070b3622f and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:45
+#: images vdi virtualbox
+msgid "Fast, well-tested"
+msgstr "سريع، مختبر جيدًا"
+
+#: 92e63a34fb6a4f8f9e3c3cc47718aba9 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:46
+#: images vdi virtualbox
+msgid "Fast, but less common usage"
+msgstr "سريع، لكن استخدام أقل شيوعًا"
+
+#: 17dc182a18834e15acf8f58c4dd176d9 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:47
+#: images vdi virtualbox
+msgid "TRIM/discard"
+msgstr "TRIM/تجاهل الكتل"
+
+#: 9da54646b02e492b8e6f743cb232f42b and db1274b5f07f49ba8941e7220d188103
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:48
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:49
+#: images vdi virtualbox
+msgid "Full support"
+msgstr "دعم كامل"
+
+#: a8516048afcf4f5c8ecb100f3935b071 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:50
+#: images vdi virtualbox
+msgid "Disk zeroing"
+msgstr "إفراغ القرص"
+
+#: and f4f2c299007045a79407297e5b19778c
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:51
+#: images vdi virtualbox
+msgid "Efficient (``dd`` zeros compress well)"
+msgstr "فعال (يمتاز الـ \"dd\" بضغط الأصفار بشكل جيد)"
+
+#: 50ba68b6741744a5a50643d14a24c721 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:52
+#: images vdi virtualbox
+msgid "Efficient (same)"
+msgstr "فعال (نفس)"
+
+#: and fa0c997cebfe40cb96d88bf873507c0c
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:53
+#: images vdi virtualbox
+msgid "Online grow"
+msgstr "نمو عبر الإنترنت"
+
+#: and d7913f397d3044698110f04465c1518d ea277e8c6f3c4bf3a03ef1579b922fdd
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:54
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:55
+#: images vdi virtualbox
+msgid "Supported"
+msgstr "مدعوم"
+
+#: and b9b4ef302d484aa694603e250c47515d
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:56
+#: images vdi virtualbox
+msgid "Maximum file size"
+msgstr "الحجم الأقصى للملف"
+
+#: 74de3ec9a2434c25b7bc952621f4ba0f and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:57
+#: images vdi virtualbox
+msgid "16 TB"
+msgstr "16 تيرابايت"
+
+#: 11f15c345b084226b9dec1e029ed81ab and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:58
+#: images vdi virtualbox
+msgid "8 EB"
+msgstr "8 EB"
+
+#: 02d39d7b03af4a568873537c52124100 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:59
+#: images vdi virtualbox
+msgid "Maturity"
+msgstr "نضج"
+
+#: and bdf41af59f634efbb35afc5ec6277354
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:60
+#: images vdi virtualbox
+msgid "Since 2008 (Linux 2.6.28)"
+msgstr "منذ عام 2008 (لينكس 2.6.28)"
+
+#: 085715d11eed4f7c80bb1edcab0a0eb3 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:61
+#: images vdi virtualbox
+msgid "Since 2001 (Linux 2.4), default RHEL 7+"
+msgstr "منذ عام 2001 (لينكس 2.4)، الإصدار الافتراضي لـ RHEL 7 وما فوق."
+
+#: and f3741f12c415407583adb6ff4170a661
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:62
+#: images vdi virtualbox
+msgid "VirtualBox compact"
+msgstr "VirtualBox مضغوط"
+
+#: 94fa08d41da24f6886aa2c9cfae4533b and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:63
+#: images vdi virtualbox
+msgid "Works well with ``VBoxManage modifymedium --compact``"
+msgstr "يعمل بشكل جيد مع \"VBoxManage modifymedium --compact\""
+
+#: and d4363ae4009b44f09ed986a58c140edb
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:64
+#: images vdi virtualbox
+msgid "Works, but XFS metadata patterns may reduce effectiveness"
+msgstr "يعمل، لكن أنماط بيانات التعريف لـ XFS قد تقلل من الفعالية"
+
+#: and f799b6ada49446f5beef8601357f56cb
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:66
+#: images vdi virtualbox
+msgid ""
+"The critical advantage is **shrink support**. With ext4, you can shrink "
+"the filesystem and partition if needed (for example, to reduce the virtual"
+" disk size). XFS cannot be shrunk -- only grown."
+msgstr ""
+"الميزة الحرجة هي **دعم الانكماش**. مع ext4، يمكنك تقليص نظام الملفات "
+"والجزء إذا لزم الأمر (على سبيل المثال، لتقليل حجم القرص الافتراضي). لا "
+"يمكن انكماش XFS - فقط نموه."
+
+#: 47aa936c2a414777acb5850fe5cc0597 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:70
+#: images vdi virtualbox
+msgid "See :doc:`/background/ext4-vs-xfs` for a deeper comparison."
+msgstr "انظر :doc:`/background/ext4-vs-xfs` لمقارنة أعمق."
+
+#: 7dd923b9782142ffa6ad5a6d5db14b11 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:74
+#: images vdi virtualbox
+msgid "Why a single partition?"
+msgstr "لماذا تقسيم واحد؟"
+
+#: 241e3315ddf04e5d970f42f300cccd9e and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:76
+#: images vdi virtualbox
+msgid "Many Linux installations use multiple partitions:"
+msgstr "العديد من تثبيتات لينكس تستخدم عدة أقسام:"
+
+#: 52a6794053304b2ab5eb70569eb6edab and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:84
+#: images vdi virtualbox
+msgid "We use a single root partition because:"
+msgstr "نستخدم قسم جذر واحد لأن:"
+
+#: 05cba4fa6b434e45b5d78a53279a015e and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:86
+#: images vdi virtualbox
+msgid ""
+"**Simplicity**: one partition means no risk of ``/boot`` filling up or "
+"``/`` running out of space while ``/home`` has plenty."
+msgstr ""
+"**البساطة**: يعني قسم واحد عدم وجود خطر امتلاء \"/boot\" أو نفاد مساحة "
+"\"/\" بينما يحتوي \"/home\" على الكثير من المساحة."
+
+#: 6ce23776e92e45c79b65a8cd19fa4401 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:88
+#: images vdi virtualbox
+msgid ""
+"**Maximum usable space**: no overhead from LVM metadata or multiple "
+"filesystem superblocks."
+msgstr ""
+"**المساحة القابلة للاستخدام القصوى**: لا يوجد فائض من بيانات LVM أو عدة "
+"كتل فائقة لأنظمة الملفات."
+
+#: and d46d22b813584b05a5993ebd2b785b9d
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:89
+#: images vdi virtualbox
+msgid ""
+"**Better compression**: the ``minimize.sh`` script zeros free space on "
+"``/`` and ``/boot``. With a single partition, all free space is zeroed in "
+"one pass."
+msgstr ""
+"**تحسين الضغط**: يقوم سكربت ``minimize.sh`` بمسح المساحة الحرة على ``/`` و"
+" ``/boot``. مع قسم واحد، يتم مسح كل المساحة الحرة في تمريرة واحدة."
+
+#: 1b7bdb658aaa471e81ef5e1b5a7db510 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:91
+#: images vdi virtualbox
+msgid ""
+"**Lab VMs are disposable**: the complexity of LVM (snapshots, volume "
+"management) is unnecessary when you can ``vagrant destroy`` and rebuild in"
+" 20 minutes."
+msgstr ""
+"**الآلات الافتراضية المعملية قابلة للتصرف**: تعقيد LVM (اللقطات وإدارة "
+"الأحجام) غير ضروري عندما يمكنك استخدام الأمر \"vagrant destroy\" وإعادة "
+"البناء في غضون 20 دقيقة."
+
+#: 0ee45307af9e48c8b142fb27bf951fcf and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:93
+#: images vdi virtualbox
+msgid ""
+"**TRIM efficiency**: ``fstrim`` operates on one filesystem instead of "
+"multiple."
+msgstr ""
+"كفاءة الـ TRIM: يعمل الأمر ``fstrim`` على نظام ملفات واحد بدلاً من أنظمة "
+"متعددة."
+
+#: and fbdc4619dfdf422c835174c48f852cb0
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:97
+#: images vdi virtualbox
+msgid "Why no swap?"
+msgstr "لماذا لا يوجد تبديل؟"
+
+#: 523d07503591442da11d11824906e800 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:99
+#: images vdi virtualbox
+msgid "Swap is omitted because:"
+msgstr "يتم تجاهل Swap بسبب:"
+
+#: 763edbdf4bed4663b0efd6c88a3f64d0 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:101
+#: images vdi virtualbox
+msgid ""
+"**3 GB RAM is sufficient** for lab workloads (Ansible, Docker, small "
+"Kubernetes clusters)."
+msgstr ""
+"**3 GB من RAM كافية** لأحمال العمل المختبرية (Ansible وDocker وعناقيد "
+"Kubernetes الصغيرة)."
+
+#: 146716ba9b9a4097810e7b3696202433 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:102
+#: images vdi virtualbox
+msgid ""
+"**Swap on virtual disks is wasteful**: swapping to a virtual disk that "
+"lives on a physical disk adds a layer of indirection with no benefit. If "
+"the host is under memory pressure, the host OS will swap -- adding guest "
+"swap on top creates double swapping."
+msgstr ""
+"**استخدام الذاكرة المؤقتة على الأقراص الافتراضية غير فعّال**: التبديل إلى "
+"قرص افتراضي يعيش على قرص فعلي يضيف طبقة من التوجيه دون فائدة. إذا كان "
+"المضيف تحت ضغط ذاكرة، سيقوم نظام التشغيل المضيف بالتبديل - وإضافة تبديل "
+"الضيف على القمة يخلق تبديل مزدوج."
+
+#: 362649a857084e43bf80700a40d51b21 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:105
+#: images vdi virtualbox
+msgid "**No swap = simpler disk layout**: one fewer partition to manage."
+msgstr ""
+"**لا يوجد تبديل = تخطيط قرص أبسط**: جزء واحد أقل لإدراجه في الإدارة."
+
+#: and e2140e600fd84edf948b5a94a0d86d16
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:106
+#: images vdi virtualbox
+msgid ""
+"**Performance**: swap on rotational or virtual storage is extremely slow. "
+"It is better to increase the VM RAM allocation than to add swap."
+msgstr ""
+"الأداء: التبديل على التخزين الدوراني أو الافتراضي بطيء للغاية. من الأفضل "
+"زيادة تخصيص ذاكرة الوصول العشوائي للجهاز الافتراضي بدلاً من إضافة التبديل."
+
+#: 6d16688a58674b71a1602a38fe558eb5 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:109
+#: images vdi virtualbox
+msgid "The kernel is told not to look for swap via sysctl:"
+msgstr "يتم إخبار النواة بعدم البحث عن التبديل عبر sysctl:"
+
+#: 6a6b435db54e468b87566e860402c61f and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:115
+#: images vdi virtualbox
+msgid ""
+"This is set in ``/etc/sysctl.d/99-vagrant-lab.conf`` by "
+"``shell_environment.sh``."
+msgstr ""
+"يُضبط هذا في ``/etc/sysctl.d/99-vagrant-lab.conf`` بواسطة "
+"``shell_environment.sh``."
+
+#: 3437441e338540a398ab276030c38e4b and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:119
+#: images vdi virtualbox
+msgid "Why no LVM?"
+msgstr "لماذا لا يوجد LVM؟"
+
+#: 2e50fb5fbf304e02af0b2def8bafb3da and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:121
+#: images vdi virtualbox
+msgid ""
+"LVM (Logical Volume Manager) adds a layer between the partition and the "
+"filesystem:"
+msgstr "مدير الحجم المنطقي (LVM) يضيف طبقة بين القسم ونظام الملفات:"
+
+#: 1c399a0a1211410686185889b10e88b3 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:128
+#: images vdi virtualbox
+msgid ""
+"LVM is valuable in production for online volume resizing, snapshots, and "
+"striping across multiple disks. None of these are needed in a lab VM with "
+"a single virtual disk. LVM adds ~4 MB metadata overhead and complexity in "
+"recovery scenarios."
+msgstr ""
+"نظام إدارة التخزين المنطقي (LVM) ذو قيمة في الإنتاج لإعادة تغيير حجم "
+"المجلدات عبر الإنترنت، ولقطات، وتخطيط البيانات عبر أقراص متعددة. لا يلزم "
+"أي من هذه الأمور في جهاز آلي افتراضي مختبري يحتوي على قرص افتراضي واحد. "
+"يضيف LVM عبء بيانات الوصف بحوالي 4 ميجابايت وتعقيدًا في سيناريوهات "
+"الاسترداد."
+
+#: 69cadf611a224513a829e90152acc6c8 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:134
+#: images vdi virtualbox
+msgid "Firmware: EFI by default"
+msgstr "البرنامج الثابت: EFI افتراضيًا"
+
+#: 147e9d37a956482e82e451e6799b6c27 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:136
+#: images vdi virtualbox
+msgid ""
+"The boxes keep the Bento template default, ``vbox_firmware = \"efi\"``. "
+"Under EFI the kickstart's ``reqpart`` line adds the EFI System Partition "
+"that the firmware needs, so the disk holds a small FAT32 ESP plus the "
+"single ext4 root partition. Secure boot is not enabled."
+msgstr ""
+"تحتفظ الصناديق بالقيمة الافتراضية لقالب Bento، وهي ``vbox_firmware = "
+"\"efi\"``. وعند استخدام EFI، يضيف السطر ``reqpart`` في ملف kickstart قسم "
+"نظام EFI الذي يحتاجه البرنامج الثابت، لذا يحتوي القرص على قسم ESP صغير "
+"بنظام FAT32 إضافةً إلى قسم الجذر الوحيد بنظام ext4. والإقلاع الآمن (Secure"
+" boot) غير مفعّل."
+
+#: and e84452b7fb77491982cf5701cc660855
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:141
+#: images vdi virtualbox
+msgid ""
+"The Ubuntu 20.04 box is the exception that the repository encodes: its "
+"pkrvars file sets ``vbox_firmware = \"bios\"`` because the focal boot "
+"command drives the BIOS isolinux menu (see :doc:`/boxes/ubuntu-2004`). The"
+" Ubuntu 24.04 1.0.0 build also used BIOS firmware."
+msgstr ""
+"صندوق Ubuntu 20.04 هو الاستثناء الذي يُضمِّنه المستودع: إذ يضبط ملف "
+"pkrvars الخاص به ``vbox_firmware = \"bios\"`` لأن أمر الإقلاع الخاص بـ "
+"focal يتحكم في قائمة isolinux في BIOS (انظر :doc:`/boxes/ubuntu-2004`). "
+"كما استخدم بناء Ubuntu 24.04 في الإصدار 1.0.0 برنامجًا ثابتًا من نوع BIOS "
+"أيضًا."
+
+#: af578688cad140d1bcf61e1502594845 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:146
+#: images vdi virtualbox
+msgid "The bootloader line in the kickstart:"
+msgstr "سطر محمل الإقلاع في Kickstart:"
+
+#: 05b02b9c0f9049aeaaed9bf439bb52a0 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:152
+#: images vdi virtualbox
+msgid ""
+"``--timeout=0`` is overridden to ``1`` by ``cleanup_dnf.sh`` (to allow "
+"GRUB menu access)"
+msgstr ""
+"يتم تجاوز قيمة \"--timeout=0\" إلى \"1\" بواسطة \"cleanup_dnf.sh\" (لسماح "
+"بالوصول إلى قائمة GRUB)"
+
+#: 093f4647c6e04a6a821f7cb04813eb5e and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:153
+#: images vdi virtualbox
+msgid ""
+"``--location=mbr`` writes GRUB to the Master Boot Record on BIOS; on EFI, "
+"Anaconda installs the bootloader to the EFI System Partition"
+msgstr ""
+"يكتب ``--location=mbr`` محمّل الإقلاع GRUB في سجل الإقلاع الرئيسي (MBR) "
+"عند استخدام BIOS؛ أما عند استخدام EFI، فيثبّت Anaconda محمّل الإقلاع في "
+"قسم نظام EFI"
+
+#: and ff480ed0e7de4134a3a9c34f1f4293dc
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:155
+#: images vdi virtualbox
+msgid ""
+"``--append`` adds serial console support (useful for Packer to see boot "
+"messages)"
+msgstr ""
+"--append\" يضيف دعم وحدة التحكم التسلسلية (مفيد لـ Packer لرؤية رسائل "
+"الإقلاع)"
+
+#: and bc05f87fb6604b94942aad13074a46fe
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:159
+#: images vdi virtualbox
+msgid "Disk size: 64 GB"
+msgstr "حجم القرص: 64 جيجابايت"
+
+#: 0f550989971c43918d41f1c72d1a884b and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:161
+#: images vdi virtualbox
+msgid "The disk size is set to 65536 MB (64 GB) in ``pkr-sources.pkr.hcl``:"
+msgstr ""
+"حجم القرص مضبوط على 65536 ميجابايت (64 جيجابايت) في ``pkr-"
+"sources.pkr.hcl``:"
+
+#: ad8563534d4149b1ab3d4a5dafd55466 and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:169
+#: images vdi virtualbox
+msgid ""
+"This is a thin-provisioned disk. The VMDK/VDI file starts small and grows "
+"as data is written inside the guest. With TRIM/discard enabled, it can "
+"shrink as data is deleted."
+msgstr ""
+"هذا هو قرص مخصص بشكل رقيق. يبدأ ملف VMDK/VDI صغيرًا وينمو مع كتابة "
+"البيانات داخل الضيف. مع تمكين TRIM/التجاهل، يمكنه الانكماش عند حذف "
+"البيانات."
+
+#: and ee53c397b0314276b4753cd9a7307944
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:174
+#: images vdi virtualbox
+msgid "Filesystem verification"
+msgstr "التحقق من نظام الملفات"
+
+#: 05c841c722ef489c868123a80d7e27fe and
+#: guides/Packer_folder/bento-main/docs/source/features/ext4-filesystem.rst:176
+#: images vdi virtualbox
+msgid "After building, verify inside the VM:"
+msgstr "بعد البناء، تحقق داخل الجهاز الافتراضي:"

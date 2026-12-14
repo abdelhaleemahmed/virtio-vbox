@@ -1,0 +1,409 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/background/ext4-vs-xfs.rst:2
+msgid "ext4 vs XFS for Virtual Disks"
+msgstr "ext4 مقابل XFS للأقراص الافتراضية"
+
+#: ../../source/background/ext4-vs-xfs.rst:4
+msgid ""
+"This page provides a detailed comparison of ext4 and XFS as they relate to"
+" virtual disk images in VirtualBox."
+msgstr ""
+"هذه الصفحة تقدم مقارنة مفصلة بين ext4 وXFS فيما يتعلق بالصور الافتراضية "
+"للأقراص في VirtualBox."
+
+#: ../../source/background/ext4-vs-xfs.rst:9
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: ../../source/background/ext4-vs-xfs.rst:11
+msgid ""
+"Both ext4 and XFS are mature, production-grade Linux filesystems. RHEL 7+ "
+"(and Rocky Linux) default to XFS, while ext4 remains the default on "
+"Debian/Ubuntu and many other distributions."
+msgstr ""
+"كلا من نظامي الملفات ext4 وXFS هما أنظمة ملفات لينكس ناضجة ذات جودة "
+"إنتاجية. RHEL 7+ (وRocky Linux) يستخدمان XFS بشكل افتراضي، بينما يظل ext4 "
+"هو الافتراضي في Debian/Ubuntu والعديد من التوزيعات الأخرى."
+
+#: ../../source/background/ext4-vs-xfs.rst:14
+msgid ""
+"For virtual disks, the key differentiator is **shrink support**: ext4 can "
+"be shrunk, XFS cannot."
+msgstr ""
+"للفرق بين الأقراص الافتراضية، المفتاح المختلف هو **دعم الانكماش**: يمكن "
+"تقليص ext4، لا يمكن تقليص XFS."
+
+#: ../../source/background/ext4-vs-xfs.rst:19
+msgid "Detailed comparison"
+msgstr "مقارنة تفصيلية"
+
+#: ../../source/background/ext4-vs-xfs.rst:25
+msgid "Feature"
+msgstr "الميزة"
+
+#: ../../source/background/ext4-vs-xfs.rst:26
+msgid "ext4"
+msgstr "ext4"
+
+#: ../../source/background/ext4-vs-xfs.rst:27
+msgid "XFS"
+msgstr "XFS"
+
+#: ../../source/background/ext4-vs-xfs.rst:28
+msgid "Default on RHEL/Rocky"
+msgstr "الافتراضي في RHEL/Rocky"
+
+#: ../../source/background/ext4-vs-xfs.rst:29
+msgid "No (must override in kickstart)"
+msgstr "لا (يجب تجاوزه في Kickstart)"
+
+#: ../../source/background/ext4-vs-xfs.rst:30
+msgid "Yes"
+msgstr "نعم"
+
+#: ../../source/background/ext4-vs-xfs.rst:31
+msgid "Shrink (offline)"
+msgstr "تقليص (غير متصل)"
+
+#: ../../source/background/ext4-vs-xfs.rst:32
+msgid "``resize2fs`` supports shrink"
+msgstr "يدعم `resize2fs` التصغير"
+
+#: ../../source/background/ext4-vs-xfs.rst:33
+msgid "Not supported (never will be)"
+msgstr "غير مدعوم (لن يتم أبداً)"
+
+#: ../../source/background/ext4-vs-xfs.rst:34
+msgid "Grow (online)"
+msgstr "نمو (عبر الإنترنت)"
+
+#: ../../source/background/ext4-vs-xfs.rst:35
+msgid "``resize2fs`` supports grow"
+msgstr "يدعم \"resize2fs\" النمو"
+
+#: ../../source/background/ext4-vs-xfs.rst:36
+msgid "``xfs_growfs`` supports grow"
+msgstr "يدعم الأمر \"xfs_growfs\" النمو"
+
+#: ../../source/background/ext4-vs-xfs.rst:37
+msgid "TRIM/discard"
+msgstr "TRIM/تجاهل"
+
+#: ../../source/background/ext4-vs-xfs.rst:38
+#: ../../source/background/ext4-vs-xfs.rst:39
+msgid "Full support (``fstrim``, ``discard`` mount)"
+msgstr "دعم كامل (دعم لمسح الملفات، تجاهل الكتل)"
+
+#: ../../source/background/ext4-vs-xfs.rst:40
+msgid "Maximum filesystem size"
+msgstr "الحجم الأقصى لنظام الملفات"
+
+#: ../../source/background/ext4-vs-xfs.rst:41
+msgid "1 EB (theoretical)"
+msgstr "1 EB (النظري)"
+
+#: ../../source/background/ext4-vs-xfs.rst:42
+msgid "8 EB (theoretical)"
+msgstr "8 EB (نظرية)"
+
+#: ../../source/background/ext4-vs-xfs.rst:43
+msgid "Maximum file size"
+msgstr "الحجم الأقصى للملف"
+
+#: ../../source/background/ext4-vs-xfs.rst:44
+msgid "16 TB"
+msgstr "16 تيرابايت"
+
+#: ../../source/background/ext4-vs-xfs.rst:45
+msgid "8 EB"
+msgstr "8 EB"
+
+#: ../../source/background/ext4-vs-xfs.rst:46
+msgid "Journal"
+msgstr "مجلة"
+
+#: ../../source/background/ext4-vs-xfs.rst:47
+msgid "Metadata journaling"
+msgstr "تسجيل البيانات الوصفية"
+
+#: ../../source/background/ext4-vs-xfs.rst:48
+msgid "Metadata journaling + delayed allocation"
+msgstr "تسجيل البيانات الوصفية + التخصيص المؤجل"
+
+#: ../../source/background/ext4-vs-xfs.rst:49
+msgid "``fsck`` time"
+msgstr "وقت فحص الملفات والنظام"
+
+#: ../../source/background/ext4-vs-xfs.rst:50
+msgid "Moderate (depends on inode count)"
+msgstr "معتدل (يعتمد على عدد وحدات الإدخال/الإخراج)"
+
+#: ../../source/background/ext4-vs-xfs.rst:51
+msgid "Fast (``xfs_repair``)"
+msgstr "سريع (``xfs_repair``)"
+
+#: ../../source/background/ext4-vs-xfs.rst:52
+msgid "Fragmentation"
+msgstr "التفتيت"
+
+#: ../../source/background/ext4-vs-xfs.rst:53
+msgid "Moderate (has ``e4defrag``)"
+msgstr "معتدل (يحتوي على \"e4defrag\")"
+
+#: ../../source/background/ext4-vs-xfs.rst:54
+msgid "Low (allocator is fragmentation-resistant)"
+msgstr "منخفض (المخصص مقاوم للتجزئة)"
+
+#: ../../source/background/ext4-vs-xfs.rst:55
+msgid "Small file performance"
+msgstr "الأداء للملفات الصغيرة"
+
+#: ../../source/background/ext4-vs-xfs.rst:56
+msgid "Good (inline data for tiny files)"
+msgstr "جيد (بيانات مدمجة للملفات الصغيرة)"
+
+#: ../../source/background/ext4-vs-xfs.rst:57
+#: ../../source/background/ext4-vs-xfs.rst:59
+#: ../../source/background/ext4-vs-xfs.rst:62
+msgid "Good"
+msgstr "جيد"
+
+#: ../../source/background/ext4-vs-xfs.rst:58
+msgid "Large file performance"
+msgstr "أداء الملفات الكبيرة"
+
+#: ../../source/background/ext4-vs-xfs.rst:60
+msgid "Excellent (extent-based, optimized for large I/O)"
+msgstr "ممتاز (مبني على مدى، محسن للإدخال/الإخراج الكبير)"
+
+#: ../../source/background/ext4-vs-xfs.rst:61
+msgid "Metadata performance"
+msgstr "أداء البيانات الوصفية"
+
+#: ../../source/background/ext4-vs-xfs.rst:63
+msgid "Excellent (B+ tree directories)"
+msgstr "ممتاز (مجلدات tree B+)"
+
+#: ../../source/background/ext4-vs-xfs.rst:64
+msgid "Recovery tools"
+msgstr "أدوات الاسترداد"
+
+#: ../../source/background/ext4-vs-xfs.rst:65
+msgid "``e2fsck``, ``debugfs``, ``extundelete``"
+msgstr "``e2fsck`` ، ``debugfs`` ، ``extundelete``"
+
+#: ../../source/background/ext4-vs-xfs.rst:66
+msgid "``xfs_repair``, ``xfs_metadump``"
+msgstr "``xfs_repair`` ، ``xfs_metadump``"
+
+#: ../../source/background/ext4-vs-xfs.rst:67
+msgid "Disk zeroing behavior"
+msgstr "سلوك مسح القرص"
+
+#: ../../source/background/ext4-vs-xfs.rst:68
+#: ../../source/background/ext4-vs-xfs.rst:69
+msgid "Zeros compress well for box packaging"
+msgstr "الأصفار تضغط بشكل جيد لتغليف الصناديق"
+
+#: ../../source/background/ext4-vs-xfs.rst:70
+msgid "VBoxManage compact"
+msgstr "VBoxManage ضغط"
+
+#: ../../source/background/ext4-vs-xfs.rst:71
+msgid "Works as expected"
+msgstr "يعمل كما هو متوقع"
+
+#: ../../source/background/ext4-vs-xfs.rst:72
+msgid "Works, but XFS metadata scatter may reduce effectiveness"
+msgstr "يعمل، لكن تشتت بيانات XFS الوصفية قد يقلل من فعاليته"
+
+#: ../../source/background/ext4-vs-xfs.rst:76
+msgid "Why shrink matters for virtual disks"
+msgstr "لماذا يعتبر التقلص مهمًا للأقراص الافتراضية"
+
+#: ../../source/background/ext4-vs-xfs.rst:78
+msgid "Consider this scenario:"
+msgstr "انظر إلى هذا السيناريو:"
+
+#: ../../source/background/ext4-vs-xfs.rst:80
+msgid "You build a VM with a 64 GB virtual disk."
+msgstr "تبني جهاز افتراضي بقرص افتراضي سعة 64 جيجابايت."
+
+#: ../../source/background/ext4-vs-xfs.rst:81
+msgid "Over time, the guest uses 30 GB."
+msgstr "مع مرور الوقت، يستخدم الضيف 30 جيجابايت."
+
+#: ../../source/background/ext4-vs-xfs.rst:82
+msgid "You clean up and now only use 5 GB."
+msgstr "تقوم بتنظيف الأمور والآن تستخدم فقط 5 جيجابايت."
+
+#: ../../source/background/ext4-vs-xfs.rst:83
+msgid "You want to export or share the VM."
+msgstr "تريد تصدير أو مشاركة الجهاز الافتراضي."
+
+#: ../../source/background/ext4-vs-xfs.rst:85
+msgid "With **ext4**:"
+msgstr "مع **ext4**:"
+
+#: ../../source/background/ext4-vs-xfs.rst:99
+msgid "With **XFS**:"
+msgstr "مع **XFS**:"
+
+#: ../../source/background/ext4-vs-xfs.rst:113
+msgid ""
+"The inability to shrink XFS means you can never reduce the virtual disk "
+"size below the high-water mark of XFS usage."
+msgstr ""
+"عدم القدرة على تقليص حجم القرص XFS يعني أنك لن تتمكن أبدًا من تقليل حجم "
+"القرص الافتراضي أدناه علامة المياه العالية لاستخدام XFS."
+
+#: ../../source/background/ext4-vs-xfs.rst:118
+msgid "XFS metadata scatter"
+msgstr "توزيع بيانات XFS"
+
+#: ../../source/background/ext4-vs-xfs.rst:120
+msgid ""
+"XFS allocates metadata (inodes, B+ tree nodes, allocation group headers) "
+"across the entire disk surface. Even on an empty XFS filesystem, metadata "
+"is distributed across all allocation groups (typically 4-16 groups "
+"depending on disk size)."
+msgstr ""
+"XFS يخصص البيانات الوصفية (عناصر التحكم، عقد tree B+، رؤوس مجموعات "
+"التخصيص) على كامل سطح القرص. حتى في نظام ملفات XFS فارغ، يتم توزيع "
+"البيانات الوصفية عبر جميع مجموعات التخصيص (عادةً 4-16 مجموعة اعتمادًا على "
+"حجم القرص)."
+
+#: ../../source/background/ext4-vs-xfs.rst:124
+msgid "This means:"
+msgstr "هذا يعني:"
+
+#: ../../source/background/ext4-vs-xfs.rst:126
+msgid ""
+"An \"empty\" XFS filesystem still has non-zero blocks spread across the "
+"disk."
+msgstr ""
+"نظام ملفات XFS \"الفارغ\" لا يزال يحتوي على كتل غير صفرية موزعة عبر القرص."
+
+#: ../../source/background/ext4-vs-xfs.rst:127
+msgid ""
+"``VBoxManage compact`` or TRIM can free the data blocks but not the "
+"metadata blocks."
+msgstr ""
+"يمكن لـ ``VBoxManage compact`` أو TRIM تحرير كتل البيانات ولكن ليس كتل "
+"البيانات الوصفية."
+
+#: ../../source/background/ext4-vs-xfs.rst:128
+msgid ""
+"The VDI file may be slightly larger than an equivalent ext4 VDI after "
+"compaction."
+msgstr "قد يكون ملف VDI أكبر قليلاً من ملف VDI المكافئ لـ ext4 بعد الضغط."
+
+#: ../../source/background/ext4-vs-xfs.rst:130
+msgid ""
+"For a 64 GB disk, the difference is typically 50-200 MB -- not huge, but "
+"it adds up across many VMs."
+msgstr ""
+"لفرق 64 جيجابايت، الفرق عادةً ما يكون 50-200 ميجابايت - ليس كبيرًا، لكنه "
+"يتراكم عبر العديد من الأجهزة الافتراضية."
+
+#: ../../source/background/ext4-vs-xfs.rst:135
+msgid "When XFS is better"
+msgstr "عندما يكون XFS أفضل"
+
+#: ../../source/background/ext4-vs-xfs.rst:137
+msgid "XFS excels in production scenarios with:"
+msgstr "يتفوق نظام الملفات eXtended (XFS) في سيناريوهات الإنتاج مع:"
+
+#: ../../source/background/ext4-vs-xfs.rst:139
+msgid "Very large files (database tablespaces, video files)"
+msgstr "الملفات الكبيرة جدًا (مساحات جداول قواعد البيانات، ملفات الفيديو)"
+
+#: ../../source/background/ext4-vs-xfs.rst:140
+msgid "High-throughput sequential I/O"
+msgstr "إدخال/إخراج تسلسلي عالي الإنتاجية"
+
+#: ../../source/background/ext4-vs-xfs.rst:141
+msgid "Many concurrent writers"
+msgstr "العديد من الكتاب المتزامنين"
+
+#: ../../source/background/ext4-vs-xfs.rst:142
+msgid "Large filesystem sizes (petabytes)"
+msgstr "أحجام أنظمة الملفات الكبيرة (بتابايت)"
+
+#: ../../source/background/ext4-vs-xfs.rst:144
+msgid ""
+"None of these apply to a 64 GB lab VM. The workloads in a lab VM (editing "
+"config files, running Ansible, building containers) are metadata-heavy and"
+" involve many small files -- a pattern where ext4 and XFS perform "
+"similarly."
+msgstr ""
+"لا ينطبق أي من هذه القواعد على جهاز آلي افتراضي بحجم 64 جيجابايت في "
+"المختبر. الأحمال العملية في جهاز آلي افتراضي للمختبر (تحرير ملفات التكوين،"
+" تشغيل Ansible، بناء الحاويات) هي ثقيلة بالبيانات الوصفية وتشمل العديد من "
+"الملفات الصغيرة - نمط حيث يعمل ext4 وXFS بشكل مماثل."
+
+#: ../../source/background/ext4-vs-xfs.rst:150
+msgid "Our choice"
+msgstr "اختيارنا"
+
+#: ../../source/background/ext4-vs-xfs.rst:152
+msgid "We use ext4 because:"
+msgstr "نستخدم ext4 لأن:"
+
+#: ../../source/background/ext4-vs-xfs.rst:154
+msgid ""
+"**Shrink support**: the most important feature for virtual disk management"
+msgstr "**تقليل الدعم**: أهم ميزة لإدارة الأقراص الافتراضية"
+
+#: ../../source/background/ext4-vs-xfs.rst:155
+msgid ""
+"**Simpler recovery**: ``e2fsck`` is well-understood and widely documented"
+msgstr "**استعادة أبسط**: \"e2fsck\" معروف ومفهوم على نطاق واسع وموثق جيدًا."
+
+#: ../../source/background/ext4-vs-xfs.rst:156
+msgid ""
+"**Better compact behavior**: slightly smaller VDI files after compaction"
+msgstr "**سلوك أفضل للدمج**: ملفات VDI أصغر قليلاً بعد الدمج"
+
+#: ../../source/background/ext4-vs-xfs.rst:157
+msgid ""
+"**No downside for lab workloads**: ext4 handles our workload profile just "
+"as well as XFS"
+msgstr ""
+"لا يوجد جانب سلبي لعبء العمل في المختبر: ext4 يتعامل مع ملف عبء العمل "
+"الخاص بنا بنفس كفاءة XFS"
+
+#: ../../source/background/ext4-vs-xfs.rst:161
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/background/ext4-vs-xfs.rst:163
+msgid ""
+":doc:`/features/ext4-filesystem` -- how ext4 is configured in this project"
+msgstr ""
+":doc:`/features/ext4-filesystem` -- كيف يتم تكوين ext4 في هذا المشروع"
+
+#: ../../source/background/ext4-vs-xfs.rst:164
+msgid ":doc:`/templates/kickstart` -- kickstart partitioning details"
+msgstr ":doc:`/templates/kickstart` -- تفاصيل تقسيم القالب"

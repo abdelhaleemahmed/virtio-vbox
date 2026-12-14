@@ -1,0 +1,447 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and b4ecf83737dc4cca877e68dd3a1d7cd1
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:2
+#: images vdi virtualbox
+msgid "VDI Conversion"
+msgstr "تحويل VDI"
+
+#: 308216d1d91f4603be4bf8a2a7246b62 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:4
+#: images vdi virtualbox
+msgid ""
+"Every box contains a VMDK disk. ``VBoxManage export``, which Packer uses "
+"to create the box, always writes VMDK, and VirtualBox's OVF importer "
+"accepts only VMDK and RAW disks -- an OVF that references a VDI fails to "
+"import with ``Unsupported format for virtual disk image``. A box therefore"
+" cannot carry a VDI. Instead, the Linux boxes convert the VMDK to VDI on "
+"the first ``vagrant up`` using a Vagrant trigger embedded in the box."
+msgstr ""
+"يحتوي كل صندوق على قرص VMDK. إذ إن ``VBoxManage export`` ، الذي يستخدمه "
+"Packer لإنشاء الصندوق، يكتب دائمًا بصيغة VMDK، كما أن مستورد OVF في "
+"VirtualBox لا يقبل إلا أقراص VMDK وRAW -- ويفشل استيراد ملف OVF يشير إلى "
+"VDI مع الخطأ ``Unsupported format for virtual disk image``. لذا لا يمكن "
+"للصندوق أن يحمل VDI. وبدلًا من ذلك، تحوّل صناديق Linux قرص VMDK إلى VDI "
+"عند أول ``vagrant up`` باستخدام مُحفِّز Vagrant مضمَّن في الصندوق."
+
+#: 7fd4b34c9b1048cc9f5515822b5421ea and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:12
+#: images vdi virtualbox
+msgid ""
+"The Windows boxes use ``vagrantfile-windows.template``, which has no "
+"conversion trigger; their disk stays VMDK on a SATA controller."
+msgstr ""
+"تستخدم صناديق Windows القالب ``vagrantfile-windows.template`` ، الذي لا "
+"يحتوي على مُحفِّز تحويل؛ لذا يبقى قرصها بصيغة VMDK على وحدة تحكم SATA."
+
+#: and d520d08e1df5427ab7c3dee97d721f1c
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:17
+#: images vdi virtualbox
+msgid "Why convert to VDI?"
+msgstr "لماذا تحويل إلى VDI؟"
+
+#: 7a3cd96516ce413b97c7d3dda2eebb1e and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:19
+#: images vdi virtualbox
+msgid ""
+"VDI (Virtual Disk Image) is VirtualBox's native format. It offers two "
+"advantages over VMDK for VirtualBox users:"
+msgstr ""
+"VDI (Virtual Disk Image) هو التنسيق الأصلي لـ VirtualBox. ويقدِّم ميزتين "
+"مقارنةً بـ VMDK لمستخدمي VirtualBox:"
+
+#: and efdb2820c205430eaa76f90a5a437df3
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:22
+#: images vdi virtualbox
+msgid ""
+"**Compact operation**: ``VBoxManage modifymedium --compact`` can reclaim "
+"unused space from a VDI file. VMDK does not support this operation in "
+"VirtualBox."
+msgstr ""
+"**عملية الضغط**: يمكن لأمر `VBoxManage modifymedium --compact` استرداد "
+"المساحة غير المستخدمة من ملف VDI. لا يدعم VMDK هذه العملية في VirtualBox."
+
+#: 80a61c1fcfcf468aae9f5a39fda575e8 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:24
+#: images vdi virtualbox
+msgid ""
+"**Discard support**: VDI supports the ``--discard on`` flag on "
+"``storageattach``, which automatically releases host disk space when the "
+"guest deletes files (requires TRIM support in the guest). VMDK does not."
+msgstr ""
+"**دعم التخلص من الكتل**: يدعم VDI العلم \"--discard on\" في الأمر "
+"\"storageattach\"، والذي يقوم بتحرير مساحة القرص تلقائيًا على المضيف عندما"
+" يحذف الضيف الملفات (يتطلب دعم TRIM في الضيف). لا يفعل ذلك VMDK."
+
+#: and dd1ae620bed349d4bdc896b6337d4f08
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:28
+#: images vdi virtualbox
+msgid ""
+"See :doc:`/background/vdi-vs-vmdk` for the full technical comparison and "
+":doc:`/background/ovf-format` for why the box must contain a VMDK in the "
+"first place."
+msgstr ""
+"انظر :doc:`/background/vdi-vs-vmdk` للاطلاع على المقارنة التقنية الكاملة، "
+"و :doc:`/background/ovf-format` لمعرفة سبب وجوب احتواء الصندوق على VMDK في"
+" المقام الأول."
+
+#: 179db1e6687341009c0772d95cdf7c22 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:33
+#: images vdi virtualbox
+msgid "The conversion trigger"
+msgstr "المُحفِّز لعملية التحويل"
+
+#: 8016da3c99884a91b43c6b83c847aeec and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:35
+#: images vdi virtualbox
+msgid ""
+"The trigger is defined in ``vagrantfile-linux-virtualbox.template`` and "
+"embedded inside every ``.box`` file:"
+msgstr ""
+"يتم تعريف المُحفِّز في \"vagrantfile-linux-virtualbox.template\" ويتم "
+"تضمينه داخل كل ملف \".box\":"
+
+#: and b7ae5278aae44699ad6f6e7369dc067d
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:38
+#: images vdi virtualbox
+msgid "vagrantfile-linux-virtualbox.template"
+msgstr "vagrantfile-linux-virtualbox.قالب"
+
+#: and d4111e41623743539ab116f4e7b55a87
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:42
+#: images vdi virtualbox
+msgid "The trigger fires ``after :up`` and ``after :reload``."
+msgstr "يُطلَق المُحفِّز ``after :up`` و ``after :reload``."
+
+#: 1a4f5556103741caaca3af75c8a219cc and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:46
+#: images vdi virtualbox
+msgid "Step-by-step flow"
+msgstr "سير العمل خطوة بخطوة"
+
+#: 3bcd3aac07b64707a8f81249e61498ff and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:48
+#: images vdi virtualbox
+msgid "**First boot (VMDK present):**"
+msgstr "**البوت الأول (وجود VMDK):**"
+
+#: and bc9dae943cd144a1b92603016cccd938
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:50
+#: images vdi virtualbox
+msgid "``vagrant up`` boots the VM from the VMDK inside the box."
+msgstr ""
+"يُقلع ``vagrant up`` الجهاز الافتراضي من ملف VMDK الموجود داخل الصندوق."
+
+#: 824241fe66bc485c81a8fd307552c549 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:51
+#: images vdi virtualbox
+msgid "After the VM is running, the trigger fires."
+msgstr "بعد تشغيل الجهاز الافتراضي، يتم تفعيل المُحفِّز."
+
+#: and b686d7d3768a4a42bcafa02b4333a58c
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:52
+#: images vdi virtualbox
+msgid "The trigger calls ``VBoxManage showvminfo`` to find the disk path."
+msgstr "يستدعي المحفز الأمر \"VBoxManage showvminfo\" للعثور على مسار القرص."
+
+#: 44e870ea5eeb4faaafdaafab98d98c51 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:53
+#: images vdi virtualbox
+msgid "It detects the ``.vmdk`` extension."
+msgstr "يكتشف الامتداد ``.vmdk``."
+
+#: 0f109f1265584f019f16e18159659349 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:54
+#: images vdi virtualbox
+msgid "It shuts down the VM with ``VBoxManage controlvm poweroff``."
+msgstr "يغلق الجهاز الافتراضي باستخدام الأمر \"VBoxManage controlvm poweroff\"."
+
+#: and e26885fbe31f4027a33f3fc0603b018f
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:55
+#: images vdi virtualbox
+msgid "It waits 3 seconds for the VM to fully stop."
+msgstr "ينتظر 3 ثوانٍ حتى تتوقف الآلة الافتراضية بالكامل."
+
+#: and eafc646711744b608149049a33be095f
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:56
+#: images vdi virtualbox
+msgid ""
+"It clones the VMDK to VDI: ``VBoxManage clonemedium disk <vmdk> <vdi> "
+"--format VDI``."
+msgstr ""
+"يقوم بنسخ الـ VMDK إلى VDI: \"VBoxManage clonemedium disk <vmdk> <vdi> "
+"--format VDI\"."
+
+#: 57a1e7dc6057473e83f0f9c03aee0267 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:57
+#: images vdi virtualbox
+msgid ""
+"It detaches the old VMDK: ``VBoxManage storageattach --medium none``."
+msgstr "يفصل القرص القديم VMDK: ``VBoxManage storageattach --medium none``."
+
+#: 25512a4871e34af3ae42ebd003794a0c and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:58
+#: images vdi virtualbox
+msgid ""
+"It closes the VMDK from the VirtualBox media registry: ``VBoxManage "
+"closemedium``."
+msgstr ""
+"يغلق القرص الصلب الافتراضي من سجل الوسائط في VirtualBox: VBoxManage "
+"closemedium."
+
+#: and ebfc4aaa99f944e587c3ac51cb52f7f3
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:59
+#: images vdi virtualbox
+msgid ""
+"It attaches the new VDI with discard enabled: ``VBoxManage storageattach "
+"--medium <vdi> --discard on --nonrotational on``."
+msgstr ""
+"يقوم بربط الـVDI الجديد مع تمكين تجاهل الكتل: \"VBoxManage storageattach "
+"--medium <vdi> --discard on --nonrotational on\"."
+
+#: 43c3b23d717e4512b5c83bbea53dd392 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:61
+#: images vdi virtualbox
+msgid "It deletes the old VMDK file."
+msgstr "يحذف ملف VMDK القديم."
+
+#: and f7c3f65492324986a575e6eec218b913
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:62
+#: images vdi virtualbox
+msgid "It starts the VM headless: ``VBoxManage startvm --type headless``."
+msgstr ""
+"يبدأ الجهاز الافتراضي بدون واجهة رسومية: VBoxManage startvm --type "
+"headless."
+
+#: 8aa91ea88dc44895a119351dfcc943a2 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:63
+#: images vdi virtualbox
+msgid "It sleeps 10 seconds for SSH to come back."
+msgstr "ينام لمدة 10 ثوانٍ حتى يعود SSH."
+
+#: and b25b39fe0a4c4ae493b97a1c4cc71f63
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:65
+#: images vdi virtualbox
+msgid "**Subsequent boots (VDI already present):**"
+msgstr "**إعادة التشغيل اللاحقة (VDI موجود بالفعل):**"
+
+#: 1125f8f628fd49df89c1a4531b09bee0 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:67
+#: images vdi virtualbox
+msgid "``vagrant up`` boots the VM from the VDI."
+msgstr "\"vagrant up\" يشغل الجهاز الافتراضي من الـVDI."
+
+#: 25eb52a2c5bb451d8642ccb217037f51 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:68
+#: images vdi virtualbox
+msgid "The trigger fires and detects the ``.vdi`` extension."
+msgstr "يُطلَق المُحفِّز ويكتشف الامتداد ``.vdi``."
+
+#: and be0477c42ccb4f368067c0a1664ec396
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:69
+#: images vdi virtualbox
+msgid ""
+"It only ensures ``--discard on --nonrotational on`` are set (idempotent)."
+msgstr "يضمن فقط أن يتم تعيين ``--discard`` و ``--nonrotational`` (متماثل)."
+
+#: and f74c3c43624b425b891e9ef1ee5c634c
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:70
+#: images vdi virtualbox
+msgid "No shutdown, no conversion, no restart."
+msgstr "لا إيقاف تشغيل، لا تحويل، لا إعادة تشغيل."
+
+#: aa14c51b8ea044809cd9207a648885fb and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:74
+#: images vdi virtualbox
+msgid "The ``--discard`` and ``--nonrotational`` flags"
+msgstr "الأعلام \"--تجاهل\" و \"--غير دوراني\""
+
+#: 03646dd6349e450695ecd37e10d13ad5 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:76
+#: images vdi virtualbox
+msgid "These flags are set on the VirtualBox storage attachment:"
+msgstr "هذه العلامات تُضبط في ارتباط تخزين VirtualBox:"
+
+#: 74c2ad066ef8482880aab0d2f7947777 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:78
+#: images vdi virtualbox
+msgid ""
+"``--discard on``: tells VirtualBox to pass TRIM/UNMAP commands from the "
+"guest to the host disk. When the guest runs ``fstrim`` or deletes files, "
+"VirtualBox releases the corresponding space in the VDI file."
+msgstr ""
+"``--discard on``: يُخبر VirtualBox بتمرير أوامر TRIM/UNMAP من الضيف إلى "
+"قرص المضيف. وعندما يشغِّل الضيف ``fstrim`` أو يحذف ملفات، يحرِّر "
+"VirtualBox المساحة المقابلة في ملف VDI."
+
+#: 776ecb6635e0490d8970c8f0b238836a and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:82
+#: images vdi virtualbox
+msgid ""
+"``--nonrotational on``: tells the guest OS that the disk is an SSD (non-"
+"rotational media). This causes the kernel to use SSD-optimized I/O "
+"scheduling and enables automatic TRIM via ``fstrim.timer``."
+msgstr ""
+"``--nonrotational on``: يُخبر نظام تشغيل الضيف بأن القرص من نوع SSD (وسائط"
+" غير دوَّارة). ويؤدي ذلك إلى استخدام النواة جدولة إدخال/إخراج مُحسَّنة لـ "
+"SSD وتفعيل TRIM التلقائي عبر ``fstrim.timer``."
+
+#: 776777b57b544ac1a871326ecd2caa68 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:86
+#: images vdi virtualbox
+msgid ""
+"Together with ``fstrim.timer`` in the guest (enabled by "
+"``cleanup_dnf.sh``), this means the VDI file on the host stays as small as"
+" possible over time."
+msgstr ""
+"مع وجود ``fstrim.timer`` في الضيف (تمكين بواسطة ``cleanup_dnf.sh``)، يعني "
+"ذلك أن ملف VDI على المضيف يظل صغيرًا قدر الإمكان بمرور الوقت."
+
+#: and bee4ff4565344f3e8f126dc125bccae0
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:89
+#: images vdi virtualbox
+msgid "See :doc:`/features/trim-discard` for more details on TRIM support."
+msgstr "انظر :doc:`/features/trim-discard` لمزيد من التفاصيل حول دعم TRIM."
+
+#: 5c7f0bbdbb8f4745a45583a66b0fe184 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:93
+#: images vdi virtualbox
+msgid "Error handling"
+msgstr "معالجة الأخطاء"
+
+#: 89369ff82da14029b34f3ca25acd6ffc and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:95
+#: images vdi virtualbox
+msgid "The trigger uses ``trigger.on_error = :continue``, which means:"
+msgstr "يستخدم المُحفِّز ``trigger.on_error = :continue`` ، مما يعني:"
+
+#: 43df57ec99674f72abb5ca79c7ee8180 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:97
+#: images vdi virtualbox
+msgid ""
+"If any VBoxManage command fails, the trigger logs the error and continues."
+msgstr ""
+"إذا فشل أي أمر من أوامر VBoxManage، يسجل المُحفِّز الخطأ ويستمر في "
+"التنفيذ."
+
+#: 175842050ecf41a1ae9802ac271f1971 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:98
+#: images vdi virtualbox
+msgid "The VM will still be usable, just with a VMDK instead of VDI."
+msgstr ""
+"ستظل الآلة الافتراضية قابلة للاستخدام، ولكن مع استخدام VMDK بدلاً من VDI."
+
+#: 812e2b8f04084f74b6d7ee4cd00c2f4f and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:99
+#: images vdi virtualbox
+msgid ""
+"On the next ``vagrant up`` or ``vagrant reload``, the trigger will try "
+"again."
+msgstr ""
+"في الأمر التالي \"vagrant up\" أو \"vagrant reload\"، سيحاول المحفز مرة "
+"أخرى."
+
+#: 1d374836b39e494e871ce3b6c1159516 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:101
+#: images vdi virtualbox
+msgid "Common failure scenarios:"
+msgstr "سيناريوهات الفشل الشائعة:"
+
+#: 833123380069412486e38083a0f431cc and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:107
+#: images vdi virtualbox
+msgid "Scenario"
+msgstr "السيناريو"
+
+#: a8bb1404a0f34e94823fcdf05722556b and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:108
+#: images vdi virtualbox
+msgid "Outcome"
+msgstr "النتيجة"
+
+#: 57700201641a4a85b27152e83c6247a2 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:109
+#: images vdi virtualbox
+msgid "``clonemedium`` fails (disk space)"
+msgstr "فشل الوسيط (مساحة القرص)"
+
+#: 2d24cea25c6d470bbd7dc8e7568ca309 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:110
+#: images vdi virtualbox
+msgid "VMDK stays attached, VM works normally"
+msgstr "VMDK يبقى متصلاً، تعمل الآلة الافتراضية بشكل طبيعي"
+
+#: 68823602e3164ce6bf4fec18d469f30d and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:111
+#: images vdi virtualbox
+msgid "``closemedium`` fails (medium locked)"
+msgstr "فشل \"closemedium\" (قفل متوسط)"
+
+#: 39efa3281e034dbaaa29cf22c572d27a and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:112
+#: images vdi virtualbox
+msgid "Old VMDK remains registered but detached"
+msgstr "يبقى الـ VMDK القديم مسجلًا ولكنه منفصل"
+
+#: 4bbc5ef069254cb88098e6c2dc61ac37 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:113
+#: images vdi virtualbox
+msgid "VM ID is nil (not yet created)"
+msgstr "معرف الجهاز الافتراضي هو لا شيء (لم يتم إنشاؤه بعد)"
+
+#: 22b4752fc8e845b695b940bd7633e726 and e62b01ec2f9044cf88ae57b82ecaa3b4
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:114
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:116
+#: images vdi virtualbox
+msgid "Trigger exits early with ``next``"
+msgstr "المُحفِّز يخرج مبكرًا بـ \"التالي\""
+
+#: 84df16e4c2774cf0bb2b7d5ab94dc419 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:115
+#: images vdi virtualbox
+msgid "No VMDK or VDI found"
+msgstr "لم يتم العثور على VMDK أو VDI"
+
+#: and f01020ab04fb4580a589fddd2847dcc5
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:120
+#: images vdi virtualbox
+msgid "Manual conversion"
+msgstr "تحويل يدوي"
+
+#: 3b78b65bb78d40b1883214c8fdeb03f3 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:122
+#: images vdi virtualbox
+msgid "If the trigger fails and you want to convert manually:"
+msgstr "إذا فشل المُحفِّز وأردت التحويل يدويًا:"
+
+#: and f32bbbba2a9143ca806a8141dc7ff853
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:153
+#: images vdi virtualbox
+msgid "Verifying the conversion"
+msgstr "التحقق من التحويل"
+
+#: 1300b3f84c0b4cc19ff1dec9e6f01517 and
+#: guides/Packer_folder/bento-main/docs/source/features/vdi-conversion.rst:155
+#: images vdi virtualbox
+msgid "After the first ``vagrant up``, verify the conversion worked:"
+msgstr "بعد الأمر الأول \"vagrant up\"، تحقق من أن التحويل قد تم بنجاح:"

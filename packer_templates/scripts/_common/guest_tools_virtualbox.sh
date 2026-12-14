@@ -80,7 +80,11 @@ virtualbox-iso|virtualbox-ovf)
     if [ -f "/bin/dnf" ]; then
       dnf remove -y gcc cpp kernel-uek-devel
     elif [ -f "/usr/bin/apt-get" ]; then
-      apt-get remove -y build-essential gcc g++ make libc6-dev
+      # Non-fatal: this compiler cleanup is only a ~78MB size optimization. On
+      # Debian 13 the removal cascades to dkms and can exit non-zero (which, under
+      # `set -e`, would abort the whole build). Don't let an optional cleanup kill
+      # the build. DEBIAN_FRONTEND keeps any triggered debconf prompts silent.
+      DEBIAN_FRONTEND=noninteractive apt-get remove -y build-essential gcc g++ make libc6-dev || true
     elif [ -f "/usr/bin/zypper" ]; then
       zypper -n rm -u gcc make
     fi

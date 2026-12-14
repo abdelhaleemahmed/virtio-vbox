@@ -1,0 +1,424 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 6a10be13ecf248b4af7381424a2f18ea and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:2
+#: images vdi virtualbox
+msgid "Rocky Linux 8"
+msgstr "Rocky Linux 8"
+
+#: and def8bdb1c58a4901bbbde917c7dd6d8b
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0) -- "
+"``rockylinux-8.10-x86_64.virtualbox.box`` (610 MB) via the native "
+"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/rockylinux-8``. "
+"Kickstart aligned to Rocky 9/10 with two Rocky 8-only compatibility "
+"deviations (below)."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0) -- "
+"``rockylinux-8.10-x86_64.virtualbox.box`` (610 MB) عبر مسار ``virtualbox-"
+"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/rockylinux-8``. ملف kickstart"
+" مُوائَم مع Rocky 9/10 مع انحرافين للتوافق خاصين بـ Rocky 8 (انظر أدناه)."
+
+#: 1600597dca1e43f297d7840b44b136ff and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:11
+#: images vdi virtualbox
+msgid "Use the published box"
+msgstr "استخدام الصندوق المنشور"
+
+#: and ec2a6e09cf874b17a871593d7af469cb
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:13
+#: images vdi virtualbox
+msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
+msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على سجل HCP Vagrant Registry:"
+
+#: 45ea82cc913f4a9ebb46d942822bfe05 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:20
+#: images vdi virtualbox
+msgid "See :doc:`/getting-started/using-published-boxes`."
+msgstr "راجع :doc:`/getting-started/using-published-boxes`."
+
+#: 3605e378e2bf4c8fac8afc98351d7165 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:24
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: 6f0b4bf2f3254b1d88a554f82a2a0452 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:26
+#: images vdi virtualbox
+msgid ""
+"Rocky Linux 8 (8.10, the final Rocky 8 point release) extends the project "
+"to the previous RHEL generation. Its kickstart (``http/rhel/8ks.cfg``) now"
+" mirrors the Rocky 9/10 kickstart (``http/rhel/ks.cfg``) so the resulting "
+"box matches: same single ext4 root, permissive SELinux, disabled firewall,"
+" the same package/tool set, and the same ``%post``. The shared "
+"provisioning scripts and VirtualBox disk interface apply identically (see "
+"`TRIM, zeroing, and the virtio disk`_)."
+msgstr ""
+"يوسّع Rocky Linux 8 (الإصدار 8.10، آخر إصدار فرعي من Rocky 8) المشروع "
+"ليشمل الجيل السابق من RHEL. أصبح ملف kickstart الخاص به "
+"(``http/rhel/8ks.cfg``) الآن مطابقًا لملف kickstart الخاص بـ Rocky 9/10 "
+"(``http/rhel/ks.cfg``) بحيث يتطابق الصندوق الناتج: جذر ext4 واحد نفسه، "
+"وSELinux في الوضع المتساهل، وجدار حماية معطَّل، ومجموعة الحزم/الأدوات "
+"نفسها، والقسم ``%post`` نفسه. وتنطبق سكربتات التهيئة المشتركة وواجهة قرص "
+"VirtualBox بالطريقة نفسها (راجع `TRIM, zeroing, and the virtio disk`_)."
+
+#: 2adb38c79c69465b93dff8e381c147ca and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:35
+#: images vdi virtualbox
+msgid "Configuration vs Rocky 9/10"
+msgstr "الإعدادات مقارنةً بـ Rocky 9/10"
+
+#: and bd7da1bcf323476c964cb5d5722deb67
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:37
+#: images vdi virtualbox
+msgid ""
+"``8ks.cfg`` is identical to ``ks.cfg`` **except** the two items anaconda "
+"on Rocky 8 requires differently. Everything else (SELinux ``permissive``, "
+"firewall ``disabled``, ``part / --fstype=ext4 --grow``, ``@^minimal-"
+"environment`` + the full tool list, the ``%post`` sudo/networkd config) is"
+" the same."
+msgstr ""
+"الملف ``8ks.cfg`` مطابق للملف ``ks.cfg`` **باستثناء** البندين اللذين "
+"يتطلبهما anaconda في Rocky 8 بشكل مختلف. أما كل ما عدا ذلك (SELinux "
+"``permissive`` ، وجدار الحماية ``disabled`` ، و ``part / --fstype=ext4 "
+"--grow`` ، و ``@^minimal-environment`` + قائمة الأدوات الكاملة، وإعدادات "
+"sudo/networkd في ``%post``) فهو نفسه."
+
+#: 8afcb410a6b34fc896cd8ed42b6871fc and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:46
+#: images vdi virtualbox
+msgid "Item"
+msgstr "البند"
+
+#: a122a4abda7049319b280f4e28f444c5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:47
+#: images vdi virtualbox
+msgid "Rocky 9/10 (``ks.cfg``)"
+msgstr "Rocky 9/10 (``ks.cfg``)"
+
+#: 2a8ec6ab9e7b4c74a30f2be6bf77b1e4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:48
+#: images vdi virtualbox
+msgid "Rocky 8 (``8ks.cfg``) -- why it differs"
+msgstr "Rocky 8 (``8ks.cfg``) -- سبب الاختلاف"
+
+#: 2eae42ecfb204a218264b14e093dd2e2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:49
+#: images vdi virtualbox
+msgid "Partitioning"
+msgstr "تقسيم"
+
+#: and dff2ebc3351f4699b91407a2dd89f86e
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:50
+#: images vdi virtualbox
+msgid "``clearpart --all --initlabel`` + ``part / --fstype=ext4 --grow``"
+msgstr "``clearpart --all --initlabel`` + ``part / --fstype=ext4 --grow``"
+
+#: 30e3c8f4f4d54d00997fadf87cef9373 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:51
+#: images vdi virtualbox
+msgid ""
+"same, **plus ``reqpart``**. Rocky 8 anaconda reports \"Kickstart "
+"insufficient\" for a lone root partition because it needs the platform "
+"boot partition (e.g. ``biosboot``) declared; ``reqpart`` adds exactly "
+"that. 9/10 anaconda adds it implicitly. Root FS layout is unchanged "
+"(single ext4, no swap, no LVM)."
+msgstr ""
+"الشيء نفسه، **إضافةً إلى ``reqpart``**. يُبلغ anaconda في Rocky 8 عن "
+"\"Kickstart insufficient\" عند وجود قسم جذر منفرد، لأنه يحتاج إلى التصريح "
+"بقسم الإقلاع الخاص بالمنصة (مثل ``biosboot``)؛ ويضيف ``reqpart`` ذلك "
+"تحديدًا. أما anaconda في 9/10 فيضيفه ضمنيًا. ويبقى تخطيط نظام ملفات الجذر "
+"دون تغيير (ext4 واحد، دون ذاكرة تبديل، دون LVM)."
+
+#: and f55c52069f62482f99c2b7a006ebc971
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:56
+#: images vdi virtualbox
+msgid "``linux-firmware``"
+msgstr "``linux-firmware``"
+
+#: 83d02beb42244bac80d2099c929bbd25 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:57
+#: images vdi virtualbox
+msgid "excluded via ``-*firmware``"
+msgstr "مستبعَد عبر ``-*firmware``"
+
+#: 7ba77b093c334f71bfeded9df5afed83 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:58
+#: images vdi virtualbox
+msgid ""
+"**kept** (the ``-*firmware`` exclude is removed). On Rocky 8 ``kernel-"
+"core`` has a hard ``Requires: linux-firmware``; excluding it breaks "
+"anaconda dependency resolution (\"Error checking software dependencies\")."
+" 9/10 made it a weak ``Recommends``, so the exclude is harmless there."
+msgstr ""
+"**مُبقى عليه** (أُزيل استبعاد ``-*firmware``). في Rocky 8 تحتوي الحزمة "
+"``kernel-core`` على اعتمادية صارمة ``Requires: linux-firmware`` ؛ "
+"واستبعادها يكسر تحليل الاعتماديات في anaconda (\"Error checking software "
+"dependencies\"). أما في 9/10 فقد أصبحت اعتمادية ضعيفة ``Recommends`` ، لذا"
+" فإن الاستبعاد غير ضار هناك."
+
+#: 953380a358494450aee351660862dfa3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:64
+#: images vdi virtualbox
+msgid "Both deviations are commented inline in ``8ks.cfg``."
+msgstr "كلا الانحرافين موثَّقان بتعليقات داخل ``8ks.cfg``."
+
+#: and e062f0d694c24393a72df51f1fc6a192
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:68
+#: images vdi virtualbox
+msgid ""
+"AppStream does **not** need to be declared in the kickstart. Although the "
+"boot command's ``inst.repo`` points only at BaseOS, anaconda auto-adds "
+"AppStream from the install tree's ``.treeinfo`` (confirmed in the anaconda"
+" log: ``Setting up repos: ['AppStream', ...]``). An explicit ``repo "
+"--name`` line just creates a duplicate."
+msgstr ""
+"**لا** حاجة إلى التصريح بمستودع AppStream في ملف kickstart. فعلى الرغم من "
+"أن ``inst.repo`` في أمر الإقلاع يشير إلى BaseOS فقط، فإن anaconda يضيف "
+"AppStream تلقائيًا من ملف ``.treeinfo`` في شجرة التثبيت (وقد تأكّد ذلك في "
+"سجل anaconda: ``Setting up repos: ['AppStream', ...]``). أما إضافة سطر "
+"``repo --name`` صريح فتؤدي فقط إلى إنشاء نسخة مكرَّرة."
+
+#: 7d13feffdd4d4b959fc975fd1e31ce4a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:76
+#: images vdi virtualbox
+msgid "TRIM, zeroing, and the virtio disk"
+msgstr "TRIM والتصفير وقرص virtio"
+
+#: and b87e6a7e71b1430ea2921c59b1f4889a
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:78
+#: images vdi virtualbox
+msgid ""
+"Rocky 8 gets the same disk treatment as 9/10, all from shared "
+"template/scripts:"
+msgstr ""
+"يحصل Rocky 8 على معالجة القرص نفسها التي يحصل عليها 9/10، وكلها من "
+"القالب/السكربتات المشتركة:"
+
+#: and e817cbf67d8a4c5084ee2bd51bcf63f9
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:80
+#: images vdi virtualbox
+msgid ""
+"**virtio disk interface** -- ``local.vbox_hard_drive_interface`` resolves "
+"to ``virtio`` for all Linux builds (``pkr-sources.pkr.hcl``). virtio "
+"carries the guest's TRIM/discard down to the VDI."
+msgstr ""
+"**واجهة قرص virtio** -- تُحَلّ ``local.vbox_hard_drive_interface`` إلى "
+"``virtio`` في جميع عمليات بناء Linux (``pkr-sources.pkr.hcl``). تنقل "
+"virtio أوامر TRIM/discard من الضيف وصولًا إلى ملف VDI."
+
+#: a8baadc15aa64805bb995b5ec66dd6ef and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:83
+#: images vdi virtualbox
+msgid ""
+"**fstrim.timer enabled** -- ``scripts/rhel/cleanup_dnf.sh`` runs "
+"``systemctl enable fstrim.timer`` (the pipeline runs this script for "
+"``rockylinux``), giving the guest periodic automatic TRIM/discard."
+msgstr ""
+"**تفعيل fstrim.timer** -- يشغّل ``scripts/rhel/cleanup_dnf.sh`` الأمر "
+"``systemctl enable fstrim.timer`` (يشغّل خط البناء هذا السكربت لـ "
+"``rockylinux``)، مما يمنح الضيف عمليات TRIM/discard تلقائية دورية."
+
+#: 95f7ac8e63214e8a888127552d314a23 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:86
+#: images vdi virtualbox
+msgid ""
+"**free-space zeroed** -- ``scripts/_common/minimize.sh`` writes "
+"``/dev/zero`` to fill ``/`` (and ``/boot``), then deletes it, so freed "
+"blocks are zeroed and the box compresses small."
+msgstr ""
+"**تصفير المساحة الحرة** -- يكتب ``scripts/_common/minimize.sh`` من "
+"``/dev/zero`` لملء ``/`` (و ``/boot``)، ثم يحذف الملف، بحيث تُصفَّر الكتل "
+"المحرَّرة ويُضغَط الصندوق إلى حجم صغير."
+
+#: 9d5381495bfa4abc96a554d7c0d2f7a3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:90
+#: images vdi virtualbox
+msgid "**The zeroing does not balloon the VDI on this host.**"
+msgstr "**لا يؤدي التصفير إلى تضخيم ملف VDI على هذا المضيف.**"
+
+#: and e7def392e3904747b353a1e01fd0d95e
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:92
+#: images vdi virtualbox
+msgid ""
+"``minimize.sh`` deliberately fills the 64 GB virtual disk with zeros, "
+"which would normally need ~64 GB free on the host drive holding the VDI. "
+"On this host VirtualBox's **virtio + discard discards the zero-writes "
+"inline**, so the VDI stayed at ~4 GB throughout the zeroing (verified by "
+"watching the ``.vdi`` file size). That is why the build completes with far"
+" less than 64 GB free on the VDI's drive."
+msgstr ""
+"يملأ ``minimize.sh`` عمدًا القرص الافتراضي البالغ 64 GB بالأصفار، وهو ما "
+"يتطلب عادةً نحو 64 GB من المساحة الحرة على قرص المضيف الذي يحوي ملف VDI. "
+"لكن على هذا المضيف **تتجاهل virtio + discard في VirtualBox عمليات كتابة "
+"الأصفار فورًا**، لذا بقي ملف VDI عند نحو 4 GB طوال عملية التصفير (تم "
+"التحقق بمراقبة حجم ملف ``.vdi``). ولهذا يكتمل البناء بمساحة حرة أقل بكثير "
+"من 64 GB على قرص ملف VDI."
+
+#: 7d4a0d6311eb439cac03609acc492ede and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:101
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: and d6d386a234714ea79be6843dfa776b86
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:103
+#: images vdi virtualbox
+msgid ""
+"``output_directory`` puts the (transient) build VDI on a drive with space;"
+" the final box still lands in ``builds/build_complete``:"
+msgstr ""
+"يضع ``output_directory`` ملف VDI المؤقت الخاص بالبناء على قرص فيه مساحة "
+"كافية؛ ويبقى الصندوق النهائي في ``builds/build_complete``:"
+
+#: 56d8d0cfd3e845f383a726bf955a4e9b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:114
+#: images vdi virtualbox
+msgid ""
+"The pkrvars also points ``inst.repo`` at the Fastly CDN mirror "
+"(``dl.rockylinux.org``) instead of the load-balanced "
+"``download.rockylinux.org``, which on this host resolved to a slow mirror;"
+" the installed package set is unchanged."
+msgstr ""
+"يوجّه ملف pkrvars أيضًا ``inst.repo`` إلى مرآة Fastly CDN "
+"(``dl.rockylinux.org``) بدلًا من ``download.rockylinux.org`` الموزَّع "
+"الحمل، والذي كان يُحَلّ على هذا المضيف إلى مرآة بطيئة؛ وتبقى مجموعة الحزم "
+"المثبَّتة دون تغيير."
+
+#: 086fafb12d514638824f73ea3294fe62 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:121
+#: images vdi virtualbox
+msgid "Build issues encountered (and fixes)"
+msgstr "مشكلات البناء التي صودفت (وحلولها)"
+
+#: 0c604a45b825409ba246e25b148b1db5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:123
+#: images vdi virtualbox
+msgid ""
+"This box was non-trivial to build on the Windows/VirtualBox host; the "
+"problems and resolutions, for future reference:"
+msgstr ""
+"لم يكن بناء هذا الصندوق على مضيف Windows/VirtualBox أمرًا بسيطًا؛ وفيما "
+"يلي المشكلات وحلولها للرجوع إليها مستقبلًا:"
+
+#: 5b71b3c009844af1940c2e398bb907b3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:126
+#: images vdi virtualbox
+msgid ""
+"**Slow ISO mirror / Packer's 30-min download timeout.** "
+"``download.rockylinux.org`` served the ~1 GB boot ISO too slowly; Packer "
+"aborted with ``context deadline exceeded``. *Fix:* pre-download the ISO "
+"(BITS/curl is more robust than Packer's downloader here) into "
+"``builds/iso/`` so Packer uses the cached copy, and point ``inst.repo`` at"
+" the CDN mirror."
+msgstr ""
+"**مرآة ISO بطيئة / مهلة التنزيل البالغة 30 دقيقة في Packer.** قدّم "
+"``download.rockylinux.org`` ملف ISO الإقلاع (نحو 1 GB) ببطء شديد؛ فأوقف "
+"Packer العملية مع الخطأ ``context deadline exceeded``. *الحل:* تنزيل ملف "
+"ISO مسبقًا (BITS/curl أكثر موثوقية من أداة التنزيل في Packer هنا) إلى "
+"``builds/iso/`` كي يستخدم Packer النسخة المخزَّنة، وتوجيه ``inst.repo`` "
+"إلى مرآة CDN."
+
+#: 1246b93b82a147dfa7d2ca615d4d6309 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:131
+#: images vdi virtualbox
+msgid ""
+"**D: drive filled during install.** The build VDI defaulted to "
+"``builds/build_files`` on D:; the growing VDI filled D: and VirtualBox "
+"aborted the VM mid-install. *Fix:* ``-var "
+"output_directory=C:/rocky8-build`` to put the VDI on a drive with space."
+msgstr ""
+"**امتلاء القرص D: أثناء التثبيت.** كان ملف VDI الخاص بالبناء يُنشأ "
+"افتراضيًا في ``builds/build_files`` على القرص D:؛ فملأ ملف VDI المتنامي "
+"القرص D: وأوقف VirtualBox الجهاز الافتراضي في منتصف التثبيت. *الحل:* "
+"``-var output_directory=C:/rocky8-build`` لوضع ملف VDI على قرص فيه مساحة "
+"كافية."
+
+#: 88f5ea24f3cb4937a544deddad618a23 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:135
+#: images vdi virtualbox
+msgid ""
+"**``ks.cfg`` rejected by Rocky 8 anaconda.** Reusing 9/10's kickstart "
+"verbatim stalled at the install summary: \"Kickstart insufficient\" "
+"(partitioning) and \"Error checking software dependencies\". *Fix:* "
+"``reqpart`` and keeping ``linux-firmware`` (see above). Anaconda's logs "
+"were read via its text consoles (``Ctrl+Alt+F1`` -> tmux windows ``log`` /"
+" ``program-log``)."
+msgstr ""
+"**رفض anaconda في Rocky 8 للملف ``ks.cfg``.** أدى إعادة استخدام ملف "
+"kickstart الخاص بـ 9/10 حرفيًا إلى التوقف عند ملخص التثبيت: \"Kickstart "
+"insufficient\" (التقسيم) و\"Error checking software dependencies\". "
+"*الحل:* ``reqpart`` والإبقاء على ``linux-firmware`` (انظر أعلاه). قُرئت "
+"سجلات Anaconda عبر وحدات التحكم النصية الخاصة به (``Ctrl+Alt+F1`` -> نوافذ"
+" tmux ``log`` / ``program-log``)."
+
+#: 86d2029ae7d44dcd8841a4b207de8e03 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:140
+#: images vdi virtualbox
+msgid ""
+"**Intermittent VirtualBox VM termination.** On a heavily loaded host (a "
+"second large VM running, post-reboot session) the build VM occasionally "
+"\"terminated unexpectedly\" / deregistered itself mid-build, independent "
+"of disk space. Retrying succeeded; keeping the install short (CDN mirror) "
+"and the host less loaded reduces exposure."
+msgstr ""
+"**إنهاء متقطع للجهاز الافتراضي في VirtualBox.** على مضيف ذي حمل مرتفع (مع "
+"تشغيل جهاز افتراضي كبير آخر، وفي جلسة بعد إعادة التشغيل) كان الجهاز "
+"الافتراضي الخاص بالبناء \"يُنهى بشكل غير متوقع\" أحيانًا / يُلغي تسجيل "
+"نفسه في منتصف البناء، بصرف النظر عن مساحة القرص. نجحت إعادة المحاولة؛ "
+"ويقلّل الإبقاء على التثبيت قصيرًا (مرآة CDN) وتخفيف حمل المضيف من التعرض "
+"لذلك."
+
+#: and ea512184815f4569bcf009ecb00a869c
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:148
+#: images vdi virtualbox
+msgid "Rocky Linux 8 reaches end of life in May 2029."
+msgstr "ينتهي دعم Rocky Linux 8 في مايو 2029."
+
+#: 234cc193276249429cd419a03221cb16 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:152
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 3536fbe3a902494daede036b5214a182 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:154
+#: images vdi virtualbox
+msgid ":doc:`rocky-linux-9` -- Rocky 9 box (reference kickstart ``ks.cfg``)"
+msgstr ""
+":doc:`rocky-linux-9` -- صندوق Rocky 9 (ملف kickstart المرجعي ``ks.cfg``)"
+
+#: 52129f45aa3147cb85f3ea83454d772c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:155
+#: images vdi virtualbox
+msgid ":doc:`rocky-linux-10` -- Rocky 10 box"
+msgstr ":doc:`rocky-linux-10` -- صندوق Rocky 10"
+
+#: 24a741814a4549d0b92f7c986541cdc6 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:156
+#: images vdi virtualbox
+msgid ":doc:`/templates/kickstart` -- kickstart template reference"
+msgstr ":doc:`/templates/kickstart` -- مرجع قالب kickstart"

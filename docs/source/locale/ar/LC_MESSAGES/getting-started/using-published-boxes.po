@@ -1,0 +1,425 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 3000ea5af0f145038818fd79d0428e05 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:2
+#: images vdi virtualbox
+msgid "Using the Published Boxes"
+msgstr "استخدام الصناديق المنشورة"
+
+#: and c0ca97a37166405db1391a05cbb7c4e1
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:4
+#: images vdi virtualbox
+msgid ""
+"You do not have to build these Linux boxes yourself. Version 1.0.0 of five"
+" Linux boxes is published on the `HCP Vagrant Registry "
+"<https://portal.cloud.hashicorp.com/vagrant/discover>`_ under the "
+"``abdelhaleemahmed`` namespace, for the ``virtualbox`` provider."
+msgstr ""
+"لا يلزمك بناء صناديق Linux هذه بنفسك. الإصدار 1.0.0 من خمسة صناديق Linux "
+"منشور على `HCP Vagrant Registry "
+"<https://portal.cloud.hashicorp.com/vagrant/discover>`_ تحت نطاق الأسماء "
+"``abdelhaleemahmed`` ، للمزوّد ``virtualbox``."
+
+#: and bbd0040d7b12481fb0f20b9f8afa4d99
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:10
+#: images vdi virtualbox
+msgid "Available boxes"
+msgstr "الصناديق المتاحة"
+
+#: 562c8a10d2804d29baed94a6fa02704c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:16
+#: images vdi virtualbox
+msgid "Box name"
+msgstr "اسم الصندوق"
+
+#: and b3145a109abb4dda8987a3d3016be7f4
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:17
+#: images vdi virtualbox
+msgid "Operating system"
+msgstr "نظام التشغيل"
+
+#: 99d4301f4cc14ba1b3094744f87cc382 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:18
+#: images vdi virtualbox
+msgid "Version"
+msgstr "الإصدار"
+
+#: 84a38ff6d96c4c15a84559204e63aa05 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:19
+#: images vdi virtualbox
+msgid "Size"
+msgstr "الحجم"
+
+#: 8167057df7664a32bd661a5ee8924409 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:20
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-8``"
+msgstr "``abdelhaleemahmed/rockylinux-8``"
+
+#: and b15c6151445b4ee8a2ff75278d2dde90
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:21
+#: images vdi virtualbox
+msgid "Rocky Linux 8.10"
+msgstr "Rocky Linux 8.10"
+
+#: 0c68da5184f04850a22493265c95d0ee 3b53e2ceb7404d69b0f254274be2f535
+#: 5f952acb3e7a4d2194ce9deeaf4da07f and f031c320b1d64c238b23ccfc9c07dc92
+#: f5c19c1de6074bcfb429f9fda7f7905a
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:22
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:26
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:30
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:34
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:38
+#: images vdi virtualbox
+msgid "1.0.0"
+msgstr "1.0.0"
+
+#: and ec987d4b62d94bf7b7c9ca359b5202f9
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:23
+#: images vdi virtualbox
+msgid "610 MB"
+msgstr "610 MB"
+
+#: 1ca747ec77314455a96858f518cc6ce4 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:24
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-9``"
+msgstr "``abdelhaleemahmed/rockylinux-9``"
+
+#: 0d8defb29cf34ca4b5f0a7b7ac263dfc and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:25
+#: images vdi virtualbox
+msgid "Rocky Linux 9.8"
+msgstr "Rocky Linux 9.8"
+
+#: 370c038ac4374933891555e0d5fc31a8 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:27
+#: images vdi virtualbox
+msgid "447 MB"
+msgstr "447 MB"
+
+#: 9681f593dfa04de4b0a2b6ddfe15c29f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:28
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/rockylinux-10``"
+msgstr "``abdelhaleemahmed/rockylinux-10``"
+
+#: 2b6fba1a9a1b4f05890a480e4051abea and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:29
+#: images vdi virtualbox
+msgid "Rocky Linux 10.2"
+msgstr "Rocky Linux 10.2"
+
+#: 8c19411181aa4cd0aa990f9aed474501 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:31
+#: images vdi virtualbox
+msgid "464 MB"
+msgstr "464 MB"
+
+#: 6ad2d57c94f64d18ad71f642cd294739 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:32
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/ubuntu-26.04``"
+msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+
+#: 51347dd12d87497a8f925471d213b357 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:33
+#: images vdi virtualbox
+msgid "Ubuntu 26.04 LTS"
+msgstr "Ubuntu 26.04 LTS"
+
+#: 86c85a207307409186ee799ca6b3ff31 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:35
+#: images vdi virtualbox
+msgid "846 MB"
+msgstr "846 MB"
+
+#: 4b31b2a2903045f09c328b329cb4c7fe and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:36
+#: images vdi virtualbox
+msgid "``abdelhaleemahmed/debian-13``"
+msgstr "``abdelhaleemahmed/debian-13``"
+
+#: and c6f4c585edcd4453a5c0cd755e061e22
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:37
+#: images vdi virtualbox
+msgid "Debian 13.5"
+msgstr "Debian 13.5"
+
+#: 50f91744c9b849178660c8bf1cea57e5 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:39
+#: images vdi virtualbox
+msgid "1.25 GB"
+msgstr "1.25 GB"
+
+#: and fd3db2a8d8c745e3b35070f9bc24f8ae
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:43
+#: images vdi virtualbox
+msgid ""
+"The Ubuntu 20.04 and 24.04 boxes are built but not published in 1.0.0. "
+"They will be rebuilt with VirtIO storage (and a 64 GB disk for 20.04) and "
+"published in a later version; until then, build them yourself (see "
+":doc:`/boxes/ubuntu-2004` and :doc:`/boxes/ubuntu-2404`)."
+msgstr ""
+"صندوقا Ubuntu 20.04 و 24.04 مبنيان لكنهما غير منشورين في الإصدار 1.0.0. "
+"سيُعاد بناؤهما بتخزين VirtIO (وبقرص 64 GB لـ 20.04) ثم يُنشران في إصدار "
+"لاحق؛ وحتى ذلك الحين، ابنِهما بنفسك (راجع :doc:`/boxes/ubuntu-2004` و "
+":doc:`/boxes/ubuntu-2404`)."
+
+#: 357eeb15db744a83849be544e9e07b19 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:50
+#: images vdi virtualbox
+msgid ""
+"The Windows 10 and Windows Server 2022 boxes are **not** published. "
+"Microsoft's licence does not allow redistributing pre-built Windows "
+"images, so you must build them yourself from the templates in this "
+"repository. See :doc:`/boxes/windows-10` and :doc:`/boxes/windows-"
+"server-2022`."
+msgstr ""
+"صندوقا Windows 10 وWindows Server 2022 **غير** منشورين. لا يسمح ترخيص "
+"Microsoft بإعادة توزيع صور Windows مبنية مسبقًا، لذا يجب عليك بناؤهما "
+"بنفسك من القوالب الموجودة في هذا المستودع. راجع :doc:`/boxes/windows-10` و"
+" :doc:`/boxes/windows-server-2022`."
+
+#: 6753077e212a4b4797ec128f571239c7 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:57
+#: images vdi virtualbox
+msgid "Requirements"
+msgstr "المتطلبات"
+
+#: and cdb3ddccb88c4e05b4eb667512adc21f
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:59
+#: images vdi virtualbox
+msgid "VirtualBox 7.x"
+msgstr "VirtualBox 7.x"
+
+#: 6c7140d9ce7241cc8186e71550aa2d8f and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:60
+#: images vdi virtualbox
+msgid "Vagrant 2.4 or newer"
+msgstr "Vagrant 2.4 أو أحدث"
+
+#: and bccb6cbb5f184423987ecb6ac75e62a1
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:61
+#: images vdi virtualbox
+msgid ""
+"``VBoxManage`` on your ``PATH`` (the embedded Vagrantfile trigger calls it"
+" to convert the disk; on Windows add ``C:\\Program "
+"Files\\Oracle\\VirtualBox`` to ``PATH``)"
+msgstr ""
+"``VBoxManage`` ضمن ``PATH`` لديك (يستدعيه مُحفِّز Vagrantfile المضمَّن "
+"لتحويل القرص؛ على Windows أضف ``C:\\Program Files\\Oracle\\VirtualBox`` "
+"إلى ``PATH``)"
+
+#: 1d3ad423f555453fa8d10adbf9a85f84 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:63
+#: images vdi virtualbox
+msgid ""
+"Enough free disk space for the box plus the converted VDI (see below)"
+msgstr ""
+"مساحة قرص حرة كافية للصندوق بالإضافة إلى ملف VDI المحوَّل (انظر أدناه)"
+
+#: 81ebdc91f58e4efb8fe35d906f14fbda and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:67
+#: images vdi virtualbox
+msgid "Quick start"
+msgstr "البدء السريع"
+
+#: 7bf5328023bf4fd6884629cb66e561b1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:76
+#: images vdi virtualbox
+msgid ""
+"``vagrant up`` downloads the box from the registry the first time it is "
+"used and caches it under ``~/.vagrant.d/boxes``. Later projects that use "
+"the same box start from the cache."
+msgstr ""
+"يُنزِّل ``vagrant up`` الصندوق من السجل عند استخدامه أول مرة ويخزّنه "
+"مؤقتًا تحت ``~/.vagrant.d/boxes``. وتبدأ المشاريع اللاحقة التي تستخدم "
+"الصندوق نفسه من النسخة المخزَّنة مؤقتًا."
+
+#: a02423bca04f4b809502c7a11482a031 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:79
+#: images vdi virtualbox
+msgid "To download a box without creating a VM, or to pin a version:"
+msgstr "لتنزيل صندوق دون إنشاء جهاز افتراضي، أو لتثبيت إصدار محدد:"
+
+#: and c98ea2281fcb46219e0458d0f386ab8d
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:88
+#: images vdi virtualbox
+msgid "Using a box in your own Vagrantfile"
+msgstr "استخدام صندوق في ملف Vagrantfile الخاص بك"
+
+#: and da9a8aa2bb7e43b88e85b3b6cd702d52
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:103
+#: images vdi virtualbox
+msgid ""
+"The settings in your own Vagrantfile are merged with the Vagrantfile "
+"embedded in the box, so the VMDK-to-VDI conversion trigger still runs. See"
+" :doc:`/templates/vagrantfile`."
+msgstr ""
+"تُدمَج الإعدادات في ملف Vagrantfile الخاص بك مع ملف Vagrantfile المضمَّن "
+"في الصندوق، لذا يظل مُحفِّز التحويل من VMDK إلى VDI يعمل. راجع "
+":doc:`/templates/vagrantfile`."
+
+#: and fd9b9ccb302e4a6584a98b8e4ad4ce43
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:108
+#: images vdi virtualbox
+msgid "What happens on the first ``vagrant up``"
+msgstr "ما الذي يحدث عند أول ``vagrant up``"
+
+#: and bb3779f3d5be4460857b571aa15f8acc
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:110
+#: images vdi virtualbox
+msgid ""
+"The box contains a **VMDK** disk, not a VDI. VirtualBox's OVF importer "
+"accepts only VMDK and RAW disks: an OVF that references a VDI fails to "
+"import with ``Unsupported format for virtual disk image ... in OVF``. The "
+"Vagrantfile embedded in each Linux box therefore converts the disk after "
+"import:"
+msgstr ""
+"يحتوي الصندوق على قرص **VMDK** وليس VDI. لا يقبل مستورد OVF في VirtualBox "
+"إلا أقراص VMDK وRAW: إذ يفشل استيراد ملف OVF يشير إلى VDI مع الخطأ "
+"``Unsupported format for virtual disk image ... in OVF``. لذلك يحوّل ملف "
+"Vagrantfile المضمَّن في كل صندوق Linux القرص بعد الاستيراد:"
+
+#: 6fb0508bda17457f8fc63e792d9c5950 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:115
+#: images vdi virtualbox
+msgid "Vagrant imports the box and boots the VM from the VMDK."
+msgstr "يستورد Vagrant الصندوق ويُقلِع الجهاز الافتراضي من VMDK."
+
+#: 3e7527171dbd495c812d2d1954bfc953 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:116
+#: images vdi virtualbox
+msgid ""
+"The trigger shuts the VM down and clones the VMDK to a VDI with "
+"``VBoxManage clonemedium``."
+msgstr ""
+"يُوقِف المُحفِّز الجهاز الافتراضي ويستنسخ VMDK إلى VDI باستخدام "
+"``VBoxManage clonemedium``."
+
+#: 58efd20326f04b0cb0644085842ef0a0 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:118
+#: images vdi virtualbox
+msgid ""
+"It attaches the VDI with ``--discard on --nonrotational on``, deletes the "
+"VMDK, and starts the VM again."
+msgstr ""
+"يُرفِق ملف VDI مع ``--discard on --nonrotational on`` ، ويحذف VMDK، ثم "
+"يُشغِّل الجهاز الافتراضي مجددًا."
+
+#: 8f60000d5c1c48189c2ed4e426330a41 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:121
+#: images vdi virtualbox
+msgid ""
+"The first ``vagrant up`` therefore takes longer than later ones. On every "
+"later ``vagrant up`` or ``vagrant reload`` the trigger only makes sure "
+"discard and non-rotational are still enabled. See :doc:`/features/vdi-"
+"conversion` for details."
+msgstr ""
+"لذلك يستغرق أول ``vagrant up`` وقتًا أطول من المرات اللاحقة. وفي كل "
+"``vagrant up`` أو ``vagrant reload`` لاحق، يكتفي المُحفِّز بالتأكد من أن "
+"discard وnon-rotational لا يزالان مُفعَّلين. راجع :doc:`/features/vdi-"
+"conversion` للتفاصيل."
+
+#: 4c34d031a7824dfca54a94d63e91d4ba and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:127
+#: images vdi virtualbox
+msgid "Default credentials"
+msgstr "بيانات الاعتماد الافتراضية"
+
+#: and c97196d39df94e8c9d1f59bcce543d3f
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:129
+#: images vdi virtualbox
+msgid "The boxes follow the usual Vagrant conventions:"
+msgstr "تتبع الصناديق أعراف Vagrant المعتادة:"
+
+#: a0669d31e6ec41dabbd61106f5232404 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:131
+#: images vdi virtualbox
+msgid "User ``vagrant``, password ``vagrant``, password-less ``sudo``"
+msgstr ""
+"المستخدم ``vagrant`` ، وكلمة المرور ``vagrant`` ، و ``sudo`` دون كلمة مرور"
+
+#: and eb7d1e3934074a038434021073ba4915
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:132
+#: images vdi virtualbox
+msgid ""
+"Vagrant's insecure public key is installed; Vagrant replaces it with a "
+"generated key on the first ``vagrant up``"
+msgstr ""
+"المفتاح العام غير الآمن الخاص بـ Vagrant مثبَّت؛ ويستبدله Vagrant بمفتاح "
+"مُولَّد عند أول ``vagrant up``"
+
+#: 1b9dc4bdc8e443e3a9696252fce34265 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:135
+#: images vdi virtualbox
+msgid ""
+"These boxes are meant for local lab use. Do not expose them to untrusted "
+"networks without changing the credentials. See :doc:`/security`."
+msgstr ""
+"هذه الصناديق مخصّصة للاستخدام في المختبرات المحلية. لا تعرّضها لشبكات غير "
+"موثوقة دون تغيير بيانات الاعتماد. راجع :doc:`/security`."
+
+#: 9ac7dfa1991b4a47840dbeb598f776e1 and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:140
+#: images vdi virtualbox
+msgid "Updating and removing boxes"
+msgstr "تحديث الصناديق وإزالتها"
+
+#: 0b3fc9faacd843b0ae269cf7be99e97d and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:150
+#: images vdi virtualbox
+msgid ""
+"Updating a box does not change existing VMs; destroy and recreate them to "
+"use the new version. See :doc:`/reference/updating`."
+msgstr ""
+"لا يغيّر تحديث صندوق الأجهزة الافتراضية الموجودة؛ دمّرها وأعد إنشاءها "
+"لاستخدام الإصدار الجديد. راجع :doc:`/reference/updating`."
+
+#: 6f16121a962f40b6bd370712ac90bbcf and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:155
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: and eedd3ac9970748bc9419d502e4b63c8e
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:157
+#: images vdi virtualbox
+msgid ":doc:`overview` -- what every box contains"
+msgstr ":doc:`overview` -- ما يحتويه كل صندوق"
+
+#: and ca11fbb1a857479a84eaa54166ce1bf3
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:158
+#: images vdi virtualbox
+msgid ":doc:`quickstart` -- build a box yourself"
+msgstr ":doc:`quickstart` -- ابنِ صندوقًا بنفسك"
+
+#: 94b17db10c9f44d6a1230433a02b568c and
+#: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:159
+#: images vdi virtualbox
+msgid ""
+":doc:`/reference/comparison-matrix` -- side-by-side comparison of the "
+"boxes"
+msgstr ""
+":doc:`/reference/comparison-matrix` -- مقارنة جنبًا إلى جنب بين الصناديق"

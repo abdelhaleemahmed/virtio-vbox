@@ -1,0 +1,239 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/getting-started/prerequisites.rst:2
+msgid "Prerequisites"
+msgstr "المتطلبات الأساسية"
+
+#: ../../source/getting-started/prerequisites.rst:4
+msgid ""
+"Before building boxes, you need the following software installed on your "
+"workstation."
+msgstr ""
+"قبل بناء الصناديق، تحتاج إلى تثبيت البرامج التالية على محطة العمل الخاصة "
+"بك."
+
+#: ../../source/getting-started/prerequisites.rst:8
+msgid "Required software"
+msgstr "البرنامج المطلوب"
+
+#: ../../source/getting-started/prerequisites.rst:14
+msgid "Tool"
+msgstr "أداة"
+
+#: ../../source/getting-started/prerequisites.rst:15
+msgid "Version"
+msgstr "النسخة"
+
+#: ../../source/getting-started/prerequisites.rst:16
+msgid "Purpose"
+msgstr "الغرض"
+
+#: ../../source/getting-started/prerequisites.rst:17
+msgid "`Packer <https://www.packer.io/>`_"
+msgstr "`Packer <https://www.packer.io/>`_"
+
+#: ../../source/getting-started/prerequisites.rst:18
+msgid ">= 1.7.0"
+msgstr ">= 1.7.0"
+
+#: ../../source/getting-started/prerequisites.rst:19
+msgid "Builds the VM from ISO and exports the Vagrant box"
+msgstr "يبني الجهاز الافتراضي من صورة الـ ISO ويصدر صندوق Vagrant"
+
+#: ../../source/getting-started/prerequisites.rst:20
+msgid "`VirtualBox <https://www.virtualbox.org/>`_"
+msgstr "`VirtualBox <https://www.virtualbox.org/>`_"
+
+#: ../../source/getting-started/prerequisites.rst:21
+msgid ">= 7.0"
+msgstr ">= 7.0"
+
+#: ../../source/getting-started/prerequisites.rst:22
+msgid "Hypervisor that runs the VM during build and afterward"
+msgstr "المشرف الافتراضي الذي يشغل الجهاز الظاهري أثناء البناء وبعده"
+
+#: ../../source/getting-started/prerequisites.rst:23
+msgid "`Vagrant <https://www.vagrantup.com/>`_"
+msgstr "Vagrant"
+
+#: ../../source/getting-started/prerequisites.rst:24
+msgid ">= 2.3"
+msgstr ">= 2.3"
+
+#: ../../source/getting-started/prerequisites.rst:25
+msgid "Manages the box lifecycle (add, up, ssh, destroy)"
+msgstr "يدير دورة حياة الصندوق (إضافة، ترقية، ssh، تدمير)"
+
+#: ../../source/getting-started/prerequisites.rst:26
+msgid "`Git <https://git-scm.com/>`_"
+msgstr "`Git <https://git-scm.com/>`_"
+
+#: ../../source/getting-started/prerequisites.rst:27
+msgid "any recent"
+msgstr "أي حديث"
+
+#: ../../source/getting-started/prerequisites.rst:28
+msgid "Clones this repository"
+msgstr "ينسخ هذا المستودع"
+
+#: ../../source/getting-started/prerequisites.rst:32
+msgid ""
+"Packer, VirtualBox, and Vagrant must all be on your ``PATH``. Verify with:"
+msgstr ""
+"Packer، VirtualBox، وVagrant يجب أن يكونوا جميعًا على مسارك. تحقق من ذلك "
+"باستخدام:"
+
+#: ../../source/getting-started/prerequisites.rst:42
+msgid "Hardware requirements"
+msgstr "متطلبات الأجهزة"
+
+#: ../../source/getting-started/prerequisites.rst:48
+msgid "Resource"
+msgstr "المورد"
+
+#: ../../source/getting-started/prerequisites.rst:49
+msgid "Minimum"
+msgstr "الحد الأدنى"
+
+#: ../../source/getting-started/prerequisites.rst:50
+msgid "CPU"
+msgstr "CPU"
+
+#: ../../source/getting-started/prerequisites.rst:51
+msgid ""
+"x86_64 processor with hardware virtualization (VT-x/AMD-V) enabled in BIOS"
+msgstr ""
+"معالج x86_64 مع تفعيل المحاكاة الافتراضية للأجهزة (VT-x/AMD-V) في إعدادات "
+"الـBIOS"
+
+#: ../../source/getting-started/prerequisites.rst:52
+msgid "RAM"
+msgstr "ذاكرة الوصول العشوائي"
+
+#: ../../source/getting-started/prerequisites.rst:53
+msgid "8 GB total (the build VM uses 2 GB; your host needs headroom)"
+msgstr ""
+"8 جيجابايت إجمالي (تستخدم آلة البناء 2 جيجابايت؛ يحتاج جهازك المضيف إلى "
+"مساحة إضافية)"
+
+#: ../../source/getting-started/prerequisites.rst:54
+msgid "Disk"
+msgstr "القرص"
+
+#: ../../source/getting-started/prerequisites.rst:55
+msgid "20 GB free space for the build artifacts and final box file"
+msgstr "مساحة خالية 20 جيجابايت للفنون البنائية وملف الصندوق النهائي"
+
+#: ../../source/getting-started/prerequisites.rst:56
+msgid "Network"
+msgstr "الشبكة"
+
+#: ../../source/getting-started/prerequisites.rst:57
+msgid "Internet access to download the ISO and EPEL/GitHub packages"
+msgstr "الوصول إلى الإنترنت لتنزيل ملف ISO وحزم EPEL/GitHub"
+
+#: ../../source/getting-started/prerequisites.rst:61
+msgid "Install Packer plugins"
+msgstr "تثبيت إضافات Packer"
+
+#: ../../source/getting-started/prerequisites.rst:63
+msgid ""
+"Packer plugins are declared in ``pkr-plugins.pkr.hcl``. Initialize them "
+"before your first build:"
+msgstr ""
+"يُصرَّح عن إضافات Packer في ``pkr-plugins.pkr.hcl``. قم بتهيئتها قبل أول "
+"عملية بناء:"
+
+#: ../../source/getting-started/prerequisites.rst:71
+msgid "This downloads the required plugins:"
+msgstr "يقوم هذا بتحميل الإضافات المطلوبة:"
+
+#: ../../source/getting-started/prerequisites.rst:73
+msgid "pkr-plugins.pkr.hcl -- required Packer plugins"
+msgstr "pkr-plugins.pkr.hcl -- الإضافات المطلوبة من Packer"
+
+#: ../../source/getting-started/prerequisites.rst:77
+msgid ""
+"The key plugin for this project is ``hashicorp/virtualbox`` (>= 1.1.2), "
+"which provides the ``virtualbox-iso`` builder."
+msgstr ""
+"المفتاح الإضافي لهذا المشروع هو ``hashicorp/virtualbox`` (>= 1.1.2)، والذي"
+" يوفر مكون البناء ``virtualbox-iso``."
+
+#: ../../source/getting-started/prerequisites.rst:82
+msgid "Verify VirtualBox configuration"
+msgstr "التحقق من تهيئة VirtualBox"
+
+#: ../../source/getting-started/prerequisites.rst:84
+msgid "Ensure VirtualBox can create and manage VMs from the command line:"
+msgstr ""
+"تأكد من أن VirtualBox يمكنه إنشاء وإدارة الآلات الافتراضية من سطر الأوامر:"
+
+#: ../../source/getting-started/prerequisites.rst:94
+msgid ""
+"If hardware virtualization is not reported as available, enable it in your"
+" motherboard BIOS/UEFI settings."
+msgstr ""
+"إذا لم يتم الإبلاغ عن الافتراضية للأجهزة متوفرة، فعّلها في إعدادات الـ "
+"BIOS/UEFI للوحة الأم الخاصة بك."
+
+#: ../../source/getting-started/prerequisites.rst:99
+msgid "Windows host notes"
+msgstr "ملاحظات المضيف في Windows"
+
+#: ../../source/getting-started/prerequisites.rst:101
+msgid ""
+"On Windows, use Git Bash, WSL2, or PowerShell to run Packer commands. The "
+"Packer HCL templates are cross-platform, but the build scripts (``*.sh``) "
+"run inside the guest VM, not on your host."
+msgstr ""
+"على نظام Windows، استخدم Git Bash أو WSL2 أو PowerShell لتشغيل أوامر "
+"Packer. قوالب Packer HCL متوافقة مع جميع الأنظمة الأساسية، ولكن سكربتات "
+"البناء (``*.sh``) تعمل داخل الجهاز الافتراضي الضيف وليس على المضيف الخاص "
+"بك."
+
+#: ../../source/getting-started/prerequisites.rst:104
+msgid ""
+"If you use WSL2, ensure ``VBoxManage.exe`` is accessible. The simplest "
+"approach is to run Packer from a native Windows terminal (Git Bash or "
+"PowerShell) rather than from inside WSL2."
+msgstr ""
+"إذا كنت تستخدم WSL2، تأكد من إمكانية الوصول إلى \"VBoxManage.exe\". أبسط "
+"طريقة هي تشغيل Packer من محطة Windows الأصلية (Git Bash أو PowerShell) "
+"بدلاً من تشغيلها داخل WSL2."
+
+#: ../../source/getting-started/prerequisites.rst:109
+msgid "Directory structure after clone"
+msgstr "هيكل الدليل بعد الاستنساخ"
+
+#: ../../source/getting-started/prerequisites.rst:135
+msgid "Next steps"
+msgstr "الخطوات التالية"
+
+#: ../../source/getting-started/prerequisites.rst:137
+msgid ""
+"Once prerequisites are in place, proceed to :doc:`quickstart` to build "
+"your first box."
+msgstr ""
+"بمجرد وضع المتطلبات الأساسية، انتقل إلى :doc:`quickstart` لبناء أول صندوق "
+"لديك."

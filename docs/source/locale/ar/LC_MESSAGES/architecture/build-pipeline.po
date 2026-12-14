@@ -1,0 +1,496 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 25fde9ef359e48fe86db5db919660969 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:2
+#: images vdi virtualbox
+msgid "Build Pipeline"
+msgstr "خط أنابيب البناء"
+
+#: 54ab7e734eaa42f39f6d296c172a4a5b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page provides a detailed view of the Packer build pipeline, showing "
+"every provisioner step and post-processor in execution order."
+msgstr ""
+"هذه الصفحة توفر نظرة تفصيلية على خط أنابيب بناء Packer، وتظهر كل خطوة من "
+"خطوات التهيئة والمعالجة اللاحقة بالترتيب التنفيذي."
+
+#: 04f4594f367c426297f3ce77cdd21402 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:9
+#: images vdi virtualbox
+msgid "Pipeline overview"
+msgstr "نظرة عامة على خط الأنابيب"
+
+#: 05c61d8146444194903c103afa3e80f6 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:11
+#: images vdi virtualbox
+msgid ""
+"The build block in ``pkr-builder.pkr.hcl`` defines the complete pipeline:"
+msgstr "تحدد كتلة البناء في ``pkr-builder.pkr.hcl`` خط الأنابيب الكامل:"
+
+#: 0d1add0a330040ebbd62dd7082861c13 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:42
+#: images vdi virtualbox
+msgid "Step-by-step breakdown"
+msgstr "شرح تفصيلي خطوة بخطوة"
+
+#: 7308ffb15f284863af4a2c511d57469f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:45
+#: images vdi virtualbox
+msgid "Step 1: Update packages"
+msgstr "الخطوة 1: تحديث الحزم"
+
+#: 20893f47b51b45f4a1df4d2e1d7c9f92 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:53
+#: images vdi virtualbox
+msgid ""
+"Detects the package manager (``dnf``, ``apt-get``, ``zypper``) and runs a "
+"full system upgrade. On RHEL-family systems, this is ``dnf -y upgrade``. "
+"If a kernel update is installed, the VM reboots to load the new kernel."
+msgstr ""
+"يكتشف مدير الحزم (``dnf`` ، ``apt-get`` ، ``zypper``) ويقوم بتحديث النظام "
+"بالكامل. في أنظمة عائلة RHEL، هذا هو ``dnf -y upgrade``. إذا تم تثبيت "
+"تحديث للنواة، يتم إعادة تشغيل الجهاز الافتراضي لتحميل النواة الجديدة."
+
+#: 3a77d45d2842494fbefac5111b7dfeb5 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:57
+#: images vdi virtualbox
+msgid ""
+"Packer waits for SSH to reconnect after the reboot (``expect_disconnect = "
+"true``, ``pause_before = \"10s\"``)."
+msgstr ""
+"Packer ينتظر إعادة الاتصال بـSSH بعد إعادة التشغيل (``expect_disconnect = "
+"true`` ، ``pause_before = \"10s\"``)."
+
+#: 751ef93a7c80436b9b78f857d005ad79 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:61
+#: images vdi virtualbox
+msgid "Step 2: Build tools"
+msgstr "الخطوة الثانية: بناء الأدوات"
+
+#: 7fea3136600a4d1ba45477d30988a31a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:69
+#: images vdi virtualbox
+msgid ""
+"For VirtualBox builds (``PACKER_BUILDER_TYPE = \"virtualbox-iso\"``), "
+"installs:"
+msgstr ""
+"لتثبيتات حزم VirtualBox (``PACKER_BUILDER_TYPE = \"virtualbox-iso\"``)، قم"
+" بالتثبيت:"
+
+#: a280ed7415344ae58b982b8fc5ea899d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:71
+#: images vdi virtualbox
+msgid "``perl``, ``cpp``, ``gcc``, ``make``, ``bzip2``, ``tar``"
+msgstr "``perl`` ، ``cpp`` ، ``gcc`` ، ``make`` ، ``bzip2`` ، ``tar``"
+
+#: 89f27b97427f461cb716b6bf3e54166f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:72
+#: images vdi virtualbox
+msgid "``kernel-headers``, ``kernel-devel`` (matching the updated kernel)"
+msgstr "``kernel-headers`` ، ``kernel-devel`` (المطابقة للنواة المُحدَّثة)"
+
+#: 2ce39c3ac0044814aabeff54beb7464c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:74
+#: images vdi virtualbox
+msgid ""
+"These are required to compile VirtualBox Guest Additions kernel modules."
+msgstr "هذه مطلوبة لتجميع وحدات نواة إضافات الضيف لـ VirtualBox."
+
+#: 43a2c4b8a7194f26a15bf0c17183f73e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:77
+#: images vdi virtualbox
+msgid "Step 3: Common scripts"
+msgstr "الخطوة 3: السكربتات الشائعة"
+
+#: and b2f130720e8f4688b71dbd23b129a6b6
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:79
+#: images vdi virtualbox
+msgid ""
+"These run as a batch. Each script checks ``PACKER_BUILDER_TYPE`` and skips"
+" if not applicable."
+msgstr ""
+"تعمل هذه النصوص كدفعة. يقوم كل نص بفحص متغير \"PACKER_BUILDER_TYPE\" "
+"ويتخطى إذا لم يكن ذلك مناسبًا."
+
+#: 5b49bc872c8d4580bc4a88f9268ac35b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:81
+#: images vdi virtualbox
+msgid "**3a. motd.sh**"
+msgstr "3أ. motd.sh"
+
+#: and cc840d4a43e94ed2bc2068f7159e3af5
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:83
+#: images vdi virtualbox
+msgid ""
+"Writes the Bento project banner to ``/etc/motd`` or ``/etc/update-"
+"motd.d/99-bento``."
+msgstr ""
+"يكتب شعار مشروع Bento إلى ``/etc/motd`` أو ``/etc/update-"
+"motd.d/99-bento``."
+
+#: 5d114c7748944bb59f3234df0d56090a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:85
+#: images vdi virtualbox
+msgid "**3b. vagrant.sh**"
+msgstr "3ب. vagrant.sh"
+
+#: 6e99021619474b38b0c5270deb3463bd and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:87
+#: images vdi virtualbox
+msgid ""
+"Downloads the Vagrant insecure public key from GitHub and installs it to "
+"``/home/vagrant/.ssh/authorized_keys``. This is how ``vagrant ssh`` works "
+"without a password."
+msgstr ""
+"تحميل المفتاح العام غير الآمن لـ Vagrant من GitHub وتثبيته في "
+"`/home/vagrant/.ssh/authorized_keys`. هذا هو كيفية عمل الأمر `vagrant ssh`"
+" بدون كلمة مرور."
+
+#: and f2f40f3f654a4fcb9c2399be9f9a8e07
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:90
+#: images vdi virtualbox
+msgid "**3c. sshd.sh**"
+msgstr "3c. sshd.sh"
+
+#: and bf6d68b7fa25456187782fcd550918c0
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:92
+#: images vdi virtualbox
+msgid "Hardens the SSH daemon:"
+msgstr "تعزيز ديمون SSH"
+
+#: and ee2a89cec1984239abd22dee22a10776
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:94
+#: images vdi virtualbox
+msgid "``UseDNS no`` -- prevents slow DNS lookups during SSH connections"
+msgstr "استخدام \"no\" في DNS -- يمنع استعلامات DNS البطيئة أثناء اتصالات SSH"
+
+#: 634ccc22ff744b4d8dd8374be0c4173a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:95
+#: images vdi virtualbox
+msgid "``GSSAPIAuthentication no`` -- disables Kerberos authentication"
+msgstr "\"مصادقة GSSAPIAuthentication لا\" - تعطيل مصادقة كيربيروس"
+
+#: and d2b2e0360c29490e96497972e18d275a
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:97
+#: images vdi virtualbox
+msgid "**3d. guest_tools_virtualbox.sh**"
+msgstr "3د. guest_tools_virtualbox.sh"
+
+#: and f0a0163a784a48ab8fad68de03ca11af
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:99
+#: images vdi virtualbox
+msgid "The most complex common script:"
+msgstr "النص الأكثر تعقيدًا في النصوص الشائعة:"
+
+#: and e8b598c801b446cfa33141883e4656fb
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:101
+#: images vdi virtualbox
+msgid "Mounts the Guest Additions ISO uploaded by Packer."
+msgstr "يثبت أقراص إضافات الضيف التي رفعها Packer."
+
+#: and f0f72944abd348fea8b870f43af70391
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:102
+#: images vdi virtualbox
+msgid ""
+"Installs kernel-devel, kernel-headers, gcc, make (redundant with "
+"build_tools but ensures they are present for the correct kernel)."
+msgstr ""
+"يثبت kernel-devel، kernel-headers، gcc، make (متكرر مع build_tools لكن "
+"يضمن وجودها للكينونة الصحيحة)."
+
+#: a69df948eab04c95a04e45d71ee528ce and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:104
+#: images vdi virtualbox
+msgid "Runs ``VBoxLinuxAdditions.run --nox11``."
+msgstr "تشغيل ``VBoxLinuxAdditions.run --nox11``."
+
+#: 6ca48bbed8ef4b74bfd696acab75c107 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:105
+#: images vdi virtualbox
+msgid "Verifies the ``vboxsf`` kernel module loaded."
+msgstr "يتحقق من وحدة النواة \"vboxsf\" المحملة."
+
+#: 9d939d0a934d4d37a61d943fa5c0d4ff and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:106
+#: images vdi virtualbox
+msgid ""
+"Removes compilers (gcc, cpp) but **keeps kernel-devel and kernel-"
+"headers**."
+msgstr ""
+"يزيل المترجمات (gcc، cpp) ولكنه **يحافظ على kernel-devel و kernel-"
+"headers**."
+
+#: and bb0f80641e8c4fa5b293bfe1b61b1e99
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:107
+#: images vdi virtualbox
+msgid "Cleans up the ISO mount and temporary files."
+msgstr "ينظف تثبيت ISO والملفات المؤقتة."
+
+#: 1a0402b03d8f48f9a6b3aa8f02ba68cb and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:111
+#: images vdi virtualbox
+msgid ""
+"Keeping kernel-devel and kernel-headers is a deliberate customization. If "
+"the user updates the kernel inside the VM, Guest Additions can be "
+"recompiled without installing packages from the internet. See "
+":doc:`/scripts/guest-additions`."
+msgstr ""
+"الإبقاء على kernel-devel وkernel-headers تخصيص مقصود. فإذا حدَّث المستخدم "
+"النواة داخل الجهاز الافتراضي، يمكن إعادة ترجمة Guest Additions دون تثبيت "
+"حزم من الإنترنت. راجع :doc:`/scripts/guest-additions`."
+
+#: 9dd0b7c2e60c4381a529681fb47fe1ad and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:115
+#: images vdi virtualbox
+msgid "**3e-3g. Other guest tools**"
+msgstr "3e-3g. أدوات الضيوف الأخرى"
+
+#: 870ddebd66824d0592d863484b50a989 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:117
+#: images vdi virtualbox
+msgid ""
+"``guest_tools_vmware.sh``, ``guest_tools_parallels.sh``, and "
+"``guest_tools_qemu.sh`` run but are no-ops for VirtualBox builds because "
+"they check ``PACKER_BUILDER_TYPE``."
+msgstr ""
+"تعمل ``guest_tools_vmware.sh`` و ``guest_tools_parallels.sh`` و "
+"``guest_tools_qemu.sh`` لكنها لا تفعل شيئًا في عمليات بناء VirtualBox "
+"لأنها تتحقق من ``PACKER_BUILDER_TYPE``."
+
+#: 5dab57e6e58240f1b8fc9968af27a815 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:121
+#: images vdi virtualbox
+msgid "Step 4: OS-specific scripts"
+msgstr "الخطوة الرابعة: السكربتات الخاصة بنظام التشغيل"
+
+#: 3d358912f8104b8bb74618983d55ade1 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:123
+#: images vdi virtualbox
+msgid "For RHEL-family systems (Rocky Linux), these are:"
+msgstr "للأنظمة من عائلة RHEL (Rocky Linux)، هي كالتالي:"
+
+#: 27315114a4ee48f9933c4784da32cb59 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:125
+#: images vdi virtualbox
+msgid "**4a. shell_environment.sh** (customized)"
+msgstr "4أ. shell_environment.sh (مخصص)"
+
+#: 366c30669fb74a44919a6b7f7bc464f6 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:133
+#: images vdi virtualbox
+msgid "See :doc:`/scripts/shell-environment` for the full walkthrough."
+msgstr "انظر :doc:`/scripts/shell-environment` للحصول على الشرح الكامل."
+
+#: 2aa178a516e745529c0ca30d26153eb3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:135
+#: images vdi virtualbox
+msgid "**4b. cleanup_dnf.sh** (customized)"
+msgstr "4ب. cleanup_dnf.sh (مخصص)"
+
+#: and c32535f35bd542ada2d8b59376085833
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:144
+#: images vdi virtualbox
+msgid "See :doc:`/scripts/cleanup` for the full walkthrough."
+msgstr "انظر :doc:`/scripts/cleanup` للحصول على الشرح الكامل."
+
+#: 87313b0a9d4c405688b40d1cdf34c09c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:147
+#: images vdi virtualbox
+msgid "Step 5: Minimize"
+msgstr "الخطوة الخامسة: التقليل"
+
+#: 2c51cfcbb09b475ea2c54195fc3b5886 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:154
+#: images vdi virtualbox
+msgid ""
+"Writes zeros to ``/tmp/whitespace`` and ``/boot/whitespace`` until the "
+"filesystem is full, then deletes the files. This makes the unused disk "
+"blocks compressible by the box packager."
+msgstr ""
+"يكتب الأصفار إلى \"/tmp/whitespace\" و \"/boot/whitespace\" حتى يمتلئ نظام"
+" الملفات، ثم يحذف الملفات. هذا يجعل الكتل غير المستخدمة في القرص قابلة "
+"للضغط بواسطة مدمج الصندوق."
+
+#: 37ec5afacb1a495f821f0fb45198f3f3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:157
+#: images vdi virtualbox
+msgid ""
+"If a swap partition exists, it is also zeroed. Since our kickstart has no "
+"swap, this step is skipped."
+msgstr ""
+"إذا كان هناك قسم تبديل، فإنه يتم أيضًا مسحه. وبما أن لدينا بدء تشغيل بدون "
+"تبديل، فإن هذه الخطوة تُتجاوز."
+
+#: 4ffdbfbeee7c4971ab9d699d3f44281d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:161
+#: images vdi virtualbox
+msgid "Step 6: Vagrant post-processor"
+msgstr "الخطوة 6: معالج ما بعد Vagrant"
+
+#: 05bcf4a96ea4499c8471bdff20fa3f6f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:169
+#: images vdi virtualbox
+msgid "The post-processor:"
+msgstr "المعالج اللاحق:"
+
+#: and d5d85c483f1243d286865d17eab47a23
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:171
+#: images vdi virtualbox
+msgid "Exports the VM as an OVF."
+msgstr "يصدر الجهاز الافتراضي كملف OVF."
+
+#: 0531d4d01d224918849a3d0854b1cc4c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:172
+#: images vdi virtualbox
+msgid ""
+"Embeds the Vagrantfile template (which contains the VDI conversion "
+"trigger)."
+msgstr "يدمج نموذج Vagrantfile (الذي يحتوي على مشغل تحويل VDI)."
+
+#: 17157c20646045c8b3a40e10be1e0333 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:173
+#: images vdi virtualbox
+msgid ""
+"Compresses everything into a ``.box`` file (which is a renamed "
+"``.tar.gz``)."
+msgstr "يضغط كل شيء في ملف باسم \"tar\"."
+
+#: 67c4866f9c444ddf8474b57348c47dd5 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:177
+#: images vdi virtualbox
+msgid "Environment variables"
+msgstr "المتغيرات البيئية"
+
+#: and cade8c39ddae4351ab986a281145f5bd
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:179
+#: images vdi virtualbox
+msgid "Every shell provisioner runs with these environment variables:"
+msgstr "كل مثبت شيل يعمل بهذه المتغيرات البيئية:"
+
+#: and e1d5620963824af4a51c94e95ca54b1f
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:188
+#: images vdi virtualbox
+msgid "The execute command for all scripts is:"
+msgstr "الأمر التنفيذي لجميع السكربتات هو:"
+
+#: and b772d977557d4f70ba86793c6382a485
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:194
+#: images vdi virtualbox
+msgid "The flags:"
+msgstr "الأعلام:"
+
+#: and bef1ffe8544e4a8db26420d413f766e8
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:196
+#: images vdi virtualbox
+msgid "``-S`` -- read password from stdin"
+msgstr "``-S`` -- قراءة كلمة المرور من stdin"
+
+#: 6be25eb98ba74874b988fb1b2e1241ab and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:197
+#: images vdi virtualbox
+msgid "``-E`` -- preserve environment variables"
+msgstr "``-E`` -- الحفاظ على متغيرات البيئة"
+
+#: 45223c1520ef4befaff2162626fbd8a5 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:198
+#: images vdi virtualbox
+msgid "``-e`` -- exit on error"
+msgstr "-e -- الخروج عند الخطأ"
+
+#: and f062045e15d542b7ab055f917d7959dd
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:199
+#: images vdi virtualbox
+msgid "``-u`` -- treat unset variables as errors"
+msgstr "-u -- التعامل مع المتغيرات غير المحددة كأخطاء"
+
+#: 84d89b1a9dfd4d27b6fb6f1bd90dea95 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:200
+#: images vdi virtualbox
+msgid ""
+"``-x`` -- print each command before executing (visible in Packer output)"
+msgstr "``-x`` -- طباعة كل أمر قبل تنفيذه (يظهر في مخرجات Packer)"
+
+#: and cebcc165713f4b78b1d1a6b3a6869cf5
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:204
+#: images vdi virtualbox
+msgid "Build artifacts"
+msgstr "بناء الأعمال الفنية"
+
+#: 0901e6fb250342c09554b18673946e9e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:206
+#: images vdi virtualbox
+msgid "After a successful build, these files exist:"
+msgstr "بعد بناء ناجح، توجد هذه الملفات:"
+
+#: a963c1835c144f368f1e0d27a1a52eec and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:212
+#: images vdi virtualbox
+msgid "Path"
+msgstr "الطريق"
+
+#: 19308c8b4854412c82463cdf3498b8c1 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:213
+#: images vdi virtualbox
+msgid "Description"
+msgstr "الوصف"
+
+#: and dab9e77fa38a4a21b3278dc61721bd5c
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:214
+#: images vdi virtualbox
+msgid "``builds/build_complete/rockylinux-9.8-x86_64.virtualbox.box``"
+msgstr "``builds/build_complete/rockylinux-9.8-x86_64.virtualbox.box``"
+
+#: 9e7c2ddb864944a2a8121e5f314cd025 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:215
+#: images vdi virtualbox
+msgid "Final Vagrant box (typically 900 MB - 1.2 GB)"
+msgstr ""
+"الصندوق النهائي للـ Vagrant (عادةً ما يكون بين 900 ميجابايت و 1.2 "
+"جيجابايت)"
+
+#: 0872d872db7a4432818c1e487540e65e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:216
+#: images vdi virtualbox
+msgid "``builds/build_files/packer-rockylinux-9-amd64-virtualbox/``"
+msgstr "``builds/build_files/packer-rockylinux-9-amd64-virtualbox/``"
+
+#: and c66dc8d69f84425db156fa0646381320
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:217
+#: images vdi virtualbox
+msgid "Intermediate VM files (can be deleted)"
+msgstr "الملفات الافتراضية الوسيطة (يمكن حذفها)"
+
+#: 3da01a7fbc7c481989c6e4af6859e67d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:218
+#: images vdi virtualbox
+msgid "``builds/iso/rockylinux-9-x86_64-XXXXXXXX.iso``"
+msgstr "\"البنيات/الآيزو/Rocky Linux-9-x86_64-XXXXXXXX.آيزو\""
+
+#: and d1e05cdb56ba41cfbfa62f67656eb243
+#: guides/Packer_folder/bento-main/docs/source/architecture/build-pipeline.rst:219
+#: images vdi virtualbox
+msgid "Cached ISO (reused on subsequent builds)"
+msgstr ""
+"النسخة المخزنة مؤقتًا (يتم إعادة استخدامها في عمليات البناء اللاحقة)"

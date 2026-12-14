@@ -1,0 +1,361 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 53fe1cc553c14e3ebca1b5d07150671e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:2
+#: images vdi virtualbox
+msgid "Ubuntu 22.04 LTS"
+msgstr "Ubuntu 22.04 LTS"
+
+#: 597fa6599b0e42049e34fdafd6cbc833 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Planned -- cloud-init user-data exists (upstream), "
+"customization pending."
+msgstr ""
+"**الحالة**: مجدولة - بيانات المستخدم الخاصة بـcloud-init موجودة (في المصدر"
+" العلوي)، التخصيص معلق."
+
+#: and df37525108404c39a06ec80ea9f3e21a
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:8
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: and d6468da574fe4668891b2c5e2d8017c4
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:10
+#: images vdi virtualbox
+msgid ""
+"Ubuntu 22.04 LTS (Jammy Jellyfish) is a long-term support release "
+"supported until April 2027 (with extended security maintenance until "
+"2032). It uses cloud-init autoinstall instead of kickstart for unattended "
+"installation."
+msgstr ""
+"Ubuntu 22.04 LTS (Jammy Jellyfish) هو إصدار بدعم طويل الأمد مدعوم حتى "
+"أبريل 2027 (مع صيانة أمان ممتدة حتى عام 2032). يستخدم cloud-init "
+"autoinstall بدلاً من kickstart للتثبيت غير المراقب."
+
+#: 666aa0598bc948d1869a57b409ad4b1b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:16
+#: images vdi virtualbox
+msgid "Differences from Rocky Linux approach"
+msgstr "الاختلافات عن نهج Rocky Linux"
+
+#: 5afc48ffb6dc43b689643842fa4bbd27 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:22
+#: images vdi virtualbox
+msgid "Aspect"
+msgstr "جانب"
+
+#: 4448b931705847859d83e970bf93d170 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:23
+#: images vdi virtualbox
+msgid "Rocky Linux"
+msgstr "Rocky Linux"
+
+#: and cd746ebc4cc2453b933e9093e7d97405
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:24
+#: images vdi virtualbox
+msgid "Ubuntu"
+msgstr "Ubuntu"
+
+#: and b3b04319c4a942a3a71e2db9cf9cb5c8
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:25
+#: images vdi virtualbox
+msgid "Installer"
+msgstr "تثبيت"
+
+#: 4fac2877cafd4fad9f8db0eeb398bbd2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:26
+#: images vdi virtualbox
+msgid "Anaconda (kickstart)"
+msgstr "أناكوندا (kickstart)"
+
+#: 45ef5ccfe6514b0db93934067c9a1feb and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:27
+#: images vdi virtualbox
+msgid "Subiquity (cloud-init autoinstall)"
+msgstr "Subiquity (تثبيت تلقائي لـ cloud-init)"
+
+#: 90e02c1352a745f6a55e5f09f0d6d77c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:28
+#: images vdi virtualbox
+msgid "Package manager"
+msgstr "مدير الحزم"
+
+#: 88bf04043edb458c9d139588c745e1de and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:29
+#: images vdi virtualbox
+msgid "dnf"
+msgstr "dnf"
+
+#: 6df3e28ddef94981a6e66f9474bcfcca and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:30
+#: images vdi virtualbox
+msgid "apt"
+msgstr "apt"
+
+#: 3739c14311a6422784663aadf569759a and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:31
+#: images vdi virtualbox
+msgid "Init system"
+msgstr "نظام البدء"
+
+#: 5d54d565967048a0a8cea41568646e2d and fd78c6f70e9542d790b5c21a529fb4b5
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:32
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:33
+#: images vdi virtualbox
+msgid "systemd"
+msgstr "systemd"
+
+#: 3e94908cd03a4bdab12b9057ad37cb85 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:34
+#: images vdi virtualbox
+msgid "Security framework"
+msgstr "إطار الأمان"
+
+#: 479740945dc64703b7b084bf11b055d4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:35
+#: images vdi virtualbox
+msgid "SELinux"
+msgstr "SELinux"
+
+#: 4d3bf3984a284d6eab3132c7141223c1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:36
+#: images vdi virtualbox
+msgid "AppArmor"
+msgstr "AppArmor"
+
+#: 07824f13d7e34244b89f447dc1170b63 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:37
+#: images vdi virtualbox
+msgid "Default filesystem"
+msgstr "نظام الملفات الافتراضي"
+
+#: 5808b83969c3464ba1edc7363e4baa66 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:38
+#: images vdi virtualbox
+msgid "XFS (overridden to ext4)"
+msgstr "XFS (تم التغلب عليه إلى ext4)"
+
+#: 0dc3c54e0bdd4668b92c58c04bc03495 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:39
+#: images vdi virtualbox
+msgid "ext4 (no override needed)"
+msgstr "ext4 (لا يلزم تجاوز)"
+
+#: and d777c7d86e2e4e4490a09c83a29fd761
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:40
+#: images vdi virtualbox
+msgid "Network config"
+msgstr "تكوين الشبكة"
+
+#: and f77300fda463480cb3ffb73a6e38d4b5
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:41
+#: images vdi virtualbox
+msgid "NetworkManager"
+msgstr "NetworkManager"
+
+#: 50bfaf755e164d50a286132c0b5308f9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:42
+#: images vdi virtualbox
+msgid "Netplan"
+msgstr "Netplan"
+
+#: and ed7ed1c139d94d44a2c29f7d6d0f694c
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:43
+#: images vdi virtualbox
+msgid "EPEL equivalent"
+msgstr "EPEL equivalent"
+
+#: and dca3847d7da74f5a95de68f9562f5525
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:44
+#: images vdi virtualbox
+msgid "EPEL"
+msgstr "EPEL"
+
+#: 9bbda156559645d4a6ac7c1de60a8613 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:45
+#: images vdi virtualbox
+msgid "Universe repository (built-in)"
+msgstr "المستودع العالمي (مدمج)"
+
+#: 9e8acdd2a9884a9c932b7a991d55e063 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:49
+#: images vdi virtualbox
+msgid "Planned customizations"
+msgstr "التخصيصات المخطط لها"
+
+#: 8272134b1add441dbaa0d823a58e88f5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:51
+#: images vdi virtualbox
+msgid ""
+"**Partitioning**: single ext4 partition, no LVM, no swap (cloud-init "
+"storage layout)"
+msgstr ""
+"**تقسيم**: قسم ext4 واحد، بدون LVM، وبدون تبديل (تخطيط تخزين cloud-init)"
+
+#: 209471b0e43e4547b0581a0461726a09 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:52
+#: images vdi virtualbox
+msgid ""
+"**Packages**: install bat, eza, btop, ncdu, fzf, termshark, htop, tmux, "
+"jq, tree"
+msgstr ""
+"**الحزم**: تثبيت bat، eza، btop، ncdu، fzf، termshark، htop، tmux، jq، "
+"tree"
+
+#: and b1c2e7023d9b43fd9af7fec81167d9a5
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:53
+#: images vdi virtualbox
+msgid ""
+"**Shell environment**: same prompt, aliases, history, MOTD as Rocky Linux"
+msgstr ""
+"بيئة الشل: نفس الإشارة، الأسماء المستعارة، التاريخ، الرسالة الترحيبية كما "
+"في Rockyي لينكس"
+
+#: 15e47e7c084c4f2d9417fb0a29a63aa4 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:54
+#: images vdi virtualbox
+msgid ""
+"**System config**: disable AppArmor or set to complain mode, disable UFW, "
+"disable unattended-upgrades"
+msgstr ""
+"**تكوين النظام**: تعطيل AppArmor أو ضبطه على وضع الشكوى، تعطيل UFW، تعطيل "
+"التحديثات غير المراقبة"
+
+#: and c27c100a176f4a50a1e677371d606254
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:56
+#: images vdi virtualbox
+msgid "**TRIM**: enable fstrim.timer"
+msgstr "**التقليم (TRIM)**: تمكين fstrim.timer"
+
+#: and b2e69ea8687445e7adf63313924c5bbf
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:57
+#: images vdi virtualbox
+msgid "**Guest Additions**: keep linux-headers for recompilation"
+msgstr "**ملحقات الضيف**: احتفظ بـ headers_linux لإعادة التجميع"
+
+#: 574a8c684c7542b6bdc34d9d28ba3a97 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:61
+#: images vdi virtualbox
+msgid "Package availability"
+msgstr ""
+"النص باللغة الإنجليزية:\n"
+"Package availability\n"
+"\n"
+"الترجمة إلى اللغة العربية:\n"
+"توافر الحزمة"
+
+#: 3c5bead38b4e40dfb942e178ff3b2118 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:63
+#: images vdi virtualbox
+msgid "Most tools are available in the Ubuntu universe repository:"
+msgstr "معظم الأدوات متاحة في مستودع عالم Ubuntu:"
+
+#: a1e47a6bf88e4c739210d7714753d61b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:65
+#: images vdi virtualbox
+msgid ""
+"bat: ``apt install bat`` (binary is ``batcat``, needs alias adjustment)"
+msgstr ""
+"bat: ``apt install bat`` (الثنائي هو ``batcat`` ، يحتاج إلى تعديل الاسم "
+"المستعار)"
+
+#: and c92f78b1c5a940ee9f772c94fdfd3ec2
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:66
+#: images vdi virtualbox
+msgid "eza: PPA or GitHub release"
+msgstr "eza: إصدار PPA أو GitHub"
+
+#: 070ada6e87ba4e6a98e2fe1dc5970812 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:67
+#: images vdi virtualbox
+msgid "btop: ``apt install btop``"
+msgstr "btop: ``apt install btop``"
+
+#: 54fe1595e5414dc4a142360dd3dd9469 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:68
+#: images vdi virtualbox
+msgid "ncdu: ``apt install ncdu``"
+msgstr "ncdu: ``apt install ncdu``"
+
+#: 71ab56f364e0402e89bf2b2bae706b6b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:69
+#: images vdi virtualbox
+msgid "fzf: ``apt install fzf``"
+msgstr "fzf: ``apt install fzf``"
+
+#: 860923fec75c480ea5f495066ab1898e and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:70
+#: images vdi virtualbox
+msgid "termshark: GitHub release"
+msgstr "termshark: إصدار GitHub"
+
+#: ae0daabcc63a40598a71552afd77cb1f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:71
+#: images vdi virtualbox
+msgid "htop: ``apt install htop``"
+msgstr "htop: apt install htop"
+
+#: and b17e1fc4618846e6b2bb3c4b1ff948f5
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:75
+#: images vdi virtualbox
+msgid ""
+"On Ubuntu, the ``bat`` package installs the binary as ``batcat`` due to a "
+"naming conflict with another package. The alias will need to reference "
+"``batcat`` instead of ``bat``."
+msgstr ""
+"على Ubuntu، تقوم حزمة \"بات\" بتثبيت الملف التنفيذي باسم \"باتكات\" بسبب "
+"تعارض في التسمية مع حزمة أخرى. سيحتاج الاسم المستعار إلى الإشارة إلى "
+"\"باتكات\" بدلاً من \"بات\"."
+
+#: and e1b538ee700c4b4894b3c5c9b1ce01c7
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:80
+#: images vdi virtualbox
+msgid "Build command (planned)"
+msgstr "الأمر البناء (المخطط له)"
+
+#: 147441ee550846c2aad42640f52488a5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:90
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 0828315966a5447cba82a019c89df517 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:92
+#: images vdi virtualbox
+msgid ":doc:`/templates/cloud-init` -- Ubuntu autoinstall configuration"
+msgstr ":doc:`/templates/cloud-init` -- تكوين التثبيت التلقائي لـ Ubuntu"
+
+#: 1c0c6e2a2dba429ca5256282a8843ee8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:93
+#: images vdi virtualbox
+msgid ":doc:`ubuntu-2404` -- Ubuntu 24.04 box (built)"
+msgstr ":doc:`ubuntu-2404` -- صندوق Ubuntu 24.04 (مبني)"
+
+#: ad012950251648638c2d83ed3ce41aa1 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2204.rst:94
+#: images vdi virtualbox
+msgid ":doc:`rocky-linux-9` -- completed Rocky 9 box for reference"
+msgstr ":doc:`rocky-linux-9` -- تم الانتهاء من صندوق Rocky 9 كمرجع"

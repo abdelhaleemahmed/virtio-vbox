@@ -1,0 +1,288 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/templates/vagrantfile.rst:2
+msgid "Vagrantfile Templates"
+msgstr "قوالب Vagrantfile"
+
+#: ../../source/templates/vagrantfile.rst:4
+msgid ""
+"The Vagrantfile template is embedded inside every ``.box`` file. It runs "
+"on every ``vagrant up`` and handles the VMDK-to-VDI conversion."
+msgstr ""
+"القالب الخاص بملف Vagrantfile مدمج داخل كل ملف .box. يتم تشغيله في كل مرة "
+"يتم فيها تنفيذ الأمر vagrant up ويتعامل مع تحويل VMDK إلى VDI."
+
+#: ../../source/templates/vagrantfile.rst:9
+msgid "Available templates"
+msgstr "القوالب المتاحة"
+
+#: ../../source/templates/vagrantfile.rst:15
+msgid "Template"
+msgstr "قالب"
+
+#: ../../source/templates/vagrantfile.rst:16
+msgid "Used for"
+msgstr "يستخدم لـ"
+
+#: ../../source/templates/vagrantfile.rst:17
+msgid "``vagrantfile-linux-virtualbox.template``"
+msgstr "``vagrantfile-linux-virtualbox.template``"
+
+#: ../../source/templates/vagrantfile.rst:18
+msgid "Linux VirtualBox boxes (our primary template)"
+msgstr "صناديق VirtualBox لينكس (قالبنا الأساسي)"
+
+#: ../../source/templates/vagrantfile.rst:19
+msgid "``vagrantfile-windows.template``"
+msgstr "``vagrantfile-windows.template``"
+
+#: ../../source/templates/vagrantfile.rst:20
+msgid "Windows VirtualBox/VMware boxes"
+msgstr "صناديق Windows VirtualBox/VMware"
+
+#: ../../source/templates/vagrantfile.rst:21
+msgid "``vagrantfile-freebsd.template``"
+msgstr "``vagrantfile-freebsd.template``"
+
+#: ../../source/templates/vagrantfile.rst:22
+msgid "FreeBSD VirtualBox/VMware boxes"
+msgstr "صناديق FreeBSD الافتراضية من نوع VirtualBox/VMware"
+
+#: ../../source/templates/vagrantfile.rst:23
+msgid "``vagrantfile-utm.template``"
+msgstr "``vagrantfile-utm.template``"
+
+#: ../../source/templates/vagrantfile.rst:24
+msgid "Linux UTM boxes (macOS)"
+msgstr "صناديق Linux UTM (macOS)"
+
+#: ../../source/templates/vagrantfile.rst:25
+msgid "``vagrantfile-freebsd-utm.template``"
+msgstr "``vagrantfile-freebsd-utm.template``"
+
+#: ../../source/templates/vagrantfile.rst:26
+msgid "FreeBSD UTM boxes"
+msgstr "صناديق FreeBSD UTM"
+
+#: ../../source/templates/vagrantfile.rst:27
+msgid "``vagrantfile-windows-utm.template``"
+msgstr "``vagrantfile-windows-utm.قالب``"
+
+#: ../../source/templates/vagrantfile.rst:28
+msgid "Windows UTM boxes"
+msgstr "صناديق تقنية المعلومات الخاصة بنظام Windows"
+
+#: ../../source/templates/vagrantfile.rst:30
+msgid "The template selection happens in ``pkr-builder.pkr.hcl``:"
+msgstr "يتم اختيار القالب في ``pkr-builder.pkr.hcl``:"
+
+#: ../../source/templates/vagrantfile.rst:41
+msgid "Linux VirtualBox template"
+msgstr "قالب VirtualBox لنظام لينكس"
+
+#: ../../source/templates/vagrantfile.rst:43
+msgid ""
+"This is the primary template used by all Linux boxes in this project:"
+msgstr ""
+"هذا هو القالب الأساسي المستخدم من قبل جميع صناديق لينكس في هذا المشروع:"
+
+#: ../../source/templates/vagrantfile.rst:45
+msgid "vagrantfile-linux-virtualbox.template"
+msgstr "vagrantfile-linux-virtualbox.قالب"
+
+#: ../../source/templates/vagrantfile.rst:52
+msgid "Template walkthrough"
+msgstr "تفكيك القالب"
+
+#: ../../source/templates/vagrantfile.rst:54
+msgid "**Lines 1-3: Vagrant configuration block**"
+msgstr "**الأسطر 1-3: كتلة إعدادات Vagrant**"
+
+#: ../../source/templates/vagrantfile.rst:60
+msgid "The ``2`` specifies the Vagrant configuration version."
+msgstr "الرقم \"2\" يحدد إصدار تكوين Vagrant."
+
+#: ../../source/templates/vagrantfile.rst:62
+msgid "**Lines 5-6: Disable synced folder**"
+msgstr "الأسطر 5-6: تعطيل المجلد المتزامن"
+
+#: ../../source/templates/vagrantfile.rst:68
+msgid ""
+"Disables the default shared folder mount. This avoids errors when Guest "
+"Additions shared folder support is not fully configured, and prevents "
+"accidental exposure of host files."
+msgstr ""
+"يعطل تثبيت المجلد المشترك الافتراضي. هذا يتجنب الأخطاء عند عدم تكوين دعم "
+"مجلد مشترك إضافات الضيف بالكامل، ويمنع التعرض العرضي لملفات المضيف."
+
+#: ../../source/templates/vagrantfile.rst:71
+msgid "**Lines 8-10: Disable vagrant-vbguest**"
+msgstr "الأسطر من 8 إلى 10: تعطيل vagrant-vbguest"
+
+#: ../../source/templates/vagrantfile.rst:79
+msgid ""
+"If the ``vagrant-vbguest`` plugin is installed, disable automatic Guest "
+"Additions updates. The box already has GA installed, and auto-update can "
+"cause version conflicts."
+msgstr ""
+"إذا كان المكون الإضافي \"vagrant-vbguest\" مثبتًا، قم بتعطيل التحديثات "
+"التلقائية لإضافات الضيف. الصندوق يحتوي بالفعل على إضافات الضيف مثبتة، "
+"والتحديث التلقائي يمكن أن يسبب تعارض في الإصدارات."
+
+#: ../../source/templates/vagrantfile.rst:82
+msgid "**Lines 13-77: VDI conversion trigger**"
+msgstr "**السطر 13 إلى السطر 77: مُحفِّز تحويل VDI**"
+
+#: ../../source/templates/vagrantfile.rst:84
+msgid "The trigger fires ``after :up`` and ``after :reload``:"
+msgstr "ينطلق المُحفِّز ``after :up`` و ``after :reload``:"
+
+#: ../../source/templates/vagrantfile.rst:92
+msgid ""
+"``on_error = :continue`` ensures the VM remains usable even if the "
+"conversion fails."
+msgstr ""
+"يضمن ``on_error = :continue`` بقاء الجهاز الافتراضي قابلًا للاستخدام حتى "
+"لو فشل التحويل."
+
+#: ../../source/templates/vagrantfile.rst:94
+msgid "**Lines 18-20: Get VM ID**"
+msgstr "الأسطر 18-20: الحصول على معرف الجهاز الافتراضي"
+
+#: ../../source/templates/vagrantfile.rst:101
+msgid ""
+"The VM ID is needed for all VBoxManage commands. If the VM has not been "
+"created yet (``nil``), skip the trigger."
+msgstr ""
+"يتطلب معرف الجهاز الافتراضي لجميع أوامر VBoxManage. إذا لم يتم إنشاء "
+"الجهاز الافتراضي بعد (``nil``)، تجاوز المُحفِّز."
+
+#: ../../source/templates/vagrantfile.rst:104
+msgid "**Lines 22-23: Parse VM info**"
+msgstr "الأسطر 22-23: تحليل معلومات الـ VM"
+
+#: ../../source/templates/vagrantfile.rst:110
+msgid ""
+"Runs VBoxManage to get machine-readable VM information, which includes "
+"disk paths and controller names."
+msgstr ""
+"يقوم بتشغيل VBoxManage للحصول على معلومات قابلة للقراءة الآلية للـ VM، "
+"والتي تشمل مسارات الأقراص وأسماء المتحكمات."
+
+#: ../../source/templates/vagrantfile.rst:113
+msgid "**Lines 25-29: Find disk path**"
+msgstr "الأسطر 25-29: العثور على مسار القرص"
+
+#: ../../source/templates/vagrantfile.rst:122
+msgid ""
+"Searches the VM info for the disk attached at port 0, device 0. Extracts "
+"the full disk path and the storage controller name (e.g., ``\"VirtIO\"``)."
+msgstr ""
+"البحث في معلومات الجهاز الافتراضي عن القرص المتصل بالمنفذ 0، الجهاز 0. "
+"استخراج مسار القرص الكامل واسم وحدة التحكم التخزينية (على سبيل المثال، "
+"\"VirtIO\")."
+
+#: ../../source/templates/vagrantfile.rst:125
+msgid "**Lines 31-37: Already VDI?**"
+msgstr "**السطران 31-37: هل تستخدم بالفعل VDI؟**"
+
+#: ../../source/templates/vagrantfile.rst:136
+msgid ""
+"If the disk is already VDI, just ensure discard flags are set and skip the"
+" rest. This is the fast path for subsequent boots."
+msgstr ""
+"إذا كان القرص بالفعل VDI، فقط تأكد من ضبط علامات التخلص وتجاوز الباقي. هذا"
+" هو المسار السريع لإعادة التشغيل اللاحقة."
+
+#: ../../source/templates/vagrantfile.rst:139
+msgid "**Lines 39-73: Convert VMDK to VDI**"
+msgstr "الأسطر 39-73: تحويل VMDK إلى VDI"
+
+#: ../../source/templates/vagrantfile.rst:141
+msgid ""
+"The full conversion flow: shutdown, clone, detach, close, attach, delete, "
+"restart. See :doc:`/features/vdi-conversion` for the detailed explanation."
+msgstr ""
+"دورة التحويل الكاملة: إيقاف التشغيل، استنساخ، فصل، إغلاق، إرفاق، حذف، "
+"إعادة تشغيل. انظر :doc:`/features/vdi-conversion` للحصول على شرح مفصل."
+
+#: ../../source/templates/vagrantfile.rst:146
+msgid "How the template is embedded"
+msgstr "كيف يتم تضمين القالب"
+
+#: ../../source/templates/vagrantfile.rst:148
+msgid ""
+"Packer's ``vagrant`` post-processor embeds the template in the ``.box`` "
+"file:"
+msgstr ""
+"يعمل معالج ما بعد \"vagrant\" في برنامج Packer على تضمين القالب في ملف "
+"\".box\":"
+
+#: ../../source/templates/vagrantfile.rst:158
+msgid ""
+"When ``vagrant box add`` imports the box, this Vagrantfile is stored in "
+"``~/.vagrant.d/boxes/<name>/<version>/<provider>/Vagrantfile``."
+msgstr ""
+"عند استيراد الصندوق باستخدام الأمر ``vagrant box add`` ، يتم تخزين هذا "
+"الملف في المسار التالي: "
+"``~/.vagrant.d/boxes/<اسم>/<نسخة>/<مزود>/Vagrantfile``."
+
+#: ../../source/templates/vagrantfile.rst:161
+msgid ""
+"When ``vagrant up`` runs, Vagrant merges Vagrantfile configurations from "
+"multiple sources (in order of increasing priority):"
+msgstr ""
+"عند تشغيل الأمر \"vagrant up\"، يقوم Vagrant بدمج تكوينات Vagrantfile من "
+"مصادر متعددة (بترتيب أولوية متزايدة):"
+
+#: ../../source/templates/vagrantfile.rst:164
+msgid "Box Vagrantfile (our template)"
+msgstr "صندوق ملف المتشرد (قالبنا)"
+
+#: ../../source/templates/vagrantfile.rst:165
+msgid "User's ``~/.vagrant.d/Vagrantfile``"
+msgstr "ملف المستخدم في المسار \"~/.vagrant.d/Vagrantfile\""
+
+#: ../../source/templates/vagrantfile.rst:166
+msgid "Project Vagrantfile (in the working directory)"
+msgstr "ملف Vagrantfile الخاص بالمشروع (في دليل العمل)"
+
+#: ../../source/templates/vagrantfile.rst:168
+msgid ""
+"The trigger in the box Vagrantfile runs regardless of what the user's "
+"Vagrantfile contains."
+msgstr ""
+"يتم تشغيل المُحفِّز في ملف Vagrantfile بغض النظر عما يحتويه ملف Vagrant "
+"الخاص بالمستخدم."
+
+#: ../../source/templates/vagrantfile.rst:172
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/templates/vagrantfile.rst:174
+msgid ":doc:`/features/vdi-conversion` -- detailed conversion flow"
+msgstr ":doc:`/features/vdi-conversion` -- تدفق تفصيلي للتحويل"
+
+#: ../../source/templates/vagrantfile.rst:175
+msgid ":doc:`packer-builder` -- how the template is selected"
+msgstr ":doc:`packer-builder` -- كيفية اختيار القالب"

@@ -1,0 +1,20 @@
+{
+  "name": "custom/BOXNAME",
+  "description": "DESCRIPTION — Custom Vagrant box with VDI, ext4, TRIM, modern CLI tools",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "active",
+      "description_html": "<p>Initial release</p>",
+      "description_markdown": "Initial release",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "url": "file:////path/to/boxes/BOXNAME-x86_64.virtualbox.box",
+          "checksum_type": "sha256",
+          "checksum": "PLACEHOLDER_UPDATE_AFTER_BUILD"
+        }
+      ]
+    }
+  ]
+}

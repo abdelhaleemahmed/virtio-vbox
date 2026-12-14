@@ -27,7 +27,7 @@ Override them on the command line with `-var name=value` or in a
 
 | Variable | Type | Default | Description |
 |---|---|---|---|
-| `vbox_disk_format` | string | `"VDI"` | Disk format — `VDI` (recommended) or `VMDK`. VDI allows `VBoxManage modifyhd --compact` to reclaim space. |
+| `vbox_disk_format` | string | `"VDI"` | Declared but not wired into the `virtualbox-iso` source. The box always contains a VMDK; the Linux boxes convert it to VDI on first `vagrant up`. |
 | `vbox_hard_drive_interface` | string | `null` | Storage bus: `sata`, `scsi`, `virtio` |
 | `vbox_firmware` | string | `null` | Firmware: `bios` or `efi` |
 | `vbox_guest_os_type` | string | `null` | VirtualBox OS type string for optimization hints |

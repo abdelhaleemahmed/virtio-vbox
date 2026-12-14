@@ -1,0 +1,713 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:03+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 904c0a5c209b439b96625b2872ad34eb and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:2 images vdi
+#: virtualbox
+msgid "Frequently Asked Questions"
+msgstr "الأسئلة الشائعة"
+
+#: 79d2b14fc97f404da8e0c7da67de6231 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:5 images vdi
+#: virtualbox
+msgid "General Questions"
+msgstr "الأسئلة العامة"
+
+#: 26dd4a0b63b24c7fad5d7893baf397b0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:8 images vdi
+#: virtualbox
+msgid "Why not use bento/rockylinux-9 from Vagrant Cloud?"
+msgstr "لماذا لا تستخدم bento/rockylinux-9 من سحابة Vagrant؟"
+
+#: and f51aec3efa3c4a3eac3ac0a028a987a2
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:10 images vdi
+#: virtualbox
+msgid ""
+"The official ``bento/rockylinux-9`` box from Vagrant Cloud is an excellent"
+" starting point, but it uses the ``server-product-environment`` group set "
+"which installs approximately 1200 packages. It also ships with a VMDK "
+"disk, XFS filesystem, and does not include TRIM/discard support out of the"
+" box."
+msgstr ""
+"الصندوق الرسمي \"bento/rockylinux-9\" من سحابة Vagrant هو نcat انطلاق "
+"ممتازة، لكنه يستخدم مجموعة \"server-product-environment\" التي تقوم بتثبيت"
+" حوالي 1200 حزمة تقريبًا. كما يأتي مع قرص VMDK ونظام ملفات XFS ولا يتضمن "
+"دعم TRIM/discard بشكل افتراضي."
+
+#: 8eda4d9b8c4a49a0a1e8e9bc5fd12d94 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:15 images vdi
+#: virtualbox
+msgid ""
+"Our custom boxes start from ``minimal-environment`` (~300 packages), use "
+"ext4 for better compaction, ship with VDI conversion and TRIM support "
+"built into the Vagrantfile, and include a curated set of modern CLI tools."
+" The result is a box that is roughly 400MB instead of 2.5GB, with disk "
+"images that stay lean over time thanks to automatic TRIM."
+msgstr ""
+"تبدأ صناديقنا المخصصة من \"minimal-environment\" (حوالي 300 حزمة)، وتستخدم"
+" ext4 للحصول على ضغط أفضل، وتأتي مع تحويل VDI ودعم TRIM مدمج في ملف "
+"Vagrantfile، وتشمل مجموعة مختارة من أدوات سطر الأوامر الحديثة. النتيجة هي "
+"صندوق يبلغ حجمه حوالي 400 ميجابايت بدلاً من 2.5 جيجابايت، وصور قرص تظل "
+"نحيفة بمرور الوقت بفضل عملية TRIM التلقائية."
+
+#: 8393c75f4691418daf179983037086a0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:22 images vdi
+#: virtualbox
+msgid "Where can I download the boxes?"
+msgstr "أين يمكنني تنزيل الصناديق؟"
+
+#: and c83f8b21c84042f29ef0566a64548023
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:24 images vdi
+#: virtualbox
+msgid ""
+"Five Linux boxes (Rocky Linux 8, 9 and 10, Debian 13 and Ubuntu 26.04) are"
+" published on the HCP Vagrant Registry under the ``abdelhaleemahmed`` "
+"namespace, for example:"
+msgstr ""
+"خمسة صناديق Linux (Rocky Linux 8 و 9 و 10، و Debian 13، و Ubuntu 26.04) "
+"منشورة على سجل HCP Vagrant Registry ضمن مساحة الأسماء ``abdelhaleemahmed``"
+" ، على سبيل المثال:"
+
+#: a61eff2248ce478ea41d5fa258713742 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:32 images vdi
+#: virtualbox
+msgid ""
+"Ubuntu 20.04 and 24.04 are not published in 1.0.0; they will be rebuilt "
+"with VirtIO storage and published later. The Windows boxes are not "
+"published, because Microsoft's licence does not allow redistributing pre-"
+"built Windows images; build them from the templates. See :doc:`/getting-"
+"started/using-published-boxes`."
+msgstr ""
+"Ubuntu 20.04 و 24.04 غير منشورين في الإصدار 1.0.0؛ إذ سيُعاد بناؤهما "
+"بتخزين VirtIO ثم يُنشران لاحقًا. وصناديق Windows غير منشورة، لأن ترخيص "
+"Microsoft لا يسمح بإعادة توزيع صور Windows المبنية مسبقًا؛ ابنِها من "
+"القوالب. راجع :doc:`/getting-started/using-published-boxes`."
+
+#: 42425a942dec4760848accc529efa0f4 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:40 images vdi
+#: virtualbox
+msgid "Why VDI instead of VMDK?"
+msgstr "لماذا VDI بدلاً من VMDK؟"
+
+#: and fcc72c7a8a524915bd5b94ecfabfa0f9
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:42 images vdi
+#: virtualbox
+msgid ""
+"VDI (VirtualBox Disk Image) is the native disk format for VirtualBox and "
+"supports features that VMDK does not when used with VirtualBox:"
+msgstr ""
+"الصورة القرصية (VirtualBox Disk Image) هي الصيغة الأصلية للقرص في "
+"VirtualBox وتدعم الميزات التي لا يدعمها VMDK عند استخدامه مع VirtualBox:"
+
+#: and fa3237d7ec504326a0c3cbdef69b2964
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:45 images vdi
+#: virtualbox
+msgid ""
+"**Online compaction**: VDI disks can be compacted with ``VBoxManage "
+"modifymedium --compact`` to reclaim space freed by ``fstrim`` inside the "
+"guest. VMDK disks do not support this operation."
+msgstr ""
+"<start of answer>\n"
+"**الضغط عبر الإنترنت**: يمكن ضغط أقراص VDI باستخدام الأمر \"VBoxManage modifymedium --compact\" لاستعادة المساحة التي تم تحريرها بواسطة \"fstrim\" داخل الضيف. لا تدعم أقراص VMDK هذه العملية.\n"
+"<end of answer>"
+
+#: 64bf75cc643944fca6be248dfcebd723 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:48 images vdi
+#: virtualbox
+msgid ""
+"**Discard/TRIM passthrough**: VirtualBox can pass TRIM commands from the "
+"guest OS through to the VDI file, automatically releasing freed blocks on "
+"the host filesystem. This requires the ``discard`` and ``nonrotational`` "
+"flags on the SATA controller, which only work with VDI."
+msgstr ""
+"تجاوز/إرسال أمر TRIM: يمكن لـ VirtualBox إرسال أوامر TRIM من نظام التشغيل "
+"الضيف إلى ملف VDI، وتحرير الكتل المفرغة تلقائيًا على نظام الملفات المضيف. "
+"يتطلب ذلك الأعلام \"discard\" و \"nonrotational\" في متحكم SATA، والتي "
+"تعمل فقط مع VDI."
+
+#: 1e5a0cd78425480493825696a5151650 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:52 images vdi
+#: virtualbox
+msgid ""
+"**No functional downside**: For VirtualBox-only workflows, VDI offers "
+"strictly better features with no performance penalty."
+msgstr ""
+"**لا يوجد جانب وظيفي سلبي**: بالنسبة لسير العمل في VirtualBox فقط، تقدم "
+"VDI ميزات أفضل بشكل صارم دون أي عقوبة للأداء."
+
+#: and c8ab949238f54a49bbe5709b9a8bb190
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:55 images vdi
+#: virtualbox
+msgid ""
+"The only reason to keep VMDK is cross-hypervisor compatibility (e.g., "
+"VMware). Since these boxes target VirtualBox exclusively, VDI is the "
+"better choice."
+msgstr ""
+"السبب الوحيد للحفاظ على VMDK هو التوافق عبر المشرف الافتراضي (على سبيل "
+"المثال، VMware). وبما أن هذه الصناديق تستهدف VirtualBox حصريًا، فإن VDI هي"
+" الخيار الأفضل."
+
+#: and bb002a54b45847acb0389d14a2ee2cac
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:59 images vdi
+#: virtualbox
+msgid "Why ext4 instead of XFS?"
+msgstr "لماذا ext4 بدلاً من XFS؟"
+
+#: 44abe00bd20642b38aed860717c6d0b0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:61 images vdi
+#: virtualbox
+msgid ""
+"Both ext4 and XFS are mature, production-quality filesystems. We chose "
+"ext4 for this project because:"
+msgstr ""
+"كلا من ext4 وXFS هما أنظمة ملفات ناضجة ذات جودة إنتاجية. اخترنا ext4 لهذا "
+"المشروع لأن:"
+
+#: 9050fffe1fde4db2a43ea613c3ed9bfd and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:64 images vdi
+#: virtualbox
+msgid ""
+"**Better compaction**: ext4 tends to zero out freed blocks more "
+"effectively, leading to better compression ratios when compacting the disk"
+" image."
+msgstr ""
+"**تحسين الضغط**: يميل نظام الملفات ext4 إلى مسح الكتل المفرغة بشكل أكثر "
+"فعالية، مما يؤدي إلى نسب ضغط أفضل عند ضغط صورة القرص."
+
+#: and fed99addd2144b4d9fb4be60f81ae552
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:66 images vdi
+#: virtualbox
+msgid ""
+"**fstrim behavior**: ext4 works reliably with ``fstrim`` for TRIM/discard "
+"operations in virtual environments."
+msgstr ""
+"سلوك fstrim: يعمل ext4 بشكل موثوق مع fstrim لعمليات TRIM/تجاهل الكتل في "
+"البيئات الافتراضية."
+
+#: and c1d4f14b734c4097856e54032659889c
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:68 images vdi
+#: virtualbox
+msgid ""
+"**Simplicity**: ext4 does not require special flags for online shrinking "
+"operations and has a well-understood behavior in VM contexts."
+msgstr ""
+"البساطة: لا يتطلب ext4 أعلامًا خاصة لعمليات الانكماش عبر الإنترنت ولديه "
+"سلوك مفهوم جيدًا في سياقات VM."
+
+#: 5bc42228199346d59706894430bdf614 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:71 images vdi
+#: virtualbox
+msgid ""
+"XFS is the default in RHEL/Rocky and is perfectly fine for production "
+"servers. For lab VMs where disk image size matters, ext4 has a practical "
+"advantage."
+msgstr ""
+"XFS هو الافتراضي في RHEL/Rocky وهو مثالي لخوادم الإنتاج. بالنسبة لأجهزة VM"
+" المعملية حيث يهم حجم صورة القرص، يتمتع ext4 بميزة عملية."
+
+#: afd80d87e55946839eb7bd566c280041 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:75 images vdi
+#: virtualbox
+msgid "Why no swap?"
+msgstr "لماذا لا يوجد تبديل؟"
+
+#: aa10c3e780ed4b0d9019990ea572d2d8 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:77 images vdi
+#: virtualbox
+msgid "Swap is disabled for several reasons in our lab boxes:"
+msgstr "Swap هو معطل لعدة أسباب في صناديق المختبر لدينا:"
+
+#: and e13ec270ff2f4388a2c0b55607da3ec1
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:79 images vdi
+#: virtualbox
+msgid ""
+"**Disk image bloat**: Swap writes to disk, which causes the thin-"
+"provisioned virtual disk to grow. Even after the swap data is no longer "
+"needed, the allocated space remains in VMDK format (and is harder to "
+"reclaim even in VDI)."
+msgstr ""
+"انتفاخ صورة القرص: كتابة التبديل إلى القرص، مما يتسبب في نمو القرص "
+"الافتراضي المخصص بشكل رقيق. حتى بعد أن لم تعد بيانات التبديل مطلوبة، يظل "
+"المساحة المخصصة بتنسيق VMDK (ويكون من الصعب استردادها حتى في VDI)."
+
+#: 7def9eb089d441fbb499079c3a2a44a4 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:82 images vdi
+#: virtualbox
+msgid ""
+"**Lab VMs have enough RAM**: With 3 GB of RAM and typical lab workloads, "
+"memory pressure is rare. If a process needs more memory, it is better to "
+"increase the VM's RAM allocation than to add swap."
+msgstr ""
+"**أجهزة المختبر الافتراضية لديها ذاكرة RAM كافية**: مع 3 GB من RAM وأحمال "
+"العمل المعتادة في المختبرات، نادرًا ما يحدث ضغط على الذاكرة. إذا احتاجت "
+"عملية ما إلى مزيد من الذاكرة، فمن الأفضل زيادة ذاكرة RAM المخصصة للجهاز "
+"الافتراضي بدلًا من إضافة ذاكرة تبديل (swap)."
+
+#: a3648334368c4910ac903a8bc8c98961 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:85 images vdi
+#: virtualbox
+msgid ""
+"**Faster builds**: No swap partition means the disk layout is simpler, "
+"kickstart is faster, and the final image is smaller."
+msgstr ""
+"**بناء أسرع**: لا يعني وجود قسم تبديل أن تخطيط القرص أبسط، مما يجعل "
+"التشغيل التلقائي أسرع ويكون الصورة النهائية أصغر."
+
+#: a9b6fec1f1874e119779707bdb4f0f27 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:88 images vdi
+#: virtualbox
+msgid ""
+"If you need swap for a specific use case, you can add a swap file post-"
+"build with ``dd`` and ``mkswap``."
+msgstr ""
+"إذا كنت بحاجة إلى تبديل لاستخدام حالة معينة، يمكنك إضافة ملف تبديل بعد "
+"البناء باستخدام الأمر \"dd\" و \"mkswap\"."
+
+#: and fc44d60f21ae4db6a4b4c6e4ca7d910b
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:92 images vdi
+#: virtualbox
+msgid "Security Questions"
+msgstr "الأسئلة الأمنية"
+
+#: 030fd52ad86945f88887cd49d9fa97b0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:95 images vdi
+#: virtualbox
+msgid "Why SELinux permissive?"
+msgstr "لماذا وضع SELinux في الوضع السماحي؟"
+
+#: 870644a002304c10862e9e585abc8c90 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:97 images vdi
+#: virtualbox
+msgid ""
+"SELinux in enforcing mode adds significant complexity when experimenting "
+"with new services, custom configurations, and development tools. In a lab "
+"environment, the constant ``avc: denied`` messages and need for custom "
+"policies slow down learning and experimentation."
+msgstr ""
+"SELinux في وضع التنفيذ يضيف تعقيدًا كبيرًا عند تجربة الخدمات الجديدة، "
+"التكوينات المخصصة، وأدوات التطوير. في بيئة المختبر، الرسائل المستمرة "
+"\"avc: denied\" والحاجة إلى السياسات المخصصة تبطئ التعلم والتجريب."
+
+#: 36194435511a482ebfed1512ec24365b and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:102 images vdi
+#: virtualbox
+msgid "We set SELinux to **permissive** rather than disabled so that:"
+msgstr "قمنا بتعيين SELinux إلى **سموح** بدلاً من تعطيل حتى يتمكن من:"
+
+#: ac9ee8b0a1cf436a8abe453d1b4205be and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:104 images vdi
+#: virtualbox
+msgid ""
+"SELinux still logs policy violations (visible in "
+"``/var/log/audit/audit.log``)."
+msgstr ""
+"لا يزال SELinux يسجل انتهاكات السياسة (يمكن رؤيتها في "
+"``/var/log/audit/audit.log``)."
+
+#: 3be1a3aa82de4dd5942aedecddb114ab and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:105 images vdi
+#: virtualbox
+msgid "You can test and develop SELinux policies without being blocked."
+msgstr "يمكنك اختبار وتطوير سياسات SELinux دون أن يتم حظرها."
+
+#: 83448389c74a4a568f6d741bdb7f84f5 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:106 images vdi
+#: virtualbox
+msgid ""
+"Switching back to enforcing is a single command (``setenforce 1`` or edit "
+"``/etc/selinux/config``)."
+msgstr ""
+"تغيير العودة إلى فرض هو أمر واحد (``setenforce 1`` أو تحرير "
+"``/etc/selinux/config``)."
+
+#: 6032dcee3d3d440d8a2a9af135647df8 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:109 images vdi
+#: virtualbox
+msgid "See :doc:`security` for instructions on re-enabling enforcing mode."
+msgstr ""
+"انظر :doc:`security` للحصول على تعليمات حول إعادة تمكين وضع التنفيذ."
+
+#: 05bf7e5f95ec494690b84a72058babe9 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:112 images vdi
+#: virtualbox
+msgid "Why firewall disabled?"
+msgstr "لماذا جدار الحماية معطل؟"
+
+#: abca245f8983488cb456ba028edeb4e2 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:114 images vdi
+#: virtualbox
+msgid "The firewall (``firewalld``) is disabled because:"
+msgstr "تم تعطيل الجدار الناري (``firewalld``) لأن:"
+
+#: 287db22048404d51a08e804141f5166f and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:116 images vdi
+#: virtualbox
+msgid ""
+"Lab VMs typically run behind a NAT or host-only network managed by "
+"VirtualBox, which already provides isolation from external networks."
+msgstr ""
+"عادةً ما تعمل أجهزة VM في المختبر خلف شبكة NAT أو شبكة مضيف فقط يتم "
+"إدارتها بواسطة VirtualBox، والتي توفر بالفعل عزلًا عن الشبكات الخارجية."
+
+#: and c336a587e4ec48ae9f1ba23f7db493c4
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:118 images vdi
+#: virtualbox
+msgid ""
+"Port forwarding, service testing, and multi-VM networking is simpler "
+"without firewall rules interfering."
+msgstr ""
+"إعادة توجيه المنفذ، واختبار الخدمة، وشبكات الأجهزة الافتراضية المتعددة "
+"أصبحت أبسط دون أن تتداخل قواعد الجدار الناري."
+
+#: and c10c477a7b694ee49686a3ae957b3d83
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:120 images vdi
+#: virtualbox
+msgid ""
+"Re-enabling the firewall is straightforward: ``systemctl enable --now "
+"firewalld``."
+msgstr ""
+"إعادة تفعيل الجدار الناري أمر بسيط: ``systemctl enable --now firewalld``."
+
+#: 36e1866f1b494a11ab2da8ea70a7a503 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:123 images vdi
+#: virtualbox
+msgid "See :doc:`security` for a complete hardening guide."
+msgstr "انظر :doc:`security` للحصول على دليل كامل لتقوية النظام."
+
+#: 50c373c0711b41ce9aae9c677b8a0335 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:126 images vdi
+#: virtualbox
+msgid "Can I re-enable SELinux enforcing and the firewall?"
+msgstr "هل يمكنني إعادة تمكين فرض SELinux وجدار الحماية؟"
+
+#: 1b3570d3e10d43a989b06c47ef7bdc59 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:128 images vdi
+#: virtualbox
+msgid "Yes. Both changes are straightforward and fully supported:"
+msgstr "نعم. كلا التغييرين بسيطان ومدعومان بالكامل:"
+
+#: and c9e16235b33c49d4aafce4f024943b1b
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:141 images vdi
+#: virtualbox
+msgid ""
+"After re-enabling SELinux enforcing, it is recommended to run ``sudo "
+"restorecon -Rv /`` to relabel the filesystem."
+msgstr ""
+"بعد إعادة تمكين تطبيق SELinux، يُوصى بتشغيل الأمر \"sudo restorecon -Rv "
+"/\" لإعادة تسمية نظام الملفات."
+
+#: 07b9bc024b514dbc8b7656f7bb7b2918 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:145 images vdi
+#: virtualbox
+msgid "Disk and Storage Questions"
+msgstr "أسئلة حول القرص والتخزين"
+
+#: ad3357e6fcff45f8bd6c1db043cd0d2c and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:148 images vdi
+#: virtualbox
+msgid "Can I change the disk size?"
+msgstr "هل يمكنني تغيير حجم القرص؟"
+
+#: 28e7c6a99bdc46ea96321f1f4b61c182 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:150 images vdi
+#: virtualbox
+msgid ""
+"Yes. The disk size is set in the ``.pkrvars.hcl`` variables file. The "
+"default is 64GB, thin-provisioned (the actual file only uses space as data"
+" is written)."
+msgstr ""
+"نعم. يتم تعيين حجم القرص في ملف \"variables.pkrvars.hcl\". القيمة "
+"الافتراضية هي 64 جيجابايت، مخصصة بشكل رقيق (فقط الملف الفعلي يستخدم "
+"المساحة عند كتابة البيانات)."
+
+#: 58204c20a4d5470487a9a108ab80f32b and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:153 images vdi
+#: virtualbox
+msgid "To change it, edit the ``disk_size`` variable in your pkrvars file:"
+msgstr "لتعديلها، قم بتحرير متغير \"disk_size\" في ملف pkrvars الخاص بك:"
+
+#: 1244e5988cf64b76a7d3f00f97b163b5 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:159 images vdi
+#: virtualbox
+msgid ""
+"Note that making the disk smaller than the installed OS requires is not "
+"supported. You can always make it larger."
+msgstr ""
+"ملاحظة أن تصغير القرص إلى حجم أصغر من نظام التشغيل المثبت غير مدعوم. يمكنك"
+" دائمًا جعله أكبر."
+
+#: 0ca0f990618c47a694c8ae61ae783b76 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:163 images vdi
+#: virtualbox
+msgid "Why is the box ~400MB not ~2GB?"
+msgstr "لماذا الصندوق بحجم 400 ميجابايت وليس بحجم 2 جيجابايت؟"
+
+#: 312d6ec8777e451baa4f00370d97e2ad and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:165 images vdi
+#: virtualbox
+msgid "Several factors contribute to the small box size:"
+msgstr "عدة عوامل تساهم في صغر حجم الصندوق:"
+
+#: aa0a82fe5109474db425714199e27a68 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:167 images vdi
+#: virtualbox
+msgid ""
+"**Minimal package set**: ``minimal-environment`` installs ~300 packages "
+"instead of ~1200, so there is simply less data on disk."
+msgstr ""
+"مجموعة الحزم الدنيا: \"بيئة دنيا\" تقوم بتثبيت حوالي 300 حزمة بدلاً من "
+"حوالي 1200، لذا هناك ببساطة بيانات أقل على القرص."
+
+#: 7c11cdec315f4ce093bf1b52c10017db and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:169 images vdi
+#: virtualbox
+msgid ""
+"**ext4 compaction**: ext4 zeros freed blocks more effectively than XFS, "
+"leading to better compression in the final box file."
+msgstr ""
+"**ضغط ext4**: يقوم نظام ext4 بملء الكتل المفرغة بفعالية أكبر من XFS، مما "
+"يؤدي إلى ضغط أفضل في الملف النهائي."
+
+#: 6f7a432ecdd5433bb2a1e486e6a7fad0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:171 images vdi
+#: virtualbox
+msgid ""
+"**Cleanup script**: The build runs a cleanup script that removes package "
+"caches, temporary files, log files, and other unnecessary data."
+msgstr ""
+"**نص التنظيف**: يقوم البناء بتشغيل نص تنظيف يزيل مخابئ الحزم والملفات "
+"المؤقتة وملفات السجل والبيانات غير الضرورية الأخرى."
+
+#: 673c76d001ef4b8b9e7d3dc5ace23c2a and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:173 images vdi
+#: virtualbox
+msgid ""
+"**Minimize script**: A minimize script fills the disk with zeros and then "
+"deletes the zero-filled file, ensuring all free space is truly zeroed for "
+"optimal compression."
+msgstr ""
+"**نص التهيئة الدنيا**: يقوم نص التهيئة الدنيا بملء القرص بالأصفار ثم يحذف "
+"الملف المملوء بالصفر، مما يضمن أن كل المساحة الحرة تم مسحها بالأصفار "
+"لتحقيق أفضل ضغط."
+
+#: 95b5dd6ddd3b4292b3ff159ddca04ee2 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:176 images vdi
+#: virtualbox
+msgid ""
+"**Vagrant box compression**: The final ``.box`` file is a tar.gz archive, "
+"and zeroed/empty regions compress extremely well."
+msgstr ""
+"ضغط صندوق Vagrant: الملف النهائي بامتداد \".box\" هو أرشيف tar.gz، "
+"والمناطق الصفرية الفارغة تضغط بشكل ممتاز."
+
+#: 8eed7c1a2fff4b25ba361bf099fb83ed and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:180 images vdi
+#: virtualbox
+msgid "How do I add packages?"
+msgstr "كيف أضيف الحزم؟"
+
+#: 4a344068d8f14341873baaff39a130e8 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:182 images vdi
+#: virtualbox
+msgid "You have two options:"
+msgstr "لديك خياران:"
+
+#: a003d141432f49b080f04dfa063adba4 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:184 images vdi
+#: virtualbox
+msgid "**At build time** (recommended for packages you always want):"
+msgstr "**عند وقت البناء** (موصى به للحزم التي تريدها دائمًا):"
+
+#: 5ff90ec801ba414cabfa82b95014e3fe and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:186 images vdi
+#: virtualbox
+msgid ""
+"Add packages to the ``shell_environment.sh`` script or create a new "
+"provisioning script and add it to the Packer template's build block."
+msgstr ""
+"أضف الحزم إلى سكريبت ``shell_environment.sh`` أو أنشئ نصًا جديدًا للتزويد "
+"وأضفه إلى كتلة البناء بقالب Packer."
+
+#: 222913f924a1434a88e729cb81e89778 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:189 images vdi
+#: virtualbox
+msgid "**After build** (for one-off needs):"
+msgstr "بعد البناء (للاحتياجات الفردية):"
+
+#: 96dd03d9df0d4e6e94d805fbdcb4c9c9 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:191 images vdi
+#: virtualbox
+msgid "Simply use ``dnf install`` inside the running VM:"
+msgstr "استخدم ببساطة الأمر \"dnf install\" داخل الجهاز الافتراضي الجاري:"
+
+#: 281664dc0049409e822e7f15c8c9b950 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:197 images vdi
+#: virtualbox
+msgid ""
+"Note that packages installed after build will increase the disk image "
+"size. Run ``sudo fstrim -av`` periodically to reclaim space from removed "
+"packages."
+msgstr ""
+"ملاحظة أن حجم صورة القرص سيزداد عند تثبيت الحزم بعد البناء. قم بتشغيل "
+"الأمر `sudo fstrim -av` بشكل دوري لاستعادة المساحة من الحزم المزالة."
+
+#: 1a8bb8e731064172be6dd957b2aa4e69 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:201 images vdi
+#: virtualbox
+msgid "Why does the first vagrant up take longer?"
+msgstr "لماذا يستغرق أول أمر \"vagrant up\" وقتًا أطول؟"
+
+#: 0e1495ac1ef446f78cd05e0507107941 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:203 images vdi
+#: virtualbox
+msgid ""
+"The first ``vagrant up`` runs a trigger that converts the disk from VMDK "
+"to VDI format. This is necessary because the box has to contain a VMDK "
+"(``VBoxManage export`` writes VMDK and VirtualBox's OVF importer accepts "
+"only VMDK and RAW disks), but we want VDI for compaction and discard "
+"support."
+msgstr ""
+"يشغّل أول ``vagrant up`` مُحفِّزًا يحوّل القرص من صيغة VMDK إلى صيغة VDI. "
+"وهذا ضروري لأن الصندوق يجب أن يحتوي على VMDK (إذ يكتب ``VBoxManage "
+"export`` بصيغة VMDK ولا يقبل مستورد OVF في VirtualBox إلا أقراص VMDK "
+"وRAW)، لكننا نريد VDI لدعم الضغط (compaction) وdiscard."
+
+#: 4ca89293e8c84731aa4344b0397208f4 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:208 images vdi
+#: virtualbox
+msgid "The conversion process:"
+msgstr "عملية التحويل:"
+
+#: 2cb40f688ad94f288763622f8b7423a9 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:210 images vdi
+#: virtualbox
+msgid "Identifies the VMDK disk file in the VM directory."
+msgstr "يحدد ملف القرص VMDK في دليل الجهاز الافتراضي."
+
+#: 32d0a187996f4cdfa4a446f7df2dc80c and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:211 images vdi
+#: virtualbox
+msgid "Runs ``VBoxManage clonemedium`` to convert VMDK to VDI."
+msgstr "يعمل الأمر \"VBoxManage clonemedium\" لتحويل VMDK إلى VDI."
+
+#: and f3d874607c164d2a8525bc1816ab050c
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:212 images vdi
+#: virtualbox
+msgid "Detaches the old VMDK and attaches the new VDI."
+msgstr "ينفصل القرص القديم VMDK ويتم إرفاق القرص الجديد VDI."
+
+#: 954871e8b0394254a0200ab1223b3dd2 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:213 images vdi
+#: virtualbox
+msgid "Enables ``discard`` and ``nonrotational`` on the SATA port."
+msgstr "يتيح استخدام \"تجاهل الكتل\" و \"غير دوراني\" على منفذ SATA."
+
+#: and c6039f09cfd64c15ba6b6c5fa5d999f4
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:214 images vdi
+#: virtualbox
+msgid "Deletes the original VMDK file."
+msgstr "يحذف ملف VMDK الأصلي."
+
+#: 6eddc9f84cee4a2eb577db414ac48a47 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:216 images vdi
+#: virtualbox
+msgid ""
+"This adds roughly 30-60 seconds to the first boot. Subsequent ``vagrant "
+"up`` commands skip this step and boot normally (~20 seconds)."
+msgstr ""
+"هذا يضيف حوالي 30-60 ثانية إلى أول تشغيل. أوامر \"vagrant up\" اللاحقة "
+"تتخطى هذه الخطوة وتبدأ بشكل طبيعي (حوالي 20 ثانية)."
+
+#: and bcf9f1f0c7df4fe08e85078c28ec4dd9
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:220 images vdi
+#: virtualbox
+msgid "Can I use these boxes without VirtualBox?"
+msgstr "هل يمكنني استخدام هذه الصناديق دون وجود VirtualBox؟"
+
+#: 14980b3b33274065afbea15a09334fe3 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:222 images vdi
+#: virtualbox
+msgid ""
+"These boxes are built specifically for VirtualBox and use VirtualBox-"
+"specific features (VDI conversion, SATA controller flags, VBoxManage "
+"commands in Vagrantfile triggers). They will not work with VMware, "
+"libvirt/KVM, or Hyper-V without significant modifications."
+msgstr ""
+"هذه الصناديق مبنية خصيصًا لـ VirtualBox وتستخدم ميزات خاصة بـ VirtualBox "
+"(تحويل VDI، أعلام وحدة تحكم SATA، أوامر VBoxManage في ملفات تشغيل "
+"Vagrant). لن تعمل مع VMware أو libvirt/KVM أو Hyper-V بدون تعديلات كبيرة."
+
+#: 31185d8da46f496392de168d59a92e29 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:227 images vdi
+#: virtualbox
+msgid ""
+"If you need multi-provider support, consider using the upstream Bento "
+"boxes from Vagrant Cloud, which are available for multiple providers."
+msgstr ""
+"إذا كنت بحاجة إلى دعم متعدد المزودين، فكر في استخدام صناديق Bento من "
+"Vagrant Cloud، والتي تتوفر لمزودين متعددين."
+
+#: a888eec02e0e4ca9acfa3dc53319cdba and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:231 images vdi
+#: virtualbox
+msgid "How do I update to a newer box version?"
+msgstr "كيف يمكنني التحديث إلى نسخة أحدث من الصندوق؟"
+
+#: 60dc22843edf437ba97c8ea17e5990e9 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:233 images vdi
+#: virtualbox
+msgid "When a new version of the box is built:"
+msgstr "عند بناء نسخة جديدة من الصندوق:"
+
+#: and d4af505facf04999ab68032148bf84da
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:235 images vdi
+#: virtualbox
+msgid "Add the new box (or replace the old one):"
+msgstr "إضافة الصندوق الجديد (أو استبدال القديم):"
+
+#: 1803816e339949e8a10e387e80def9aa and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:241 images vdi
+#: virtualbox
+msgid "Destroy the old VM and recreate it:"
+msgstr "تدمير الجهاز الافتراضي القديم وإعادة إنشائه:"
+
+#: 61e471e4eabe4ad6aa7a527883fdcd58 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:248 images vdi
+#: virtualbox
+msgid ""
+"Note that ``vagrant destroy`` deletes the VM and all its data. Back up any"
+" important files from inside the VM before destroying it."
+msgstr ""
+"ملاحظة أن الأمر \"vagrant destroy\" يحذف الجهاز الافتراضي وجميع بياناته. "
+"قم بعمل نسخة احتياطية لأي ملفات مهمة من داخل الجهاز الافتراضي قبل تدميره."
+
+#: 4a79f0dd986a48b9a703a82eb5c5bef0 and
+#: guides/Packer_folder/bento-main/docs/source/faq.rst:251 images vdi
+#: virtualbox
+msgid ""
+"Alternatively, if you want to keep the old VM running while testing the "
+"new box, create a new Vagrantfile in a separate directory pointing to the "
+"new box."
+msgstr ""
+"بدلاً من ذلك، إذا كنت تريد الاحتفاظ بالآلة الافتراضية القديمة قيد التشغيل "
+"أثناء اختبار الصندوق الجديد، قم بإنشاء ملف Vagrant جديد في دليل منفصل يشير"
+" إلى الصندوق الجديد."

@@ -1,0 +1,443 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/reference/troubleshooting.rst:2
+msgid "Troubleshooting"
+msgstr "استكشاف الأخطاء"
+
+#: ../../source/reference/troubleshooting.rst:4
+msgid "Common issues and their solutions."
+msgstr "المشكلات الشائعة وحلولها."
+
+#: ../../source/reference/troubleshooting.rst:8
+msgid "Build failures"
+msgstr "فشل البناء"
+
+#: ../../source/reference/troubleshooting.rst:11
+msgid "Packer times out waiting for SSH"
+msgstr "Packer يتجاوز الوقت المحدد في انتظار SSH"
+
+#: ../../source/reference/troubleshooting.rst:13
+msgid "**Symptom**: Build hangs at \"Waiting for SSH to become available...\""
+msgstr "**عرض**: يتوقف البناء عند \"الانتظار حتى يصبح SSH متاحًا...\""
+
+#: ../../source/reference/troubleshooting.rst:15
+#: ../../source/reference/troubleshooting.rst:41
+#: ../../source/reference/troubleshooting.rst:63
+#: ../../source/reference/troubleshooting.rst:78
+msgid "**Causes and solutions**:"
+msgstr "**الأسباب والحلول**:"
+
+#: ../../source/reference/troubleshooting.rst:17
+msgid ""
+"**Boot command failed**: the kickstart URL was not correctly typed into "
+"the boot menu."
+msgstr ""
+"**فشل أمر الإقلاع**: لم يتم كتابة عنوان URL لـ kickstart بشكل صحيح في "
+"قائمة الإقلاع."
+
+#: ../../source/reference/troubleshooting.rst:19
+msgid "Run with ``-var 'headless=false'`` to watch the VirtualBox GUI."
+msgstr ""
+"قم بتشغيل الأمر ``-var 'headless=false'`` لمشاهدة واجهة المستخدم الرسومية "
+"لـ VirtualBox."
+
+#: ../../source/reference/troubleshooting.rst:20
+msgid ""
+"Check that the boot command in the pkrvars file matches the ISO's boot "
+"menu."
+msgstr ""
+"تأكد من أن أمر الإقلاع في ملف pkrvars يتطابق مع قائمة الإقلاع الخاصة بـ "
+"ISO."
+
+#: ../../source/reference/troubleshooting.rst:22
+msgid ""
+"**Kickstart HTTP server not reachable**: the VM cannot reach Packer's HTTP"
+" server."
+msgstr ""
+"**تعذّر الوصول إلى خادم HTTP الخاص بملف kickstart**: لا يستطيع الجهاز "
+"الافتراضي الوصول إلى خادم HTTP الخاص بـ Packer."
+
+#: ../../source/reference/troubleshooting.rst:24
+msgid "Check that VirtualBox NAT networking is working."
+msgstr "تأكد من أن شبكة NAT الخاصة بـ VirtualBox تعمل بشكل صحيح."
+
+#: ../../source/reference/troubleshooting.rst:25
+msgid ""
+"Ensure ``--nat-localhostreachable1 on`` is set (it is in the vboxmanage "
+"commands)."
+msgstr ""
+"تأكد من ضبط ``--nat-localhostreachable1 على`` (وهو مضبوط في أوامر "
+"vboxmanage)."
+
+#: ../../source/reference/troubleshooting.rst:27
+msgid "**SSH not starting**: the OS installed but SSH did not start."
+msgstr "**لم يبدأ SSH**: ثُبِّت نظام التشغيل لكن SSH لم يبدأ."
+
+#: ../../source/reference/troubleshooting.rst:29
+msgid "Verify ``services --enabled=sshd`` in the kickstart."
+msgstr "التحقق من ``services --enabled=sshd`` في Kickstart."
+
+#: ../../source/reference/troubleshooting.rst:30
+msgid ""
+"Check the serial console output in Packer's log for installation errors."
+msgstr "تحقق من مخرجات وحدة التحكم التسلسلية في سجل Packer لأخطاء التثبيت."
+
+#: ../../source/reference/troubleshooting.rst:32
+msgid ""
+"**Firewall blocking SSH**: unlikely with ``firewall --disabled`` but check"
+" if the kickstart was modified."
+msgstr ""
+"**حظر الجدار الناري لـ SSH**: غير محتمل مع ``جدار حماية -- مفعل`` ولكن "
+"تحقق مما إذا تم تعديل Kickstart."
+
+#: ../../source/reference/troubleshooting.rst:37
+msgid "Guest Additions compilation fails"
+msgstr "فشل تجميع إضافات الضيوف"
+
+#: ../../source/reference/troubleshooting.rst:39
+msgid ""
+"**Symptom**: ``Cannot find vbox kernel module. Installation "
+"unsuccessful!``"
+msgstr ""
+"**أعراض**: \"لا يمكن العثور على وحدة النواة الخاصة بـ VBox. التثبيت غير "
+"ناجح!\""
+
+#: ../../source/reference/troubleshooting.rst:43
+msgid "**Kernel mismatch**: kernel-devel does not match the running kernel."
+msgstr "**اختلاف النواة**: kernel-devel لا يتطابق مع النواة الجارية."
+
+#: ../../source/reference/troubleshooting.rst:45
+msgid ""
+"Ensure ``update_packages.sh`` runs and reboots before ``build_tools.sh``."
+msgstr ""
+"تأكد من أن ملف \"update_packages.sh\" يعمل ويعيد التشغيل قبل تشغيل "
+"\"build_tools.sh\"."
+
+#: ../../source/reference/troubleshooting.rst:46
+msgid ""
+"Check that ``build_tools.sh`` installs kernel-devel after the kernel "
+"update."
+msgstr ""
+"تأكد من أن ملف \"build_tools.sh\" يقوم بتثبيت kernel-devel بعد تحديث "
+"النواة."
+
+#: ../../source/reference/troubleshooting.rst:48
+msgid "**Missing dependencies**: gcc, make, or perl not installed."
+msgstr "**اعتماديات مفقودة**: gcc، make، أو perl غير مثبتة."
+
+#: ../../source/reference/troubleshooting.rst:50
+msgid "Check ``build_tools.sh`` output in the Packer log."
+msgstr "تحقق من ناتج ملف \"build_tools.sh\" في سجل Packer."
+
+#: ../../source/reference/troubleshooting.rst:52
+msgid ""
+"**VirtualBox version mismatch**: rare, but the GA version must match "
+"VirtualBox."
+msgstr ""
+"**مخالفة إصدار VirtualBox**: نادرة، لكن يجب أن يتطابق الإصدار العام مع "
+"VirtualBox."
+
+#: ../../source/reference/troubleshooting.rst:54
+msgid "Update VirtualBox to the latest version."
+msgstr "تحديث VirtualBox إلى أحدث إصدار."
+
+#: ../../source/reference/troubleshooting.rst:55
+msgid "Run ``packer init -upgrade .`` to update the VirtualBox plugin."
+msgstr ""
+"نفذ الأمر \"packer init -upgrade .\" لتحديث الإضافة الخاصة بـ VirtualBox."
+
+#: ../../source/reference/troubleshooting.rst:59
+msgid "Build succeeds but box is too large"
+msgstr "نجح البناء لكن الصندوق كبير جدًا"
+
+#: ../../source/reference/troubleshooting.rst:61
+msgid "**Symptom**: Box file is larger than expected (>1.5 GB for Rocky 9)."
+msgstr ""
+"**أعراض**: حجم ملف الصندوق أكبر من المتوقع (أكثر من 1.5 جيجابايت لـ Rocky "
+"9)."
+
+#: ../../source/reference/troubleshooting.rst:65
+msgid ""
+"**minimize.sh did not run**: check the Packer log for errors in the "
+"minimize step."
+msgstr ""
+"**لم يعمل minimize.sh**: تحقّق من سجل Packer بحثًا عن أخطاء في خطوة "
+"التصغير."
+
+#: ../../source/reference/troubleshooting.rst:66
+msgid ""
+"**Package cache not cleaned**: verify ``cleanup_dnf.sh`` ran ``dnf clean "
+"all``."
+msgstr ""
+"**ذاكرة الحزمة لم تُنظف**: تحقق من أن ملف \"cleanup_dnf.sh\" قام بتشغيل "
+"الأمر \"dnf clean all\"."
+
+#: ../../source/reference/troubleshooting.rst:67
+msgid ""
+"**Logs not truncated**: verify ``cleanup_dnf.sh`` truncated log files."
+msgstr ""
+"**سجلات لم يتم قصها**: تحقق من أن ملفات السجلات في الأمر "
+"\"cleanup_dnf.sh\" قد تم قصها."
+
+#: ../../source/reference/troubleshooting.rst:71
+msgid "VDI conversion issues"
+msgstr "مشاكل تحويل VDI"
+
+#: ../../source/reference/troubleshooting.rst:74
+msgid "Conversion does not happen"
+msgstr "التحويل لا يحدث"
+
+#: ../../source/reference/troubleshooting.rst:76
+msgid "**Symptom**: After ``vagrant up``, the disk is still VMDK."
+msgstr "**المشكلة**: بعد تشغيل الأمر \"vagrant up\"، لا يزال القرص بصيغة VMDK."
+
+#: ../../source/reference/troubleshooting.rst:80
+msgid ""
+"**Trigger did not fire**: check ``vagrant up`` output for the trigger "
+"name."
+msgstr ""
+"**لم يعمل المُحفِّز**: تحقّق من مخرجات ``vagrant up`` بحثًا عن اسم "
+"المُحفِّز."
+
+#: ../../source/reference/troubleshooting.rst:81
+msgid ""
+"**VBoxManage not in PATH**: the trigger calls ``VBoxManage`` directly."
+msgstr ""
+"**VBoxManage غير موجود في المسار**: يتم استدعاء المُحفِّز مباشرةً باستخدام"
+" الأمر \"VBoxManage\"."
+
+#: ../../source/reference/troubleshooting.rst:82
+msgid ""
+"**Disk regex mismatch**: the trigger searches for "
+"``-(0-0)\"=.*\\.(vmdk|vdi)``. If the VirtualBox output format changed, the"
+" regex may not match."
+msgstr ""
+"**عدم تطابق التعبير النمطي للقرص**: يبحث المُحفِّز عن "
+"``-(0-0)\"=.*\\.(vmdk|vdi)``. إذا تغيَّر تنسيق مخرجات VirtualBox، فقد لا "
+"يتطابق التعبير النمطي."
+
+#: ../../source/reference/troubleshooting.rst:85
+msgid ""
+"Run ``VBoxManage showvminfo \"VM_ID\" --machinereadable`` and look for the"
+" disk line."
+msgstr ""
+"نفذ الأمر ``VBoxManage showvminfo \"VM_ID\" --machinereadable`` وابحث عن "
+"السطر الخاص بالقرص."
+
+#: ../../source/reference/troubleshooting.rst:87
+msgid ""
+"**on_error = :continue**: the trigger silently continues on errors. Check "
+"for error messages in the ``vagrant up`` output."
+msgstr ""
+"**on_error = :continue**: يستمر المحفز بصمت عند الأخطاء. تحقق من رسائل "
+"الخطأ في ناتج الأمر \"vagrant up\"."
+
+#: ../../source/reference/troubleshooting.rst:92
+msgid "Conversion fails with \"medium locked\""
+msgstr "فشل التحويل بـ \"الوسط مقفل\""
+
+#: ../../source/reference/troubleshooting.rst:94
+msgid ""
+"**Symptom**: ``clonemedium`` or ``closemedium`` fails with a locking "
+"error."
+msgstr "**أعراض**: فشل الأمر \"clonemedium\" أو \"closemedium\" بخطأ في القفل."
+
+#: ../../source/reference/troubleshooting.rst:96
+#: ../../source/reference/troubleshooting.rst:111
+#: ../../source/reference/troubleshooting.rst:123
+msgid "**Solutions**:"
+msgstr "**الحلول:**"
+
+#: ../../source/reference/troubleshooting.rst:98
+msgid "Ensure the VM is fully powered off before conversion."
+msgstr "تأكد من إيقاف تشغيل الجهاز الافتراضي بالكامل قبل التحويل."
+
+#: ../../source/reference/troubleshooting.rst:99
+msgid "Wait longer (increase the ``sleep(3)`` in the trigger)."
+msgstr "انتظر لفترة أطول (زِد قيمة الأمر \"``sleep(3)``\" في المُحفِّز)."
+
+#: ../../source/reference/troubleshooting.rst:100
+msgid "Close VirtualBox Manager GUI if it is open (it can hold locks)."
+msgstr ""
+"إغلاق واجهة المستخدم الرسومية لمدير VirtualBox إذا كانت مفتوحة (يمكن أن "
+"تحتفظ بالقفل)."
+
+#: ../../source/reference/troubleshooting.rst:104
+msgid "VM issues"
+msgstr "مشكلات الجهاز الافتراضي"
+
+#: ../../source/reference/troubleshooting.rst:107
+msgid "No network after boot"
+msgstr "لا يوجد شبكة بعد التشغيل"
+
+#: ../../source/reference/troubleshooting.rst:109
+msgid "**Symptom**: ``vagrant ssh`` fails, VM has no IP address."
+msgstr ""
+"**المشكلة**: فشل الأمر `vagrant ssh`، لا يوجد للجهاز الافتراضي عنوان IP."
+
+#: ../../source/reference/troubleshooting.rst:113
+msgid ""
+"Check VirtualBox network settings: ``VBoxManage showvminfo \"VM\" | grep "
+"NIC``."
+msgstr ""
+"تحقق من إعدادات الشبكة لـ VirtualBox: ``VBoxManage showvminfo \"الآلة "
+"الافتراضية\" | grep NIC``."
+
+#: ../../source/reference/troubleshooting.rst:114
+msgid ""
+"Inside the VM (via VirtualBox console): ``ip addr``, ``systemctl status "
+"NetworkManager``."
+msgstr ""
+"داخل الجهاز الافتراضي (عبر وحدة تحكم VirtualBox): ``ip addr`` ، ``نظامctl "
+"حالة NetworkManager``."
+
+#: ../../source/reference/troubleshooting.rst:115
+msgid ""
+"Verify the kickstart has ``network --bootproto=dhcp --onboot=on "
+"--activate``."
+msgstr ""
+"تحقق من أن بدء التشغيل يحتوي على \"شبكة -- bootproto=dhcp -- onboot=on -- "
+"activate\"."
+
+#: ../../source/reference/troubleshooting.rst:119
+msgid "Guest Additions broken after kernel update"
+msgstr "إضافات الضيوف معطلة بعد تحديث النواة"
+
+#: ../../source/reference/troubleshooting.rst:121
+msgid ""
+"**Symptom**: Shared folders or clipboard stop working after ``dnf "
+"update``."
+msgstr ""
+"**أعراض**: تتوقف المجلدات المشتركة أو الحافظة عن العمل بعد الأمر \"dnf "
+"تحديث\"."
+
+#: ../../source/reference/troubleshooting.rst:125
+msgid ""
+"If kernel-devel and kernel-headers are present (which they should be):"
+msgstr ""
+"إذا كان النواة-ديف والنواة-الرؤوس موجودة (وهذا ما ينبغي أن يكون عليه):"
+
+#: ../../source/reference/troubleshooting.rst:132
+msgid "If they are not present:"
+msgstr "إذا لم يكونوا موجودين:"
+
+#: ../../source/reference/troubleshooting.rst:142
+msgid "fstrim reports 0 bytes trimmed"
+msgstr "fstrim reports 0 بايت تم تقليصها"
+
+#: ../../source/reference/troubleshooting.rst:144
+msgid "**Symptom**: ``sudo fstrim -v /`` reports ``0 bytes trimmed``."
+msgstr "**المشكلة**: الأمر \"sudo fstrim -v /\" يظهر \"0 بايت تم تقليمها\"."
+
+#: ../../source/reference/troubleshooting.rst:146
+msgid "**Causes**:"
+msgstr "**الأسباب:**"
+
+#: ../../source/reference/troubleshooting.rst:148
+msgid "**Disk is not VDI**: TRIM only works with VDI format."
+msgstr "**القرص ليس VDI**: يعمل أمر TRIM فقط مع تنسيق VDI."
+
+#: ../../source/reference/troubleshooting.rst:149
+msgid ""
+"**Discard not enabled**: check ``VBoxManage showvminfo`` for "
+"``discard=\"on\"``."
+msgstr ""
+"**إلغاء غير مفعل**: تحقق من ``VBoxManage showvminfo`` لوجود "
+"``discard=\"on\"``."
+
+#: ../../source/reference/troubleshooting.rst:150
+msgid "**No free space to trim**: all blocks are currently in use."
+msgstr "**لا يوجد مساحة حرة للتقليم**: جميع الكتل قيد الاستخدام حاليًا."
+
+#: ../../source/reference/troubleshooting.rst:151
+msgid ""
+"**Already trimmed**: if fstrim ran recently, there may be nothing new to "
+"trim."
+msgstr ""
+"**مقصوص بالفعل**: إذا تم تشغيل fstrim مؤخرًا، فقد لا يكون هناك شيء جديد "
+"يحتاج إلى القص."
+
+#: ../../source/reference/troubleshooting.rst:155
+msgid "Packer plugin issues"
+msgstr "مشاكل في مكون إضافي للتغليف"
+
+#: ../../source/reference/troubleshooting.rst:158
+msgid "Plugin not found"
+msgstr "البرنامج الإضافي غير موجود"
+
+#: ../../source/reference/troubleshooting.rst:160
+msgid "**Symptom**: ``Error: Unrecognized remote plugin message``"
+msgstr "**عرض**: \"خطأ: رسالة إضافة عن بُعد غير معترف بها\""
+
+#: ../../source/reference/troubleshooting.rst:162
+#: ../../source/reference/troubleshooting.rst:174
+msgid "**Solution**:"
+msgstr "الحل:"
+
+#: ../../source/reference/troubleshooting.rst:170
+msgid "Plugin version conflict"
+msgstr "تعارض إصدار المكون الإضافي"
+
+#: ../../source/reference/troubleshooting.rst:172
+msgid "**Symptom**: ``Error: incompatible plugin version``"
+msgstr "**أعراض**: \"خطأ: إصدار المكون الإضافي غير متوافق\""
+
+#: ../../source/reference/troubleshooting.rst:188
+msgid "General debugging"
+msgstr "التصحيح العام"
+
+#: ../../source/reference/troubleshooting.rst:191
+msgid "Enable Packer debug logging"
+msgstr "تمكين تسجيل التصحيح لـ Packer"
+
+#: ../../source/reference/troubleshooting.rst:207
+msgid "Check VirtualBox logs"
+msgstr "التحقق من سجلات VirtualBox"
+
+#: ../../source/reference/troubleshooting.rst:209
+msgid "VirtualBox logs are stored in the VM directory:"
+msgstr "سجلات VirtualBox مخزنة في دليل الجهاز الافتراضي:"
+
+#: ../../source/reference/troubleshooting.rst:215
+msgid ""
+"These logs contain detailed information about hardware emulation, disk "
+"I/O, and guest interactions."
+msgstr ""
+"تحتوي هذه السجلات على معلومات مفصلة حول المحاكاة الخاصة بالأجهزة، وعمليات "
+"الإدخال والإخراج للقرص، وتفاعلات الضيوف."
+
+#: ../../source/reference/troubleshooting.rst:220
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/reference/troubleshooting.rst:222
+msgid ":doc:`build-commands` -- correct command syntax"
+msgstr ":doc:`build-commands` -- صيغة الأوامر الصحيحة"
+
+#: ../../source/reference/troubleshooting.rst:223
+msgid ":doc:`verification-checklist` -- post-build verification"
+msgstr ":doc:`verification-checklist` -- التحقق بعد البناء"
+
+#: ../../source/reference/troubleshooting.rst:224
+msgid ":doc:`/features/vdi-conversion` -- VDI trigger details"
+msgstr ":doc:`/features/vdi-conversion` -- تفاصيل مُحفِّز VDI"

@@ -1,0 +1,628 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 01:04+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 03884e8e8b2e4073942eb7e8d86b768d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:2
+#: images vdi virtualbox
+msgid "QEMU-assisted VirtualBox build (focal / tight-boot-window ISOs)"
+msgstr ""
+"بناء VirtualBox بمساعدة QEMU (لصور ISO الخاصة بـ focal وذات نافذة الإقلاع "
+"الضيقة)"
+
+#: and ddeb76fcb5de4d1cb1f4af4c301088e1
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:4
+#: images vdi virtualbox
+msgid ""
+"This page documents an alternate build pipeline used when the normal "
+"``virtualbox-iso`` build cannot reliably automate an OS installer on a "
+"given host. It is the approach required for **Ubuntu 20.04 (focal)** on "
+"the current Windows build host."
+msgstr ""
+"توثّق هذه الصفحة مسار بناء بديلًا يُستخدم عندما يتعذّر على بناء "
+"``virtualbox-iso`` المعتاد أتمتة مثبِّت نظام التشغيل بشكل موثوق على مضيف "
+"معيّن. وهو الأسلوب المطلوب لـ **Ubuntu 20.04 (focal)** على جهاز البناء "
+"الحالي العامل بنظام Windows."
+
+#: 23d937f8d6174297a549b3de399f58b3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:9
+#: images vdi virtualbox
+msgid ""
+"It is the same \"install the disk externally, then package it\" pattern "
+"the repo already uses for Amazon Linux "
+"(``amazonlinux-2023-x86_64-virtualbox-build.sh``), generalised to ISO-"
+"based installers."
+msgstr ""
+"وهو النمط نفسه \"ثبّت القرص خارجيًا ثم حزّمه\" الذي يستخدمه المستودع "
+"بالفعل مع Amazon Linux (``amazonlinux-2023-x86_64-virtualbox-build.sh``)، "
+"بعد تعميمه على المثبِّتات المعتمدة على صور ISO."
+
+#: and f60388839b624e5cb0c0f2bdb98eda9f
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:15
+#: images vdi virtualbox
+msgid "Why it is needed"
+msgstr "سبب الحاجة إليه"
+
+#: 428083725d264e95a0bf61d9650eb675 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:17
+#: images vdi virtualbox
+msgid ""
+"The standard ``virtualbox-iso`` build boots the install ISO and injects "
+"keystrokes to interrupt the boot menu and enable unattended install "
+"(autoinstall / kickstart). That depends on the injected keys landing "
+"**inside the boot menu's visible window**."
+msgstr ""
+"يُقلع بناء ``virtualbox-iso`` القياسي من صورة ISO الخاصة بالتثبيت ويحقن "
+"ضغطات مفاتيح لمقاطعة قائمة الإقلاع وتفعيل التثبيت غير المراقَب "
+"(autoinstall / kickstart). ويعتمد ذلك على وصول المفاتيح المحقونة **داخل "
+"النافذة الزمنية التي تظهر فيها قائمة الإقلاع**."
+
+#: 9311345cb3224a4dba288e7d999769ef and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:22
+#: images vdi virtualbox
+msgid ""
+"Modern Ubuntu ISOs (22.04+) ship GRUB with ``set timeout=30`` -- a "
+"30-second window that absorbs timing jitter."
+msgstr ""
+"تأتي صور ISO الحديثة من Ubuntu (22.04 فما بعد) بمحمّل GRUB مضبوط على ``set"
+" timeout=30`` -- أي نافذة مدتها 30 ثانية تستوعب التفاوت في التوقيت."
+
+#: 084b90bb498f4331bfffb2cbb5a2c37b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:24
+#: images vdi virtualbox
+msgid ""
+"The **focal** ISO uses a **5-second** window (GRUB under EFI, "
+"isolinux/gfxboot under BIOS -- see :ref:`focal-historical-boot`)."
+msgstr ""
+"أما صورة ISO الخاصة بـ **focal** فتستخدم نافذة مدتها **5 ثوانٍ** (GRUB عند"
+" استخدام EFI، وisolinux/gfxboot عند استخدام BIOS -- انظر :ref:`focal-"
+"historical-boot`)."
+
+#: a45282b9d49441e19558f11ecb203c44 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:26
+#: images vdi virtualbox
+msgid ""
+"On the current Windows host, VirtualBox firmware POST timing is "
+"inconsistent (the boot menu appears anywhere from ~8s to ~11s+, per run), "
+"so fixed-time keystrokes repeatedly miss the 5-second focal window. Both "
+"the GRUB ``e``-edit and the isolinux ``F6`` method fail for this reason --"
+" it is a host timing issue, not a config issue."
+msgstr ""
+"على مضيف Windows الحالي، يكون توقيت مرحلة POST في البرنامج الثابت لـ "
+"VirtualBox غير منتظم (تظهر قائمة الإقلاع في أي وقت بين ~8 ثوانٍ و~11 ثانية"
+" أو أكثر، بحسب كل تشغيل)، لذا تخطئ ضغطات المفاتيح ذات التوقيت الثابت نافذة"
+" focal البالغة 5 ثوانٍ مرارًا. ولهذا السبب يفشل كلٌّ من أسلوب التحرير "
+"``e`` في GRUB وأسلوب ``F6`` في isolinux -- فهي مشكلة توقيت في المضيف، "
+"وليست مشكلة إعدادات."
+
+#: 78604c63f6994405908c4be1f9e52253 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:32
+#: images vdi virtualbox
+msgid ""
+"**The autoinstall config itself is correct.** It was verified end-to-end "
+"under QEMU: ``subiquity`` applied the autoinstall non-interactively and "
+"``curtin`` partitioned and wrote the disk. So the fix is to perform the "
+"*install* where boot timing is reliable (QEMU + hardware acceleration), "
+"then hand the resulting disk to Packer for the parts that already work on "
+"VirtualBox."
+msgstr ""
+"**إعدادات autoinstall نفسها صحيحة.** فقد جرى التحقق منها من البداية إلى "
+"النهاية تحت QEMU: إذ طبّق ``subiquity`` إعدادات autoinstall دون تفاعل، "
+"وقام ``curtin`` بتقسيم القرص والكتابة عليه. لذا يكمن الحل في إجراء "
+"*التثبيت* حيث يكون توقيت الإقلاع موثوقًا (QEMU مع التسريع العتادي)، ثم "
+"تسليم القرص الناتج إلى Packer لتنفيذ الأجزاء التي تعمل بالفعل على "
+"VirtualBox."
+
+#: 15b7eaea7f4e4072a57363975a692eab and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:40
+#: images vdi virtualbox
+msgid "Pipeline overview"
+msgstr "نظرة عامة على المسار"
+
+#: 86aa469d1ed14ae5b1f725dd37f713e7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:55
+#: images vdi virtualbox
+msgid "Why each stage runs where it does:"
+msgstr "سبب تشغيل كل مرحلة في مكانها:"
+
+#: 7173d10906cf46ea8c402c48f6e583ea and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:57
+#: images vdi virtualbox
+msgid ""
+"**Install under QEMU.** QEMU boots the casper kernel directly "
+"(``-kernel``/``-initrd``/``-append``), bypassing the boot menu entirely, "
+"so there is no keystroke-timing race. HAXM gives near-native speed on this"
+" host (Hyper-V/WHPX is disabled -- which is also why VirtualBox works -- "
+"but Intel HAXM coexists with VirtualBox). The autoinstall ``user-data`` is"
+" served over a local HTTP server via QEMU user-mode networking (host = "
+"``10.0.2.2``)."
+msgstr ""
+"**التثبيت تحت QEMU.** يُقلع QEMU نواة casper مباشرةً "
+"(``-kernel``/``-initrd``/``-append``)، متجاوزًا قائمة الإقلاع تمامًا، فلا "
+"يوجد سباق في توقيت ضغطات المفاتيح. ويوفّر HAXM سرعة قريبة من السرعة "
+"الأصلية على هذا المضيف (Hyper-V/WHPX معطّل -- وهذا أيضًا سبب عمل "
+"VirtualBox -- لكن Intel HAXM يتعايش مع VirtualBox). ويُقدَّم ملف ``user-"
+"data`` الخاص بـ autoinstall عبر خادم HTTP محلي من خلال شبكة QEMU في وضع "
+"المستخدم (المضيف = ``10.0.2.2``)."
+
+#: 61b586b4d0d84673a66976981966893e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:63
+#: images vdi virtualbox
+msgid ""
+"**Package under VirtualBox.** The ``virtualbox-ovf`` source boots the "
+"*already-installed* disk, which auto-boots to a login + SSH. No installer,"
+" no boot menu, no keystroke timing -- so this stage is reliable on "
+"VirtualBox. It runs the standard bento provisioning (build tools, Guest "
+"Additions, the vagrant insecure SSH key, cleanup, minimize) and produces "
+"the box exactly as the ``virtualbox-iso`` path would."
+msgstr ""
+"**التحزيم تحت VirtualBox.** يُقلع المصدر ``virtualbox-ovf`` القرص "
+"*المثبَّت مسبقًا*، الذي يُقلع تلقائيًا إلى شاشة تسجيل الدخول مع SSH. لا "
+"مثبِّت، ولا قائمة إقلاع، ولا توقيت لضغطات المفاتيح -- لذا تكون هذه المرحلة"
+" موثوقة على VirtualBox. وهي تشغّل التهيئة القياسية الخاصة بـ bento (أدوات "
+"البناء، وGuest Additions، ومفتاح SSH غير الآمن الخاص بـ vagrant، والتنظيف،"
+" والتصغير) وتُنتج الصندوق تمامًا كما يفعل مسار ``virtualbox-iso``."
+
+#: and cac0902699864700adad22f8c8139999
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:72
+#: images vdi virtualbox
+msgid "Stage 1 -- install under QEMU"
+msgstr "المرحلة 1 -- التثبيت تحت QEMU"
+
+#: and cc7551f3fa594cacafa7b2f68ac67e00
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:74
+#: images vdi virtualbox
+msgid "Prerequisites on the host:"
+msgstr "المتطلبات المسبقة على المضيف:"
+
+#: af1537a3e0eb473fbd6ffe6f68c5832d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:76
+#: images vdi virtualbox
+msgid ""
+"QEMU (here ``C:\\Program Files\\qemu``) with a working accelerator. It is "
+"not on PATH on this host, so the commands below use the full path; adjust "
+"to yours. Confirm acceleration: ``& \"C:\\Program Files\\qemu\\qemu-"
+"system-x86_64.exe\" -accel hax -m 256 -display none -nodefaults`` should "
+"print ``HAX is working and emulator runs in fast virt mode``."
+msgstr ""
+"QEMU (هنا ``C:\\Program Files\\qemu``) مع مسرّع يعمل. وهو غير موجود في "
+"PATH على هذا المضيف، لذا تستخدم الأوامر أدناه المسار الكامل؛ عدّله بما "
+"يناسبك. تحقّق من التسريع: يجب أن يطبع الأمر ``& \"C:\\Program "
+"Files\\qemu\\qemu-system-x86_64.exe\" -accel hax -m 256 -display none "
+"-nodefaults`` الرسالة ``HAX is working and emulator runs in fast virt "
+"mode``."
+
+#: 0bd8c1e935104290b28971aa95f594f2 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:80
+#: images vdi virtualbox
+msgid ""
+"Python 3 for a throwaway HTTP server (here ``C:\\Python313\\python.exe``)."
+msgstr "Python 3 لتشغيل خادم HTTP مؤقت (هنا ``C:\\Python313\\python.exe``)."
+
+#: and ce7497f8642b4b81a39db6041d6f7750
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:81
+#: images vdi virtualbox
+msgid "VirtualBox (``VBoxManage``) and Packer, as for the standard build."
+msgstr "VirtualBox (``VBoxManage``) وPacker، كما في البناء القياسي."
+
+#: and fd0ca8558f724c1e89ee47c00378090b
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:82
+#: images vdi virtualbox
+msgid "The focal ISO. Get it once with any of:"
+msgstr "صورة ISO الخاصة بـ focal. احصل عليها مرة واحدة بأيٍّ من الطريقتين:"
+
+#: and f05e03bb1ab44dc58ca8619e79a30546
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:84
+#: images vdi virtualbox
+msgid ""
+"download directly from the ``iso_url`` in the pkrvars "
+"(``https://releases.ubuntu.com/focal/ubuntu-20.04.6-live-server-"
+"amd64.iso``), or"
+msgstr ""
+"تنزيلها مباشرةً من ``iso_url`` الموجود في ملف pkrvars "
+"(``https://releases.ubuntu.com/focal/ubuntu-20.04.6-live-server-"
+"amd64.iso``)، أو"
+
+#: 12283320d1d44f8bb6a423dc767605b7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:86
+#: images vdi virtualbox
+msgid ""
+"run ``packer build`` once against the pkrvars and cancel after the ISO is "
+"fetched -- it lands in ``builds/iso/`` under a hashed name like "
+"``ubuntu-20.04-x86_64-<hash>.iso``."
+msgstr ""
+"تشغيل ``packer build`` مرة واحدة على ملف pkrvars وإلغاؤه بعد جلب صورة ISO "
+"-- إذ تُحفظ في ``builds/iso/`` باسم مُجزّأ (hashed) مثل "
+"``ubuntu-20.04-x86_64-<hash>.iso``."
+
+#: 6a0e54ae40b249e5b97be3d463180bb8 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:90
+#: images vdi virtualbox
+msgid "Set ``ISO`` to that path for the commands below."
+msgstr "اضبط ``ISO`` على ذلك المسار لاستخدامه في الأوامر أدناه."
+
+#: and dab9e1c739484e90b3929783ebdcd04f
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:92
+#: images vdi virtualbox
+msgid "Set up a space-free working directory and extract the boot files:"
+msgstr "أنشئ مجلد عمل لا يحتوي مساره على مسافات واستخرج ملفات الإقلاع:"
+
+#: ad04f9783fdb49c78b67668d9ed5b332 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:94
+#: images vdi virtualbox
+msgid "Extract ``casper/vmlinuz`` and ``casper/initrd`` from the focal ISO:"
+msgstr ""
+"استخرج ``casper/vmlinuz`` و ``casper/initrd`` من صورة ISO الخاصة بـ focal:"
+
+#: 93514d7b67db4cb4a0d5ecca8158d8ff and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:105
+#: images vdi virtualbox
+msgid ""
+"Create an empty target disk on a drive with space (use **C:**, not D:):"
+msgstr ""
+"أنشئ قرصًا هدفًا فارغًا على محرك يتوفر فيه مساحة كافية (استخدم **C:**، "
+"وليس D:):"
+
+#: 5b770ee3ec674377b8ae86f7c7b9aa7f and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:111
+#: images vdi virtualbox
+msgid ""
+"Serve the autoinstall over HTTP from the repo's ``packer_templates/http`` "
+"directory (so ``/ubuntu-focal/user-data`` and ``/ubuntu-focal/meta-data`` "
+"are reachable). Leave it running in its own window:"
+msgstr ""
+"قدّم ملفات autoinstall عبر HTTP من المجلد ``packer_templates/http`` في "
+"المستودع (بحيث يمكن الوصول إلى ``/ubuntu-focal/user-data`` و ``/ubuntu-"
+"focal/meta-data``). اتركه يعمل في نافذته الخاصة:"
+
+#: 0c9c16a3b5244c78a1b761be9c73ab69 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:120
+#: images vdi virtualbox
+msgid ""
+"Boot the installer directly and let autoinstall run to completion. ``-no-"
+"reboot`` makes QEMU exit when the install finishes and the guest reboots, "
+"leaving the installed system on the disk. A serial console gives full, "
+"deterministic logs:"
+msgstr ""
+"أقلع المثبِّت مباشرةً ودع autoinstall يعمل حتى النهاية. يجعل الخيار ``-no-"
+"reboot`` برنامج QEMU يخرج عند انتهاء التثبيت وإعادة تشغيل الضيف، تاركًا "
+"النظام المثبَّت على القرص. وتوفّر وحدة التحكم التسلسلية (serial console) "
+"سجلات كاملة وحتمية:"
+
+#: 4f79f56496ea4a9ca93933b5387f4357 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:134
+#: images vdi virtualbox
+msgid ""
+"(If the path to ``$ISO`` contains spaces, run this from bash with each "
+"argument quoted -- see the note below -- rather than PowerShell.)"
+msgstr ""
+"(إذا كان مسار ``$ISO`` يحتوي على مسافات، فشغّل هذا من bash مع وضع كل وسيط "
+"بين علامتي اقتباس -- انظر الملاحظة أدناه -- بدلًا من PowerShell.)"
+
+#: 54b924f1f193414c85e9e1763692d14c and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:137
+#: images vdi virtualbox
+msgid ""
+"Watch ``serial.log`` for ``subiquity/apply_autoinstall_config`` followed "
+"by ``curtin_install`` (\"writing install sources to disk\"); the qcow2 "
+"grows as the OS is written. A clean run ends with ``reboot: Restarting "
+"system`` and QEMU exits; the final ``focal.qcow2`` is ~4-5 GB."
+msgstr ""
+"راقب ``serial.log`` لظهور ``subiquity/apply_autoinstall_config`` متبوعًا "
+"بـ ``curtin_install`` (\"writing install sources to disk\")؛ ويكبر ملف "
+"qcow2 مع كتابة نظام التشغيل. ينتهي التشغيل السليم بـ ``reboot: Restarting "
+"system`` ويخرج QEMU؛ ويبلغ حجم ``focal.qcow2`` النهائي ~4-5 GB."
+
+#: 743a82605f4f43d8a3df1343b2f19255 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:142
+#: images vdi virtualbox
+msgid ""
+"**Verify the disk boots and SSH is up** before converting (boot it "
+"standalone with an SSH port-forward, no ISO):"
+msgstr ""
+"**تحقّق من أن القرص يُقلع وأن SSH يعمل** قبل التحويل (أقلعه منفردًا مع "
+"إعادة توجيه منفذ SSH، دون صورة ISO):"
+
+#: 59ca5942184d43b98b1bc5d49bb9a426 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:152
+#: images vdi virtualbox
+msgid ""
+"Expect ``boot.log`` to reach the ``Ubuntu 20.04.6 LTS vagrant`` login and "
+"a probe of ``127.0.0.1:2222`` to return an ``SSH-2.0-OpenSSH`` banner."
+msgstr ""
+"يُتوقَّع أن يصل ``boot.log`` إلى شاشة تسجيل الدخول ``Ubuntu 20.04.6 LTS "
+"vagrant`` ، وأن يُعيد فحص ``127.0.0.1:2222`` لافتة ``SSH-2.0-OpenSSH``."
+
+#: 42a5313b10354923ace9ea996e298a46 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:155
+#: images vdi virtualbox
+msgid "**DNS during the install (QEMU SLIRP).**"
+msgstr "**DNS أثناء التثبيت (QEMU SLIRP).**"
+
+#: and d88b0bb54b4441cfa74bf5fd826718fd
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:157
+#: images vdi virtualbox
+msgid ""
+"QEMU user-mode networking lets the guest reach literal IPs (the HTTP "
+"server at ``10.0.2.2``) but its DHCP-supplied DNS proxy (``10.0.2.3``) can"
+" fail to resolve external hosts on Windows, which breaks apt fetches from "
+"the Ubuntu archive (the postinstall package step fails with ``exit status "
+"100``). The focal ``user-data`` therefore pins a public resolver in "
+"``early-commands`` (``echo 'nameserver 8.8.8.8' > /etc/resolv.conf``); "
+"this is harmless under VirtualBox NAT."
+msgstr ""
+"تتيح شبكة QEMU في وضع المستخدم للضيف الوصول إلى عناوين IP الحرفية (خادم "
+"HTTP على ``10.0.2.2``)، لكن وسيط DNS الذي يوفّره DHCP (``10.0.2.3``) قد "
+"يفشل في تحليل أسماء المضيفات الخارجية على Windows، مما يُعطّل عمليات جلب "
+"apt من أرشيف Ubuntu (تفشل خطوة الحزم في postinstall مع ``exit status "
+"100``). لذلك يثبّت ملف ``user-data`` الخاص بـ focal خادم تحليل أسماء "
+"عامًّا في ``early-commands`` (``echo 'nameserver 8.8.8.8' > "
+"/etc/resolv.conf``)؛ وهذا غير ضار تحت NAT في VirtualBox."
+
+#: 6784e02444c842dcbd38dd4d212118e7 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:165
+#: images vdi virtualbox
+msgid "**Paths with spaces.**"
+msgstr "**المسارات التي تحتوي على مسافات.**"
+
+#: 05d41108692b4a59a6fd8c93c80d2e08 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:167
+#: images vdi virtualbox
+msgid ""
+"The repo lives under ``35 virtualbox images and vdi guides``. PowerShell "
+"``Start-Process -ArgumentList`` mis-quotes space-containing path arguments"
+" (a path splits mid-word and QEMU fails with \"Could not open ...\"). "
+"Launch QEMU from a shell that quotes each argument (e.g. bash) and keep "
+"the working files in a space-free directory such as ``C:\\focal-build``."
+msgstr ""
+"يقع المستودع تحت ``35 virtualbox images and vdi guides``. يُخطئ ``Start-"
+"Process -ArgumentList`` في PowerShell في اقتباس وسائط المسارات التي تحتوي "
+"على مسافات (إذ ينقسم المسار في منتصف كلمة ويفشل QEMU برسالة \"Could not "
+"open ...\"). شغّل QEMU من صدفة تقتبس كل وسيط (مثل bash) واحتفظ بملفات "
+"العمل في مجلد لا يحتوي مساره على مسافات مثل ``C:\\focal-build``."
+
+#: 13509a7f34af4a4299d4832a5627bf1d and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:175
+#: images vdi virtualbox
+msgid "Stage 2 -- convert the disk and export an OVF"
+msgstr "المرحلة 2 -- تحويل القرص وتصدير OVF"
+
+#: 889719fcbe754617804d15a43c5025ca and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:177
+#: images vdi virtualbox
+msgid ""
+"Convert the qcow2 to VDI, wrap it in a VirtualBox VM, and export an OVF. "
+"The disk was installed under SeaBIOS, so the export VM uses **BIOS** "
+"firmware and a **SATA/AHCI** controller (the installed system's UUID-based"
+" grub/fstab handle the ``vda`` -> ``sda`` device-name change):"
+msgstr ""
+"حوّل ملف qcow2 إلى VDI، وضعه داخل جهاز افتراضي في VirtualBox، ثم صدّر OVF."
+" ولأن القرص ثُبِّت تحت SeaBIOS، فإن الجهاز الافتراضي المستخدم للتصدير "
+"يستخدم برنامجًا ثابتًا من نوع **BIOS** ووحدة تحكم **SATA/AHCI** (ويتعامل "
+"ملفا grub/fstab في النظام المثبَّت، المعتمدان على UUID، مع تغيّر اسم "
+"الجهاز من ``vda`` إلى ``sda``):"
+
+#: 1344324e42924fe4a36c7ac6d23f4f80 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:197
+#: images vdi virtualbox
+msgid "Stage 3 -- package with the virtualbox-ovf source"
+msgstr "المرحلة 3 -- التحزيم باستخدام المصدر virtualbox-ovf"
+
+#: and eddc3240a6bb4326b129692ca7abcdaa
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:199
+#: images vdi virtualbox
+msgid ""
+"Mirroring the Amazon Linux flow, hand the OVF to Packer's OVF source. It "
+"boots the installed system, provisions, and writes the box to "
+"``builds/build_complete/``. Two flags are **required** beyond the obvious "
+"ones:"
+msgstr ""
+"على غرار تدفق Amazon Linux، سلّم ملف OVF إلى مصدر OVF في Packer. فهو يُقلع"
+" النظام المثبَّت، وينفّذ التهيئة، ويكتب الصندوق في "
+"``builds/build_complete/``. وهناك خياران **مطلوبان** إضافةً إلى الخيارات "
+"البديهية:"
+
+#: and b80d06ac6b9c4dc09f212268fd4421be
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:203
+#: images vdi virtualbox
+msgid ""
+"``-var 'sources_enabled=[\"source.virtualbox-ovf.vm\"]'`` -- the default "
+"``sources_enabled`` lists only the ``*-iso`` sources, so "
+"``-only=virtualbox-ovf.vm`` alone yields \"No builds to run\". You must "
+"add the OVF source to the list."
+msgstr ""
+"``-var 'sources_enabled=[\"source.virtualbox-ovf.vm\"]'`` -- تسرد القيمة "
+"الافتراضية لـ ``sources_enabled`` مصادر ``*-iso`` فقط، لذا فإن "
+"``-only=virtualbox-ovf.vm`` وحده يُنتج \"No builds to run\". يجب أن تضيف "
+"مصدر OVF إلى القائمة."
+
+#: 19b46890b8884bdc8cb505ffd9365af3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:206
+#: images vdi virtualbox
+msgid ""
+"``-var 'vboxmanage=[...]'`` without the ``IDE Controller`` removal -- the "
+"default ``local.vboxmanage`` ends with ``[\"storagectl\",\"{{.Name}}\",\""
+"--name\",\"IDE Controller\",\"--remove\"]``, which exists for the ISO "
+"build. The OVF VM has no IDE controller, so that command errors (\"Could "
+"not find a storage controller named 'IDE Controller'\"). Pass an override "
+"list with the same entries minus that line."
+msgstr ""
+"``-var 'vboxmanage=[...]'`` دون سطر إزالة ``IDE Controller`` -- تنتهي "
+"القيمة الافتراضية لـ ``local.vboxmanage`` بـ "
+"``[\"storagectl\",\"{{.Name}}\",\"--name\",\"IDE Controller\",\"--"
+"remove\"]`` ، الموجود لأجل بناء ISO. ولا يحتوي الجهاز الافتراضي الخاص بـ "
+"OVF على وحدة تحكم IDE، لذا يفشل ذلك الأمر (\"Could not find a storage "
+"controller named 'IDE Controller'\"). مرّر قائمة بديلة تحتوي على الإدخالات"
+" نفسها باستثناء ذلك السطر."
+
+#: and b925d9d790174112ad882562b3ef723a
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:225
+#: images vdi virtualbox
+msgid ""
+"The autoinstall ``user-data`` already creates the ``vagrant`` user with "
+"passwordless sudo and installs ``openssh-server``, ``build-essential``, "
+"``dkms`` and ``linux-headers-generic``, so Packer SSHes in and the Guest "
+"Additions provisioner compiles. The run takes ~16 min (reboot + Guest "
+"Additions + provisioning + minimize + export) and ends with::"
+msgstr ""
+"ينشئ ملف ``user-data`` الخاص بـ autoinstall بالفعل المستخدم ``vagrant`` مع"
+" صلاحية sudo دون كلمة مرور، ويثبّت ``openssh-server`` و ``build-"
+"essential`` و ``dkms`` و ``linux-headers-generic`` ، لذا يتصل Packer عبر "
+"SSH ويتمكّن مُهيِّئ Guest Additions من الترجمة البرمجية. يستغرق التشغيل "
+"~16 دقيقة (إعادة التشغيل + Guest Additions + التهيئة + التصغير + التصدير) "
+"وينتهي بـ::"
+
+#: 921836c1817f42ddbda80232970d6880 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:235
+#: images vdi virtualbox
+msgid "focal-specific provisioning fixes"
+msgstr "إصلاحات التهيئة الخاصة بـ focal"
+
+#: and defbbb9b4df64ea39d3c418577323c06
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:237
+#: images vdi virtualbox
+msgid ""
+"Two changes to ``scripts/ubuntu/shell_environment.sh`` were needed for "
+"focal (both backward-compatible with 22.04+):"
+msgstr ""
+"لزم إجراء تغييرين على ``scripts/ubuntu/shell_environment.sh`` لأجل focal "
+"(وكلاهما متوافق مع 22.04 فما بعد):"
+
+#: 19652f513d7a4684802b818a6bebcd7a and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:240
+#: images vdi virtualbox
+msgid ""
+"``btop`` is not in focal's apt repos (added upstream in 22.04). The script"
+" now installs it via apt where available and falls back to ``snap install "
+"btop`` on focal."
+msgstr ""
+"الأداة ``btop`` غير موجودة في مستودعات apt الخاصة بـ focal (أُضيفت في "
+"المصدر الأصلي ابتداءً من 22.04). أصبح السكربت الآن يثبّتها عبر apt حيثما "
+"كانت متاحة، ويلجأ إلى ``snap install btop`` على focal."
+
+#: and ebe30a765b534a72ae29d2460a6b85f0
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:243
+#: images vdi virtualbox
+msgid ""
+"The script now exports ``DEBIAN_FRONTEND=noninteractive`` and preseeds "
+"``wireshark-common/install-setuid``. Otherwise the ``tshark`` install "
+"blocks forever on wireshark-common's debconf prompt over Packer's non-"
+"interactive SSH."
+msgstr ""
+"أصبح السكربت الآن يُصدِّر ``DEBIAN_FRONTEND=noninteractive`` ويُعِدّ "
+"مسبقًا الإجابة على ``wireshark-common/install-setuid``. وإلا فإن تثبيت "
+"``tshark`` يتوقف إلى الأبد عند سؤال debconf الخاص بـ wireshark-common عبر "
+"اتصال SSH غير التفاعلي الذي يستخدمه Packer."
+
+#: 46d664b515d74be0b2cdd542d8a04c18 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:249
+#: images vdi virtualbox
+msgid "Automated build script"
+msgstr "سكربت البناء المؤتمت"
+
+#: 0533a99549144407ba4100b5a3bb4402 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:251
+#: images vdi virtualbox
+msgid ""
+"The whole pipeline above is codified in ``build-"
+"scripts/ubuntu-20.04-x86_64-virtualbox-build.sh`` (modelled on "
+"``amazonlinux-2023-x86_64-virtualbox-build.sh``). It extracts the "
+"kernel/initrd, runs the QEMU install, converts and exports the OVF, and "
+"packages the box -- producing "
+"``builds/build_complete/ubuntu-20.04-x86_64.virtualbox.box``:"
+msgstr ""
+"المسار الكامل أعلاه مُدوَّن في السكربت ``build-"
+"scripts/ubuntu-20.04-x86_64-virtualbox-build.sh`` (على غرار "
+"``amazonlinux-2023-x86_64-virtualbox-build.sh``). وهو يستخرج "
+"النواة/initrd، ويشغّل تثبيت QEMU، ويحوّل OVF ويصدّره، ويحزّم الصندوق -- "
+"ليُنتج ``builds/build_complete/ubuntu-20.04-x86_64.virtualbox.box``:"
+
+#: 5bcdfa9d1a4d4c0197aad9dadc105f7b and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:261
+#: images vdi virtualbox
+msgid ""
+"Tool locations and the work directory are overridable via environment "
+"variables (``QEMU_DIR``, ``VBOXMANAGE``, ``PYTHON``, ``BUILDDIR``, ...); "
+"the defaults match this host. Set ``CLEANUP=1`` to delete the work area on"
+" success. The script preflights QEMU HAXM acceleration and aborts if it is"
+" unavailable (a TCG install is too slow to be practical)."
+msgstr ""
+"يمكن تجاوز مواقع الأدوات ومجلد العمل عبر متغيرات البيئة (``QEMU_DIR`` و "
+"``VBOXMANAGE`` و ``PYTHON`` و ``BUILDDIR`` و...)؛ والقيم الافتراضية تطابق "
+"هذا المضيف. اضبط ``CLEANUP=1`` لحذف منطقة العمل عند النجاح. ويتحقق السكربت"
+" مسبقًا من تسريع HAXM في QEMU ويتوقف إن لم يكن متاحًا (فالتثبيت باستخدام "
+"TCG بطيء جدًا بحيث لا يكون عمليًا)."
+
+#: 2d8743c3815e4af4b2dad378c4228505 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:269
+#: images vdi virtualbox
+msgid "Applicability to other boxes"
+msgstr "إمكانية التطبيق على صناديق أخرى"
+
+#: 162913e43bef4edfaa782088b32aaa4e and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:271
+#: images vdi virtualbox
+msgid ""
+"Any box whose installer ISO has a tight boot-menu window (or that "
+"otherwise cannot be driven reliably on a given VirtualBox host) can use "
+"this pipeline -- including **Rocky Linux 8**, which uses the same GRUB-"
+"interrupt mechanism. For ISOs with a forgiving menu timeout (Ubuntu "
+"22.04+, current Rocky/Alma), the standard :doc:`build-pipeline` "
+"(``virtualbox-iso``) remains the simpler path."
+msgstr ""
+"يمكن لأي صندوق تحتوي صورة ISO الخاصة بمثبِّته على نافذة قائمة إقلاع ضيقة "
+"(أو لا يمكن التحكم فيه بشكل موثوق على مضيف VirtualBox معيّن لسبب آخر) أن "
+"يستخدم هذا المسار -- بما في ذلك **Rocky Linux 8**، الذي يستخدم آلية مقاطعة"
+" GRUB نفسها. أما صور ISO ذات مهلة القائمة المتساهلة (Ubuntu 22.04 فما بعد،"
+" وإصدارات Rocky/Alma الحالية)، فيظل :doc:`build-pipeline` القياسي "
+"(``virtualbox-iso``) هو المسار الأبسط."
+
+#: and ed6e0d6100b642fabd14c09e28ab1fdd
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:279
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 64b57c6c03554ec2b1425ed0d42633d3 and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:281
+#: images vdi virtualbox
+msgid ":doc:`build-pipeline` -- the standard ``virtualbox-iso`` build"
+msgstr ":doc:`build-pipeline` -- بناء ``virtualbox-iso`` القياسي"
+
+#: and c5cba25aad244703823e70c8b308cad7
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:282
+#: images vdi virtualbox
+msgid ""
+":doc:`/boxes/ubuntu-2004` -- the focal box, including the historical boot "
+"method"
+msgstr ""
+":doc:`/boxes/ubuntu-2004` -- صندوق focal، بما في ذلك أسلوب الإقلاع "
+"التاريخي"
+
+#: 649f05679e734480b844d8dd9c42d5fc and
+#: guides/Packer_folder/bento-main/docs/source/architecture/qemu-assisted-build.rst:283
+#: images vdi virtualbox
+msgid ""
+":doc:`/templates/packer-sources` -- ``virtualbox-iso`` vs ``virtualbox-"
+"ovf`` sources"
+msgstr ""
+":doc:`/templates/packer-sources` -- المصدران ``virtualbox-iso`` و "
+"``virtualbox-ovf``"

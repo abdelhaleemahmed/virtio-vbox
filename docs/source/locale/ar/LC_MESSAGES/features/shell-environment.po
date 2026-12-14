@@ -1,0 +1,315 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/features/shell-environment.rst:2
+msgid "Shell Environment"
+msgstr "بيئة الشل"
+
+#: ../../source/features/shell-environment.rst:4
+msgid ""
+"Every box ships with a carefully configured shell environment that makes "
+"the terminal immediately productive. All settings are system-wide via "
+"``/etc/profile.d/`` scripts."
+msgstr ""
+"يأتي كل صندوق مع بيئة صدفة مُعدّة بعناية تجعل الطرفية منتجة فورًا. وجميع "
+"الإعدادات على مستوى النظام بالكامل عبر سكربتات ``/etc/profile.d/``."
+
+#: ../../source/features/shell-environment.rst:9
+msgid "Colored prompt"
+msgstr "المطالبة الملونة"
+
+#: ../../source/features/shell-environment.rst:11
+msgid ""
+"A colored Bash prompt is installed to ``/etc/profile.d/vagrant-"
+"prompt.sh``:"
+msgstr "يتم تثبيت تذييل بش ملون إلى ``/etc/profile.d/vagrant-prompt.sh``:"
+
+#: ../../source/features/shell-environment.rst:17
+msgid "This produces:"
+msgstr "هذا ينتج:"
+
+#: ../../source/features/shell-environment.rst:23
+msgid "Where:"
+msgstr "حيث:"
+
+#: ../../source/features/shell-environment.rst:25
+msgid "``vagrant@vagrant`` is bold green"
+msgstr "``vagrant@vagrant`` بلون أخضر عريض"
+
+#: ../../source/features/shell-environment.rst:26
+msgid "``:`` is default color"
+msgstr "``:`` هو اللون الافتراضي"
+
+#: ../../source/features/shell-environment.rst:27
+msgid "``~`` (working directory) is bold blue"
+msgstr "``~`` (مجلد العمل) بلون أزرق عريض"
+
+#: ../../source/features/shell-environment.rst:28
+msgid "``$`` is default color"
+msgstr "``$`` باللون الافتراضي"
+
+#: ../../source/features/shell-environment.rst:30
+msgid ""
+"The colors make it easy to distinguish the prompt from command output, "
+"especially when scrolling through terminal history."
+msgstr ""
+"الألوان تجعل من السهل تمييز الأمر عن مخرجات الأوامر، خاصة عند التمرير عبر "
+"تاريخ الطرفية."
+
+#: ../../source/features/shell-environment.rst:35
+msgid "Aliases"
+msgstr "أسماء مستعارة"
+
+#: ../../source/features/shell-environment.rst:37
+msgid ""
+"Modern tool aliases are installed to ``/etc/profile.d/vagrant-"
+"aliases.sh``:"
+msgstr ""
+"تُثبَّت الأسماء المستعارة للأدوات الحديثة في ``/etc/profile.d/vagrant-"
+"aliases.sh``:"
+
+#: ../../source/features/shell-environment.rst:53
+msgid ""
+"These aliases mean you get the benefits of modern tools without changing "
+"your muscle memory. Type ``ls`` and get colorized ``eza`` output. Type "
+"``cat`` and get ``bat`` with syntax highlighting (plain style, no paging)."
+msgstr ""
+"هذه الأسماء المستعارة تعني أنك تحصل على فوائد الأدوات الحديثة دون تغيير "
+"ذاكرة العضلات الخاصة بك. اكتب \"ls\" واحصل على إخراج \"eza\" ملون. اكتب "
+"\"cat\" واحصل على \"bat\" مع تمييز بناء الجملة (نمط عادي، بدون تصفح)."
+
+#: ../../source/features/shell-environment.rst:57
+msgid "See :doc:`modern-cli-tools` for details on each tool."
+msgstr "انظر :doc:`modern-cli-tools` للحصول على تفاصيل حول كل أداة."
+
+#: ../../source/features/shell-environment.rst:61
+msgid "History improvements"
+msgstr "تحسينات التاريخ"
+
+#: ../../source/features/shell-environment.rst:63
+msgid "Bash history is enhanced via ``/etc/profile.d/vagrant-history.sh``:"
+msgstr "يتم تحسين تاريخ Bash عبر ``/etc/profile.d/vagrant-history.sh``"
+
+#: ../../source/features/shell-environment.rst:71
+msgid "This gives you:"
+msgstr "هذا يمنحك:"
+
+#: ../../source/features/shell-environment.rst:73
+msgid ""
+"**Timestamps**: every history entry shows when the command was run "
+"(``2024-01-15 14:30:22``). Invaluable for debugging (\"when did I run that"
+" command?\")."
+msgstr ""
+"**الطوابع الزمنية**: يعرض كل إدخال في السجل وقت تشغيل الأمر (``2024-01-15 "
+"14:30:22``). وهذا لا يقدَّر بثمن عند تصحيح الأخطاء (\"متى شغَّلت ذلك "
+"الأمر؟\")."
+
+#: ../../source/features/shell-environment.rst:75
+msgid ""
+"**Larger history**: 10,000 commands in memory, 20,000 on disk (default is "
+"500/1000)."
+msgstr ""
+"**تاريخ أكبر**: 10,000 أوامر في الذاكرة، 20,000 على القرص (الافتراضي هو "
+"500/1000)."
+
+#: ../../source/features/shell-environment.rst:79
+msgid "MOTD (Message of the Day)"
+msgstr "MOTD (رسالة اليوم)"
+
+#: ../../source/features/shell-environment.rst:81
+msgid "A dynamic MOTD is installed to ``/etc/profile.d/vagrant-motd.sh``:"
+msgstr "تُثبَّت رسالة MOTD ديناميكية في ``/etc/profile.d/vagrant-motd.sh``:"
+
+#: ../../source/features/shell-environment.rst:93
+msgid "On every login, you see:"
+msgstr "عند كل تسجيل دخول، ترى:"
+
+#: ../../source/features/shell-environment.rst:103
+msgid ""
+"This is in addition to the static Bento MOTD installed by ``motd.sh``."
+msgstr "هذا بالإضافة إلى الـ MOTD الثابت المثبت بواسطة `motd.sh`."
+
+#: ../../source/features/shell-environment.rst:107
+#: ../../source/features/shell-environment.rst:189
+msgid "Journal size limit"
+msgstr "حد حجم المجلة"
+
+#: ../../source/features/shell-environment.rst:109
+msgid "The systemd journal is capped at 50 MB to prevent disk growth:"
+msgstr "يتم تحديد حجم سجل النظامد بـ 50 ميجابايت لمنع نمو القرص:"
+
+#: ../../source/features/shell-environment.rst:117
+#, python-format
+msgid ""
+"Without this limit, the journal can grow to 4 GB (10% of filesystem by "
+"default). In a 64 GB VM, that is a significant waste of space. The 50 MB "
+"cap keeps enough history for debugging while preventing runaway growth."
+msgstr ""
+"بدون هذا الحد، يمكن أن ينمو السجل إلى 4 جيجابايت (10% من نظام الملفات بشكل"
+" افتراضي). في جهاز آلي بسعة 64 جيجابايت، يعتبر ذلك إهدارًا كبيرًا للمساحة."
+" يحافظ حد الـ 50 ميجابايت على تاريخ كافٍ للتصحيح دون حدوث نمو مفرط."
+
+#: ../../source/features/shell-environment.rst:123
+msgid "Kernel parameters (sysctl)"
+msgstr "معلمات النواة (sysctl)"
+
+#: ../../source/features/shell-environment.rst:125
+msgid ""
+"Lab-specific kernel parameters are set in ``/etc/sysctl.d/99-vagrant-"
+"lab.conf``:"
+msgstr ""
+"يتم ضبط معلمات النواة الخاصة بالمختبر في ``/etc/sysctl.d/99-vagrant-"
+"lab.conf``:"
+
+#: ../../source/features/shell-environment.rst:135
+msgid ""
+"**vm.swappiness=0**: since there is no swap partition, this tells the "
+"kernel not to attempt swapping. Without this, the kernel might try to swap"
+" and get I/O errors."
+msgstr ""
+"**vm.swappiness=0**: بما أنه لا يوجد قسم لذاكرة التبديل (swap)، فهذا يُخبر"
+" النواة بعدم محاولة التبديل. وبدونه قد تحاول النواة التبديل فتحدث أخطاء "
+"إدخال/إخراج."
+
+#: ../../source/features/shell-environment.rst:137
+msgid ""
+"**IPv6 disabled**: lab environments rarely need IPv6, and disabling it "
+"reduces network complexity and speeds up DNS resolution."
+msgstr ""
+"**IPv6 معطل**: بيئات المختبر نادرًا ما تحتاج إلى IPv6، وتعطيله يقلل من "
+"تعقيد الشبكة ويسرع حل DNS."
+
+#: ../../source/features/shell-environment.rst:142
+msgid "Auto-updates disabled"
+msgstr "تعطيل التحديثات التلقائية"
+
+#: ../../source/features/shell-environment.rst:144
+msgid ""
+"Automatic updates are disabled to prevent unexpected changes during lab "
+"work:"
+msgstr ""
+"يتم تعطيل التحديثات التلقائية لمنع التغييرات غير المتوقعة أثناء العمل في "
+"المختبر."
+
+#: ../../source/features/shell-environment.rst:151
+msgid ""
+"In a lab environment, you want full control over when packages are "
+"updated. Automatic updates can break running experiments, change package "
+"versions, or consume bandwidth during demonstrations."
+msgstr ""
+"في بيئة المختبر، تريد التحكم الكامل في متى يتم تحديث الحزم. يمكن أن تتسبب "
+"التحديثات التلقائية في تعطل التجارب الجارية، تغيير إصدارات الحزم، أو "
+"استهلاك النطاق الترددي أثناء العروض التقديمية."
+
+#: ../../source/features/shell-environment.rst:157
+msgid "cachefilesd enabled"
+msgstr "تمكين cachefilesd"
+
+#: ../../source/features/shell-environment.rst:159
+msgid "The ``cachefilesd`` service is enabled for NFS performance:"
+msgstr "خدمة \"cachefilesd\" مفعلة لتحسين أداء NFS:"
+
+#: ../../source/features/shell-environment.rst:165
+msgid ""
+"This is useful when the VM mounts NFS shares from the host or other VMs. "
+"``cachefilesd`` caches NFS data locally to reduce network traffic and "
+"improve read performance."
+msgstr ""
+"هذا مفيد عند تثبيت الجهاز الافتراضي (VM) مشاركات NFS من المضيف أو أجهزة "
+"افتراضية أخرى. يقوم برنامج \"cachefilesd\" بتخزين بيانات NFS محليًا لتقليل"
+" حركة المرور في الشبكة وتحسين أداء القراءة."
+
+#: ../../source/features/shell-environment.rst:170
+msgid "Configuration file locations"
+msgstr "مواقع ملفات التكوين"
+
+#: ../../source/features/shell-environment.rst:172
+msgid "All shell environment files are in ``/etc/profile.d/``:"
+msgstr "جميع ملفات بيئة الشل موجودة في ``/etc/profile.d/``:"
+
+#: ../../source/features/shell-environment.rst:178
+msgid "File"
+msgstr "الملف"
+
+#: ../../source/features/shell-environment.rst:179
+msgid "Purpose"
+msgstr "الغرض"
+
+#: ../../source/features/shell-environment.rst:180
+msgid "``/etc/profile.d/vagrant-prompt.sh``"
+msgstr "``/etc/profile.d/vagrant-prompt.sh``"
+
+#: ../../source/features/shell-environment.rst:181
+msgid "Colored Bash prompt"
+msgstr "موجّه Bash ملوّن"
+
+#: ../../source/features/shell-environment.rst:182
+msgid "``/etc/profile.d/vagrant-aliases.sh``"
+msgstr "``/etc/profile.d/vagrant-aliases.sh``"
+
+#: ../../source/features/shell-environment.rst:183
+msgid "Modern tool aliases"
+msgstr "أسماء مستعارة لأدوات حديثة"
+
+#: ../../source/features/shell-environment.rst:184
+msgid "``/etc/profile.d/vagrant-history.sh``"
+msgstr "``/etc/profile.d/vagrant-history.sh``"
+
+#: ../../source/features/shell-environment.rst:185
+msgid "History timestamps and size"
+msgstr "التاريخ الطوابع الزمنية والحجم"
+
+#: ../../source/features/shell-environment.rst:186
+msgid "``/etc/profile.d/vagrant-motd.sh``"
+msgstr "``/etc/profile.d/vagrant-motd.sh``"
+
+#: ../../source/features/shell-environment.rst:187
+msgid "Dynamic system info on login"
+msgstr "معلومات النظام الديناميكي عند تسجيل الدخول"
+
+#: ../../source/features/shell-environment.rst:188
+msgid "``/etc/systemd/journald.conf.d/size.conf``"
+msgstr "``/etc/systemd/journald.conf.d/size.conf``"
+
+#: ../../source/features/shell-environment.rst:190
+msgid "``/etc/sysctl.d/99-vagrant-lab.conf``"
+msgstr "``/etc/sysctl.d/99-vagrant-lab.conf``"
+
+#: ../../source/features/shell-environment.rst:191
+msgid "Kernel parameters"
+msgstr "معلمات النواة"
+
+#: ../../source/features/shell-environment.rst:195
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/features/shell-environment.rst:197
+msgid ":doc:`modern-cli-tools` -- details on each installed tool"
+msgstr ":doc:`modern-cli-tools` -- تفاصيل عن كل أداة مثبتة"
+
+#: ../../source/features/shell-environment.rst:198
+msgid ":doc:`system-configuration` -- SELinux, firewall, kernel headers"
+msgstr ":doc:`system-configuration` -- SELinux، جدار الحماية، رؤوس النواة"
+
+#: ../../source/features/shell-environment.rst:199
+msgid ":doc:`/scripts/shell-environment` -- full script walkthrough"
+msgstr ":doc:`/scripts/shell-environment` -- شرح كامل للبرنامج النصي"

@@ -1,0 +1,470 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Ahmed Abdelhaleem
+# This file is distributed under the same license as the virtio-vbox
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: virtio-vbox 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 9d9270493d3146f7a93732b1ba6c34ef and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:2
+#: images vdi virtualbox
+msgid "Windows Server 2022"
+msgstr "Windows Server 2022"
+
+#: 1b490f1a25154c0c9c66aa561563c0c2 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:4
+#: images vdi virtualbox
+msgid ""
+"**Status**: Built and tested (v1.0.0, Standard, Desktop Experience) — "
+"``windows-2022-x86_64.virtualbox.box``, 6.1 GB, built in 2 h 33 m from "
+"local volume-licensing media."
+msgstr ""
+"**الحالة**: مبني ومُختبَر (v1.0.0، Standard، Desktop Experience) — "
+"``windows-2022-x86_64.virtualbox.box`` ، بحجم 6.1 GB، بُني في 2 h 33 m من "
+"وسائط ترخيص جماعي محلية."
+
+#: and faab25a0a15443d7837b95a4ea464e6c
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:10
+#: images vdi virtualbox
+msgid ""
+"This box is **not published**. Microsoft's licence does not allow "
+"redistributing pre-built Windows images, so you must build it yourself "
+"from the templates, using your own Windows Server 2022 installation media."
+msgstr ""
+"هذا الصندوق **غير منشور**. لا يسمح ترخيص Microsoft بإعادة توزيع صور "
+"Windows المبنية مسبقًا، لذا عليك بناؤه بنفسك من القوالب باستخدام وسائط "
+"تثبيت Windows Server 2022 الخاصة بك."
+
+#: 7c2dfd9e8ca748a0a0047b6a3a219300 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:16
+#: images vdi virtualbox
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: and b7ced1c10fea43d2963bf040dab9b6df
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:18
+#: images vdi virtualbox
+msgid ""
+"Windows Server 2022 is a **first-class Bento template** "
+"(``os_pkrvars/windows/windows-2022-x86_64.pkrvars.hcl`` + "
+"``packer_templates/win_answer_files/2022/Autounattend.xml``), so unlike "
+"the Windows 10 template it did not have to be recovered from upstream "
+"history. The answer file already uses the correct **UEFI / GPT** disk "
+"layout (EFI 500 MB + MSR 128 MB + Windows NTFS, install to partition 3), "
+"so the Windows 10 ``0x80300024`` BIOS-vs-UEFI error does not occur here."
+msgstr ""
+"يُعدّ Windows Server 2022 **قالبًا أساسيًا في Bento** "
+"(``os_pkrvars/windows/windows-2022-x86_64.pkrvars.hcl`` + "
+"``packer_templates/win_answer_files/2022/Autounattend.xml``)، لذا لم يكن "
+"من الضروري استعادته من تاريخ المشروع الأصلي خلافًا لقالب Windows 10. "
+"يستخدم ملف الإجابة أصلًا تخطيط القرص الصحيح **UEFI / GPT** (EFI 500 MB + "
+"MSR 128 MB + Windows NTFS، مع التثبيت على القسم 3)، لذا لا يحدث هنا خطأ "
+"BIOS مقابل UEFI ``0x80300024`` الذي ظهر في Windows 10."
+
+#: 9dca2171f03241ba83b8d5568b4c1b28 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:26
+#: images vdi virtualbox
+msgid ""
+"The build installs image **#2 \"Windows Server 2022 SERVERSTANDARD\"** — "
+"Standard edition, **Desktop Experience** (full GUI). The media also "
+"carries SERVERSTANDARDCORE, SERVERDATACENTERCORE, and SERVERDATACENTER; "
+"switch the ``/IMAGE/NAME`` in the answer file to pick another."
+msgstr ""
+"يثبّت البناء الصورة **#2 \"Windows Server 2022 SERVERSTANDARD\"** — إصدار "
+"Standard مع **Desktop Experience** (واجهة رسومية كاملة). تحتوي الوسائط "
+"أيضًا على SERVERSTANDARDCORE وSERVERDATACENTERCORE وSERVERDATACENTER؛ غيّر"
+" ``/IMAGE/NAME`` في ملف الإجابة لاختيار صورة أخرى."
+
+#: 85e09f72027e4050b1724aed2c726aa9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:33
+#: images vdi virtualbox
+msgid "Specifications (as built)"
+msgstr "المواصفات (كما بُنيت)"
+
+#: 1acda85a8ff3406899b845c237228e6d and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:39
+#: images vdi virtualbox
+msgid "Property"
+msgstr "الخاصية"
+
+#: and e2f983c8fa3243749815468fec6bd75c
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:40
+#: images vdi virtualbox
+msgid "Value"
+msgstr "القيمة"
+
+#: 3d5afdd747694be3b375310be9721301 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:41
+#: images vdi virtualbox
+msgid "OS"
+msgstr "نظام التشغيل"
+
+#: and db5ebf9bcbe947c69a5e1cfb3b439fab
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:42
+#: images vdi virtualbox
+msgid "Windows Server 2022 Standard (Desktop Experience)"
+msgstr "Windows Server 2022 Standard (Desktop Experience)"
+
+#: a03a0cfcaeac41c89f1e42c3dbb66ca7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:43
+#: images vdi virtualbox
+msgid "Image name"
+msgstr "اسم الصورة"
+
+#: 33b22b37ab724973b5655141714b8268 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:44
+#: images vdi virtualbox
+msgid "``Windows Server 2022 SERVERSTANDARD``"
+msgstr "``Windows Server 2022 SERVERSTANDARD``"
+
+#: 799b71da0a8f4f60b1e498643416b28b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:45
+#: images vdi virtualbox
+msgid "Architecture"
+msgstr "المعمارية"
+
+#: and d22182aaed9b49328b9e6b8a9f6c30f0
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:46
+#: images vdi virtualbox
+msgid "x86_64 (amd64)"
+msgstr "x86_64 (amd64)"
+
+#: 8859760bdff441bc80d8f7e37abe0da8 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:47
+#: images vdi virtualbox
+msgid "Boot mode"
+msgstr "وضع الإقلاع"
+
+#: 975b8c33978b4eb5ac7b4544a2668df7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:48
+#: images vdi virtualbox
+msgid "EFI (``--efi-boot on``, secure boot off)"
+msgstr "EFI (``--efi-boot on`` ، الإقلاع الآمن معطَّل)"
+
+#: and de5199ce417b47eca2c6e32116af7f7b
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:49
+#: images vdi virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 6dc495a0ebe047169b8836c065a68cb3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:50
+#: images vdi virtualbox
+msgid "NTFS (GPT: EFI + MSR + Windows)"
+msgstr "NTFS (GPT: EFI + MSR + Windows)"
+
+#: 78c2950bbee3454aa2c5c9005f582972 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:51
+#: images vdi virtualbox
+msgid "Disk size"
+msgstr "حجم القرص"
+
+#: 09baa5c377df42e2b3b858a5f00db4d3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:52
+#: images vdi virtualbox
+msgid "128 GB (131072 MB)"
+msgstr "128 GB (131072 MB)"
+
+#: 5a909b13033848f5b9addd0d64fb2037 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:53
+#: images vdi virtualbox
+msgid "RAM"
+msgstr "الذاكرة RAM"
+
+#: 6bb02a4dfff54e5cb4cc4a8f5468cdea and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:54
+#: images vdi virtualbox
+msgid "4096 MB (4 GB)"
+msgstr "4096 MB (4 GB)"
+
+#: 8b560c079e464f8c8a1a34ba31ec5b0f and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:55
+#: images vdi virtualbox
+msgid "CPUs"
+msgstr "المعالجات (CPUs)"
+
+#: 6a233c8229de40f088d2f68c61244956 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:56
+#: images vdi virtualbox
+msgid "**4** (bumped from the bento default of 2 — see gotchas)"
+msgstr "**4** (رُفعت من القيمة الافتراضية في bento وهي 2 — راجع المزالق)"
+
+#: 1acd6fbdc5bc40b89025b261cd5fde53 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:57
+#: images vdi virtualbox
+msgid "Disk controller"
+msgstr "وحدة تحكم القرص"
+
+#: and dfaec19a7ca74f8ab589d72cb807b6d7
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:58
+#: images vdi virtualbox
+msgid "SATA"
+msgstr "SATA"
+
+#: and d67ed6712c064d1a9a62256798b31add
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:59
+#: images vdi virtualbox
+msgid "Communicator"
+msgstr "أداة الاتصال (Communicator)"
+
+#: and cf76e9ddcb9f47ca93fc09a00417db93
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:60
+#: images vdi virtualbox
+msgid "WinRM"
+msgstr "WinRM"
+
+#: 9c2d1eb61e054d5bafce7d0de89daf1c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:61
+#: images vdi virtualbox
+msgid "Answer-file delivery"
+msgstr "تسليم ملف الإجابة"
+
+#: 2b4b022964e443d0846d94a53bce9a21 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:62
+#: images vdi virtualbox
+msgid "native ``cd_files`` (ADK ``oscdimg``) — IMAPI2 fallback not needed"
+msgstr ""
+"``cd_files`` الأصلي (``oscdimg`` من ADK) — لا حاجة إلى البديل IMAPI2"
+
+#: 66c8706ed81344ffa58a04071a570ac7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:63
+#: images vdi virtualbox
+msgid "Final box size"
+msgstr "الحجم النهائي للصندوق"
+
+#: 229c70bbcd4b4b2dafad9ef3e63d486b and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:64
+#: images vdi virtualbox
+msgid "6.1 GB (CompactOS compressed the OS 6.45 GB → 3.78 GB)"
+msgstr "6.1 GB (ضغط CompactOS نظام التشغيل من 6.45 GB → 3.78 GB)"
+
+#: 7f24ca10331c42d194182abcd9c9ebbb and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:65
+#: images vdi virtualbox
+msgid "Published"
+msgstr "منشور"
+
+#: and ebadaa5464c449d9926cc819ccf4c1ec
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:66
+#: images vdi virtualbox
+msgid "No -- build it yourself (licensing)"
+msgstr "لا -- ابنه بنفسك (لأسباب الترخيص)"
+
+#: and e157c1495155488eaf2e7c58d26c6ddc
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:70
+#: images vdi virtualbox
+msgid "Activation (GVLK / KMS)"
+msgstr "التفعيل (GVLK / KMS)"
+
+#: and c3057897ebdd4a5492e6c56744c47237
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:72
+#: images vdi virtualbox
+msgid ""
+"The answer file bakes the **Server 2022 Standard GVLK** "
+"(``VDYBN-27WPP-V4HQT-9VMD4-VMK7H``) into ``<UserData><ProductKey>``. That "
+"is a KMS-client key: it lets the unattended install proceed on volume "
+"media without a prompt and leaves the box ready to activate later by "
+"**KMS** or **MAK**. No KMS host is contacted during the build. (Datacenter"
+" GVLK, if you switch the image, is ``WX4NM-KYWYW-QJJR4-XV3QB-6VM33``.)"
+msgstr ""
+"يُضمِّن ملف الإجابة **مفتاح GVLK الخاص بـ Server 2022 Standard** "
+"(``VDYBN-27WPP-V4HQT-9VMD4-VMK7H``) في ``<UserData><ProductKey>``. وهو "
+"مفتاح عميل KMS: يتيح للتثبيت غير المراقَب المتابعة على وسائط الترخيص "
+"الجماعي دون مطالبة، ويترك الصندوق جاهزًا للتفعيل لاحقًا عبر **KMS** أو "
+"**MAK**. لا يُتَّصل بأي مضيف KMS أثناء البناء. (مفتاح GVLK الخاص بإصدار "
+"Datacenter، إذا غيّرت الصورة، هو ``WX4NM-KYWYW-QJJR4-XV3QB-6VM33``.)"
+
+#: a4a5c4f5a9164bfb93c3d2a5bc1be550 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:81
+#: images vdi virtualbox
+msgid "Key differences from the Linux boxes"
+msgstr "الاختلافات الرئيسية عن صناديق Linux"
+
+#: 0f8fd7a54499446791a095bf04370bd9 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:83
+#: images vdi virtualbox
+msgid ""
+"**Guest Additions install from a signed installer** — no kernel-module "
+"compile, so the EL-kernel ``from_timer`` issue does not apply."
+msgstr ""
+"**تُثبَّت Guest Additions من مثبِّت موقَّع** — دون تصريف وحدات نواة، لذا "
+"لا تنطبق مشكلة ``from_timer`` الخاصة بنواة EL."
+
+#: 91243f2eaf9e4b35b81642f04ce1f7e3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:85
+#: images vdi virtualbox
+msgid ""
+"**CleanMgr is auto-skipped on Server.** ``cleanup.ps1`` only runs CleanMgr"
+" when ``ProductType -eq 1`` (a workstation), so the 2.5-hour Windows 10 "
+"CleanMgr stall does **not** happen — ``DISM /StartComponentCleanup "
+"/ResetBase`` does the real component cleanup."
+msgstr ""
+"**يُتخطّى CleanMgr تلقائيًا على Server.** لا يشغّل ``cleanup.ps1`` أداة "
+"CleanMgr إلا عندما يكون ``ProductType -eq 1`` (محطة عمل)، لذا **لا** يحدث "
+"توقف CleanMgr لمدة ساعتين ونصف كما في Windows 10 — ويتولى ``DISM "
+"/StartComponentCleanup /ResetBase`` التنظيف الفعلي للمكونات."
+
+#: 55f131da294249daae57516415289073 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:89
+#: images vdi virtualbox
+msgid ""
+"**Larger box, longer build** — Desktop Experience + Windows Updates push "
+"the build to a couple of hours."
+msgstr ""
+"**صندوق أكبر وبناء أطول** — يرفع Desktop Experience وتحديثات Windows مدة "
+"البناء إلى بضع ساعات."
+
+#: and c0f27ed5636a482795cb1e442d30f65e
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:94
+#: images vdi virtualbox
+msgid "Build command"
+msgstr "أمر البناء"
+
+#: 49f420d2f187423b9c83c75162dd2a12 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:96
+#: images vdi virtualbox
+msgid ""
+"Use the wrapper, which pins the local ISO, puts the ADK ``oscdimg`` on "
+"``PATH``, and sets 4 vCPUs, the output directory and the extended WinRM "
+"timeout (edit the ISO path and the output directory in the script for your"
+" machine):"
+msgstr ""
+"استخدم السكربت المغلِّف، الذي يثبّت مسار ملف ISO المحلي، ويضع ``oscdimg`` "
+"من ADK ضمن ``PATH`` ، ويضبط 4 معالجات افتراضية (vCPUs) ومجلد الإخراج ومهلة"
+" WinRM الممدَّدة (عدّل مسار ملف ISO ومجلد الإخراج في السكربت بما يناسب "
+"جهازك):"
+
+#: 45d9fe2af0964052a50621fb2e9048a7 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:104
+#: images vdi virtualbox
+msgid "It is equivalent to:"
+msgstr "وهو مكافئ لما يلي:"
+
+#: 60d9ebce8ff6464fb3f089f00594114c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:119
+#: images vdi virtualbox
+msgid ""
+"Pointing ``iso_target_path`` at the local file with a matching "
+"``iso_checksum`` makes packer use the media already on disk and **never** "
+"download the eval ``iso_url`` baked into the pkrvars."
+msgstr ""
+"توجيه ``iso_target_path`` إلى الملف المحلي مع ``iso_checksum`` مطابق يجعل "
+"packer يستخدم الوسائط الموجودة على القرص و**لا** ينزّل أبدًا ملف "
+"``iso_url`` التجريبي المضمَّن في ملف pkrvars."
+
+#: and b78f7a6a880a47b3a9410eff916e7fd2
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:125
+#: images vdi virtualbox
+msgid "Build gotchas"
+msgstr "مزالق البناء"
+
+#: 2348e9c980ec4be3a1f4e3151d3f75db and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:127
+#: images vdi virtualbox
+msgid ""
+"Two settings made the difference between a clean build and a mid-install "
+"failure on the build host. Both are already applied by the wrapper."
+msgstr ""
+"صنع إعدادان الفارق بين بناء نظيف وفشل في منتصف التثبيت على جهاز البناء. "
+"وكلاهما مطبَّق مسبقًا في السكربت المغلِّف."
+
+#: and fa5978d002be4770b4ad5971c7abfd8b
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:130
+#: images vdi virtualbox
+msgid ""
+"**1. Raise ``winrm_timeout`` — the bento default of 30 m is too short.** "
+"The Desktop-Experience install legitimately takes longer than 30 minutes "
+"to reach the ``FirstLogonCommands`` that enable WinRM. With the default, "
+"packer reports *\"Timeout waiting for WinRM\"* and **deletes the VM** — "
+"even though Setup was still happily installing (a screenshot showed it at "
+"*\"Getting files ready for installation\"*, not stuck at a prompt). Set "
+"``-var winrm_timeout=2h``."
+msgstr ""
+"**1. ارفع قيمة ``winrm_timeout`` — القيمة الافتراضية في bento البالغة 30 m"
+" قصيرة جدًا.** يستغرق تثبيت Desktop Experience فعليًا أكثر من 30 دقيقة "
+"للوصول إلى ``FirstLogonCommands`` التي تفعّل WinRM. مع القيمة الافتراضية، "
+"يُبلغ packer عن *\"Timeout waiting for WinRM\"* و**يحذف الجهاز الافتراضي**"
+" — رغم أن برنامج الإعداد كان لا يزال يثبّت بشكل طبيعي (أظهرت لقطة شاشة أنه"
+" عند *\"Getting files ready for installation\"*، وليس عالقًا عند مطالبة). "
+"اضبط ``-var winrm_timeout=2h``."
+
+#: 61b1531286d843b6abb21ff52185f788 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:139
+#: images vdi virtualbox
+msgid ""
+"To diagnose a WinRM timeout, re-run with ``packer build -on-error=abort`` "
+"so the VM is **kept** on failure, then capture the screen with "
+"``VBoxManage controlvm windows-2022-amd64 screenshotpng shot.png``. If "
+"Setup is mid-install (not at a prompt), the answer file is fine and the "
+"fix is more time."
+msgstr ""
+"لتشخيص انتهاء مهلة WinRM، أعد التشغيل باستخدام ``packer build -on-"
+"error=abort`` كي **يُحتفَظ** بالجهاز الافتراضي عند الفشل، ثم التقط الشاشة "
+"باستخدام ``VBoxManage controlvm windows-2022-amd64 screenshotpng "
+"shot.png``. إذا كان برنامج الإعداد في منتصف التثبيت (وليس عند مطالبة)، "
+"فملف الإجابة سليم والحل هو منح مزيد من الوقت."
+
+#: 430907adf6504115914a563e482c94a5 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:144
+#: images vdi virtualbox
+msgid ""
+"**2. Keep ``output_directory`` out of antivirus real-time scanning.** The "
+"build VM's disk lives in ``output_directory`` during the build. If an "
+"antivirus product scans that directory in real time, it inspects every "
+"disk write and slows the installation down badly. Put ``output_directory``"
+" in a directory that is excluded from real-time scanning."
+msgstr ""
+"**2. أبقِ ``output_directory`` خارج نطاق الفحص الفوري لمكافح الفيروسات.** "
+"يوجد قرص الجهاز الافتراضي الخاص بالبناء في ``output_directory`` أثناء "
+"البناء. إذا كان أحد منتجات مكافحة الفيروسات يفحص هذا المجلد فوريًا، فإنه "
+"يفحص كل عملية كتابة على القرص ويُبطئ التثبيت بشدة. ضع ``output_directory``"
+" في مجلد مستثنى من الفحص الفوري."
+
+#: and ee1fb68e0f9749c9aade8c73e62dec60
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:152
+#: images vdi virtualbox
+msgid ""
+"**Stopping a build.** Killing the shell that runs the wrapper does not "
+"always stop the ``packer.exe`` child process. To stop a build cleanly: "
+"``Get-Process packer* | Stop-Process -Force``, then ``VBoxManage controlvm"
+" windows-2022-amd64 poweroff`` and ``VBoxManage unregistervm "
+"windows-2022-amd64 --delete``. Run one build at a time."
+msgstr ""
+"**إيقاف البناء.** لا يؤدي إنهاء الصدفة التي تشغّل السكربت المغلِّف دائمًا "
+"إلى إيقاف العملية الفرعية ``packer.exe``. لإيقاف البناء بشكل نظيف: ``Get-"
+"Process packer* | Stop-Process -Force`` ، ثم ``VBoxManage controlvm "
+"windows-2022-amd64 poweroff`` و ``VBoxManage unregistervm "
+"windows-2022-amd64 --delete``. شغّل عملية بناء واحدة في كل مرة."
+
+#: 876c97415f3d440ba373825dcd06e1a3 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:160
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: 5cdc66d5d66d49e789a91b02cc47ff91 and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:162
+#: images vdi virtualbox
+msgid ":doc:`windows-10` -- Windows 10 Enterprise LTSC box"
+msgstr ":doc:`windows-10` -- صندوق Windows 10 Enterprise LTSC"
+
+#: 026a846691eb41ae88ceedcd2c7ae82c and
+#: guides/Packer_folder/bento-main/docs/source/boxes/windows-server-2022.rst:163
+#: images vdi virtualbox
+msgid ":doc:`windows-11` -- planned Windows 11 box"
+msgstr ":doc:`windows-11` -- صندوق Windows 11 المخطط له"

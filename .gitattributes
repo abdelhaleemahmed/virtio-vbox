@@ -1,15 +1,14 @@
-# Detect text files automatically
-* text=auto
+# Store text as LF in the repository.
+* text=auto eol=lf
 
-# Force LF line ending on these files
-*.sh eol=lf
+# Windows files that need CRLF when checked out
+*.bat text eol=crlf
+*.cmd text eol=crlf
+Autounattend.xml text eol=crlf
 
-ks.cfg eol=lf
-preseed.cfg eol=lf
-
-# Force CRLF line ending on these files
-*.bat eol=crlf
-Autounattend.xml eol=crlf
-
-# Force binary on these files
+# Binary files
 *.cer binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.iso binary

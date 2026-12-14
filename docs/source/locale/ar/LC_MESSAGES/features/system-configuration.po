@@ -1,0 +1,441 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/features/system-configuration.rst:2
+msgid "System Configuration"
+msgstr "إعدادات النظام"
+
+#: ../../source/features/system-configuration.rst:4
+msgid ""
+"This page covers the system-level configuration choices: SELinux, "
+"firewall, auto-updates, cachefilesd, and kernel headers retention."
+msgstr ""
+"تغطي هذه الصفحة خيارات التكوين على مستوى النظام: SELinux وجدار الحماية "
+"والتحديثات التلقائية وcachefilesd واحتفاظ رؤوس النواة."
+
+#: ../../source/features/system-configuration.rst:9
+msgid "SELinux: permissive"
+msgstr "SELinux: إذن"
+
+#: ../../source/features/system-configuration.rst:11
+msgid "The kickstart sets SELinux to permissive mode:"
+msgstr "تعيين مجموعة البدء للتشغيل لـ SELinux إلى وضع السماح"
+
+#: ../../source/features/system-configuration.rst:17
+msgid ""
+"In permissive mode, SELinux logs policy violations but does not enforce "
+"them. This is a compromise between:"
+msgstr ""
+"في الوضع المسموح به، يقوم SELinux بتسجيل انتهاكات السياسات ولكنه لا "
+"يفرضها. هذا حل وسط بين:"
+
+#: ../../source/features/system-configuration.rst:20
+msgid ""
+"**Enforcing** (production default): blocks unauthorized actions, which can"
+" interfere with lab experiments and tool installations."
+msgstr ""
+"تطبيق (الافتراضي للإنتاج): يحظر الإجراءات غير المصرح بها، والتي يمكن أن "
+"تتداخل مع تجارب المختبر وتركيبات الأدوات."
+
+#: ../../source/features/system-configuration.rst:22
+msgid ""
+"**Disabled**: completely removes SELinux from the kernel, making it "
+"impossible to test SELinux policies."
+msgstr ""
+"**معطل**: يزيل تمامًا SELinux من النواة، مما يجعل من المستحيل اختبار "
+"سياسات SELinux."
+
+#: ../../source/features/system-configuration.rst:25
+msgid "Permissive mode lets you:"
+msgstr "الوضع السماحي يسمح لك بـ:"
+
+#: ../../source/features/system-configuration.rst:27
+msgid "See what SELinux would block (via ``ausearch`` and ``audit.log``)"
+msgstr "انظر ماذا سيحظر SELinux (عبر ``ausearch`` و ``audit.log``)"
+
+#: ../../source/features/system-configuration.rst:28
+msgid "Test SELinux policies without being locked out"
+msgstr "اختبار سياسات SELinux دون أن يتم حظرك"
+
+#: ../../source/features/system-configuration.rst:29
+msgid "Run tools that might not have proper SELinux contexts"
+msgstr "تشغيل الأدوات التي قد لا تحتوي على سياقات SELinux المناسبة"
+
+#: ../../source/features/system-configuration.rst:31
+msgid "To switch to enforcing mode after boot:"
+msgstr "لتنشيط وضع التنفيذ بعد الإقلاع:"
+
+#: ../../source/features/system-configuration.rst:41
+msgid ""
+"Compare with the upstream Rocky 8 kickstart (``8ks.cfg``) which uses "
+"``selinux --enforcing``. The Rocky 9 kickstart was customized to "
+"permissive for lab use."
+msgstr ""
+"قارن مع ملف التكوين الخاص بـ Rocky 8 الأصلي (``8ks.cfg``) الذي يستخدم "
+"الأمر ``selinux --enforcing``. تم تخصيص ملف تكوين Rocky 9 للاستخدام في "
+"المختبر على أنه مسموح به."
+
+#: ../../source/features/system-configuration.rst:46
+msgid "Firewall: disabled"
+msgstr "جدار الحماية: معطل"
+
+#: ../../source/features/system-configuration.rst:48
+msgid "The kickstart disables the firewall:"
+msgstr "تعطيل جدار الحماية بواسطة Kickstart"
+
+#: ../../source/features/system-configuration.rst:54
+msgid ""
+"In a lab environment behind NAT (which is the VirtualBox default), the "
+"host firewall provides sufficient protection. Disabling the guest "
+"firewall:"
+msgstr ""
+"في بيئة المختبر خلف NAT (والذي هو الإعداد الافتراضي لـ VirtualBox)، يوفر "
+"جدار الحماية الخاص بالمضيف حماية كافية. تعطيل جدار الحماية للضيف:"
+
+#: ../../source/features/system-configuration.rst:57
+msgid ""
+"Eliminates a common source of \"why can't I connect to port X?\" confusion"
+msgstr ""
+"يزيل مصدرًا شائعًا للارتباك حول سبب عدم القدرة على الاتصال بالمنفذ X."
+
+#: ../../source/features/system-configuration.rst:58
+msgid "Simplifies multi-VM networking experiments"
+msgstr "يبسط تجارب الشبكات متعددة الأجهزة الافتراضية"
+
+#: ../../source/features/system-configuration.rst:59
+msgid "Reduces the number of services running"
+msgstr "يقلل عدد الخدمات التي تعمل"
+
+#: ../../source/features/system-configuration.rst:61
+msgid "To re-enable the firewall:"
+msgstr "لإعادة تمكين الجدار الناري:"
+
+#: ../../source/features/system-configuration.rst:71
+msgid "Auto-updates: disabled"
+msgstr "التحديثات التلقائية: معطلة"
+
+#: ../../source/features/system-configuration.rst:73
+msgid "The ``shell_environment.sh`` script disables automatic updates:"
+msgstr "النص البرمجي \"shell_environment.sh\" يعطل التحديثات التلقائية:"
+
+#: ../../source/features/system-configuration.rst:80
+msgid "This prevents:"
+msgstr "هذا يمنع:"
+
+#: ../../source/features/system-configuration.rst:82
+msgid "Unexpected package version changes during experiments"
+msgstr "تغييرات غير متوقعة في إصدار الحزمة أثناء التجارب"
+
+#: ../../source/features/system-configuration.rst:83
+msgid "Bandwidth consumption during demonstrations"
+msgstr "استهلاك النطاق الترددي أثناء العروض"
+
+#: ../../source/features/system-configuration.rst:84
+msgid "Kernel updates that could break Guest Additions"
+msgstr "تحديثات النواة التي قد تكسر إضافات الضيف"
+
+#: ../../source/features/system-configuration.rst:88
+msgid "cachefilesd: enabled"
+msgstr "cachefilesd: ممكّن"
+
+#: ../../source/features/system-configuration.rst:94
+msgid ""
+"``cachefilesd`` provides local caching for network filesystems (NFS, AFS)."
+" When the VM mounts NFS shares (common in lab setups with shared Ansible "
+"inventories or Docker registries), cachefilesd stores recently accessed "
+"files locally, reducing network latency on repeated reads."
+msgstr ""
+"يوفر \"cachefilesd\" التخزين المؤقت المحلي لأنظمة الملفات الشبكية (NFS، "
+"AFS). عند تركيب الجهاز الافتراضي مشاركات NFS (شائعة في إعدادات المختبر مع "
+"قوائم Ansible المشتركة أو سجلات Docker)، يقوم cachefilesd بتخزين الملفات "
+"التي تم الوصول إليها مؤخرًا محليًا، مما يقلل من زمن الاستجابة للشبكة في "
+"القراءات المتكررة."
+
+#: ../../source/features/system-configuration.rst:99
+msgid ""
+"The ``cachefilesd`` package is installed via the kickstart ``%packages`` "
+"section."
+msgstr "الحزمة \"cachefilesd\" يتم تثبيتها عبر قسم \"%packages\" في Kickstart."
+
+#: ../../source/features/system-configuration.rst:103
+msgid "Kernel headers: retained"
+msgstr "رؤوس النواة: محفوظة"
+
+#: ../../source/features/system-configuration.rst:105
+msgid ""
+"This is one of the most important customizations. After Guest Additions "
+"are installed, the ``guest_tools_virtualbox.sh`` script removes compilers "
+"but **keeps** kernel development packages:"
+msgstr ""
+"هذا أحد أهم التخصيصات. بعد تثبيت إضافات الضيف، يقوم سكريبت "
+"\"guest_tools_virtualbox.sh\" بإزالة المترجمات ولكنه **يبقي** على حزم "
+"تطوير النواة:"
+
+#: ../../source/features/system-configuration.rst:116
+msgid "And the ``cleanup_dnf.sh`` script confirms:"
+msgstr "والنص البرمجي \"cleanup_dnf.sh\" يؤكد:"
+
+#: ../../source/features/system-configuration.rst:123
+msgid "Why this matters:"
+msgstr "لماذا هذا مهم:"
+
+#: ../../source/features/system-configuration.rst:125
+msgid ""
+"When the guest kernel is updated (e.g., ``dnf update kernel``), Guest "
+"Additions kernel modules need to be recompiled against the new kernel."
+msgstr ""
+"عند تحديث نواة الضيف (على سبيل المثال، \"dnf update kernel\")، تحتاج وحدات"
+" نواة إضافات الضيف إلى إعادة تجميعها ضد النواة الجديدة."
+
+#: ../../source/features/system-configuration.rst:127
+msgid ""
+"With kernel-devel and kernel-headers present, DKMS (Dynamic Kernel Module "
+"Support) can automatically recompile the modules on the next boot."
+msgstr ""
+"مع وجود kernel-devel و kernel-headers، يمكن لـ DKMS (دعم الوحدات النمطية "
+"الديناميكية للنواة) إعادة تجميع الوحدات تلقائيًا في المرة التالية عند "
+"الإقلاع."
+
+#: ../../source/features/system-configuration.rst:129
+msgid ""
+"Without these packages, Guest Additions would break after a kernel update,"
+" requiring manual intervention and internet access to download the "
+"packages."
+msgstr ""
+"بدون هذه الحزم، ستتوقف إضافات الضيف عن العمل بعد تحديث النواة، مما يتطلب "
+"تدخلاً يدويًا والوصول إلى الإنترنت لتحميل الحزم."
+
+#: ../../source/features/system-configuration.rst:132
+msgid "Verify the packages are present:"
+msgstr "تحقق من وجود الحزم:"
+
+#: ../../source/features/system-configuration.rst:141
+msgid "fstrim.timer: enabled"
+msgstr "fstrim.timer: ممكّن"
+
+#: ../../source/features/system-configuration.rst:143
+msgid "The ``cleanup_dnf.sh`` script enables the TRIM timer:"
+msgstr "النص البرمجي \"cleanup_dnf.sh\" يمكّن مؤقت الـ TRIM:"
+
+#: ../../source/features/system-configuration.rst:149
+msgid ""
+"This works with the VDI disk's ``--discard on`` flag to keep the virtual "
+"disk file small. See :doc:`/features/trim-discard` for the full "
+"explanation."
+msgstr ""
+"يعمل هذا مع علامة \"--discard on\" لقرص VDI للحفاظ على حجم ملف القرص "
+"الافتراضي صغيرًا. انظر :doc:`/features/trim-discard` للحصول على الشرح "
+"الكامل."
+
+#: ../../source/features/system-configuration.rst:154
+msgid "GRUB timeout: 1 second"
+msgstr "وقت الانتظار لـ GRUB: 1 ثانية"
+
+#: ../../source/features/system-configuration.rst:156
+msgid "The ``cleanup_dnf.sh`` script reduces the GRUB menu timeout:"
+msgstr "النص البرمجي \"cleanup_dnf.sh\" يقلل من وقت انتهاء قائمة GRUB:"
+
+#: ../../source/features/system-configuration.rst:163
+msgid ""
+"The kickstart sets ``--timeout=0`` (no GRUB menu), but the cleanup script "
+"changes it to 1 second. This gives a brief window to interrupt boot if "
+"needed (e.g., to boot into rescue mode) while still booting quickly."
+msgstr ""
+"يضبط ملف kickstart القيمة ``--timeout=0`` (بدون قائمة GRUB)، لكن سكربت "
+"التنظيف يغيّرها إلى ثانية واحدة. ويمنح ذلك فرصة قصيرة لمقاطعة الإقلاع عند "
+"الحاجة (مثلًا للإقلاع في وضع الإنقاذ) مع الحفاظ على سرعة الإقلاع."
+
+#: ../../source/features/system-configuration.rst:169
+msgid "IPv6: disabled"
+msgstr "IPv6: معطل"
+
+#: ../../source/features/system-configuration.rst:171
+msgid "IPv6 is disabled at two levels:"
+msgstr "IPv6 معطل على مستويين:"
+
+#: ../../source/features/system-configuration.rst:173
+msgid "**Kickstart**: ``network --noipv6``"
+msgstr "**Kickstart**: \"شبكة -- لا IPv6\""
+
+#: ../../source/features/system-configuration.rst:174
+msgid ""
+"**Sysctl**: ``net.ipv6.conf.all.disable_ipv6=1`` and "
+"``net.ipv6.conf.default.disable_ipv6=1``"
+msgstr ""
+"**Sysctl**: ``net.ipv6.conf.all.disable_ipv6=1`` و "
+"``net.ipv6.conf.default.disable_ipv6=1``"
+
+#: ../../source/features/system-configuration.rst:176
+msgid "Lab environments rarely need IPv6, and disabling it:"
+msgstr "البيئات المخبرية نادراً ما تحتاج إلى IPv6، وتعطيلها هو:"
+
+#: ../../source/features/system-configuration.rst:178
+msgid "Reduces DNS resolution time (no AAAA queries)"
+msgstr "يقلل وقت حل DNS (لا استفسارات AAAA)"
+
+#: ../../source/features/system-configuration.rst:179
+msgid "Simplifies network troubleshooting"
+msgstr "يبسط استكشاف أخطاء الشبكة"
+
+#: ../../source/features/system-configuration.rst:180
+msgid "Eliminates IPv6 link-local addresses from ``ip addr`` output"
+msgstr "يزيل عناوين الرابط المحلي لـ IPv6 من ناتج الأمر \"ip addr\""
+
+#: ../../source/features/system-configuration.rst:184
+msgid "Summary of customizations vs. upstream"
+msgstr "ملخص التخصيصات مقابل التيار العلوي"
+
+#: ../../source/features/system-configuration.rst:190
+msgid "Setting"
+msgstr "الإعداد"
+
+#: ../../source/features/system-configuration.rst:191
+msgid "Upstream Bento / RHEL default"
+msgstr "الافتراضي في Bento الأصلي / RHEL"
+
+#: ../../source/features/system-configuration.rst:192
+msgid "This project"
+msgstr "هذا المشروع"
+
+#: ../../source/features/system-configuration.rst:193
+msgid "SELinux"
+msgstr "SELinux"
+
+#: ../../source/features/system-configuration.rst:194
+msgid "Enforcing"
+msgstr "تنفيذ"
+
+#: ../../source/features/system-configuration.rst:195
+msgid "Permissive"
+msgstr "سمح"
+
+#: ../../source/features/system-configuration.rst:196
+msgid "Firewall"
+msgstr "جدار الحماية"
+
+#: ../../source/features/system-configuration.rst:197
+msgid "Enabled (SSH only)"
+msgstr "تمكين (فقط SSH)"
+
+#: ../../source/features/system-configuration.rst:198
+#: ../../source/features/system-configuration.rst:201
+#: ../../source/features/system-configuration.rst:216
+msgid "Disabled"
+msgstr "معطل"
+
+#: ../../source/features/system-configuration.rst:199
+msgid "Auto-updates"
+msgstr "تحديثات تلقائية"
+
+#: ../../source/features/system-configuration.rst:200
+#: ../../source/features/system-configuration.rst:210
+#: ../../source/features/system-configuration.rst:215
+msgid "Enabled"
+msgstr "تمكين"
+
+#: ../../source/features/system-configuration.rst:202
+msgid "kernel-devel"
+msgstr "kernel-devel"
+
+#: ../../source/features/system-configuration.rst:203
+#: ../../source/features/system-configuration.rst:206
+msgid "Removed after GA install"
+msgstr "تمت إزالته بعد تثبيت النسخة العامة"
+
+#: ../../source/features/system-configuration.rst:204
+#: ../../source/features/system-configuration.rst:207
+msgid "Kept"
+msgstr "حفظ"
+
+#: ../../source/features/system-configuration.rst:205
+msgid "kernel-headers"
+msgstr "رؤوس النواة"
+
+#: ../../source/features/system-configuration.rst:208
+msgid "fstrim.timer"
+msgstr "fstrim.timer"
+
+#: ../../source/features/system-configuration.rst:209
+msgid "Not enabled"
+msgstr "غير مفعل"
+
+#: ../../source/features/system-configuration.rst:211
+msgid "GRUB timeout"
+msgstr "وقت الانتظار لـ GRUB"
+
+#: ../../source/features/system-configuration.rst:212
+msgid "5 seconds"
+msgstr "5 ثوانٍ"
+
+#: ../../source/features/system-configuration.rst:213
+msgid "1 second"
+msgstr "1 ثانية"
+
+#: ../../source/features/system-configuration.rst:214
+msgid "IPv6"
+msgstr "IPv6"
+
+#: ../../source/features/system-configuration.rst:217
+msgid "Journal max size"
+msgstr "حجم المجلة الأقصى"
+
+#: ../../source/features/system-configuration.rst:218
+#, python-format
+msgid "4 GB (10% of fs)"
+msgstr "4 جيجابايت (10% من النظام الملفات)"
+
+#: ../../source/features/system-configuration.rst:219
+msgid "50 MB"
+msgstr "50 ميجابايت"
+
+#: ../../source/features/system-configuration.rst:220
+msgid "cachefilesd"
+msgstr "cachefilesd"
+
+#: ../../source/features/system-configuration.rst:221
+msgid "Not installed"
+msgstr "غير مثبت"
+
+#: ../../source/features/system-configuration.rst:222
+msgid "Installed and enabled"
+msgstr "تم التثبيت والتنشيط"
+
+#: ../../source/features/system-configuration.rst:226
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/features/system-configuration.rst:228
+msgid ":doc:`/features/shell-environment` -- prompt, aliases, history"
+msgstr ""
+":doc:`/features/shell-environment` -- الإشارة، الأسماء المستعارة، التاريخ"
+
+#: ../../source/features/system-configuration.rst:229
+msgid ":doc:`/features/trim-discard` -- TRIM/discard configuration"
+msgstr ":doc:`/features/trim-discard` -- تكوين TRIM/التجاهل"
+
+#: ../../source/features/system-configuration.rst:230
+msgid ":doc:`/scripts/cleanup` -- cleanup script walkthrough"
+msgstr ":doc:`/scripts/cleanup` -- شرح تفصيلي لبرنامج التنظيف"
+
+#: ../../source/features/system-configuration.rst:231
+msgid ":doc:`/scripts/guest-additions` -- Guest Additions installation"
+msgstr ":doc:`/scripts/guest-additions` -- تثبيت إضافات الضيف"

@@ -1,0 +1,731 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: and ce157f6d88b34e078fc1ab8edf371845
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:2 images vdi
+#: virtualbox
+msgid "Benchmarks"
+msgstr "المقاييس"
+
+#: acf62597130f4423a15f7d2f70ce7106 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:6 images vdi
+#: virtualbox
+msgid ""
+"The figures in this section are **estimated** based on observed behavior "
+"during development and testing. Your results may vary depending on host "
+"hardware, VirtualBox version, host filesystem, and workload patterns. "
+"These numbers are intended to illustrate relative differences, not serve "
+"as precise measurements."
+msgstr ""
+"الأرقام في هذا القسم هي **تقديرية** بناءً على السلوك الملاحظ أثناء التطوير"
+" والاختبار. قد تختلف نتائجك اعتمادًا على عتاد المضيف، إصدار VirtualBox، "
+"نظام الملفات المضيف، وأنماط حمل العمل. تهدف هذه الأرقام إلى توضيح "
+"الاختلافات النسبية وليس كمقاييس دقيقة."
+
+#: and c9a302446e8e4ddfab5f5de50ad093f0
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:13 images vdi
+#: virtualbox
+msgid "Box Size Comparison"
+msgstr "مقارنة حجم الصندوق"
+
+#: 528df2e68b33469b84690acd481ccb43 5328e0f4e40b4d75891a38beb219488c
+#: 8f01fa7254a84a2d9035bdb0c3e515f0 ae72e59c1b9e4cbfb86cf168bd7db906 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:19
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:123
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:154
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:178 images vdi
+#: virtualbox
+msgid "Metric"
+msgstr "المقياس"
+
+#: 8884a3d115bb4bb7ab1d12023be2de45 and fce2eb4bb3334787b17038d73c0914ce
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:20
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:155 images vdi
+#: virtualbox
+msgid "Default Bento (server)"
+msgstr "Bento الافتراضي (server)"
+
+#: 1d9046867926412f98013f0dd05d1289 and e440a6628ca7483ba67cf728c821cfb8
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:21
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:156 images vdi
+#: virtualbox
+msgid "Our Custom (minimal)"
+msgstr "المخصص لدينا (minimal)"
+
+#: and dfac86be968242558392af26b4884779
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:22 images vdi
+#: virtualbox
+msgid "Package group"
+msgstr "المجموعة الحزمة"
+
+#: 8fa3f396836848959b86fac7dc302674 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:23 images vdi
+#: virtualbox
+msgid "``server-product-environment``"
+msgstr "``server-product-environment``"
+
+#: and c43a80a4157a475289d4787a53c69f2d
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:24 images vdi
+#: virtualbox
+msgid "``minimal-environment``"
+msgstr "``minimal-environment``"
+
+#: 24b27ce7b1c24a10aa06c54f933ad317 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:25 images vdi
+#: virtualbox
+msgid "Installed packages"
+msgstr "الحزم المثبتة"
+
+#: 5e050da04c34451c8563c3a1aea03f35 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:26 images vdi
+#: virtualbox
+msgid "~1200"
+msgstr "~1200"
+
+#: 2791ae72707f42cba9e6450c06c2269a and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:27 images vdi
+#: virtualbox
+msgid "~300"
+msgstr "300"
+
+#: af4ddf0f50654a7b95e47f90713562cf and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:28 images vdi
+#: virtualbox
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: 0146ef11ae994e76aafc2e982277fda3 49c10019447d4f26969c68ff7ff39850 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:29
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:124 images vdi
+#: virtualbox
+msgid "XFS"
+msgstr "XFS"
+
+#: 49887c6b49e1441299a12f12b1739023 5e558c681de84c7fa8b1b60aa15a935f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:30
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:125 images vdi
+#: virtualbox
+msgid "ext4"
+msgstr "ext4"
+
+#: 313ffe6652f84a8dbde6f147385a81fb and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:31 images vdi
+#: virtualbox
+msgid "Box file size (``.box``)"
+msgstr "حجم ملف الصندوق (``.box``)"
+
+#: ac62d43a53eb4adaaa183584d6e3b007 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:32 images vdi
+#: virtualbox
+msgid "~2.5 GB"
+msgstr "2.5 جيجابايت"
+
+#: a812cb99425e46909b2481ebf404d32f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:33 images vdi
+#: virtualbox
+msgid "447 MB (Rocky 9.8 box, v1.0.0)"
+msgstr "447 MB (صندوق Rocky 9.8، v1.0.0)"
+
+#: and c342318f14194ee2a073c5354e11dbdb
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:34 images vdi
+#: virtualbox
+msgid "Disk image size (uncompressed)"
+msgstr "حجم صورة القرص (غير مضغوط)"
+
+#: 34184f66db154d3a877fe64943674271 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:35 images vdi
+#: virtualbox
+msgid "~4.5 GB"
+msgstr "4.5 جيجابايت"
+
+#: and c0319d93a5314646bf2c4d148d667eae d648b87c4fec450db4dec47cce658914
+#: f37cd00e42854f4ebd0172445a517121
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:36
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:57
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:58 images vdi
+#: virtualbox
+msgid "~1.2 GB"
+msgstr "1.2 جيجابايت"
+
+#: 47da4b8d59df4322adcec12695c4a147 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:38 images vdi
+#: virtualbox
+msgid ""
+"The roughly 6x reduction in box file size comes from three factors: fewer "
+"installed packages, better compaction with ext4, and aggressive cleanup "
+"and zeroing of free space during the build."
+msgstr ""
+"تخفيض حجم ملف الصندوق بحوالي 6 مرات يأتي من ثلاثة عوامل: عدد أقل من الحزم "
+"المثبتة، وتحسين التكثيف مع ext4، وتنظيف وتطهير المساحة الحرة بشكل عدواني "
+"أثناء البناء."
+
+#: 31cb361d0e07416c85b9c441af24db22 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:43 images vdi
+#: virtualbox
+msgid "Disk Growth Over Time"
+msgstr "نمو القرص مع مرور الوقت"
+
+#: and f790f64a958e4340a299cc66f39e2ea5
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:45 images vdi
+#: virtualbox
+msgid ""
+"One of the primary motivations for the VDI + TRIM configuration is "
+"controlling disk image growth on the host filesystem. Virtual disks grow "
+"as the guest writes data but do not automatically shrink when data is "
+"deleted."
+msgstr ""
+"أحد الدوافع الرئيسية لتكوين VDI + TRIM هو التحكم في نمو صورة القرص على "
+"نظام الملفات المضيف. تنمو الأقراص الافتراضية عندما يكتب الضيف البيانات "
+"ولكنها لا تتقلص تلقائيًا عند حذف البيانات."
+
+#: and db8d595b5410474990da0be848344b79
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:53 images vdi
+#: virtualbox
+msgid "Scenario"
+msgstr "السيناريو"
+
+#: and d2f586e7670a402b90a2673e429f16aa
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:54 images vdi
+#: virtualbox
+msgid "VMDK (no TRIM)"
+msgstr "VMDK (بدون TRIM)"
+
+#: and da36b0266b9d4f8cb57f2d08c1a33c1b
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:55 images vdi
+#: virtualbox
+msgid "VDI (with TRIM)"
+msgstr "VDI (مع TRIM)"
+
+#: 556ef17215734ee38a504d1b4a4f13c3 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:56 images vdi
+#: virtualbox
+msgid "Initial disk image size"
+msgstr "حجم الصورة الأولية للقرص"
+
+#: 750e5094a4c0446b8538fd336434b60f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:59 images vdi
+#: virtualbox
+msgid "After 1 month of lab use"
+msgstr "بعد شهر واحد من الاستخدام في المختبر"
+
+#: 281203108ead4c05bb0c917c2c370b52 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:60 images vdi
+#: virtualbox
+msgid "~5-8 GB"
+msgstr "5-8 جيجابايت"
+
+#: and bfff9d485aa543bf8ad20d14be76262e
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:61 images vdi
+#: virtualbox
+msgid "~1.5-2 GB"
+msgstr "1.5-2 جيجابايت"
+
+#: and f4e9d56016ad46f6bb6bd7463d81f30e
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:62 images vdi
+#: virtualbox
+msgid "After 6 months of lab use"
+msgstr "بعد 6 أشهر من الاستخدام المخبري"
+
+#: 397b446e675943cba602c4c708996fdd and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:63 images vdi
+#: virtualbox
+msgid "~15-30 GB"
+msgstr "حوالي 15-30 جيجابايت"
+
+#: 17fcf9cce0ef45888de7ff9b03672a29 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:64 images vdi
+#: virtualbox
+msgid "~2-3 GB"
+msgstr "2-3 جيجابايت"
+
+#: 1b574916e34e4bfdafadcab29985c383 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:65 images vdi
+#: virtualbox
+msgid "After ``dnf update`` + cleanup"
+msgstr "بعد ``dnf update`` + تنظيف"
+
+#: and cc871e3a530d4a4089525f9fedf087ab
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:66 images vdi
+#: virtualbox
+msgid "Grows ~500 MB (permanent)"
+msgstr "ينمو حوالي 500 ميجابايت (دائم)"
+
+#: 00b4b610af39413b8e85d6b8862aa1e0 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:67 images vdi
+#: virtualbox
+msgid "Grows ~200 MB, then shrinks with fstrim"
+msgstr "ينمو حوالي 200 ميجابايت، ثم يتقلص باستخدام fstrim"
+
+#: 48490206fbcc4b138d5d7553f549f52d and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:68 images vdi
+#: virtualbox
+msgid "After installing/removing a 1 GB package"
+msgstr "بعد تثبيت/إزالة حزمة بحجم 1 جيجابايت"
+
+#: 9701707ae95d4ab8972c2ba89f49b1e2 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:69 images vdi
+#: virtualbox
+msgid "Grows ~1 GB (permanent)"
+msgstr "ينمو حوالي 1 جيجابايت (دائم)"
+
+#: a091d8616f2542e4ae1c07723eca5a08 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:70 images vdi
+#: virtualbox
+msgid "Returns to near original after fstrim"
+msgstr "يعود إلى حالته الأصلية القريبة بعد fstrim"
+
+#: and f8ae809e03df47db9968e0ef1d26e73f
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:72 images vdi
+#: virtualbox
+msgid ""
+"With VMDK and no TRIM, every write operation permanently increases the "
+"disk image size on the host, even if the data is later deleted inside the "
+"guest. Over months of use -- installing packages, running builds, "
+"downloading files, updating the system -- the disk image grows "
+"monotonically."
+msgstr ""
+"مع VMDK وبدون TRIM، كل عملية كتابة تزيد حجم صورة القرص بشكل دائم على "
+"المضيف، حتى لو تم حذف البيانات لاحقًا داخل الضيف. بمرور الأشهر من "
+"الاستخدام - تثبيت الحزم، تشغيل البناء، تنزيل الملفات، تحديث النظام - تنمو "
+"صورة القرص بشكل مستمر."
+
+#: and c7a7a8a20568432db232d88269c3d1cf
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:77 images vdi
+#: virtualbox
+msgid ""
+"With VDI and TRIM, running ``fstrim -av`` (or relying on the weekly "
+"``fstrim.timer``) releases freed blocks back to the host, keeping the disk"
+" image close to the actual data usage inside the guest."
+msgstr ""
+"مع VDI و TRIM، تشغيل الأمر ``fstrim -av`` (أو الاعتماد على المؤقت الأسبوعي"
+" ``fstrim.timer``) يعيد الكتل المفرغة إلى المضيف، مما يحافظ على صورة القرص"
+" قريبة من الاستخدام الفعلي للبيانات داخل الضيف."
+
+#: and b0756e380a8244c09ea013abc36ddec3
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:82 images vdi
+#: virtualbox
+msgid "Boot Time Comparison"
+msgstr "وقت التمهيد مقارنة"
+
+#: 9f2e2617a0e44c12b1bb87d07b1b0129 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:88 images vdi
+#: virtualbox
+msgid "Event"
+msgstr "حدث"
+
+#: 8636b5afc5cf44968f07f6017db82d8f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:89 images vdi
+#: virtualbox
+msgid "Standard Box"
+msgstr "الصندوق القياسي"
+
+#: 9e843b03bdd0484f964d7d38e50d0e3e and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:90 images vdi
+#: virtualbox
+msgid "Our Custom Box"
+msgstr "صندوقنا المخصص"
+
+#: 2f67979e9986492aba79aea8036d3a39 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:91 images vdi
+#: virtualbox
+msgid "First ``vagrant up`` (with VDI conversion)"
+msgstr "أولاً، قم بتشغيل الأمر \"vagrant up\" مع تحويل VDI"
+
+#: 7c35f5bd4f7248bea69827c02caf1062 and f7bd16b536c846899a869d6b3c2a1d88
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:92
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:96 images vdi
+#: virtualbox
+msgid "N/A"
+msgstr "غير متاح"
+
+#: 5615273b9b2d45e7a95786184964f2b5 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:93 images vdi
+#: virtualbox
+msgid "~60-90 seconds"
+msgstr "حوالي 60-90 ثانية"
+
+#: 5af496dbb842471fa29e03843cff1654 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:94 images vdi
+#: virtualbox
+msgid "First ``vagrant up`` (without conversion)"
+msgstr "أولاً \"vagrant up\" (بدون تحويل)"
+
+#: 3b1057eede5040c29b789945b3229fbb and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:95 images vdi
+#: virtualbox
+msgid "~30-40 seconds"
+msgstr "30-40 ثانية"
+
+#: 88be352b5f73457ca899aa9601154e6d and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:97 images vdi
+#: virtualbox
+msgid "Subsequent ``vagrant up`` (from halt)"
+msgstr "لاحقًا \"vagrant up\" (من التوقف)"
+
+#: 71557afd5b044a61b049021202541b3a 9119d381c63d4e7a943e7f00f594ab3f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:98
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:99 images vdi
+#: virtualbox
+msgid "~20-25 seconds"
+msgstr "حوالي 20-25 ثانية"
+
+#: 8c64ebcc16d94b62a133fb907869de24 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:100 images vdi
+#: virtualbox
+msgid "``vagrant halt``"
+msgstr "``vagrant halt``"
+
+#: 16ea42c8e24143db894f70ab6b80478f and e6b6c465a5024483b9064611821a3ee2
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:101
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:102 images vdi
+#: virtualbox
+msgid "~5-10 seconds"
+msgstr "5-10 ثواني"
+
+#: 9da1812938f145908d09040d8a87aeaa and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:103 images vdi
+#: virtualbox
+msgid "``vagrant suspend`` / ``vagrant resume``"
+msgstr "``vagrant suspend`` / ``vagrant resume``"
+
+#: 3fa7d6891fab4a4b921ad8019563265d and c71c1f5b97234e89bd48c044f7c301ee
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:104
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:105 images vdi
+#: virtualbox
+msgid "~3-5 seconds"
+msgstr "~3-5 ثواني"
+
+#: and eecff931665d4d2b86ed22b95cc67662
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:107 images vdi
+#: virtualbox
+msgid ""
+"The first ``vagrant up`` with our custom box takes longer because the VMDK"
+" to VDI conversion trigger runs before the VM boots. This is a one-time "
+"operation. All subsequent boots are comparable to any other Vagrant box."
+msgstr ""
+"يستغرق أول ``vagrant up`` باستخدام صندوقنا المخصص وقتًا أطول لأن مُحفِّز "
+"التحويل من VMDK إلى VDI يعمل قبل إقلاع الجهاز الافتراضي. وهي عملية تُجرى "
+"مرة واحدة فقط. وتكون جميع عمليات الإقلاع اللاحقة مماثلة لأي صندوق Vagrant "
+"آخر."
+
+#: a44ee1d3c70a437895f2ea06e390f3da and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:112 images vdi
+#: virtualbox
+msgid "Filesystem Compaction"
+msgstr "ضغط نظام الملفات"
+
+#: 0f1eac701b48437697ed8dee7de29aa5 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:114 images vdi
+#: virtualbox
+msgid ""
+"Compaction refers to how well the virtual disk image compresses when free "
+"space inside the guest is zeroed and the image is packed. This affects "
+"both the ``.box`` file size and the on-disk size after ``VBoxManage "
+"modifymedium --compact``."
+msgstr ""
+"يشير الضغط إلى مدى جودة ضغط صورة القرص الافتراضي عندما يتم مسح المساحة "
+"الحرة داخل الضيف ويصبح حجمها صفرًا ويتم تعبئة الصورة. يؤثر ذلك على حجم ملف"
+" \".box\" وحجم البيانات المخزنة على القرص بعد تنفيذ الأمر \"VBoxManage "
+"modifymedium --compact\"."
+
+#: 8686830d962a4bd4a43f63f8fed7432e and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:126 images vdi
+#: virtualbox
+msgid "Free space after minimal install"
+msgstr "المساحة الحرة بعد التثبيت الأدنى"
+
+#: and dd95555e84394a929ddd9bdf059f1292
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:127 images vdi
+#: virtualbox
+msgid "~58.5 GB (of 64 GB)"
+msgstr "58.5 جيجابايت (من 64 جيجابايت)"
+
+#: and f2a3c05886e44bd5820eb9950e1a090c
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:128 images vdi
+#: virtualbox
+msgid "~58.8 GB (of 64 GB)"
+msgstr "58.8 جيجابايت (من 64 جيجابايت)"
+
+#: 3d6b6e51546d40359a48406dd0df6df0 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:129 images vdi
+#: virtualbox
+msgid "Zeroed blocks after ``dd if=/dev/zero``"
+msgstr "كتل مقفرة بعد الأمر \"dd if=/dev/zero\""
+
+#: 3ed822ce93244064ab75cf487a24ab76 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:130 images vdi
+#: virtualbox
+#, python-format
+msgid "~95% of free space"
+msgstr "95% من المساحة الحرة"
+
+#: 9b1f8e80bc96462ebf948b2d22bee1a3 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:131 images vdi
+#: virtualbox
+#, python-format
+msgid "~99% of free space"
+msgstr "المساحة الحرة تقريبا 99%"
+
+#: and fdfd2dc3da94409f9b3e68bfc95927ff
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:132 images vdi
+#: virtualbox
+msgid "Compressed image size (box file)"
+msgstr "حجم الصورة المضغوطة (ملف الصندوق)"
+
+#: 4504064fd93e41d687492f9b6a1e1e4f and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:133 images vdi
+#: virtualbox
+msgid "~700 MB"
+msgstr "700 ميجابايت"
+
+#: and e51ed1365ab74917bf4968d2e399f244
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:134 images vdi
+#: virtualbox
+msgid "~426 MB"
+msgstr "426 ميجابايت"
+
+#: 7b02e0744fd04485809a91127b112062 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:135 images vdi
+#: virtualbox
+msgid "Compaction ratio (compact vs. used data)"
+msgstr "نسبة التكثيف (مقارنة البيانات المستخدمة والمكثفة)"
+
+#: 34252285d1194d8d8f20d49b6d617866 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:136 images vdi
+#: virtualbox
+msgid "~1.3x"
+msgstr "~1.3x"
+
+#: and f3b380b23d364d5bb3412f217fbe6510
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:137 images vdi
+#: virtualbox
+msgid "~1.0x"
+msgstr "1. النص التالي يجب أن يبقى باللغة الإنجليزية تمامًا كما هو مكتوب -"
+
+#: 41e45d6ce88f4de99fd7cbba2770b7df and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:138 images vdi
+#: virtualbox
+msgid "``VBoxManage compact`` effectiveness"
+msgstr "فعالية ``VBoxManage compact``"
+
+#: 570a8e08061b46c8bea84fcb453f893d and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:139 images vdi
+#: virtualbox
+msgid "N/A (VMDK)"
+msgstr "N/A (VMDK)"
+
+#: 8ef58a81140a49bab9cbc5a4cd326497 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:140 images vdi
+#: virtualbox
+#, python-format
+msgid "Reclaims ~95% of fstrimmed space"
+msgstr "استعادة حوالي 95% من المساحة التي تم تقليصها باستخدام fstrim"
+
+#: and cf2ffd6c9ba44c6999a6e6b91c8d684d
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:142 images vdi
+#: virtualbox
+msgid ""
+"ext4 produces a notably smaller compressed image because it zeroes freed "
+"blocks more completely than XFS. This difference compounds over the "
+"lifecycle of the VM: ext4 + VDI + fstrim consistently keeps the host-side "
+"disk image close to the actual guest data usage."
+msgstr ""
+"ext4 ينتج صورة مضغوطة بشكل ملحوظ أصغر لأنها تفرغ الكتل المحررة بشكل أكثر "
+"اكتمالًا من XFS. يتراكم هذا الاختلاف على مدار دورة حياة الجهاز الافتراضي: "
+"ext4 + VDI + fstrim يحافظ باستمرار على الصورة القرصية للجانب المضيف قريبة "
+"من استخدام البيانات الفعلي للضيف."
+
+#: 571014d424de4f45bb96c699b0f497a9 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:148 images vdi
+#: virtualbox
+msgid "Memory Usage"
+msgstr "استخدام الذاكرة"
+
+#: 7a4e2e9bdc074359adb9f310091044ff and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:157 images vdi
+#: virtualbox
+msgid "RAM after boot (idle)"
+msgstr "ذاكرة الوصول العشوائي بعد التشغيل (الخمول)"
+
+#: a95dbedabf9746269810fb48cce48d0a and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:158 images vdi
+#: virtualbox
+msgid "~350-450 MB"
+msgstr "350-450 ميجابايت"
+
+#: 79eeb78dbefe4408bc72db936dba04eb and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:159 images vdi
+#: virtualbox
+msgid "~180-250 MB"
+msgstr "تقريباً 180-250 ميجابايت"
+
+#: 0f48ea2e06bc4b72b5bb3d3850538e00 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:160 images vdi
+#: virtualbox
+msgid "Running services after boot"
+msgstr "تشغيل الخدمات بعد التشغيل"
+
+#: 95fe6c1d363c430c834b9587f43b64cc and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:161 images vdi
+#: virtualbox
+msgid "~80-100"
+msgstr "~80-100"
+
+#: 9c479fc7df3f44029e0d676e9d6ce1ee and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:162 images vdi
+#: virtualbox
+msgid "~40-50"
+msgstr "~40-50"
+
+#: 22198c10f69847549c6fd6f036ab91c3 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:163 images vdi
+#: virtualbox
+msgid "Minimum recommended RAM"
+msgstr "الحد الأدنى الموصى به لذاكرة الوصول العشوائي"
+
+#: 02615fcb186c440486054b63e511c1e1 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:164 images vdi
+#: virtualbox
+msgid "2 GB"
+msgstr "2 جيجابايت"
+
+#: and e4d1a5afbfef4eae8bbe710144757655
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:165 images vdi
+#: virtualbox
+msgid "1 GB (2 GB allocated)"
+msgstr "1 جيجابايت (2 جيجابايت مخصصة)"
+
+#: 572b597925e241a1b3300dde74f8aa94 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:167 images vdi
+#: virtualbox
+msgid ""
+"The minimal package set results in fewer background services running after"
+" boot, leading to lower baseline memory consumption. This leaves more RAM "
+"available for the workloads you actually care about."
+msgstr ""
+"مجموعة الحزم الأدنى تؤدي إلى تشغيل عدد أقل من الخدمات الخلفية بعد التشغيل،"
+" مما يؤدي إلى استهلاك ذاكرة أساسية أقل. هذا يترك المزيد من الذاكرة "
+"العشوائية متاحة للعبء الذي تهتم به بالفعل."
+
+#: 2df303eeea20497ba1753d4c9996cb95 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:172 images vdi
+#: virtualbox
+msgid "I/O Performance (VirtIO vs. Emulated)"
+msgstr "أداء الإدخال/الإخراج (VirtIO مقابل المحاكاة)"
+
+#: 2212417c0ee3458b907558ca253e7001 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:179 images vdi
+#: virtualbox
+msgid "Emulated (IDE/SATA + E1000)"
+msgstr "محاكاة (IDE/SATA + E1000)"
+
+#: 9488623046bd4173bc12c148cc222eec and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:180 images vdi
+#: virtualbox
+msgid "VirtIO (disk + net)"
+msgstr "VirtIO (قرص + شبكة)"
+
+#: 126e8add6d9e44c4975c0f2ed2f055a5 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:181 images vdi
+#: virtualbox
+msgid "Sequential read (dd)"
+msgstr "قراءة تسلسلية (dd)"
+
+#: 5d83c3e35ff1449caf52f4e3351d8e23 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:182 images vdi
+#: virtualbox
+msgid "~200-300 MB/s"
+msgstr "200-300 ميجابايت/ثانية"
+
+#: and ff4f577343844d60abca956e73ae8e92
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:183 images vdi
+#: virtualbox
+msgid "~400-600 MB/s"
+msgstr "400-600 ميجابايت/ثانية"
+
+#: and cfb4fcb97f854f94a11fae652b961b59
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:184 images vdi
+#: virtualbox
+msgid "Sequential write (dd)"
+msgstr "الكتابة التسلسلية (dd)"
+
+#: and d51c1996bbd64ef791670fbe3871ee09
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:185 images vdi
+#: virtualbox
+msgid "~150-250 MB/s"
+msgstr "~150-250 ميجابايت/ثانية"
+
+#: 7288a5e8d4f945dc91de6ea857818bc5 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:186 images vdi
+#: virtualbox
+msgid "~300-500 MB/s"
+msgstr "300-500 ميجابايت/ثانية"
+
+#: 7dcb343b662d4a61b0d0ee8845ddd364 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:187 images vdi
+#: virtualbox
+msgid "Network throughput (iperf3)"
+msgstr "سرعة الشبكة (iperf3)"
+
+#: and b43630b84d0f4520be17df1478682d56
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:188 images vdi
+#: virtualbox
+msgid "~800 Mbps"
+msgstr "~800 ميجابايت في الثانية"
+
+#: 33c2bb68d0ef42209062ec1d44bf1782 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:189 images vdi
+#: virtualbox
+msgid "~2-5 Gbps"
+msgstr "~2-5 جيجابت في الثانية"
+
+#: 29bf11aa79934a109a431ecf99a242c3 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:190 images vdi
+#: virtualbox
+msgid "CPU overhead for I/O"
+msgstr "الحمل الإضافي على CPU بسبب عمليات الإدخال/الإخراج (I/O)"
+
+#: 7e02331e7b2d4e5493fa7ce1e9284bc3 and
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:191 images vdi
+#: virtualbox
+msgid "Higher (hardware emulation)"
+msgstr "أعلى (تمثيل الأجهزة)"
+
+#: and e5cb6c609a6143e093dea3dc3a3cc73e
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:192 images vdi
+#: virtualbox
+msgid "Lower (paravirtualized)"
+msgstr "منخفض (افتراضي)"
+
+#: and b1b939c01c2145ca883db667bb2b18c5
+#: guides/Packer_folder/bento-main/docs/source/benchmarks.rst:194 images vdi
+#: virtualbox
+msgid ""
+"VirtIO controllers bypass the overhead of emulating real hardware, "
+"resulting in significantly better I/O throughput and lower CPU usage "
+"during disk and network operations. Our boxes use VirtIO for both disk and"
+" network by default."
+msgstr ""
+"تجاوز وحدات التحكم في VirtIO تكاليف محاكاة الأجهزة الفعلية، مما يؤدي إلى "
+"تحسين كبير في معدل نقل الإدخال والإخراج وتقليل استخدام وحدة المعالجة "
+"المركزية أثناء عمليات القرص والشبكة. تستخدم صناديقنا وحدات التحكم في "
+"VirtIO للقرص والشبكة بشكل افتراضي."

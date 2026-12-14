@@ -1,0 +1,298 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/templates/packer-builder.rst:2
+msgid "Packer Builder (pkr-builder.pkr.hcl)"
+msgstr "معبئ البناء (pkr-builder.pkr.hcl)"
+
+#: ../../source/templates/packer-builder.rst:4
+msgid ""
+"The builder file defines the build pipeline: which scripts run, in what "
+"order, and how the final box is packaged."
+msgstr ""
+"يحدد ملف البناء خط الأنابيب للبناء: أي السكربتات التي تعمل، وفي أي ترتيب، "
+"وكيف يتم تعبئة الصندوق النهائي."
+
+#: ../../source/templates/packer-builder.rst:9
+msgid "File structure"
+msgstr "هيكل الملف"
+
+#: ../../source/templates/packer-builder.rst:11
+msgid "Local variables and script lists"
+msgstr "المتغيرات المحلية وقوائم السكربت"
+
+#: ../../source/templates/packer-builder.rst:18
+msgid "Script lists"
+msgstr "النصوص المدرجة"
+
+#: ../../source/templates/packer-builder.rst:20
+msgid "The builder defines three script lists:"
+msgstr "يحدد البنّاء ثلاث قوائم سكربت:"
+
+#: ../../source/templates/packer-builder.rst:22
+msgid "**common_scripts** (lines 2-10)"
+msgstr "النصوص الشائعة (الأسطر من 2 إلى 10)"
+
+#: ../../source/templates/packer-builder.rst:24
+msgid "These run for every Linux build, regardless of OS family:"
+msgstr "هذه تعمل لكل بناء لينكس، بغض النظر عن عائلة نظام التشغيل:"
+
+#: ../../source/templates/packer-builder.rst:26
+msgid "``motd.sh`` -- Bento MOTD banner"
+msgstr "``motd.sh`` -- لافتة MOTD الخاصة بـ Bento"
+
+#: ../../source/templates/packer-builder.rst:27
+msgid "``vagrant.sh`` -- Vagrant SSH key"
+msgstr "``vagrant.sh`` -- مفتاح SSH الخاص بـ Vagrant"
+
+#: ../../source/templates/packer-builder.rst:28
+msgid "``sshd.sh`` -- SSH hardening"
+msgstr "``sshd.sh`` -- تقوية أمان SSH"
+
+#: ../../source/templates/packer-builder.rst:29
+msgid ""
+"``guest_tools_virtualbox.sh`` -- Guest Additions (runs only for VirtualBox"
+" builds)"
+msgstr ""
+"``guest_tools_virtualbox.sh`` -- Guest Additions (يعمل فقط في عمليات بناء "
+"VirtualBox)"
+
+#: ../../source/templates/packer-builder.rst:30
+msgid "``guest_tools_vmware.sh`` -- VMware Tools (skipped for VirtualBox)"
+msgstr "``guest_tools_vmware.sh`` -- VMware Tools (يُتخطّى في VirtualBox)"
+
+#: ../../source/templates/packer-builder.rst:31
+msgid ""
+"``guest_tools_parallels.sh`` -- Parallels Tools (skipped for VirtualBox)"
+msgstr ""
+"``guest_tools_parallels.sh`` -- Parallels Tools (يُتخطّى في VirtualBox)"
+
+#: ../../source/templates/packer-builder.rst:32
+msgid "``guest_tools_qemu.sh`` -- QEMU Guest Agent (skipped for VirtualBox)"
+msgstr "``guest_tools_qemu.sh`` -- QEMU Guest Agent (يُتخطّى في VirtualBox)"
+
+#: ../../source/templates/packer-builder.rst:34
+msgid "**scripts** (OS-specific, lines 11-72)"
+msgstr "النصوص البرمجية (نظام التشغيل المحدد، الأسطر من 11 إلى 72)"
+
+#: ../../source/templates/packer-builder.rst:36
+msgid "For RHEL-family (Rocky Linux), these are:"
+msgstr "بالنسبة لعائلة RHEL (Rocky Linux)، هذه هي:"
+
+#: ../../source/templates/packer-builder.rst:38
+msgid "``shell_environment.sh`` -- CLI tools, prompt, aliases, sysctl"
+msgstr ""
+"``shell_environment.sh`` -- أدوات سطر الأوامر، والموجّه، والأسماء "
+"المستعارة، وsysctl"
+
+#: ../../source/templates/packer-builder.rst:39
+msgid "``cleanup_dnf.sh`` -- cleanup, fstrim, old kernels"
+msgstr "\"cleanup_dnf.sh\" -- تنظيف، fstrim، النواة القديمة"
+
+#: ../../source/templates/packer-builder.rst:41
+msgid "**Environment variables** (lines 73-86)"
+msgstr "المتغيرات البيئية (الأسطر من 73 إلى 86)"
+
+#: ../../source/templates/packer-builder.rst:43
+msgid "Every script receives:"
+msgstr "كل نص برمجي يتلقى:"
+
+#: ../../source/templates/packer-builder.rst:45
+msgid "``HOME_DIR=/home/vagrant``"
+msgstr "``HOME_DIR=/home/vagrant``"
+
+#: ../../source/templates/packer-builder.rst:46
+msgid ""
+"``http_proxy``, ``https_proxy``, ``no_proxy`` (from host environment)"
+msgstr "``http_proxy`` و ``https_proxy`` و ``no_proxy`` (من بيئة المضيف)"
+
+#: ../../source/templates/packer-builder.rst:50
+msgid "Build block"
+msgstr "بناء الكتلة"
+
+#: ../../source/templates/packer-builder.rst:52
+msgid "The ``build`` block defines the provisioner execution order:"
+msgstr "تحدد كتلة ``build`` ترتيب تنفيذ مقدم الخدمة:"
+
+#: ../../source/templates/packer-builder.rst:54
+msgid "Linux provisioners"
+msgstr "Linux provisioners"
+
+#: ../../source/templates/packer-builder.rst:59
+msgid "Each shell provisioner block has:"
+msgstr "كل كتلة لموفر القشرة تحتوي على:"
+
+#: ../../source/templates/packer-builder.rst:61
+msgid "``expect_disconnect = true``: Packer expects the VM to reboot"
+msgstr ""
+"``expect_disconnect = true``: يتوقع Packer إعادة تشغيل الجهاز الافتراضي"
+
+#: ../../source/templates/packer-builder.rst:62
+msgid ""
+"``pause_before = \"10s\"``: wait 10 seconds before starting the script "
+"(allows SSH to settle)"
+msgstr ""
+"``pause_before = \"10s\"``: الانتظار 10 ثوانٍ قبل بدء السكربت (لإتاحة "
+"استقرار SSH)"
+
+#: ../../source/templates/packer-builder.rst:63
+msgid ""
+"``pause_after = \"10s\"``: wait 10 seconds after reboot for SSH to come "
+"back"
+msgstr ""
+"``pause_after = \"10s\"``: الانتظار 10 ثوانٍ بعد إعادة التشغيل حتى يعود "
+"SSH"
+
+#: ../../source/templates/packer-builder.rst:64
+msgid ""
+"``valid_exit_codes = [0, 143]``: accept success (0) or SIGTERM (143, from "
+"reboot)"
+msgstr ""
+"``valid_exit_codes = [0, 143]``: قبول النجاح (0) أو SIGTERM (143، الناتج "
+"عن إعادة التشغيل)"
+
+#: ../../source/templates/packer-builder.rst:65
+msgid ""
+"``except``: conditionally skip based on OS type (Linux provisioners skip "
+"for Windows and vice versa)"
+msgstr ""
+"استثناء: تخطي بناءً على نوع النظام التشغيلي (يتخطى مقدمو الخدمة لنظام "
+"لينكس لأنظمة Windows والعكس صحيح)"
+
+#: ../../source/templates/packer-builder.rst:68
+msgid "The execute command:"
+msgstr "الأمر التنفيذي:"
+
+#: ../../source/templates/packer-builder.rst:74
+msgid ""
+"Flags: ``-S`` (read password from stdin), ``-E`` (preserve environment), "
+"``-e`` (exit on error), ``-u`` (unset variables are errors), ``-x`` (trace"
+" commands)."
+msgstr ""
+"الأعلام: ``-S`` (قراءة كلمة المرور من الإدخال القياسي)، ``-E`` (الحفاظ على"
+" البيئة)، ``-e`` (الإنهاء عند الخطأ)، ``-u`` (المتغيرات غير المحددة هي "
+"أخطاء)، ``-x`` (تتبع الأوامر)."
+
+#: ../../source/templates/packer-builder.rst:79
+#: ../../source/templates/packer-builder.rst:81
+msgid "Windows provisioners"
+msgstr "Windows provisioners"
+
+#: ../../source/templates/packer-builder.rst:86
+msgid "Windows builds use:"
+msgstr "تستخدم البنيات الخاصة بنظام Windows:"
+
+#: ../../source/templates/packer-builder.rst:88
+msgid "``powershell`` provisioners for configuration scripts"
+msgstr "\"موفرون powershell لسكربتات التكوين\""
+
+#: ../../source/templates/packer-builder.rst:89
+msgid "``windows-restart`` provisioners between steps"
+msgstr "مزوّدات ``windows-restart`` بين الخطوات"
+
+#: ../../source/templates/packer-builder.rst:90
+msgid "``windows-update`` provisioner to install Windows Updates"
+msgstr "مزود \"windows-update\" لتثبيت تحديثات Windows"
+
+#: ../../source/templates/packer-builder.rst:91
+msgid "``elevated_user`` / ``elevated_password`` for admin access"
+msgstr "مستخدم مرتفع / كلمة مرور مرتفعة للوصول الإداري"
+
+#: ../../source/templates/packer-builder.rst:93
+msgid "These are skipped for Linux builds via the ``except`` clause."
+msgstr "هذه يتم تجاوزها لبنايات لينكس عبر عبارة الاستثناء."
+
+#: ../../source/templates/packer-builder.rst:97
+#: ../../source/templates/packer-builder.rst:99
+msgid "Post-processors"
+msgstr "المعالجات اللاحقة"
+
+#: ../../source/templates/packer-builder.rst:104
+msgid "The ``vagrant`` post-processor:"
+msgstr "المعالج اللاحق لـ \"vagrant\":"
+
+#: ../../source/templates/packer-builder.rst:106
+msgid "**compression_level = 9**: maximum compression for smaller box files"
+msgstr "مستوى الضغط = 9: أقصى ضغط لملفات الصندوق الصغيرة"
+
+#: ../../source/templates/packer-builder.rst:107
+#, python-brace-format
+msgid ""
+"**output**: ``builds/build_complete/{os}-{version}-{arch}.{provider}.box``"
+msgstr ""
+"**المخرجات**: "
+"``builds/build_complete/{os}-{version}-{arch}.{provider}.box``"
+
+#: ../../source/templates/packer-builder.rst:108
+msgid ""
+"**vagrantfile_template**: embeds the Vagrantfile template (with VDI "
+"trigger) into the box"
+msgstr ""
+"**vagrantfile_template**: يتضمن قالب ملف Vagrantfile مع محفز VDI في "
+"الصندوق"
+
+#: ../../source/templates/packer-builder.rst:110
+msgid ""
+"The ``utm-vagrant`` post-processor handles UTM builds separately (not used"
+" in this project)."
+msgstr ""
+"يتعامل المعالج اللاحق لـ ``utm-vagrant`` مع عمليات البناء الخاصة بـ UTM "
+"بشكل منفصل (غير مستخدم في هذا المشروع)."
+
+#: ../../source/templates/packer-builder.rst:114
+msgid "How the except clause works"
+msgstr "كيف يعمل جملة الاستثناء"
+
+#: ../../source/templates/packer-builder.rst:116
+msgid ""
+"Every provisioner uses ``except`` to run only for the appropriate OS type:"
+msgstr ""
+"يستخدم كل مقدم خدمة عبارة \"except\" لتشغيلها فقط لنوع نظام التشغيل "
+"المناسب:"
+
+#: ../../source/templates/packer-builder.rst:126
+msgid ""
+"When ``except`` is ``null``, the provisioner runs. When it contains source"
+" names, those sources are excluded."
+msgstr ""
+"عندما يكون \"except\" يساوي \"null\"، يقوم المزود بالتشغيل. وعندما يحتوي "
+"على أسماء مصادر، يتم استبعاد تلك المصادر."
+
+#: ../../source/templates/packer-builder.rst:131
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/templates/packer-builder.rst:133
+msgid ":doc:`packer-sources` -- source block configuration"
+msgstr ":doc:`packer-sources` -- تكوين كتلة المصدر"
+
+#: ../../source/templates/packer-builder.rst:134
+msgid ":doc:`packer-variables` -- variable declarations"
+msgstr ":doc:`packer-variables` -- إعلانات المتغيرات"
+
+#: ../../source/templates/packer-builder.rst:135
+msgid ":doc:`/scripts/overview` -- script execution details"
+msgstr ":doc:`/scripts/overview` -- تفاصيل تنفيذ السكريبت"
+
+#: ../../source/templates/packer-builder.rst:136
+msgid ":doc:`vagrantfile` -- Vagrantfile template with VDI trigger"
+msgstr ":doc:`vagrantfile` -- قالب Vagrantfile مع مُحفِّز VDI"

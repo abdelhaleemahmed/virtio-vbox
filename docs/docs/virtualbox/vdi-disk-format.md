@@ -28,86 +28,30 @@ vagrant halt
 VBoxManage modifyhd --compact /path/to/disk.vdi
 ```
 
-## What changed in bento
+## How the boxes get a VDI
 
-The bento build pipeline now uses VDI for all VirtualBox boxes by default:
+> This page is from the earlier Docusaurus draft. The maintained documentation is the
+> Sphinx site built from `docs/source/`
+> (https://abdelhaleemahmed.github.io/virtio-vbox/).
 
-1. **`pkr-variables.pkr.hcl`** — new variable:
+The `.box` file always contains a **VMDK** disk, never a VDI:
 
-   ```hcl
-   variable "vbox_disk_format" {
-     type    = string
-     default = "VDI"
-     description = "VirtualBox disk format. VDI enables shrink/compact to reclaim space."
-   }
-   ```
+- `VBoxManage export` (used by the Packer `vagrant` post-processor) always writes VMDK.
+- VirtualBox's OVF importer accepts only VMDK and RAW disks. An OVF that references a VDI
+  fails to import with
+  `VBoxManage: error: Unsupported format for virtual disk image box-disk001.vdi in OVF: "http://www.virtualbox.org/VirtualBox/ExtPack/VDI"`.
 
-2. **`pkr-sources.pkr.hcl`** — wired into the `virtualbox-iso` source block:
+An earlier approach repacked the finished `.box` with a VDI
+(`scripts/virtualbox/convert_box_to_vdi.sh`); it was dropped because such a box cannot be
+imported. Instead, the Vagrantfile embedded in each Linux box
+(`packer_templates/vagrantfile-linux-virtualbox.template`) converts the VMDK to VDI on the
+first `vagrant up` with `VBoxManage clonemedium`, then attaches the VDI with
+`--discard on --nonrotational on`.
 
-   ```hcl
-   source "virtualbox-iso" "vm" {
-     disk_format = var.vbox_disk_format
-     # ...
-   }
-   ```
-
-3. **`pkr-builder.pkr.hcl`** — sequential post-processors chain:
-
-   ```hcl
-   post-processors {
-     post-processor "vagrant" {
-       # produces .box with VMDK (OVF export always uses VMDK)
-       output = "builds/build_complete/${var.os_name}-...virtualbox.box"
-       except = ["utm-iso.vm"]
-     }
-     post-processor "shell-local" {
-       # converts VMDK → VDI inside the .box
-       only   = ["virtualbox-iso.vm"]
-       script = "${path.root}/scripts/virtualbox/convert_box_to_vdi.sh"
-       environment_vars = [
-         "BOX_PATH=builds/build_complete/${var.os_name}-...virtualbox.box",
-         "DISK_FORMAT=${var.vbox_disk_format}",
-       ]
-     }
-   }
-   ```
-
-4. **`scripts/virtualbox/convert_box_to_vdi.sh`** — the conversion script that:
-   - Extracts the `.box` (which is a tar archive)
-   - Converts the `.vmdk` to `.vdi` using `VBoxManage clonehd`
-   - Patches the `.ovf` XML to reference the `.vdi`
-   - Rebuilds the `.mf` SHA256 manifest
-   - Repacks the `.box`
-
-## Why the extra step?
-
-VirtualBox's `VBoxManage export` (called internally by the Packer vagrant
-post-processor) **always converts VDI → VMDK** because VMDK is the OVF
-standard disk format required for `.ovf`/`.ova` files. There is no flag to
-prevent this conversion. The shell-local step runs after `vagrant` to undo
-the conversion inside the finished `.box`.
-
-## Requirements for the build machine
-
-`VBoxManage` must be available — it ships with VirtualBox, which is already
-required to run the `virtualbox-iso` Packer builder.
-
-## Opting back to VMDK
-
-Set `vbox_disk_format` to `VMDK` to skip conversion:
-
-```bash
-packer build \
-  -var="vbox_disk_format=VMDK" \
-  -var-file="os_pkrvars/ubuntu/ubuntu-24.04-x86_64.pkrvars.hcl" \
-  packer_templates/
-```
-
-Or in a `.pkrvars.hcl` override file:
-
-```hcl
-vbox_disk_format = "VMDK"
-```
+The `vbox_disk_format` variable in `pkr-variables.pkr.hcl` is not wired into the
+`virtualbox-iso` source. The official VirtualBox plugin always creates the build disk as
+VDI; the fork `github.com/abdelhaleemahmed/virtualbox` (v1.2.1) adds a `disk_format`
+option for the build disk only — the export is still VMDK.
 
 ## Compacting a VDI box in practice
 

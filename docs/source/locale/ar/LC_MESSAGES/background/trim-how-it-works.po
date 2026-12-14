@@ -1,0 +1,446 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-09 00:14+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: ../../source/background/trim-how-it-works.rst:2
+msgid "How TRIM Works"
+msgstr "كيف يعمل TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:4
+msgid ""
+"This page provides a deep technical explanation of the TRIM protocol and "
+"how it flows from the guest filesystem through VirtualBox to the host "
+"disk."
+msgstr ""
+"هذه الصفحة تقدم شرحًا تقنيًا عميقًا لبروتوكول TRIM وكيفية تدفقه من نظام "
+"ملفات الضيف عبر VirtualBox إلى قرص المضيف."
+
+#: ../../source/background/trim-how-it-works.rst:9
+msgid "The problem TRIM solves"
+msgstr "المشكلة التي يحلّها TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:11
+msgid ""
+"When a filesystem deletes a file, it only removes the directory entry and "
+"marks the blocks as free in its internal metadata. The blocks themselves "
+"are not zeroed or released. The storage device (physical SSD or virtual "
+"disk) has no way to know that those blocks are now available."
+msgstr ""
+"عند حذف نظام الملفات ملفًا، فإنه يزيل فقط إدخال الدليل ويحدد الكتل كأحرة "
+"في بياناته الداخلية. لا يتم مسح أو تحرير الكتل نفسها. لا يمكن لجهاز "
+"التخزين (SSD الفعلي أو القرص الافتراضي) معرفة أن هذه الكتل متاحة الآن."
+
+#: ../../source/background/trim-how-it-works.rst:16
+msgid ""
+"On a physical SSD, this means the drive controller cannot erase those "
+"blocks proactively, which leads to write amplification and performance "
+"degradation over time."
+msgstr ""
+"على وحدة تخزين الحالة الصلبة الفعلية، يعني ذلك أن وحدة التحكم في القرص لا "
+"يمكنها مسح تلك الكتل بشكل استباقي، مما يؤدي إلى تضخيم الكتابة وتدهور "
+"الأداء مع مرور الوقت."
+
+#: ../../source/background/trim-how-it-works.rst:19
+msgid ""
+"On a virtual disk, this means the virtual disk file never shrinks, even as"
+" the guest deletes files. The host has no way to distinguish \"free blocks"
+" inside the guest\" from \"data blocks\" because they all look like data "
+"from the outside."
+msgstr ""
+"على القرص الافتراضي، يعني ذلك أن ملف القرص الافتراضي لا يتقلص أبدًا، حتى "
+"عندما يحذف الضيف الملفات. ليس لدى المضيف طريقة للتمييز بين \"كتل حرة داخل "
+"الضيف\" و \"كتل بيانات\" لأنهما جميعًا يظهران كبيانات من الخارج."
+
+#: ../../source/background/trim-how-it-works.rst:25
+msgid "TRIM/UNMAP/DISCARD: the same concept"
+msgstr "TRIM/UNMAP/DISCARD: نفس المفهوم"
+
+#: ../../source/background/trim-how-it-works.rst:27
+msgid "Different layers use different names for the same operation:"
+msgstr "يستخدم الطبقات المختلفة أسماء مختلفة لنفس العملية:"
+
+#: ../../source/background/trim-how-it-works.rst:33
+msgid "Layer"
+msgstr "طبقة"
+
+#: ../../source/background/trim-how-it-works.rst:34
+msgid "Name"
+msgstr "الاسم"
+
+#: ../../source/background/trim-how-it-works.rst:35
+msgid "Description"
+msgstr "الوصف"
+
+#: ../../source/background/trim-how-it-works.rst:36
+msgid "ATA (SATA)"
+msgstr "ATA (SATA)"
+
+#: ../../source/background/trim-how-it-works.rst:37
+msgid "TRIM (DATA SET MANAGEMENT)"
+msgstr "TRIM (إدارة مجموعات البيانات)"
+
+#: ../../source/background/trim-how-it-works.rst:38
+msgid "ATA command to tell the drive which LBAs are no longer in use"
+msgstr "أمر ATA لإخبار القرص بأي وحدات منطقية لم تعد قيد الاستخدام"
+
+#: ../../source/background/trim-how-it-works.rst:39
+msgid "SCSI"
+msgstr "SCSI"
+
+#: ../../source/background/trim-how-it-works.rst:40
+msgid "UNMAP"
+msgstr "إلغاء تعيين"
+
+#: ../../source/background/trim-how-it-works.rst:41
+msgid "SCSI command equivalent of TRIM"
+msgstr "الأمر SCSI المكافئ لأمر TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:42
+msgid "NVMe"
+msgstr "NVMe"
+
+#: ../../source/background/trim-how-it-works.rst:43
+msgid "Deallocate (Dataset Management)"
+msgstr "إلغاء تخصيص (إدارة البيانات)"
+
+#: ../../source/background/trim-how-it-works.rst:44
+msgid "NVMe equivalent of TRIM"
+msgstr "المكافئ NVMe لـ TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:45
+msgid "Linux kernel"
+msgstr "نواة لينكس"
+
+#: ../../source/background/trim-how-it-works.rst:46
+msgid "discard"
+msgstr "تجاهل الكتل"
+
+#: ../../source/background/trim-how-it-works.rst:47
+msgid "Generic term used in the block layer"
+msgstr "مصطلح عام يستخدم في طبقة الكتلة"
+
+#: ../../source/background/trim-how-it-works.rst:48
+msgid "Filesystem"
+msgstr "نظام الملفات"
+
+#: ../../source/background/trim-how-it-works.rst:49
+msgid "fstrim / discard mount option"
+msgstr "fstrim / تجاهل خيار التثبيت"
+
+#: ../../source/background/trim-how-it-works.rst:50
+msgid "Userspace interface to issue TRIM commands"
+msgstr "واجهة المستخدم لإصدار أوامر TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:51
+msgid "VirtualBox"
+msgstr "VirtualBox"
+
+#: ../../source/background/trim-how-it-works.rst:52
+msgid "discard (storageattach flag)"
+msgstr "تجاهل الكتل (علامة storageattach)"
+
+#: ../../source/background/trim-how-it-works.rst:53
+msgid "Passes TRIM/UNMAP from guest to host"
+msgstr "إرسال أوامر TRIM/UNMAP من الضيف إلى المضيف"
+
+#: ../../source/background/trim-how-it-works.rst:55
+msgid ""
+"In the context of VirtualBox with VirtIO storage, the guest kernel sends "
+"**SCSI UNMAP** commands, which VirtualBox translates to host-level "
+"operations on the VDI file."
+msgstr ""
+"في سياق استخدام VirtualBox مع تخزين VirtIO، يرسل نواة الضيف أوامر **SCSI "
+"UNMAP**، والتي يقوم VirtualBox بترجمتها إلى عمليات على مستوى المضيف في ملف"
+" VDI."
+
+#: ../../source/background/trim-how-it-works.rst:60
+msgid "The full TRIM flow in this project"
+msgstr "تدفق TRIM الكامل في هذا المشروع"
+
+#: ../../source/background/trim-how-it-works.rst:87
+msgid "Step 1: fstrim"
+msgstr "الخطوة 1: fstrim"
+
+#: ../../source/background/trim-how-it-works.rst:89
+msgid ""
+"``fstrim`` is a userspace utility that walks the filesystem's free space "
+"bitmap and issues ``ioctl(FITRIM)`` to the block device for each free "
+"region."
+msgstr ""
+"\"fstrim\" هو أداة تعمل في مساحة المستخدم تقوم بالتنقل عبر خريطة المساحة "
+"الحرة لنظام الملفات وتصدر الأمر `ioctl(FITRIM)` إلى جهاز الكتلة لكل منطقة "
+"خالية."
+
+#: ../../source/background/trim-how-it-works.rst:97
+msgid ""
+"The ``-v`` flag shows how many bytes were trimmed. The kernel aggregates "
+"small free regions into larger TRIM commands (minimum 512 bytes by "
+"default)."
+msgstr ""
+"يعرض الخيار ``-v`` عدد البايتات التي جرى تقليمها. تجمع النواة المناطق "
+"الحرة الصغيرة في أوامر TRIM أكبر (بحد أدنى 512 بايت افتراضيًا)."
+
+#: ../../source/background/trim-how-it-works.rst:100
+msgid "The ``fstrim.timer`` systemd timer runs this weekly:"
+msgstr "يقوم مؤقت النظامd \"fstrim.timer\" بتشغيل هذا النص الأسبوعي:"
+
+#: ../../source/background/trim-how-it-works.rst:106
+msgid "This is preferable to the ``discard`` mount option because:"
+msgstr "هذا أفضل من خيار التركيب \"تجاهل الكتل\" لأن:"
+
+#: ../../source/background/trim-how-it-works.rst:108
+msgid "Batched TRIM is more efficient (fewer I/O operations)"
+msgstr "TRIM المُجمَّع على دفعات أكثر كفاءة (عمليات إدخال/إخراج أقل)"
+
+#: ../../source/background/trim-how-it-works.rst:109
+msgid "No latency penalty on individual file deletions"
+msgstr "لا يوجد عقوبة تأخير على حذف الملفات الفردية"
+
+#: ../../source/background/trim-how-it-works.rst:110
+msgid "Works with all filesystem types"
+msgstr "يعمل مع جميع أنواع أنظمة الملفات"
+
+#: ../../source/background/trim-how-it-works.rst:114
+msgid "Step 2-3: Kernel block layer"
+msgstr "الخطوة 2-3: طبقة كتلة النواة"
+
+#: ../../source/background/trim-how-it-works.rst:116
+msgid ""
+"The kernel converts the ``FITRIM`` ioctl into block-level discard "
+"requests. For VirtIO devices (``/dev/vda``), these become SCSI UNMAP "
+"commands sent through the VirtIO SCSI transport."
+msgstr ""
+"يقوم النواة بتحويل الأمر ``FITRIM`` إلى طلبات تجاهل الكتل على مستوى "
+"الكتلة. بالنسبة لأجهزة VirtIO (``/dev/vda``)، تصبح هذه الأوامر أوامر SCSI "
+"UNMAP تُرسل عبر نقل VirtIO SCSI."
+
+#: ../../source/background/trim-how-it-works.rst:120
+msgid ""
+"The ``--nonrotational on`` flag (set during VDI attachment) tells the "
+"kernel this device supports discard operations. You can verify:"
+msgstr ""
+"يُخبر الخيار ``--nonrotational on`` (الذي يُضبط عند إرفاق VDI) النواةَ بأن"
+" هذا الجهاز يدعم عمليات الإهمال (discard). يمكنك التحقق من ذلك:"
+
+#: ../../source/background/trim-how-it-works.rst:134
+msgid "Step 4-5: VirtualBox processing"
+msgstr "الخطوة 4-5: معالجة VirtualBox"
+
+#: ../../source/background/trim-how-it-works.rst:136
+msgid ""
+"When VirtualBox receives an UNMAP command on a VDI with ``--discard on``:"
+msgstr ""
+"عندما يتلقى VirtualBox أمرًا لإلغاء تعيين UNMAP على VDI مع ``--discard "
+"on``:"
+
+#: ../../source/background/trim-how-it-works.rst:138
+msgid "It identifies which VDI blocks correspond to the UNMAP range."
+msgstr "يحدد أي كتل VDI تتوافق مع نطاق UNMAP."
+
+#: ../../source/background/trim-how-it-works.rst:139
+msgid ""
+"It marks those blocks as \"not allocated\" in the VDI Block Allocation "
+"Table (BAT)."
+msgstr "يضع علامة على تلك الكتل كـ \"غير مخصصة\" في جدول تخصيص كتل VDI."
+
+#: ../../source/background/trim-how-it-works.rst:140
+msgid ""
+"The BAT is a simple array mapping guest block numbers to host file "
+"offsets."
+msgstr ""
+"البات هو مصفوفة بسيطة تقوم بتعيين أرقام كتل الضيوف إلى إزاحات ملفات "
+"المضيف."
+
+#: ../../source/background/trim-how-it-works.rst:141
+msgid ""
+"Marking a block as unallocated means it will read as zeros and does not "
+"consume space."
+msgstr ""
+"وضع علامة على الكتلة كمحررة يعني أنها ستقرأ كأصفار ولا تستهلك مساحة."
+
+#: ../../source/background/trim-how-it-works.rst:145
+msgid "Step 6: Host filesystem behavior"
+msgstr "الخطوة 6: سلوك نظام الملفات الخاص بالمضيف"
+
+#: ../../source/background/trim-how-it-works.rst:147
+msgid "How the host reclaims space depends on the host filesystem:"
+msgstr "كيف يستعيد المضيف المساحة يعتمد على نظام ملفات المضيف:"
+
+#: ../../source/background/trim-how-it-works.rst:149
+msgid ""
+"**NTFS (Windows)**: VirtualBox uses ``SetFileInformationByHandle`` with "
+"``FileDispositionInfo`` to deallocate regions. NTFS handles this "
+"efficiently."
+msgstr ""
+"**NTFS (Windows)**: يستخدم VirtualBox الأمر \"SetFileInformationByHandle\""
+" مع \"FileDispositionInfo\" لتحرير المناطق. يتعامل نظام الملفات NTFS "
+"بكفاءة مع هذا الإجراء."
+
+#: ../../source/background/trim-how-it-works.rst:151
+msgid ""
+"**ext4 (Linux)**: VirtualBox uses ``fallocate(FALLOC_FL_PUNCH_HOLE)`` to "
+"create sparse regions in the VDI file."
+msgstr ""
+"ext4 (لينكس): يستخدم VirtualBox الأمر ``fallocate(FALLOC_FL_PUNCH_HOLE)`` "
+"لإنشاء مناطق متفرقة في ملف VDI."
+
+#: ../../source/background/trim-how-it-works.rst:153
+msgid ""
+"**APFS (macOS)**: similar to ext4, uses ``fcntl(F_PUNCHHOLE)`` for sparse "
+"file support."
+msgstr ""
+"APFS (ماك أو إس): مشابه لـ ext4، يستخدم fcntl(F_PUNCHHOLE) لدعم الملفات "
+"المتفرقة."
+
+#: ../../source/background/trim-how-it-works.rst:155
+msgid ""
+"You can observe the effect by checking the VDI file size versus its "
+"apparent size:"
+msgstr ""
+"يمكنك ملاحظة التأثير عن طريق التحقق من حجم ملف VDI مقابل حجمه الظاهري:"
+
+#: ../../source/background/trim-how-it-works.rst:165
+msgid "Why discard only works with VDI"
+msgstr "لماذا يعمل التخلص فقط مع VDI"
+
+#: ../../source/background/trim-how-it-works.rst:167
+msgid ""
+"VirtualBox's VMDK implementation does not support the discard operation "
+"because:"
+msgstr "لا يدعم تنفيذ VMDK الخاص بـ VirtualBox عملية الإلغاء لأن:"
+
+#: ../../source/background/trim-how-it-works.rst:169
+msgid ""
+"**VMDK block allocation is different**: VMDK uses a grain-based allocation"
+" scheme (typically 64 KB grains) with a different metadata structure. "
+"VirtualBox's VMDK code does not implement grain deallocation."
+msgstr ""
+"**تخصيص كتل VMDK مختلف**: يستخدم VMDK مخطط تخصيص قائم على الحبوب (عادةً 64"
+" كيلوبايت من الحبوب) مع هيكل بيانات مختلف. لا يقوم كود VMDK في VirtualBox "
+"بتنفيذ إلغاء التخصيص للحبوب."
+
+#: ../../source/background/trim-how-it-works.rst:172
+msgid ""
+"**OVF compatibility concern**: modifying the VMDK structure at runtime "
+"could break OVF export compatibility."
+msgstr ""
+"**قلق بشأن توافق OVF**: تعديل هيكل VMDK أثناء التشغيل قد يكسر توافق تصدير "
+"OVF."
+
+#: ../../source/background/trim-how-it-works.rst:174
+msgid ""
+"**VDI is native**: since VDI is VirtualBox's own format, the developers "
+"implemented discard support for VDI first (and only)."
+msgstr ""
+"VDI هو أصلي: بما أن VDI هو تنسيق VirtualBox الخاص، قام المطورون بتنفيذ دعم"
+" التخلص من VDI أولاً (وحدهم)."
+
+#: ../../source/background/trim-how-it-works.rst:177
+msgid ""
+"This is the fundamental reason why this project converts from VMDK to VDI."
+msgstr ""
+"هذا هو السبب الأساسي لماذا يقوم هذا المشروع بالتحويل من VMDK إلى VDI."
+
+#: ../../source/background/trim-how-it-works.rst:181
+msgid "Performance characteristics"
+msgstr "خصائص الأداء"
+
+#: ../../source/background/trim-how-it-works.rst:187
+msgid "Operation"
+msgstr "العملية"
+
+#: ../../source/background/trim-how-it-works.rst:188
+msgid "With TRIM"
+msgstr "مع TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:189
+msgid "Without TRIM"
+msgstr "بدون TRIM"
+
+#: ../../source/background/trim-how-it-works.rst:190
+msgid "fstrim runtime"
+msgstr "fstrim وقت التشغيل"
+
+#: ../../source/background/trim-how-it-works.rst:191
+msgid "1-5 seconds"
+msgstr "1-5 ثوانٍ"
+
+#: ../../source/background/trim-how-it-works.rst:192
+msgid "N/A (not run)"
+msgstr "غير متاح (لم يُشغَّل)"
+
+#: ../../source/background/trim-how-it-works.rst:193
+msgid "VDI size after 1 GB file delete"
+msgstr "حجم VDI بعد حذف ملف بحجم 1 جيجابايت"
+
+#: ../../source/background/trim-how-it-works.rst:194
+msgid "Returns to ~original"
+msgstr "يعود إلى الأصل"
+
+#: ../../source/background/trim-how-it-works.rst:195
+msgid "Stays 1 GB larger"
+msgstr "يبقى أكبر بمقدار 1 جيجابايت"
+
+#: ../../source/background/trim-how-it-works.rst:196
+msgid "Weekly timer overhead"
+msgstr "مؤقت علوي أسبوعي"
+
+#: ../../source/background/trim-how-it-works.rst:197
+msgid "Negligible"
+msgstr "ضئيل"
+
+#: ../../source/background/trim-how-it-works.rst:198
+#: ../../source/background/trim-how-it-works.rst:200
+#: ../../source/background/trim-how-it-works.rst:201
+msgid "None"
+msgstr "لا يوجد نص للترجمة"
+
+#: ../../source/background/trim-how-it-works.rst:199
+msgid "VM boot time impact"
+msgstr "تأثير وقت تشغيل الجهاز الافتراضي"
+
+#: ../../source/background/trim-how-it-works.rst:202
+msgid "Host disk savings over 6 months"
+msgstr "توفير مساحة القرص على المضيف خلال 6 أشهر"
+
+#: ../../source/background/trim-how-it-works.rst:203
+msgid "10-40 GB typical"
+msgstr "10-40 جيجابايت نموذجي"
+
+#: ../../source/background/trim-how-it-works.rst:204
+msgid "0 GB (only grows)"
+msgstr "0 جيجابايت (فقط يتوسع)"
+
+#: ../../source/background/trim-how-it-works.rst:208
+msgid "Related pages"
+msgstr "الصفحات ذات الصلة"
+
+#: ../../source/background/trim-how-it-works.rst:210
+msgid ":doc:`/features/trim-discard` -- configuration guide"
+msgstr ":doc:`/features/trim-discard` -- دليل التكوين"
+
+#: ../../source/background/trim-how-it-works.rst:211
+msgid ":doc:`vdi-vs-vmdk` -- format comparison"
+msgstr ":doc:`vdi-vs-vmdk` -- مقارنة التنسيق"
+
+#: ../../source/background/trim-how-it-works.rst:212
+msgid ":doc:`/features/vdi-conversion` -- conversion trigger"
+msgstr ":doc:`/features/vdi-conversion` -- مُحفِّز التحويل"

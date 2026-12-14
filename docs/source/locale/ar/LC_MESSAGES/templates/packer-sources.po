@@ -1,0 +1,455 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Haleem
+# This file is distributed under the same license as the Bento Custom
+# Vagrant Boxes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Bento Custom Vagrant Boxes 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 00:15+0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: ar <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: 9ecf1bad95ed47a8a888f23fa1c03813 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:2
+#: images vdi virtualbox
+msgid "Packer Sources (pkr-sources.pkr.hcl)"
+msgstr "مصادر Packer (pkr-sources.pkr.hcl)"
+
+#: 1799b0cefaba45d78c564b866f61b2c3 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:4
+#: images vdi virtualbox
+msgid ""
+"The sources file defines how Packer creates VMs for each hypervisor. This "
+"page explains the VirtualBox source block in detail."
+msgstr ""
+"يحدد ملف المصادر كيفية إنشاء Packer للآلات الافتراضية لكل مشرف افتراضي. "
+"تشرح هذه الصفحة بالتفصيل كتلة مصدر VirtualBox."
+
+#: and e15ab3888aa74e0087f7398973b986c0
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:9
+#: images vdi virtualbox
+msgid "File overview"
+msgstr "نظرة عامة على الملف"
+
+#: and c9d2f20b0a45409ba47e2441137706b5
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:11
+#: images vdi virtualbox
+msgid "``pkr-sources.pkr.hcl`` contains:"
+msgstr "يحتوي ``pkr-sources.pkr.hcl`` على:"
+
+#: 8d8f0987d30c4a6cbee04a4ad49ece46 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:13
+#: images vdi virtualbox
+msgid "A ``data \"host-info\"`` block to detect the host OS."
+msgstr "كتلة \"بيانات host-info\" للكشف عن نظام التشغيل المضيف."
+
+#: and e59439af16a9488f80f58f2c807de0a0
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:14
+#: images vdi virtualbox
+msgid "A ``locals`` block with computed defaults for every hypervisor."
+msgstr "كتلة \"locals\" مع القيم الافتراضية المحسوبة لكل مشرف افتراضي."
+
+#: 20a3364b826e4db4b5d4addccd30f6d4 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:15
+#: images vdi virtualbox
+msgid ""
+"Source blocks for: ``hyperv-iso``, ``parallels-ipsw``, ``parallels-iso``, "
+"``qemu``, ``utm-iso``, ``virtualbox-iso``, ``virtualbox-ovf``, ``vmware-"
+"iso``."
+msgstr ""
+"كتل المصدر لـ: ``hyperv-iso`` ، ``parallels-ipsw`` ، ``parallels-iso`` ، "
+"``qemu`` ، ``utm-iso`` ، ``virtualbox-iso`` ، ``virtualbox-ovf`` ، "
+"``vmware-iso``."
+
+#: 4a291215cf8d44e68f575438f325ce7b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:18
+#: images vdi virtualbox
+msgid ""
+"We only use ``virtualbox-iso``, but the other source blocks are preserved "
+"for upstream compatibility."
+msgstr ""
+"نحن نستخدم فقط ``virtualbox-iso`` ، ولكن يتم الحفاظ على الكتل المصدر "
+"الأخرى من أجل التوافق مع المصب."
+
+#: 52f85655eaf14aca857eeb81ea619cff and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:21
+#: images vdi virtualbox
+msgid "Host info data source"
+msgstr "مصدر بيانات معلومات المضيف"
+
+#: 55cd2180f8004bc88b7fc8f96f26abd8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:28
+#: images vdi virtualbox
+msgid "VirtualBox locals"
+msgstr "المتغيرات المحلية لـ VirtualBox"
+
+#: 5953c8e88be04950804f3fab8a2b8003 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:30
+#: images vdi virtualbox
+msgid "The computed defaults for VirtualBox are in the ``locals`` block:"
+msgstr "القيم الافتراضية المحسوبة لـ VirtualBox موجودة في كتلة \"locals\":"
+
+#: 85088957038d42158c69b26836f60b71 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:32
+#: images vdi virtualbox
+msgid "VirtualBox local variables"
+msgstr "المتغيرات المحلية لـ VirtualBox"
+
+#: 7299885a15c54047b33d945386b458ec and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:37
+#: images vdi virtualbox
+msgid "Key values for Linux builds:"
+msgstr "القيم الأساسية لبناء نظام لينكس:"
+
+#: 17434962187c47338987ffe117ca6c79 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:39
+#: images vdi virtualbox
+msgid ""
+"``vbox_chipset``: ``\"ich9\"`` -- the ICH9 chipset provides modern "
+"AHCI/USB support"
+msgstr "vbox_chipset: \"ich9\" -- توفر شريحة ICH9 دعمًا حديثًا لـ AHCI/USB"
+
+#: ac462347c80c4c81bfbe2308ecbaa33f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:40
+#: images vdi virtualbox
+msgid ""
+"``vbox_gfx_controller``: ``\"vboxsvga\"`` -- VMSVGA-compatible graphics "
+"adapter"
+msgstr "\"متحكم vbox_gfx_controller\": \"vboxsvga\" -- محول رسومات متوافق مع VMSVGA"
+
+#: and cb673a154a2749ae82f110e21a93f7f6
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:41
+#: images vdi virtualbox
+msgid ""
+"``vbox_gfx_vram_size``: ``33`` MB -- sufficient for headless/console use"
+msgstr ""
+"vbox_gfx_vram_size: 33 ميجابايت -- كافية للاستخدام بدون واجهة رسومية/لوحة "
+"التحكم"
+
+#: 9e7f399a0b1e4ed9ba57b87b13806a43 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:42
+#: images vdi virtualbox
+msgid ""
+"``vbox_guest_additions_mode``: ``\"upload\"`` -- Packer uploads the GA ISO"
+" to the VM"
+msgstr ""
+"``vbox_guest_additions_mode``: ``\"upload\"`` -- يرفع Packer صورة ISO "
+"الخاصة بـ GA إلى الجهاز الافتراضي"
+
+#: 87df601bbfb542ef9361c366e1e59311 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:43
+#: images vdi virtualbox
+msgid ""
+"``vbox_hard_drive_interface``: ``\"virtio\"`` -- VirtIO for best disk "
+"performance"
+msgstr ""
+"``vbox_hard_drive_interface``: ``\"virtio\"`` -- VirtIO لأفضل أداء للقرص"
+
+#: and d363c42fd2c9481d9b5fe7010cc24687
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:44
+#: images vdi virtualbox
+msgid ""
+"``vbox_iso_interface``: ``\"virtio\"`` -- VirtIO for the install ISO as "
+"well"
+msgstr "vbox_iso_interface: \"virtio\" -- VirtIO لتثبيت الـ ISO أيضًا"
+
+#: 3502dd624dbf4c66adeba59d7d1e4736 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:48
+#: images vdi virtualbox
+msgid "VirtualBox source block"
+msgstr "كتلة مصدر VirtualBox"
+
+#: 4d42220ace364ca0be2247d315bc7437 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:50
+#: images vdi virtualbox
+msgid "virtualbox-iso source block"
+msgstr "كتلة المصدر لملف iso الخاص بـ virtualbox"
+
+#: 7f0a3d11ee784b39a5312f3b66822544 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:55
+#: images vdi virtualbox
+msgid "Key settings explained:"
+msgstr "إعدادات رئيسية موضحة:"
+
+#: 2f0e01178c01487cbea553ccaba451f8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:57
+#: images vdi virtualbox
+msgid "``chipset = local.vbox_chipset``"
+msgstr "chipset = local.vbox_chipset"
+
+#: 4cfab8ca083940bd9d75bd95eaaa36bd and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:58
+#: images vdi virtualbox
+msgid ""
+"ICH9 is the modern chipset option in VirtualBox. It provides native AHCI "
+"support and better USB controller emulation than the older PIIX3."
+msgstr ""
+"ICH9 هو خيار مجموعة الشرائح الحديثة في VirtualBox. يوفر دعمًا أصليًا لـ "
+"AHCI ومحاكاة محسنة لوحدة تحكم USB مقارنةً بـ PIIX3 الأقدم."
+
+#: and e0b8c71bfe5644e0a81303aa71a63501
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:61
+#: images vdi virtualbox
+msgid "``firmware = var.vbox_firmware``"
+msgstr "البرنامج الثابت = firmware.var.vbox_firmware"
+
+#: and e11be035a037405c8e6c7da9ffb377c5
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:62
+#: images vdi virtualbox
+msgid ""
+"Defaults to ``\"efi\"`` in the variable declaration, but our pkrvars file "
+"overrides this to ``\"bios\"`` for the single-partition layout."
+msgstr ""
+"الافتراضي هو \"efi\" في إعلان المتغير، ولكن ملف pkrvars الخاص بنا يتجاوز "
+"هذا إلى \"bios\" لتخطيط الجزء الواحد."
+
+#: and b2a86d4ecae74128aca0f3672e712dc1
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:65
+#: images vdi virtualbox
+msgid "``gfx_controller = local.vbox_gfx_controller``"
+msgstr "``gfx_controller = local.vbox_gfx_controller``"
+
+#: and df7ca6344642402fa22acb1b78510086
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:66
+#: images vdi virtualbox
+msgid ""
+"VMSVGA (reported as ``\"vboxsvga\"`` in VBoxManage) is the recommended "
+"graphics adapter for Linux guests. It provides the best driver support "
+"with Guest Additions."
+msgstr ""
+"المحول الرسومي الموصى به لضيوف لينكس هو VMSVGA (الذي يظهر كـ \"vboxsvga\" "
+"في VBoxManage). يوفر أفضل دعم للتعريف مع إضافات الضيف."
+
+#: 30e0fe75530a49d4b152884f1cee070f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:69
+#: images vdi virtualbox
+msgid "``hard_drive_interface = local.vbox_hard_drive_interface``"
+msgstr "``hard_drive_interface = local.vbox_hard_drive_interface``"
+
+#: 72c6a24773974f58bfdabf869d5cb222 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:70
+#: images vdi virtualbox
+msgid ""
+"VirtIO provides near-native I/O performance. The disk appears as "
+"``/dev/vda`` in the guest. SATA (``/dev/sda``) is the fallback for Windows"
+" guests."
+msgstr ""
+"يوفر VirtIO أداء إدخال وإخراج قريب من الأصلي. يظهر القرص كـ ``/dev/vda`` "
+"في الضيف. يعتبر SATA (``/dev/sda``) هو الاحتياطي لضيوف Windows."
+
+#: and c6e8589596114c35b533e6a6271b268f
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:73
+#: images vdi virtualbox
+msgid "``guest_additions_mode = local.vbox_guest_additions_mode``"
+msgstr "mode_additionات_الضيف = وضع_إضافة_الضيف_المحلي_vbox_guest_additions"
+
+#: 8527a4f2c83845998a5df6532980330b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:74
+#: images vdi virtualbox
+msgid ""
+"``\"upload\"`` means Packer downloads the GA ISO and uploads it via SCP. "
+"The ``guest_tools_virtualbox.sh`` script then mounts and installs it."
+msgstr ""
+"\"رفع\" يعني أن Packer يقوم بتنزيل ISO النسخة العامة ويرفعها عبر SCP. ثم "
+"يقوم نص البرنامج النصي ``guest_tools_virtualbox.sh`` بتركيبها وتثبيتها."
+
+#: 1a3b3ec2b1ac43059aceef33ae8a3fd8 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:77
+#: images vdi virtualbox
+msgid "``disk_size = local.disk_size``"
+msgstr "``disk_size = local.disk_size``"
+
+#: 3ad3aed3f4ff4668ad468b76e4e307f5 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:78
+#: images vdi virtualbox
+msgid "65536 MB (64 GB) for Linux, 131072 MB (128 GB) for Windows."
+msgstr ""
+"65536 ميجابايت (64 جيجابايت) لنظام لينكس، 131072 ميجابايت (128 جيجابايت) "
+"لنظام Windows."
+
+#: 5d38f97f92aa495b96c366f9615033f0 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:82
+#: images vdi virtualbox
+msgid "Common source settings"
+msgstr "إعدادات المصدر الشائعة"
+
+#: 4b518c19aa0c4e4f93de7891fd02d07b and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:84
+#: images vdi virtualbox
+msgid "These settings are shared across all hypervisors:"
+msgstr "هذه الإعدادات مشتركة بين جميع المشرفين الافتراضيين."
+
+#: 9aabe183753f43a8941b53451fc87166 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:86
+#: images vdi virtualbox
+msgid "Common local variables"
+msgstr "المتغيرات المحلية الشائعة"
+
+#: 6a97df108b4447eeb0bb996cade2bfec and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:91
+#: images vdi virtualbox
+msgid "``communicator``: ``\"ssh\"`` for Linux, ``\"winrm\"`` for Windows"
+msgstr "``communicator``: ``\"ssh\"`` لنظام Linux، و ``\"winrm\"`` لنظام Windows"
+
+#: 2c3fb920723741cebead43d18a5c476c and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:92
+#: images vdi virtualbox
+msgid "``disk_size``: 65536 for Linux, 131072 for Windows"
+msgstr "``disk_size``: 65536 لنظام Linux، و131072 لنظام Windows"
+
+#: and f66c1c5b12244165a26736b604ada3e2
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:93
+#: images vdi virtualbox
+msgid "``memory``: 3072 for Linux, 4096 for Windows"
+msgstr "``memory``: 3072 لـ Linux، و4096 لـ Windows"
+
+#: 4d12283f3dec41e5abd0121e60a8af7a and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:94
+#: images vdi virtualbox
+msgid "``shutdown_command``: ``echo 'vagrant' | sudo -S /sbin/halt -h -p``"
+msgstr "``shutdown_command``: ``echo 'vagrant' | sudo -S /sbin/halt -h -p``"
+
+#: and bcf883cbcc554907b1ea2ad1cbd83ff7
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:95
+#: images vdi virtualbox
+#, python-brace-format
+msgid "``vm_name``: ``{os_name}-{os_version}-amd64``"
+msgstr "``vm_name``: ``{os_name}-{os_version}-amd64``"
+
+#: 269adbaf79af4207879f5e921047faab and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:99
+#: images vdi virtualbox
+msgid "VBoxManage commands"
+msgstr "تعليمات الأوامر VBoxManage"
+
+#: 8ba94a8c4e6e43ed965ef02e69c2eebd and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:101
+#: images vdi virtualbox
+msgid ""
+"The ``vboxmanage`` local defines extra VBoxManage commands run after VM "
+"creation:"
+msgstr ""
+"يعرّف المتغير المحلي ``vboxmanage`` أوامر VBoxManage إضافية تُشغَّل بعد "
+"إنشاء الجهاز الافتراضي:"
+
+#: 8824b1bafa094992b7ddfe1e037dc5c9 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:113
+#: images vdi virtualbox
+msgid "These commands:"
+msgstr "هذه الأوامر:"
+
+#: 3e1ed59bc9da40139e4d4e23dc0efad2 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:115
+#: images vdi virtualbox
+msgid "Disable audio (unnecessary for headless VMs)"
+msgstr "تعطيل الصوت (غير ضروري للفيديوهات الافتراضية بدون واجهة رسومية)"
+
+#: 8c198f2c1ce44839ae3743e645a5bd04 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:116
+#: images vdi virtualbox
+msgid ""
+"Enable NAT localhost reachable (allows the guest to reach host services)"
+msgstr ""
+"تمكين الوصول إلى خدمات المضيف المحلي لـ NAT (يسمح للضيف بالوصول إلى خدمات "
+"المضيف)"
+
+#: and be8e6b4636354ddd9779cd1dabc8bab9
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:117
+#: images vdi virtualbox
+msgid "Ensure the network cable is connected"
+msgstr "تأكد من توصيل كابل الشبكة"
+
+#: 8661b5d40d0145cdb38884ce5805181c and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:118
+#: images vdi virtualbox
+msgid "Enable USB 3.0 (xHCI) controller"
+msgstr "تمكين المتحكم xHCI USB 3.0"
+
+#: 6e0855ad660f4788b21c825b278e3f38 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:119
+#: images vdi virtualbox
+msgid "Set USB mouse and keyboard (better than PS/2 for modern guests)"
+msgstr ""
+"ضبط الفأرة ولوحة المفاتيح عبر منفذ USB (أفضل من منفذ PS/2 للضيوف الحديثين)"
+
+#: 7f0e381ed4004f639bdeaef3d2424594 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:120
+#: images vdi virtualbox
+msgid "Remove the IDE controller (we use VirtIO for everything)"
+msgstr "إزالة المتحكم IDE (نستخدم VirtIO لكل شيء)"
+
+#: 0492021cf753446ca21fd5f7fe10ca3c and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:124
+#: images vdi virtualbox
+msgid "How pkrvars override defaults"
+msgstr "كيف تتغلب pkrvars على القيم الافتراضية"
+
+#: 05e5f3da19164eae9858b90a7cdd2781 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:126
+#: images vdi virtualbox
+msgid ""
+"A pkrvars file can override any of these defaults. For example, the Ubuntu"
+" 20.04 file switches the firmware to BIOS because its boot command drives "
+"the isolinux menu:"
+msgstr ""
+"يمكن لملف pkrvars تجاوز أي من هذه القيم الافتراضية. فعلى سبيل المثال، "
+"يحوّل ملف Ubuntu 20.04 البرنامج الثابت إلى BIOS لأن أمر الإقلاع الخاص به "
+"يتحكم في قائمة isolinux:"
+
+#: 341c981d6ea24ab79951b7de41162894 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:134
+#: images vdi virtualbox
+msgid ""
+"The Rocky Linux pkrvars files keep the defaults (EFI, 3072 MB). The "
+"VirtualBox source is selected on the command line with "
+"``-only=\"virtualbox-iso.vm\"`` or ``-var "
+"'sources_enabled=[\"source.virtualbox-iso.vm\"]'``."
+msgstr ""
+"تُبقي ملفات pkrvars الخاصة بـ Rocky Linux القيم الافتراضية (EFI، 3072 MB)."
+" ويُختار مصدر VirtualBox من سطر الأوامر باستخدام ``-only=\"virtualbox-"
+"iso.vm\"`` أو ``-var 'sources_enabled=[\"source.virtualbox-iso.vm\"]'``."
+
+#: and ba363e259af145eda0b5c1100a448ca3
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:138
+#: images vdi virtualbox
+msgid ""
+"The override chain is: variable default -> pkrvars file -> command-line "
+"``-var`` flag."
+msgstr ""
+"سلسلة تجاوز القيمة هي: قيمة المتغير الافتراضية -> ملف pkrvars -> علم سطر "
+"الأوامر ``-var``."
+
+#: 330931b6fe6c47538277dd5e981c6564 and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:142
+#: images vdi virtualbox
+msgid "Related pages"
+msgstr "صفحات ذات صلة"
+
+#: and cefed11fca5249e3b7651ae7ac774804
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:144
+#: images vdi virtualbox
+msgid ":doc:`packer-variables` -- all variable declarations"
+msgstr ":doc:`packer-variables` -- جميع إعلانات المتغيرات"
+
+#: a1ffffcc1ddc45b4b934a386e345750f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:145
+#: images vdi virtualbox
+msgid ":doc:`packer-builder` -- build pipeline"
+msgstr ":doc:`packer-builder` -- بناء خط الأنابيب"
+
+#: 00884a192b974e3d8f9e7658c61f838f and
+#: guides/Packer_folder/bento-main/docs/source/templates/packer-sources.rst:146
+#: images vdi virtualbox
+msgid ":doc:`packer-plugins` -- required plugins"
+msgstr ":doc:`packer-plugins` -- الإضافات المطلوبة"
