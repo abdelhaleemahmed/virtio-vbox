@@ -28,7 +28,8 @@ The simplest possible Vagrantfile. Boots a Rocky 9 box with default settings (3 
 
    Vagrant.configure("2") do |config|
      # Use the custom Rocky 9 box with VDI conversion trigger
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
 
      # Disable default synced folder (our box already does this,
      # but being explicit avoids surprises)
@@ -53,7 +54,8 @@ memory-intensive workloads or compiling software inside the VM.
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      config.vm.provider "virtualbox" do |vb|
@@ -92,7 +94,8 @@ balancer. All three can communicate with each other by hostname.
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -169,7 +172,8 @@ the host to reach the VM. Internal networks isolate VMs from the host.
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -227,7 +231,8 @@ port to a host port.
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -279,7 +284,8 @@ Inline Provisioner
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -311,7 +317,8 @@ External Script Provisioner
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -348,7 +355,8 @@ playbooks there. This avoids requiring Ansible on the host (useful on Windows).
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
 
      # Synced folder with rsync to upload the playbook into the VM
      config.vm.synced_folder ".", "/vagrant", type: "rsync",
@@ -416,7 +424,8 @@ Rsync (Recommended for Windows Hosts)
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
 
      # Disable default synced folder
      config.vm.synced_folder ".", "/vagrant", disabled: true
@@ -452,7 +461,8 @@ NFS (macOS and Linux Hosts)
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
 
      # Disable default synced folder
      config.vm.synced_folder ".", "/vagrant", disabled: true
@@ -488,7 +498,8 @@ isolated Docker environment without installing Docker directly on your host.
    # vi: set ft=ruby :
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
      config.vm.hostname = "docker-host"
 
@@ -627,7 +638,8 @@ A multi-node Kubernetes cluster with one control plane and two worker nodes. Use
    SHELL
 
    Vagrant.configure("2") do |config|
-     config.vm.box = "abdelhaleemahmed/rockylinux-9"
+     config.vm.box     = "virtio-vbox/rockylinux-9"
+     config.vm.box_url = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json"
      config.vm.synced_folder ".", "/vagrant", disabled: true
 
      if Vagrant.has_plugin?("vagrant-vbguest")
@@ -682,7 +694,7 @@ minutes for all pods to initialize.
 Tips for All Examples
 ---------------------
 
-- The examples use the published ``abdelhaleemahmed/rockylinux-9`` box. To use a box you
+- The examples use the published ``virtio-vbox/rockylinux-9`` box. To use a box you
   built yourself, replace it with the name shown by ``vagrant box list``.
 - First ``vagrant up`` takes extra time for the VMDK-to-VDI conversion trigger.
 - Run ``vagrant provision`` to re-run provisioners without rebuilding the VM.

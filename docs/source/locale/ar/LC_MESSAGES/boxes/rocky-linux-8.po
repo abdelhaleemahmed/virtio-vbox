@@ -32,13 +32,13 @@ msgstr "Rocky Linux 8"
 msgid ""
 "**Status**: Built and tested (v1.0.0) -- "
 "``rockylinux-8.10-x86_64.virtualbox.box`` (610 MB) via the native "
-"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/rockylinux-8``. "
+"``virtualbox-iso`` flow, published as ``virtio-vbox/rockylinux-8``. "
 "Kickstart aligned to Rocky 9/10 with two Rocky 8-only compatibility "
 "deviations (below)."
 msgstr ""
 "**الحالة**: مبني ومُختبَر (v1.0.0) -- "
 "``rockylinux-8.10-x86_64.virtualbox.box`` (610 MB) عبر مسار ``virtualbox-"
-"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/rockylinux-8``. ملف kickstart"
+"iso`` الأصلي، ومنشور باسم ``virtio-vbox/rockylinux-8``. ملف kickstart"
 " مُوائَم مع Rocky 9/10 مع انحرافين للتوافق خاصين بـ Rocky 8 (انظر أدناه)."
 
 #: 1600597dca1e43f297d7840b44b136ff and
@@ -50,8 +50,12 @@ msgstr "استخدام الصندوق المنشور"
 #: and ec2a6e09cf874b17a871593d7af469cb
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:13
 #: images vdi virtualbox
-msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
-msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على سجل HCP Vagrant Registry:"
+msgid ""
+"Version 1.0.0 of this box is published on the GitHub release, with a catalog"
+" file that Vagrant reads:"
+msgstr ""
+"الإصدار 1.0.0 من هذا الصندوق منشور على إصدار GitHub، مع ملف فهرس يقرؤه "
+"Vagrant:"
 
 #: 45ea82cc913f4a9ebb46d942822bfe05 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-8.rst:20

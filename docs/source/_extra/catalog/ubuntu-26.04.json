@@ -1,0 +1,20 @@
+{
+  "name": "virtio-vbox/ubuntu-26.04",
+  "description": "Ubuntu 26.04 x86_64 for VirtualBox: VirtIO, EFI, VDI with TRIM on first boot. https://abdelhaleemahmed.github.io/virtio-vbox/",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "active",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "url": "https://github.com/abdelhaleemahmed/virtio-vbox/releases/download/v1.0.0/ubuntu-26.04-x86_64.virtualbox.box",
+          "checksum_type": "sha256",
+          "checksum": "f329bf99e0ac323f25ea49cc6904f36aa0deeb4758abf01d396f3ba27f5321b7"
+        }
+      ]
+    }
+  ]
+}

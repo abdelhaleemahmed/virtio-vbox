@@ -385,19 +385,19 @@ msgstr "أنظمة التشغيل المدعومة"
 #: images vdi virtualbox
 msgid ""
 "Version 1.0.0 contains nine boxes, all built and tested. Five Linux boxes "
-"are published on the HCP Vagrant Registry (see :doc:`using-published-"
-"boxes`). Ubuntu 20.04 and 24.04 are not published in 1.0.0: they will be "
-"rebuilt with VirtIO storage (and a 64 GB disk for 20.04) and published in "
-"a later version. The Windows boxes are **not** published, because "
-"Microsoft's licence does not allow redistributing pre-built Windows "
+"are published on the v1.0.0 GitHub release (see "
+":doc:`using-published-boxes`). Ubuntu 20.04 and 24.04 are not published in "
+"1.0.0: they will be rebuilt with VirtIO storage (and a 64 GB disk for 20.04)"
+" and published in a later version. The Windows boxes are **not** published, "
+"because Microsoft's licence does not allow redistributing pre-built Windows "
 "images; build them yourself from the templates."
 msgstr ""
-"يحتوي الإصدار 1.0.0 على تسعة صناديق، جميعها مبنية ومختبرة. خمسة صناديق "
-"Linux منشورة على HCP Vagrant Registry (راجع :doc:`using-published-boxes`)."
-" أما Ubuntu 20.04 و 24.04 فغير منشورين في الإصدار 1.0.0: إذ سيُعاد بناؤهما"
-" بتخزين VirtIO (وبقرص 64 GB لـ 20.04) ثم يُنشران في إصدار لاحق. وصناديق "
-"Windows **غير** منشورة، لأن ترخيص Microsoft لا يسمح بإعادة توزيع صور "
-"Windows مبنية مسبقًا؛ ابنِها بنفسك من القوالب."
+"يحتوي الإصدار 1.0.0 على تسعة صناديق، جميعها مبنية ومختبرة. خمسة صناديق Linux"
+" منشورة على إصدار GitHub v1.0.0 (راجع :doc:`using-published-boxes`). أما "
+"Ubuntu 20.04 و 24.04 فغير منشورين في الإصدار 1.0.0: إذ سيُعاد بناؤهما بتخزين"
+" VirtIO (وبقرص 64 GB لـ 20.04) ثم يُنشران في إصدار لاحق. وصناديق Windows "
+"**غير** منشورة، لأن ترخيص Microsoft لا يسمح بإعادة توزيع صور Windows مبنية "
+"مسبقًا؛ ابنِها بنفسك من القوالب."
 
 #: 21d2f262f74749c7acea1cd8fc8f218a and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:100
@@ -456,8 +456,8 @@ msgstr "610 MB"
 #: 20401484de81472f86456f19fd58e6d1 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:107
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-8``"
-msgstr "``abdelhaleemahmed/rockylinux-8``"
+msgid "``virtio-vbox/rockylinux-8``"
+msgstr "``virtio-vbox/rockylinux-8``"
 
 #: and c96c16937d4941afb0cba653f2e17242
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:108
@@ -474,8 +474,8 @@ msgstr "447 MB"
 #: and f09e7f42170b49c0aab60f8ea4c93109
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:111
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-9``"
-msgstr "``abdelhaleemahmed/rockylinux-9``"
+msgid "``virtio-vbox/rockylinux-9``"
+msgstr "``virtio-vbox/rockylinux-9``"
 
 #: 01563f8ffb7547acbd9b2c25fe015d75 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:112
@@ -492,8 +492,8 @@ msgstr "464 MB"
 #: 8a40bce000504214b8b0b8a842e4cabf and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:115
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-10``"
-msgstr "``abdelhaleemahmed/rockylinux-10``"
+msgid "``virtio-vbox/rockylinux-10``"
+msgstr "``virtio-vbox/rockylinux-10``"
 
 #: 8a1400ac72aa4a779970aa2acd01bb78 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:116
@@ -541,8 +541,8 @@ msgstr "846 MB"
 #: 3657b0a2ba9349a687b59fb02764451d and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:127
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/ubuntu-26.04``"
-msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+msgid "``virtio-vbox/ubuntu-26.04``"
+msgstr "``virtio-vbox/ubuntu-26.04``"
 
 #: 0af9223e35724dec97af185ec4390ab9 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:128
@@ -559,8 +559,8 @@ msgstr "1.25 GB"
 #: and e46600cc306942a38cae8b32c85f7eb5
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:131
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/debian-13``"
-msgstr "``abdelhaleemahmed/debian-13``"
+msgid "``virtio-vbox/debian-13``"
+msgstr "``virtio-vbox/debian-13``"
 
 #: and e1808bd3e17d4c59b4d1860f4c209d44
 #: guides/Packer_folder/bento-main/docs/source/getting-started/overview.rst:132

@@ -1,7 +1,7 @@
 Rocky Linux 9
 =============
 
-**Status**: Built and tested (v1.0.0) -- published as ``abdelhaleemahmed/rockylinux-9``.
+**Status**: Built and tested (v1.0.0) -- published as ``virtio-vbox/rockylinux-9``.
 
 Rocky Linux 9 is the primary and first completed box in this project.
 
@@ -48,17 +48,19 @@ Specifications
    * - Box size
      - 447 MB
    * - Published as
-     - ``abdelhaleemahmed/rockylinux-9`` (version 1.0.0)
+     - ``virtio-vbox/rockylinux-9`` (version 1.0.0)
 
 
 Use the published box
 ---------------------
 
-Version 1.0.0 of this box is published on the HCP Vagrant Registry:
+Version 1.0.0 of this box is published on the GitHub release, with a catalog file that
+Vagrant reads:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/rockylinux-9
+   vagrant init virtio-vbox/rockylinux-9 \
+     https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json
    vagrant up --provider virtualbox
 
 See :doc:`/getting-started/using-published-boxes`.

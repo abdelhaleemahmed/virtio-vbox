@@ -30,15 +30,15 @@ msgstr "استخدام الصناديق المنشورة"
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:4
 #: images vdi virtualbox
 msgid ""
-"You do not have to build these Linux boxes yourself. Version 1.0.0 of five"
-" Linux boxes is published on the `HCP Vagrant Registry "
-"<https://portal.cloud.hashicorp.com/vagrant/discover>`_ under the "
-"``abdelhaleemahmed`` namespace, for the ``virtualbox`` provider."
+"You do not have to build these Linux boxes yourself. Version 1.0.0 of five "
+"Linux boxes is published as assets of the `v1.0.0 GitHub release "
+"<https://github.com/abdelhaleemahmed/virtio-vbox/releases/tag/v1.0.0>`_, for"
+" the ``virtualbox`` provider."
 msgstr ""
 "لا يلزمك بناء صناديق Linux هذه بنفسك. الإصدار 1.0.0 من خمسة صناديق Linux "
-"منشور على `HCP Vagrant Registry "
-"<https://portal.cloud.hashicorp.com/vagrant/discover>`_ تحت نطاق الأسماء "
-"``abdelhaleemahmed`` ، للمزوّد ``virtualbox``."
+"منشور كملفات مرفقة بـ `إصدار GitHub v1.0.0 "
+"<https://github.com/abdelhaleemahmed/virtio-vbox/releases/tag/v1.0.0>`_، "
+"للمزوّد ``virtualbox``."
 
 #: and bbd0040d7b12481fb0f20b9f8afa4d99
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:10
@@ -73,8 +73,8 @@ msgstr "الحجم"
 #: 8167057df7664a32bd661a5ee8924409 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:20
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-8``"
-msgstr "``abdelhaleemahmed/rockylinux-8``"
+msgid "``virtio-vbox/rockylinux-8``"
+msgstr "``virtio-vbox/rockylinux-8``"
 
 #: and b15c6151445b4ee8a2ff75278d2dde90
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:21
@@ -103,8 +103,8 @@ msgstr "610 MB"
 #: 1ca747ec77314455a96858f518cc6ce4 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:24
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-9``"
-msgstr "``abdelhaleemahmed/rockylinux-9``"
+msgid "``virtio-vbox/rockylinux-9``"
+msgstr "``virtio-vbox/rockylinux-9``"
 
 #: 0d8defb29cf34ca4b5f0a7b7ac263dfc and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:25
@@ -121,8 +121,8 @@ msgstr "447 MB"
 #: 9681f593dfa04de4b0a2b6ddfe15c29f and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:28
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-10``"
-msgstr "``abdelhaleemahmed/rockylinux-10``"
+msgid "``virtio-vbox/rockylinux-10``"
+msgstr "``virtio-vbox/rockylinux-10``"
 
 #: 2b6fba1a9a1b4f05890a480e4051abea and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:29
@@ -139,8 +139,8 @@ msgstr "464 MB"
 #: 6ad2d57c94f64d18ad71f642cd294739 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:32
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/ubuntu-26.04``"
-msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+msgid "``virtio-vbox/ubuntu-26.04``"
+msgstr "``virtio-vbox/ubuntu-26.04``"
 
 #: 51347dd12d87497a8f925471d213b357 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:33
@@ -157,8 +157,8 @@ msgstr "846 MB"
 #: 4b31b2a2903045f09c328b329cb4c7fe and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:36
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/debian-13``"
-msgstr "``abdelhaleemahmed/debian-13``"
+msgid "``virtio-vbox/debian-13``"
+msgstr "``virtio-vbox/debian-13``"
 
 #: and c6f4c585edcd4453a5c0cd755e061e22
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:37
@@ -249,13 +249,18 @@ msgstr "البدء السريع"
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:76
 #: images vdi virtualbox
 msgid ""
-"``vagrant up`` downloads the box from the registry the first time it is "
-"used and caches it under ``~/.vagrant.d/boxes``. Later projects that use "
-"the same box start from the cache."
+"``vagrant init`` with two arguments writes both ``config.vm.box`` and "
+"``config.vm.box_url`` into the new Vagrantfile. ``vagrant up`` reads the "
+"catalog, downloads the box from the GitHub release the first time it is "
+"used, checks its SHA256 checksum, and caches it under "
+"``~/.vagrant.d/boxes``. Later projects that use the same box start from the "
+"cache."
 msgstr ""
-"يُنزِّل ``vagrant up`` الصندوق من السجل عند استخدامه أول مرة ويخزّنه "
-"مؤقتًا تحت ``~/.vagrant.d/boxes``. وتبدأ المشاريع اللاحقة التي تستخدم "
-"الصندوق نفسه من النسخة المخزَّنة مؤقتًا."
+"يكتب ``vagrant init`` بوسيطين كلًّا من ``config.vm.box`` و "
+"``config.vm.box_url`` في ملف Vagrantfile الجديد. ويقرأ ``vagrant up`` "
+"الفهرس، ويُنزِّل الصندوق من إصدار GitHub عند استخدامه أول مرة، ويتحقق من "
+"مجموع التحقق SHA256 الخاص به، ويخزّنه مؤقتًا تحت ``~/.vagrant.d/boxes``. "
+"وتبدأ المشاريع اللاحقة التي تستخدم الصندوق نفسه من النسخة المخزَّنة مؤقتًا."
 
 #: a02423bca04f4b809502c7a11482a031 and
 #: guides/Packer_folder/bento-main/docs/source/getting-started/using-published-boxes.rst:79
@@ -423,3 +428,82 @@ msgid ""
 "boxes"
 msgstr ""
 ":doc:`/reference/comparison-matrix` -- مقارنة جنبًا إلى جنب بين الصناديق"
+
+#: using-published-boxes.rst
+msgid ""
+"Each box also has a small **catalog file** (Vagrant box metadata in JSON) on"
+" this site. The catalog lists every version of the box with its download URL"
+" and SHA256 checksum. When you point Vagrant at it with "
+"``config.vm.box_url``, Vagrant verifies the download and can tell you when a"
+" newer version is out, just as it did with a registry."
+msgstr ""
+"ولكل صندوق أيضًا **ملف فهرس** صغير (بيانات وصفية لصندوق Vagrant بصيغة JSON) "
+"على هذا الموقع. يسرد الفهرس كل إصدارات الصندوق مع رابط التنزيل ومجموع التحقق"
+" SHA256. وعندما توجّه Vagrant إليه عبر ``config.vm.box_url``، يتحقق Vagrant "
+"من الملف المُنزَّل ويمكنه إعلامك عند صدور إصدار أحدث، تمامًا كما كان يفعل مع"
+" السجل."
+
+#: using-published-boxes.rst
+msgid ""
+"Why not a Vagrant registry? HashiCorp stopped accepting new boxes on the HCP"
+" Vagrant Registry on October 1, 2026, and shuts the service down on December"
+" 31, 2026 (`announcement "
+"<https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol>`_). "
+"GitHub releases plus catalog files give the same result without depending on"
+" it."
+msgstr ""
+"لماذا لا نستخدم سجل Vagrant؟ توقفت HashiCorp عن قبول صناديق جديدة على HCP "
+"Vagrant Registry في 1 أكتوبر 2026، وتوقف الخدمة نهائيًا في 31 ديسمبر 2026 "
+"(`الإعلان "
+"<https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol>`_). وتعطي"
+" إصدارات GitHub مع ملفات الفهرس النتيجة نفسها دون الاعتماد على السجل."
+
+#: using-published-boxes.rst
+msgid "Catalog"
+msgstr "الفهرس"
+
+#: using-published-boxes.rst
+msgid ""
+"`rockylinux-8.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-8.json>`_"
+msgstr ""
+"`rockylinux-8.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-8.json>`_"
+
+#: using-published-boxes.rst
+msgid ""
+"`rockylinux-9.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json>`_"
+msgstr ""
+"`rockylinux-9.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json>`_"
+
+#: using-published-boxes.rst
+msgid ""
+"`rockylinux-10.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-10.json>`_"
+msgstr ""
+"`rockylinux-10.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-10.json>`_"
+
+#: using-published-boxes.rst
+msgid ""
+"`ubuntu-26.04.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json>`_"
+msgstr ""
+"`ubuntu-26.04.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json>`_"
+
+#: using-published-boxes.rst
+msgid ""
+"`debian-13.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/debian-13.json>`_"
+msgstr ""
+"`debian-13.json "
+"<https://abdelhaleemahmed.github.io/virtio-vbox/catalog/debian-13.json>`_"
+
+#: using-published-boxes.rst
+msgid ""
+"The box is added under the name in the catalog, "
+"``virtio-vbox/rockylinux-9``."
+msgstr "يُضاف الصندوق بالاسم الوارد في الفهرس، ``virtio-vbox/rockylinux-9``."

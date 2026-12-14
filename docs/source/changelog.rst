@@ -26,8 +26,8 @@ All nine boxes were built and tested:
 - Windows 10 Enterprise LTSC 2021 (6.4 GB)
 - Windows Server 2022 (6.1 GB)
 
-Five Linux boxes are published on the HCP Vagrant Registry as version 1.0.0
-under the ``abdelhaleemahmed`` namespace: ``rockylinux-8``, ``rockylinux-9``,
+Five Linux boxes are published as version 1.0.0 on the v1.0.0 GitHub release,
+with a Vagrant catalog file for each on the documentation site: ``rockylinux-8``, ``rockylinux-9``,
 ``rockylinux-10``, ``debian-13`` and ``ubuntu-26.04``. Ubuntu 20.04 and 24.04
 are built but not published in 1.0.0; they will be rebuilt with VirtIO
 storage (and a 64 GB disk for 20.04) and published in a later version. The

@@ -87,7 +87,7 @@ Supported operating systems
 ---------------------------
 
 Version 1.0.0 contains nine boxes, all built and tested. Five Linux boxes are published on
-the HCP Vagrant Registry (see :doc:`using-published-boxes`). Ubuntu 20.04 and 24.04 are not
+the v1.0.0 GitHub release (see :doc:`using-published-boxes`). Ubuntu 20.04 and 24.04 are not
 published in 1.0.0: they will be rebuilt with VirtIO storage (and a 64 GB disk for 20.04)
 and published in a later version. The Windows boxes are **not** published, because
 Microsoft's licence does not allow redistributing pre-built Windows images; build them
@@ -104,15 +104,15 @@ yourself from the templates.
    * - Rocky Linux 8.10
      - Built
      - 610 MB
-     - ``abdelhaleemahmed/rockylinux-8``
+     - ``virtio-vbox/rockylinux-8``
    * - Rocky Linux 9.8
      - Built
      - 447 MB
-     - ``abdelhaleemahmed/rockylinux-9``
+     - ``virtio-vbox/rockylinux-9``
    * - Rocky Linux 10.2
      - Built
      - 464 MB
-     - ``abdelhaleemahmed/rockylinux-10``
+     - ``virtio-vbox/rockylinux-10``
    * - Ubuntu 20.04 LTS
      - Built
      - 847 MB
@@ -124,11 +124,11 @@ yourself from the templates.
    * - Ubuntu 26.04 LTS
      - Built
      - 846 MB
-     - ``abdelhaleemahmed/ubuntu-26.04``
+     - ``virtio-vbox/ubuntu-26.04``
    * - Debian 13.5
      - Built
      - 1.25 GB
-     - ``abdelhaleemahmed/debian-13``
+     - ``virtio-vbox/debian-13``
    * - Windows 10 Enterprise LTSC 2021
      - Built
      - 6.4 GB

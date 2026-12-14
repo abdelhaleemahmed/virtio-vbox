@@ -11,26 +11,26 @@ Documentation: **[English](https://abdelhaleemahmed.github.io/virtio-vbox/)** ·
 
 ## Boxes (v1.0.0)
 
-| OS | Box | Size |
-|---|---|---|
-| Rocky Linux 8.10 | `abdelhaleemahmed/rockylinux-8` | 610 MB |
-| Rocky Linux 9.8 | `abdelhaleemahmed/rockylinux-9` | 447 MB |
-| Rocky Linux 10.2 | `abdelhaleemahmed/rockylinux-10` | 464 MB |
-| Ubuntu 26.04 | `abdelhaleemahmed/ubuntu-26.04` | 846 MB |
-| Debian 13.5 | `abdelhaleemahmed/debian-13` | 1.25 GB |
-| Ubuntu 20.04 | being rebuilt for a later release | |
-| Ubuntu 24.04 | being rebuilt for a later release | |
-| Windows 10 Enterprise LTSC 2021 | build it yourself | 6.4 GB |
-| Windows Server 2022 | build it yourself | 6.1 GB |
+| OS | Box | Size | Catalog (`box_url`) |
+|---|---|---|---|
+| Rocky Linux 8.10 | `virtio-vbox/rockylinux-8` | 610 MB | [rockylinux-8.json](https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-8.json) |
+| Rocky Linux 9.8 | `virtio-vbox/rockylinux-9` | 447 MB | [rockylinux-9.json](https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json) |
+| Rocky Linux 10.2 | `virtio-vbox/rockylinux-10` | 464 MB | [rockylinux-10.json](https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-10.json) |
+| Ubuntu 26.04 | `virtio-vbox/ubuntu-26.04` | 846 MB | [ubuntu-26.04.json](https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json) |
+| Debian 13.5 | `virtio-vbox/debian-13` | 1.25 GB | [debian-13.json](https://abdelhaleemahmed.github.io/virtio-vbox/catalog/debian-13.json) |
+| Ubuntu 20.04 | being rebuilt for a later release | | |
+| Ubuntu 24.04 | being rebuilt for a later release | | |
+| Windows 10 Enterprise LTSC 2021 | build it yourself | 6.4 GB | |
+| Windows Server 2022 | build it yourself | 6.1 GB | |
 
 Ubuntu 20.04 and 24.04 were built with SATA storage and BIOS firmware, so they are being rebuilt on VirtIO before they are published.
 
-The published boxes are on the [HCP Vagrant Registry](https://portal.cloud.hashicorp.com/vagrant/discover/abdelhaleemahmed). The Windows boxes are not published, because Microsoft's licence does not allow sharing pre-built Windows images. The templates and answer files are here, so you can build them from your own ISO.
+The box files are attached to the [v1.0.0 release](https://github.com/abdelhaleemahmed/virtio-vbox/releases/tag/v1.0.0). Each box has a catalog file (Vagrant box metadata) on the docs site that lists its versions, download URL and SHA256 checksum, so Vagrant verifies the download and `vagrant box outdated` reports new versions. There is no Vagrant registry entry: HashiCorp stopped accepting new boxes on HCP Vagrant on October 1, 2026 and shuts it down on December 31, 2026. The Windows boxes are not published, because Microsoft's licence does not allow sharing pre-built Windows images. The templates and answer files are here, so you can build them from your own ISO.
 
 ## Quick start
 
 ```bash
-vagrant init abdelhaleemahmed/rockylinux-9
+vagrant init virtio-vbox/rockylinux-9 https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json
 vagrant up
 vagrant ssh
 ```

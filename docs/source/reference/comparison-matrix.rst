@@ -2,7 +2,7 @@ Box Comparison Matrix
 =====================
 
 Side-by-side comparison of the nine boxes in virtio-vbox 1.0.0. All of them are built and
-tested. Five Linux boxes are published on the HCP Vagrant Registry; Ubuntu 20.04 and 24.04
+tested. Five Linux boxes are published on the v1.0.0 GitHub release; Ubuntu 20.04 and 24.04
 are not published in 1.0.0 (they will be rebuilt with VirtIO storage and published later),
 and the two Windows boxes are not (Microsoft's licence does not allow redistributing pre-built Windows images),
 so build them yourself. Ubuntu 22.04 and Windows 11 are still planned and are not included.
@@ -38,13 +38,13 @@ Linux boxes
      - 26.04
      - 13.5
    * - **Published as**
-     - ``abdelhaleemahmed/rockylinux-8``
-     - ``abdelhaleemahmed/rockylinux-9``
-     - ``abdelhaleemahmed/rockylinux-10``
+     - ``virtio-vbox/rockylinux-8``
+     - ``virtio-vbox/rockylinux-9``
+     - ``virtio-vbox/rockylinux-10``
      - Not published in 1.0.0
      - Not published in 1.0.0
-     - ``abdelhaleemahmed/ubuntu-26.04``
-     - ``abdelhaleemahmed/debian-13``
+     - ``virtio-vbox/ubuntu-26.04``
+     - ``virtio-vbox/debian-13``
    * - **Box size**
      - 610 MB
      - 447 MB

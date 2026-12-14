@@ -7,8 +7,9 @@ under 30 minutes (depending on your internet speed and hardware).
 .. tip::
 
    If you only want to *use* a Linux box, you do not need to build anything: five Linux
-   boxes are published on the HCP Vagrant Registry. Run
-   ``vagrant init abdelhaleemahmed/rockylinux-9 && vagrant up`` and see
+   boxes are published on the v1.0.0 GitHub release. Run
+   ``vagrant init virtio-vbox/rockylinux-9 https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json``
+   and ``vagrant up``, and see
    :doc:`using-published-boxes`.
 
 

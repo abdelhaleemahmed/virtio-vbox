@@ -2,17 +2,19 @@ Ubuntu 26.04 LTS
 ================
 
 **Status**: Built and tested (v1.0.0) -- ``ubuntu-26.04-x86_64.virtualbox.box`` (846 MB)
-via the native ``virtualbox-iso`` flow, published as ``abdelhaleemahmed/ubuntu-26.04``.
+via the native ``virtualbox-iso`` flow, published as ``virtio-vbox/ubuntu-26.04``.
 
 
 Use the published box
 ---------------------
 
-Version 1.0.0 of this box is published on the HCP Vagrant Registry:
+Version 1.0.0 of this box is published on the GitHub release, with a catalog file that
+Vagrant reads:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/ubuntu-26.04
+   vagrant init virtio-vbox/ubuntu-26.04 \
+     https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json
    vagrant up --provider virtualbox
 
 See :doc:`/getting-started/using-published-boxes`.

@@ -43,14 +43,16 @@ msgstr ""
 #: images vdi virtualbox
 msgid ""
 "If you only want to *use* a Linux box, you do not need to build anything: "
-"five Linux boxes are published on the HCP Vagrant Registry. Run ``vagrant "
-"init abdelhaleemahmed/rockylinux-9 && vagrant up`` and see :doc:`using-"
-"published-boxes`."
+"five Linux boxes are published on the v1.0.0 GitHub release. Run ``vagrant "
+"init virtio-vbox/rockylinux-9 "
+"https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json`` "
+"and ``vagrant up``, and see :doc:`using-published-boxes`."
 msgstr ""
 "إذا كنت تريد *استخدام* صندوق Linux فقط، فلا تحتاج إلى بناء أي شيء: خمسة "
-"صناديق Linux منشورة على HCP Vagrant Registry. شغِّل ``vagrant init "
-"abdelhaleemahmed/rockylinux-9 && vagrant up`` وراجع :doc:`using-published-"
-"boxes`."
+"صناديق Linux منشورة على إصدار GitHub v1.0.0. شغِّل ``vagrant init "
+"virtio-vbox/rockylinux-9 "
+"https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json`` "
+"ثم ``vagrant up``، وراجع :doc:`using-published-boxes`."
 
 #: and d26503c4589a44d0b52e52d5dff10dfb
 #: guides/Packer_folder/bento-main/docs/source/getting-started/quickstart.rst:16

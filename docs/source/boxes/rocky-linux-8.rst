@@ -3,18 +3,20 @@ Rocky Linux 8
 
 **Status**: Built and tested (v1.0.0) -- ``rockylinux-8.10-x86_64.virtualbox.box``
 (610 MB) via the native ``virtualbox-iso`` flow, published as
-``abdelhaleemahmed/rockylinux-8``. Kickstart aligned to Rocky 9/10 with two Rocky
+``virtio-vbox/rockylinux-8``. Kickstart aligned to Rocky 9/10 with two Rocky
 8-only compatibility deviations (below).
 
 
 Use the published box
 ---------------------
 
-Version 1.0.0 of this box is published on the HCP Vagrant Registry:
+Version 1.0.0 of this box is published on the GitHub release, with a catalog file that
+Vagrant reads:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/rockylinux-8
+   vagrant init virtio-vbox/rockylinux-8 \
+     https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-8.json
    vagrant up --provider virtualbox
 
 See :doc:`/getting-started/using-published-boxes`.

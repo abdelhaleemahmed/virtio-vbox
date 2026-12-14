@@ -2,17 +2,19 @@ Debian 13
 =========
 
 **Status**: Built and tested (v1.0.0) -- ``debian-13.5-x86_64.virtualbox.box`` (1.25 GB) via
-the native ``virtualbox-iso`` flow, published as ``abdelhaleemahmed/debian-13``.
+the native ``virtualbox-iso`` flow, published as ``virtio-vbox/debian-13``.
 
 
 Use the published box
 ---------------------
 
-Version 1.0.0 of this box is published on the HCP Vagrant Registry:
+Version 1.0.0 of this box is published on the GitHub release, with a catalog file that
+Vagrant reads:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/debian-13
+   vagrant init virtio-vbox/debian-13 \
+     https://abdelhaleemahmed.github.io/virtio-vbox/catalog/debian-13.json
    vagrant up --provider virtualbox
 
 See :doc:`/getting-started/using-published-boxes`.
@@ -57,7 +59,7 @@ Specifications
    * - Box size
      - 1.25 GB
    * - Published as
-     - ``abdelhaleemahmed/debian-13`` (version 1.0.0)
+     - ``virtio-vbox/debian-13`` (version 1.0.0)
 
 
 Configuration files

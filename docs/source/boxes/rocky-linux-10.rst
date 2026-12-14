@@ -2,7 +2,7 @@ Rocky Linux 10
 ==============
 
 **Status**: Built and tested (v1.0.0, Rocky 10.2) -- published as
-``abdelhaleemahmed/rockylinux-10``.
+``virtio-vbox/rockylinux-10``.
 
 Rocky Linux 10 is built from the same kickstart and provisioning scripts as Rocky 8 and 9,
 so the box layout, tooling, and shell environment are identical across the three releases.
@@ -51,17 +51,19 @@ Specifications
    * - Box size
      - 464 MB
    * - Published as
-     - ``abdelhaleemahmed/rockylinux-10`` (version 1.0.0)
+     - ``virtio-vbox/rockylinux-10`` (version 1.0.0)
 
 
 Use the published box
 ---------------------
 
-Version 1.0.0 of this box is published on the HCP Vagrant Registry:
+Version 1.0.0 of this box is published on the GitHub release, with a catalog file that
+Vagrant reads:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/rockylinux-10
+   vagrant init virtio-vbox/rockylinux-10 \
+     https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-10.json
    vagrant up --provider virtualbox
 
 See :doc:`/getting-started/using-published-boxes`.

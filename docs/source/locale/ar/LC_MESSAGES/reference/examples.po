@@ -301,11 +301,11 @@ msgstr "نصائح لجميع الأمثلة"
 #: guides/Packer_folder/bento-main/docs/source/reference/examples.rst:685
 #: images vdi virtualbox
 msgid ""
-"The examples use the published ``abdelhaleemahmed/rockylinux-9`` box. To "
+"The examples use the published ``virtio-vbox/rockylinux-9`` box. To "
 "use a box you built yourself, replace it with the name shown by ``vagrant "
 "box list``."
 msgstr ""
-"تستخدم الأمثلة الصندوق المنشور ``abdelhaleemahmed/rockylinux-9``. لاستخدام"
+"تستخدم الأمثلة الصندوق المنشور ``virtio-vbox/rockylinux-9``. لاستخدام"
 " صندوق بنيته بنفسك، استبدله بالاسم الذي يعرضه ``vagrant box list``."
 
 #: 2c3c86fcf1104b2bb72d598e1e75193f and

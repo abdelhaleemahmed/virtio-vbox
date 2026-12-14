@@ -97,11 +97,11 @@ msgstr "الشيفرة المصدرية: https://github.com/abdelhaleemahmed/vir
 #: guides/Packer_folder/bento-main/docs/source/index.rst:11 images vdi
 #: virtualbox
 msgid ""
-"Pre-built Linux boxes: the ``abdelhaleemahmed`` namespace on the HCP "
-"Vagrant Registry (see :doc:`getting-started/using-published-boxes`)"
+"Pre-built Linux boxes: the v1.0.0 GitHub release, with a Vagrant catalog "
+"file for each box (see :doc:`getting-started/using-published-boxes`)"
 msgstr ""
-"صناديق Linux المبنية مسبقًا: نطاق الأسماء ``abdelhaleemahmed`` على HCP "
-"Vagrant Registry (راجع :doc:`getting-started/using-published-boxes`)"
+"صناديق Linux المبنية مسبقًا: إصدار GitHub v1.0.0، مع ملف فهرس Vagrant لكل "
+"صندوق (راجع :doc:`getting-started/using-published-boxes`)"
 
 #: and f273ae9bcb9d42a0a625d51196ec8022
 #: guides/Packer_folder/bento-main/docs/source/index.rst:121 images vdi

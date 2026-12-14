@@ -31,10 +31,10 @@ msgstr "Rocky Linux 10"
 #: images vdi virtualbox
 msgid ""
 "**Status**: Built and tested (v1.0.0, Rocky 10.2) -- published as "
-"``abdelhaleemahmed/rockylinux-10``."
+"``virtio-vbox/rockylinux-10``."
 msgstr ""
 "**الحالة**: مبني ومُختبَر (v1.0.0، Rocky 10.2) -- منشور باسم "
-"``abdelhaleemahmed/rockylinux-10``."
+"``virtio-vbox/rockylinux-10``."
 
 #: 5a92a81b6b0443d080799c2ff6f56f04 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:7
@@ -270,8 +270,8 @@ msgstr "منشور باسم"
 #: and cefc600f71ec4eaabfe709f44ee10416
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:54
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-10`` (version 1.0.0)"
-msgstr "``abdelhaleemahmed/rockylinux-10`` (الإصدار 1.0.0)"
+msgid "``virtio-vbox/rockylinux-10`` (version 1.0.0)"
+msgstr "``virtio-vbox/rockylinux-10`` (الإصدار 1.0.0)"
 
 #: 45615ff0cf6c47bc883ecaf2156a07fe and
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:58
@@ -282,8 +282,12 @@ msgstr "استخدام الصندوق المنشور"
 #: 50ddbdb99cb840c79f82baacef3af347 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:60
 #: images vdi virtualbox
-msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
-msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على سجل HCP Vagrant Registry:"
+msgid ""
+"Version 1.0.0 of this box is published on the GitHub release, with a catalog"
+" file that Vagrant reads:"
+msgstr ""
+"الإصدار 1.0.0 من هذا الصندوق منشور على إصدار GitHub، مع ملف فهرس يقرؤه "
+"Vagrant:"
 
 #: 5665adbafd22424ba408580de9284d38 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/rocky-linux-10.rst:67

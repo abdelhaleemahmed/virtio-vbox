@@ -79,13 +79,13 @@ msgstr "أين يمكنني تنزيل الصناديق؟"
 #: guides/Packer_folder/bento-main/docs/source/faq.rst:24 images vdi
 #: virtualbox
 msgid ""
-"Five Linux boxes (Rocky Linux 8, 9 and 10, Debian 13 and Ubuntu 26.04) are"
-" published on the HCP Vagrant Registry under the ``abdelhaleemahmed`` "
-"namespace, for example:"
+"Five Linux boxes (Rocky Linux 8, 9 and 10, Debian 13 and Ubuntu 26.04) are "
+"published on the v1.0.0 GitHub release, with a Vagrant catalog file for "
+"each, for example:"
 msgstr ""
 "خمسة صناديق Linux (Rocky Linux 8 و 9 و 10، و Debian 13، و Ubuntu 26.04) "
-"منشورة على سجل HCP Vagrant Registry ضمن مساحة الأسماء ``abdelhaleemahmed``"
-" ، على سبيل المثال:"
+"منشورة على إصدار GitHub v1.0.0، مع ملف فهرس Vagrant لكل منها، على سبيل "
+"المثال:"
 
 #: a61eff2248ce478ea41d5fa258713742 and
 #: guides/Packer_folder/bento-main/docs/source/faq.rst:32 images vdi

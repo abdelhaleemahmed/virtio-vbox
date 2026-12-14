@@ -8,7 +8,7 @@ tools, and converts its disk from VMDK to VDI on the first ``vagrant up`` -- rea
 DevOps lab environments.
 
 - Source code: https://github.com/abdelhaleemahmed/virtio-vbox
-- Pre-built Linux boxes: the ``abdelhaleemahmed`` namespace on the HCP Vagrant Registry
+- Pre-built Linux boxes: the v1.0.0 GitHub release, with a Vagrant catalog file for each box
   (see :doc:`getting-started/using-published-boxes`)
 
 .. toctree::

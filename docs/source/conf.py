@@ -52,6 +52,7 @@ gettext_location = True      # include source:line in .po files
 
 html_theme = 'sphinx_rtd_theme'       # Read the Docs theme
 html_static_path = ['_static']
+html_extra_path = ['_extra']
 html_theme_options = {
     'navigation_depth': 4,
     'collapse_navigation': False,

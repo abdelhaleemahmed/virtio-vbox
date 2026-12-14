@@ -1,0 +1,20 @@
+{
+  "name": "virtio-vbox/rockylinux-10",
+  "description": "Rocky Linux 10.2 x86_64 for VirtualBox: VirtIO, EFI, VDI with TRIM on first boot. https://abdelhaleemahmed.github.io/virtio-vbox/",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "active",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "url": "https://github.com/abdelhaleemahmed/virtio-vbox/releases/download/v1.0.0/rockylinux-10.2-x86_64.virtualbox.box",
+          "checksum_type": "sha256",
+          "checksum": "641b451f26981b32c4afa2b4519f0e86b6cf27682e0ed1bed27417a4005a9340"
+        }
+      ]
+    }
+  ]
+}

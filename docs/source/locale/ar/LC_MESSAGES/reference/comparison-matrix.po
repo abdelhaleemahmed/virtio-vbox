@@ -30,20 +30,20 @@ msgstr "مصفوفة مقارنة الصناديق"
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:4
 #: images vdi virtualbox
 msgid ""
-"Side-by-side comparison of the nine boxes in virtio-vbox 1.0.0. All of "
-"them are built and tested. Five Linux boxes are published on the HCP "
-"Vagrant Registry; Ubuntu 20.04 and 24.04 are not published in 1.0.0 (they "
-"will be rebuilt with VirtIO storage and published later), and the two "
-"Windows boxes are not (Microsoft's licence does not allow redistributing "
-"pre-built Windows images), so build them yourself. Ubuntu 22.04 and "
-"Windows 11 are still planned and are not included."
+"Side-by-side comparison of the nine boxes in virtio-vbox 1.0.0. All of them "
+"are built and tested. Five Linux boxes are published on the v1.0.0 GitHub "
+"release; Ubuntu 20.04 and 24.04 are not published in 1.0.0 (they will be "
+"rebuilt with VirtIO storage and published later), and the two Windows boxes "
+"are not (Microsoft's licence does not allow redistributing pre-built Windows"
+" images), so build them yourself. Ubuntu 22.04 and Windows 11 are still "
+"planned and are not included."
 msgstr ""
-"مقارنة جنبًا إلى جنب بين الصناديق التسعة في virtio-vbox 1.0.0. جميعها "
-"مبنية ومختبرة. خمسة صناديق Linux منشورة على HCP Vagrant Registry؛ أما "
-"Ubuntu 20.04 و 24.04 فغير منشورين في الإصدار 1.0.0 (إذ سيُعاد بناؤهما "
-"بتخزين VirtIO ثم يُنشران لاحقًا)، وصندوقا Windows غير منشورين كذلك (إذ لا "
-"يسمح ترخيص Microsoft بإعادة توزيع صور Windows مبنية مسبقًا)، لذا ابنِهما "
-"بنفسك. لا يزال Ubuntu 22.04 و Windows 11 قيد التخطيط ولم يُضمَّنا."
+"مقارنة جنبًا إلى جنب بين الصناديق التسعة في virtio-vbox 1.0.0. جميعها مبنية "
+"ومختبرة. خمسة صناديق Linux منشورة على إصدار GitHub v1.0.0؛ أما Ubuntu 20.04 "
+"و 24.04 فغير منشورين في الإصدار 1.0.0 (إذ سيُعاد بناؤهما بتخزين VirtIO ثم "
+"يُنشران لاحقًا)، وصندوقا Windows غير منشورين كذلك (إذ لا يسمح ترخيص "
+"Microsoft بإعادة توزيع صور Windows مبنية مسبقًا)، لذا ابنِهما بنفسك. لا يزال"
+" Ubuntu 22.04 و Windows 11 قيد التخطيط ولم يُضمَّنا."
 
 #: and e80fce82bd854b6e9ae8bfc644dfe058
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:10
@@ -175,20 +175,20 @@ msgstr "**منشور باسم**"
 #: 0b79216921154eb28161385f8c216efc and
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:41
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-8``"
-msgstr "``abdelhaleemahmed/rockylinux-8``"
+msgid "``virtio-vbox/rockylinux-8``"
+msgstr "``virtio-vbox/rockylinux-8``"
 
 #: and dea576b955ce479c96bb0d547e09ce18
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:42
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-9``"
-msgstr "``abdelhaleemahmed/rockylinux-9``"
+msgid "``virtio-vbox/rockylinux-9``"
+msgstr "``virtio-vbox/rockylinux-9``"
 
 #: and fe0b8064988f4f26bd5952e1bcdfed24
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:43
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/rockylinux-10``"
-msgstr "``abdelhaleemahmed/rockylinux-10``"
+msgid "``virtio-vbox/rockylinux-10``"
+msgstr "``virtio-vbox/rockylinux-10``"
 
 #: 0672ce0611e347609b37cecef391780c 2ef6bf5a700d4b71bbdb390f85485b93 and
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:44
@@ -200,14 +200,14 @@ msgstr "غير منشور في 1.0.0"
 #: and b9d97ac0c0d24a1a99444744fd7bb920
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:46
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/ubuntu-26.04``"
-msgstr "``abdelhaleemahmed/ubuntu-26.04``"
+msgid "``virtio-vbox/ubuntu-26.04``"
+msgstr "``virtio-vbox/ubuntu-26.04``"
 
 #: 6393dd596dad40248f27b072a2aa0db6 and
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:47
 #: images vdi virtualbox
-msgid "``abdelhaleemahmed/debian-13``"
-msgstr "``abdelhaleemahmed/debian-13``"
+msgid "``virtio-vbox/debian-13``"
+msgstr "``virtio-vbox/debian-13``"
 
 #: a87ee034eee54df4b3ba5bc339c9fcff and db8e722e68d94cbdb43d00ffe62b205e
 #: guides/Packer_folder/bento-main/docs/source/reference/comparison-matrix.rst:48

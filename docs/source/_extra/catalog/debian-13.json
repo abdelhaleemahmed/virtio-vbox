@@ -1,0 +1,20 @@
+{
+  "name": "virtio-vbox/debian-13",
+  "description": "Debian 13.5 x86_64 for VirtualBox: VirtIO, EFI, VDI with TRIM on first boot. https://abdelhaleemahmed.github.io/virtio-vbox/",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "status": "active",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "url": "https://github.com/abdelhaleemahmed/virtio-vbox/releases/download/v1.0.0/debian-13.5-x86_64.virtualbox.box",
+          "checksum_type": "sha256",
+          "checksum": "67a5de256712610875c54cd0e331f37dfcca0a19ebcdc20a28ffa58945a4e163"
+        }
+      ]
+    }
+  ]
+}

@@ -32,11 +32,11 @@ msgstr "Ubuntu 26.04 LTS"
 msgid ""
 "**Status**: Built and tested (v1.0.0) -- "
 "``ubuntu-26.04-x86_64.virtualbox.box`` (846 MB) via the native "
-"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/ubuntu-26.04``."
+"``virtualbox-iso`` flow, published as ``virtio-vbox/ubuntu-26.04``."
 msgstr ""
 "**الحالة**: مبني ومُختبَر (v1.0.0) -- "
 "``ubuntu-26.04-x86_64.virtualbox.box`` (846 MB) عبر مسار ``virtualbox-"
-"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/ubuntu-26.04``."
+"iso`` الأصلي، ومنشور باسم ``virtio-vbox/ubuntu-26.04``."
 
 #: aa7afcc3ea6e4081b174db90a89a90d4 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:9
@@ -47,8 +47,12 @@ msgstr "استخدام الصندوق المنشور"
 #: 6a9d5ee895a1455990d52c1ccc6763cf and
 #: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:11
 #: images vdi virtualbox
-msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
-msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على HCP Vagrant Registry:"
+msgid ""
+"Version 1.0.0 of this box is published on the GitHub release, with a catalog"
+" file that Vagrant reads:"
+msgstr ""
+"الإصدار 1.0.0 من هذا الصندوق منشور على إصدار GitHub، مع ملف فهرس يقرؤه "
+"Vagrant:"
 
 #: and e33cfc0ff04d4cd4a1327510827ae0e1
 #: guides/Packer_folder/bento-main/docs/source/boxes/ubuntu-2604.rst:18

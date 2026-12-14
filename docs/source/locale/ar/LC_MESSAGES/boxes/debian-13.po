@@ -32,11 +32,11 @@ msgstr "Debian 13"
 msgid ""
 "**Status**: Built and tested (v1.0.0) -- "
 "``debian-13.5-x86_64.virtualbox.box`` (1.25 GB) via the native "
-"``virtualbox-iso`` flow, published as ``abdelhaleemahmed/debian-13``."
+"``virtualbox-iso`` flow, published as ``virtio-vbox/debian-13``."
 msgstr ""
 "**الحالة**: مبني ومُختبَر (v1.0.0) -- "
 "``debian-13.5-x86_64.virtualbox.box`` (1.25 GB) عبر مسار ``virtualbox-"
-"iso`` الأصلي، ومنشور باسم ``abdelhaleemahmed/debian-13``."
+"iso`` الأصلي، ومنشور باسم ``virtio-vbox/debian-13``."
 
 #: 18f3a08389624145a5f071fc979412e9 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:9 images
@@ -47,8 +47,12 @@ msgstr "استخدام الصندوق المنشور"
 #: 51d5d3b22234484189113c29e448f8f1 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:11 images
 #: vdi virtualbox
-msgid "Version 1.0.0 of this box is published on the HCP Vagrant Registry:"
-msgstr "الإصدار 1.0.0 من هذا الصندوق منشور على HCP Vagrant Registry:"
+msgid ""
+"Version 1.0.0 of this box is published on the GitHub release, with a catalog"
+" file that Vagrant reads:"
+msgstr ""
+"الإصدار 1.0.0 من هذا الصندوق منشور على إصدار GitHub، مع ملف فهرس يقرؤه "
+"Vagrant:"
 
 #: 128c102d5bec42a5950327a0a6a02400 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:18 images
@@ -227,8 +231,8 @@ msgstr "منشور باسم"
 #: 346820538c424542992127643ba53b2e and
 #: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:60 images
 #: vdi virtualbox
-msgid "``abdelhaleemahmed/debian-13`` (version 1.0.0)"
-msgstr "``abdelhaleemahmed/debian-13`` (الإصدار 1.0.0)"
+msgid "``virtio-vbox/debian-13`` (version 1.0.0)"
+msgstr "``virtio-vbox/debian-13`` (الإصدار 1.0.0)"
 
 #: 470d475ab7ae48ce815458010549c208 and
 #: guides/Packer_folder/bento-main/docs/source/boxes/debian-13.rst:64 images

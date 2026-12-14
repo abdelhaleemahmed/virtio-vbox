@@ -22,12 +22,13 @@ Where can I download the boxes?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Five Linux boxes (Rocky Linux 8, 9 and 10, Debian 13 and Ubuntu 26.04) are
-published on the HCP Vagrant Registry under the ``abdelhaleemahmed`` namespace,
+published on the v1.0.0 GitHub release, with a Vagrant catalog file for each,
 for example:
 
 .. code-block:: bash
 
-   vagrant init abdelhaleemahmed/rockylinux-9 && vagrant up
+   vagrant init virtio-vbox/rockylinux-9 https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json
+   vagrant up
 
 Ubuntu 20.04 and 24.04 are not published in 1.0.0; they will be rebuilt with
 VirtIO storage and published later. The Windows boxes are not published, because

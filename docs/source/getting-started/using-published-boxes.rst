@@ -2,8 +2,21 @@ Using the Published Boxes
 =========================
 
 You do not have to build these Linux boxes yourself. Version 1.0.0 of five Linux boxes is
-published on the `HCP Vagrant Registry <https://portal.cloud.hashicorp.com/vagrant/discover>`_
-under the ``abdelhaleemahmed`` namespace, for the ``virtualbox`` provider.
+published as assets of the `v1.0.0 GitHub release
+<https://github.com/abdelhaleemahmed/virtio-vbox/releases/tag/v1.0.0>`_, for the
+``virtualbox`` provider.
+
+Each box also has a small **catalog file** (Vagrant box metadata in JSON) on this site. The
+catalog lists every version of the box with its download URL and SHA256 checksum. When you
+point Vagrant at it with ``config.vm.box_url``, Vagrant verifies the download and can tell
+you when a newer version is out, just as it did with a registry.
+
+.. note::
+
+   Why not a Vagrant registry? HashiCorp stopped accepting new boxes on the HCP Vagrant
+   Registry on October 1, 2026, and shuts the service down on December 31, 2026
+   (`announcement <https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol>`_).
+   GitHub releases plus catalog files give the same result without depending on it.
 
 
 Available boxes
@@ -11,32 +24,38 @@ Available boxes
 
 .. list-table::
    :header-rows: 1
-   :widths: 40 30 15 15
+   :widths: 30 20 10 10 30
 
    * - Box name
      - Operating system
      - Version
      - Size
-   * - ``abdelhaleemahmed/rockylinux-8``
+     - Catalog
+   * - ``virtio-vbox/rockylinux-8``
      - Rocky Linux 8.10
      - 1.0.0
      - 610 MB
-   * - ``abdelhaleemahmed/rockylinux-9``
+     - `rockylinux-8.json <https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-8.json>`_
+   * - ``virtio-vbox/rockylinux-9``
      - Rocky Linux 9.8
      - 1.0.0
      - 447 MB
-   * - ``abdelhaleemahmed/rockylinux-10``
+     - `rockylinux-9.json <https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json>`_
+   * - ``virtio-vbox/rockylinux-10``
      - Rocky Linux 10.2
      - 1.0.0
      - 464 MB
-   * - ``abdelhaleemahmed/ubuntu-26.04``
+     - `rockylinux-10.json <https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-10.json>`_
+   * - ``virtio-vbox/ubuntu-26.04``
      - Ubuntu 26.04 LTS
      - 1.0.0
      - 846 MB
-   * - ``abdelhaleemahmed/debian-13``
+     - `ubuntu-26.04.json <https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json>`_
+   * - ``virtio-vbox/debian-13``
      - Debian 13.5
      - 1.0.0
      - 1.25 GB
+     - `debian-13.json <https://abdelhaleemahmed.github.io/virtio-vbox/catalog/debian-13.json>`_
 
 .. note::
 
@@ -69,19 +88,23 @@ Quick start
 .. code-block:: bash
 
    mkdir rocky9-lab && cd rocky9-lab
-   vagrant init abdelhaleemahmed/rockylinux-9
+   vagrant init virtio-vbox/rockylinux-9 https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json
    vagrant up --provider virtualbox
    vagrant ssh
 
-``vagrant up`` downloads the box from the registry the first time it is used and caches it
+``vagrant init`` with two arguments writes both ``config.vm.box`` and ``config.vm.box_url``
+into the new Vagrantfile. ``vagrant up`` reads the catalog, downloads the box from the GitHub
+release the first time it is used, checks its SHA256 checksum, and caches it
 under ``~/.vagrant.d/boxes``. Later projects that use the same box start from the cache.
 
 To download a box without creating a VM, or to pin a version:
 
 .. code-block:: bash
 
-   vagrant box add abdelhaleemahmed/rockylinux-9 --provider virtualbox
-   vagrant box add abdelhaleemahmed/rockylinux-9 --provider virtualbox --box-version 1.0.0
+   vagrant box add https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json
+   vagrant box add https://abdelhaleemahmed.github.io/virtio-vbox/catalog/rockylinux-9.json --box-version 1.0.0
+
+The box is added under the name in the catalog, ``virtio-vbox/rockylinux-9``.
 
 
 Using a box in your own Vagrantfile
@@ -90,7 +113,8 @@ Using a box in your own Vagrantfile
 .. code-block:: ruby
 
    Vagrant.configure("2") do |config|
-     config.vm.box         = "abdelhaleemahmed/ubuntu-26.04"
+     config.vm.box         = "virtio-vbox/ubuntu-26.04"
+     config.vm.box_url     = "https://abdelhaleemahmed.github.io/virtio-vbox/catalog/ubuntu-26.04.json"
      config.vm.box_version = "1.0.0"
      config.vm.hostname    = "lab1"
 
@@ -141,10 +165,10 @@ Updating and removing boxes
 
 .. code-block:: bash
 
-   vagrant box outdated                        # in a project directory
+   vagrant box outdated                        # in a project directory; reads the catalog
    vagrant box update                          # download a newer version, if any
    vagrant box list                            # show installed boxes
-   vagrant box remove abdelhaleemahmed/rockylinux-9 --box-version 1.0.0
+   vagrant box remove virtio-vbox/rockylinux-9 --box-version 1.0.0
    vagrant box prune                           # remove old versions
 
 Updating a box does not change existing VMs; destroy and recreate them to use the new

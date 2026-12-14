@@ -25,13 +25,13 @@ From a directory containing a Vagrantfile:
 
 Output when an update is available::
 
-   Checking if box 'abdelhaleemahmed/rockylinux-9' version '1.0.0' is up to date...
-   A newer version of the box 'abdelhaleemahmed/rockylinux-9' is available! Current: 1.0.0. Latest: 1.1.0
+   Checking if box 'virtio-vbox/rockylinux-9' version '1.0.0' is up to date...
+   A newer version of the box 'virtio-vbox/rockylinux-9' is available! Current: 1.0.0. Latest: 1.1.0
 
 Output when already current::
 
-   Checking if box 'abdelhaleemahmed/rockylinux-9' version '1.1.0' is up to date...
-   Box 'abdelhaleemahmed/rockylinux-9' (v1.1.0) is running the latest version.
+   Checking if box 'virtio-vbox/rockylinux-9' version '1.1.0' is up to date...
+   Box 'virtio-vbox/rockylinux-9' (v1.1.0) is running the latest version.
 
 Global check
 ^^^^^^^^^^^^
@@ -54,9 +54,9 @@ View all box versions currently stored on your machine:
 
 Example output::
 
-   abdelhaleemahmed/rockylinux-9 (virtualbox, 1.0.0)
-   abdelhaleemahmed/rockylinux-9 (virtualbox, 1.1.0)
-   abdelhaleemahmed/ubuntu-26.04 (virtualbox, 1.0.0)
+   virtio-vbox/rockylinux-9 (virtualbox, 1.0.0)
+   virtio-vbox/rockylinux-9 (virtualbox, 1.1.0)
+   virtio-vbox/ubuntu-26.04 (virtualbox, 1.0.0)
 
 Multiple versions of the same box can coexist. Existing VMs continue to use the box
 version they were created with.
@@ -76,7 +76,7 @@ target a specific box:
 
 .. code-block:: bash
 
-   vagrant box update --box abdelhaleemahmed/rockylinux-9
+   vagrant box update --box virtio-vbox/rockylinux-9
 
 .. important::
 
@@ -271,13 +271,13 @@ Remove a specific version:
 
 .. code-block:: bash
 
-   vagrant box remove abdelhaleemahmed/rockylinux-9 --box-version 1.0.0
+   vagrant box remove virtio-vbox/rockylinux-9 --box-version 1.0.0
 
 Force removal even if a VM is using that version:
 
 .. code-block:: bash
 
-   vagrant box remove abdelhaleemahmed/rockylinux-9 --box-version 1.0.0 --force
+   vagrant box remove virtio-vbox/rockylinux-9 --box-version 1.0.0 --force
 
 .. warning::
 
