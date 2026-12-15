@@ -267,6 +267,13 @@ td {
     text-align: right !important;
 }
 
+/* Each cell takes its direction from its own text: Arabic cells stay RTL,
+   cells holding only numbers or code (e.g. -51, "R -> S") read left to right */
+.rst-content table.docutils td,
+.rst-content table.docutils th {
+    unicode-bidi: plaintext;
+}
+
 /* Fix double border from LTR table rule */
 .rst-content table.docutils td,
 .wy-table-bordered-all td {
@@ -308,8 +315,9 @@ td {
     display: none !important;
 }
 
-/* Add separator only on the second li (page title) — visually appears between home icon and title in RTL */
-.wy-breadcrumbs > li:nth-child(2)::after {
+/* Separator on every crumb after the home icon (not the "view source" aside):
+   in RTL each crumb sits left of the previous one, so ::after (right side of an LTR li) lands between them */
+.wy-breadcrumbs > li:not(:first-child):not(.wy-breadcrumbs-aside)::after {
     content: " / ";
     padding-left: 0.3em;
     padding-right: 0.3em;
